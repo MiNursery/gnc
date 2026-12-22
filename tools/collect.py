@@ -14,7 +14,6 @@ SOURCES = [
  ("Iatropedia","Υγεία","https://www.iatropedia.gr",["https://www.iatropedia.gr/feed/"]),
  ("ieidiseis","Ειδησεογραφικά","https://www.ieidiseis.gr",["https://www.ieidiseis.gr/feed"]),
  ("Insider","Οικονομία","https://www.insider.gr",["https://www.insider.gr/rss.xml"]),
- ("Insomnia","Τεχνολογία","https://www.insomnia.gr",["https://www.insomnia.gr/rss/1-insomniagr-news.xml/"]),
  ("Jenny.gr","Lifestyle","https://www.jenny.gr",["https://www.jenny.gr/feed/"]),
  ("Mononews","Οικονομία","https://www.mononews.gr",["https://www.mononews.gr/feed"]),
  ("Parapolitika","Ειδησεογραφικά","https://www.parapolitika.gr",["https://www.parapolitika.gr/rss/"]),
