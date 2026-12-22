@@ -1,0 +1,185 @@
+#!/usr/bin/env python3
+"""GNC συλλέκτης: διαβάζει τις ροές RSS/Atom όλων των πηγών και γράφει headlines.json
+(μόνο τίτλος, σύνδεσμος, ώρα, πηγή — κανένα κείμενο ή φωτογραφία άρθρου).
+Τρέχει στο GitHub Actions κάθε 30 λεπτά. Μόνο βιβλιοθήκες της Python."""
+import json, re, time, html, gzip, concurrent.futures as cf
+import urllib.request, urllib.parse, email.utils, datetime as dt
+import xml.etree.ElementTree as ET
+
+SOURCES = [
+ # (όνομα όπως στο news.json, ομάδα, αρχική σελίδα, [γνωστές ροές προς δοκιμή])
+ ("ΑΠΕ-ΜΠΕ","Ειδησεογραφικά","https://www.amna.gr",["https://www.amna.gr/feed"]),
+ ("Αυγή","Ειδησεογραφικά","https://www.avgi.gr",["https://www.avgi.gr/rss.xml"]),
+ ("CNN Greece","Ειδησεογραφικά","https://www.cnn.gr",["https://www.cnn.gr/?format=feed&type=rss"]),
+ ("Δημοκρατία","Ειδησεογραφικά","https://www.dimokratianews.gr",["https://www.dimokratianews.gr/feed/"]),
+ ("Documento","Ειδησεογραφικά","https://www.documentonews.gr",["https://www.documentonews.gr/feed/"]),
+ ("Έθνος","Ειδησεογραφικά","https://www.ethnos.gr",["https://www.ethnos.gr/rss"]),
+ ("Ελεύθερος Τύπος","Ειδησεογραφικά","https://eleftherostypos.gr",["https://eleftherostypos.gr/feed/"]),
+ ("Εφημερίδα των Συντακτών","Ειδησεογραφικά","https://www.efsyn.gr",["https://www.efsyn.gr/rss.xml"]),
+ ("Η Καθημερινή","Ειδησεογραφικά","https://www.kathimerini.gr",["https://www.kathimerini.gr/feed/","https://www.kathimerini.gr/infeeds/rss/nx-rss-feed.xml"]),
+ ("iefimerida","Ειδησεογραφικά","https://www.iefimerida.gr",["https://www.iefimerida.gr/rss.xml"]),
+ ("in.gr","Ειδησεογραφικά","https://www.in.gr",["https://www.in.gr/feed/"]),
+ ("Liberal","Ειδησεογραφικά","https://www.liberal.gr",["https://www.liberal.gr/rss.xml"]),
+ ("LiFO","Ειδησεογραφικά","https://www.lifo.gr",["https://www.lifo.gr/rss.xml"]),
+ ("News 247","Ειδησεογραφικά","https://www.news247.gr",["https://www.news247.gr/feed/"]),
+ ("News.gr","Ειδησεογραφικά","https://www.news.gr",["https://www.news.gr/rss.ashx"]),
+ ("Newsbomb","Ειδησεογραφικά","https://www.newsbomb.gr",["https://www.newsbomb.gr/feed/"]),
+ ("Newsit","Ειδησεογραφικά","https://www.newsit.gr",["https://www.newsit.gr/feed/"]),
+ ("Πρώτο Θέμα","Ειδησεογραφικά","https://www.protothema.gr",["https://www.protothema.gr/rss/"]),
+ ("Reader","Ειδησεογραφικά","https://www.reader.gr",["https://www.reader.gr/rss.xml"]),
+ ("Τα Νέα","Ειδησεογραφικά","https://www.tanea.gr",["https://www.tanea.gr/feed/"]),
+ ("Το Βήμα","Ειδησεογραφικά","https://www.tovima.gr",["https://www.tovima.gr/feed/"]),
+ ("Alpha","Τηλεοπτικά","https://www.alphatv.gr",["https://www.alphatv.gr/feed/"]),
+ ("ANT1","Τηλεοπτικά","https://www.antenna.gr",["https://www.antenna.gr/rss"]),
+ ("ΕΡΤnews","Τηλεοπτικά","https://www.ertnews.gr",["https://www.ertnews.gr/feed/"]),
+ ("MEGA","Τηλεοπτικά","https://www.megatv.com",["https://www.megatv.com/feed/"]),
+ ("OPEN","Τηλεοπτικά","https://www.tvopen.gr",["https://www.tvopen.gr/feed"]),
+ ("ΣΚΑΪ","Τηλεοπτικά","https://www.skai.gr",["https://www.skai.gr/feed.xml","https://www.skai.gr/rss.xml"]),
+ ("STAR","Τηλεοπτικά","https://www.star.gr",["https://www.star.gr/feed"]),
+ ("Capital","Οικονομία","https://www.capital.gr",["https://www.capital.gr/rss/latest"]),
+ ("Euro2day","Οικονομία","https://www.euro2day.gr",["https://www.euro2day.gr/rss.ashx"]),
+ ("Money Review","Οικονομία","https://www.moneyreview.gr",["https://www.moneyreview.gr/feed/"]),
+ ("Ναυτεμπορική","Οικονομία","https://www.naftemporiki.gr",["https://www.naftemporiki.gr/feed/"]),
+ ("Newmoney","Οικονομία","https://www.newmoney.gr",["https://www.newmoney.gr/feed/"]),
+ ("Οικονομικός Ταχυδρόμος","Οικονομία","https://www.ot.gr",["https://www.ot.gr/feed/"]),
+ ("Contra","Αθλητικά","https://www.contra.gr",["https://www.contra.gr/rss/"]),
+ ("Eurohoops","Αθλητικά","https://www.eurohoops.net/el/",["https://www.eurohoops.net/el/feed/"]),
+ ("Gazzetta","Αθλητικά","https://www.gazzetta.gr",["https://www.gazzetta.gr/rss.xml"]),
+ ("Novasports","Αθλητικά","https://www.novasports.gr",["https://www.novasports.gr/rss/"]),
+ ("Onsports","Αθλητικά","https://www.onsports.gr",["https://www.onsports.gr/feed/"]),
+ ("Πανιώνια Νέα","Αθλητικά","https://www.panionianea.gr",["https://www.panionianea.gr/feed/"]),
+ ("SDNA","Αθλητικά","https://www.sdna.gr",["https://www.sdna.gr/rss.xml"]),
+ ("Sport24","Αθλητικά","https://www.sport24.gr",["https://www.sport24.gr/feed/"]),
+ ("Sportday","Αθλητικά","https://www.sportday.gr",["https://www.sportday.gr/feed/"]),
+ ("Sport-FM","Αθλητικά","https://www.sport-fm.gr",["https://www.sport-fm.gr/rss"]),
+ ("Sportime","Αθλητικά","https://www.sportime.gr",["https://www.sportime.gr/feed/"]),
+ ("BBC Sport","Αθλητικά – διεθνή","https://www.bbc.com/sport",["https://feeds.bbci.co.uk/sport/rss.xml"]),
+ ("ESPN","Αθλητικά – διεθνή","https://www.espn.com",["https://www.espn.com/espn/rss/news"]),
+ ("Gazzetta dello Sport","Αθλητικά – διεθνή","https://www.gazzetta.it",["https://www.gazzetta.it/rss/home.xml"]),
+ ("L'Équipe","Αθλητικά – διεθνή","https://www.lequipe.fr",["https://dwh.lequipe.fr/api/edito/rss?path=/"]),
+ ("Marca","Αθλητικά – διεθνή","https://www.marca.com",["https://e00-marca.uecdn.es/rss/portada.xml"]),
+ ("Sky Sports","Αθλητικά – διεθνή","https://www.skysports.com",["https://www.skysports.com/rss/12040"]),
+ ("Al Jazeera","Διεθνή μέσα","https://www.aljazeera.com",["https://www.aljazeera.com/xml/rss/all.xml"]),
+ ("AP","Διεθνή μέσα","https://apnews.com",["https://apnews.com/index.rss"]),
+ ("BBC","Διεθνή μέσα","https://www.bbc.com/news",["https://feeds.bbci.co.uk/news/world/rss.xml"]),
+ ("Bloomberg","Διεθνή μέσα","https://www.bloomberg.com",["https://feeds.bloomberg.com/markets/news.rss"]),
+ ("CNN","Διεθνή μέσα","https://edition.cnn.com",["http://rss.cnn.com/rss/edition_world.rss"]),
+ ("Deutsche Welle","Διεθνή μέσα","https://www.dw.com",["https://rss.dw.com/rdf/rss-en-world"]),
+ ("El País","Διεθνή μέσα","https://elpais.com",["https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada"]),
+ ("Euronews","Διεθνή μέσα","https://www.euronews.com",["https://www.euronews.com/rss?level=theme&name=news"]),
+ ("Financial Times","Διεθνή μέσα","https://www.ft.com",["https://www.ft.com/world?format=rss"]),
+ ("Fox News","Διεθνή μέσα","https://www.foxnews.com",["https://moxie.foxnews.com/google-publisher/world.xml"]),
+ ("France 24","Διεθνή μέσα","https://www.france24.com",["https://www.france24.com/en/rss"]),
+ ("Le Monde","Διεθνή μέσα","https://www.lemonde.fr",["https://www.lemonde.fr/international/rss_full.xml"]),
+ ("Politico Europe","Διεθνή μέσα","https://www.politico.eu",["https://www.politico.eu/feed/"]),
+ ("Reuters","Διεθνή μέσα","https://www.reuters.com",[]),
+ ("The Guardian","Διεθνή μέσα","https://www.theguardian.com",["https://www.theguardian.com/world/rss"]),
+ ("The New York Times","Διεθνή μέσα","https://www.nytimes.com",["https://rss.nytimes.com/services/xml/rss/nyt/World.xml"]),
+ ("The Telegraph","Διεθνή μέσα","https://www.telegraph.co.uk",["https://www.telegraph.co.uk/rss.xml"]),
+ ("The Wall Street Journal","Διεθνή μέσα","https://www.wsj.com",["https://feeds.a.dj.com/rss/RSSWorldNews.xml"]),
+ ("Athens Voice","Lifestyle","https://www.athensvoice.gr",["https://www.athensvoice.gr/rss.xml"]),
+ ("Gossip-tv","Lifestyle","https://www.gossip-tv.gr",["https://www.gossip-tv.gr/feed"]),
+ ("Ladylike","Lifestyle","https://www.ladylike.gr",["https://www.ladylike.gr/feed/"]),
+ ("Madame Figaro","Lifestyle","https://www.madamefigaro.gr",["https://www.madamefigaro.gr/feed/"]),
+ ("Queen","Lifestyle","https://www.queen.gr",["https://www.queen.gr/feed/"]),
+ ("TLife","Lifestyle","https://www.tlife.gr",["https://www.tlife.gr/feed/"]),
+ ("ΕΜΥ","Καιρός","https://www.emy.gr",[]),
+ ("Meteo","Καιρός","https://www.meteo.gr",["https://www.meteo.gr/rss/news.cfm"]),
+]
+UA = "Mozilla/5.0 (compatible; GNC-headlines/1.0; +https://gnc.gr)"
+HOURS = 30          # κρατά τίτλους των τελευταίων 30 ωρών
+PER_SOURCE = 40     # το πολύ τόσοι τίτλοι ανά πηγή
+
+def get(url, limit=3_000_000):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.8, */*;q=0.5", "Accept-Encoding": "gzip"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        b = r.read(limit)
+        if r.headers.get("Content-Encoding") == "gzip": b = gzip.decompress(b)
+        return b, r.geturl()
+
+def discover(home):
+    try: b, base = get(home, 800_000)
+    except Exception: return []
+    s = b.decode("utf-8", "ignore"); out = []
+    for m in re.finditer(r'<link[^>]+>', s, re.I):
+        t = m.group(0)
+        if re.search(r'type=["\']application/(rss|atom)\+xml', t, re.I):
+            h = re.search(r'href=["\']([^"\']+)', t)
+            if h: out.append(urllib.parse.urljoin(base, html.unescape(h.group(1))))
+    root = home.rstrip("/")
+    return out + [root + p for p in ("/feed/", "/rss", "/rss.xml", "/feed", "/rss/")]
+
+def txt(e):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", "".join(e.itertext()) if e is not None else ""))).strip()
+
+def when(s):
+    s = (s or "").strip()
+    if not s: return None
+    try: return email.utils.parsedate_to_datetime(s).astimezone(dt.timezone.utc)
+    except Exception: pass
+    try:
+        d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        return (d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)).astimezone(dt.timezone.utc)
+    except Exception: return None
+
+def parse(b):
+    root = ET.fromstring(b); items = []
+    strip = lambda t: t.split("}")[-1]
+    for it in root.iter():
+        if strip(it.tag) not in ("item", "entry"): continue
+        f = {strip(c.tag): c for c in it}
+        title = txt(f.get("title")); link = ""
+        if "link" in f:
+            l = f["link"]; link = (l.text or "").strip() or l.get("href", "")
+        if not link and "guid" in f: link = (f["guid"].text or "").strip()
+        d = None
+        for k in ("pubDate", "published", "updated", "date", "issued"):
+            if k in f: d = when(f[k].text); break
+        if title and link.startswith("http"): items.append((title, link, d))
+    return items
+
+def one(src, known):
+    name, grp, home, feeds = src
+    tried = [known.get(name)] if known.get(name) else []
+    tried += feeds
+    seen = set(); now = dt.datetime.now(dt.timezone.utc); last_err = "καμία ροή"
+    for phase in (0, 1):
+        cand = tried if phase == 0 else discover(home)
+        for u in cand:
+            if not u or u in seen: continue
+            seen.add(u)
+            try:
+                b, _ = get(u)
+                items = parse(b)
+                if not items: last_err = "κενή ροή"; continue
+                out = []
+                for t, l, d in items:
+                    if d and (now - d).total_seconds() > HOURS * 3600: continue
+                    out.append({"src": name, "grp": grp, "title": t[:220], "url": l,
+                                "time": d.astimezone(dt.timezone(dt.timedelta(hours=2))).strftime("%d/%m %H:%M") if d else ""})
+                return name, u, out[:PER_SOURCE], "ok"
+            except Exception as e:
+                last_err = type(e).__name__ + ": " + str(e)[:120]
+    return name, None, [], last_err
+
+def main():
+    try: known = json.load(open("tools/feeds-found.json", encoding="utf-8"))
+    except Exception: known = {}
+    res = []
+    with cf.ThreadPoolExecutor(12) as ex:
+        for r in ex.map(lambda s: one(s, known), SOURCES): res.append(r)
+    heads, status = [], {}
+    for name, u, items, st in res:
+        if u: known[name] = u
+        status[name] = {"ok": st == "ok", "n": len(items), "feed": u, "err": None if st == "ok" else st}
+        heads += items
+    heads.sort(key=lambda h: h["time"][3:5] + h["time"][:2] + h["time"][6:], reverse=True)
+    json.dump(known, open("tools/feeds-found.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    json.dump({"collected": dt.datetime.now(dt.timezone(dt.timedelta(hours=2))).isoformat(timespec="minutes"),
+               "sources_ok": sum(v["ok"] for v in status.values()), "sources": len(SOURCES),
+               "count": len(heads), "status": status, "items": heads},
+              open("headlines.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print("sources ok", sum(v["ok"] for v in status.values()), "/", len(SOURCES), "headlines", len(heads))
+
+if __name__ == "__main__":
+    main()
