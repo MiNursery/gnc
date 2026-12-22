@@ -122,8 +122,29 @@ def when(s):
         return (d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)).astimezone(dt.timezone.utc)
     except Exception: return None
 
+def parse_loose(b):
+    s = b.decode("utf-8", "ignore"); items = []
+    cd = lambda v: re.sub(r"<!\[CDATA\[|\]\]>", "", v or "")
+    for m in re.finditer(r"<(item|entry)[\s>].*?</\1>", s, re.S | re.I):
+        x = m.group(0)
+        def g(tag):
+            r = re.search(r"<%s[^>]*>(.*?)</%s>" % (tag, tag), x, re.S | re.I)
+            return cd(r.group(1)) if r else ""
+        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", g("title")))).strip()
+        l = g("link").strip()
+        if not l:
+            h = re.search(r"<link[^>]+href=[\"']([^\"']+)", x); l = h.group(1) if h else g("guid").strip()
+        d = None
+        for k in ("pubDate", "published", "updated", "dc:date"):
+            v = g(k)
+            if v: d = when(v); break
+        if t and l.startswith("http"): items.append((t, html.unescape(l), d))
+    return items
+
 def parse(b):
-    root = ET.fromstring(b); items = []
+    try: root = ET.fromstring(b)
+    except ET.ParseError: return parse_loose(b)
+    items = []
     strip = lambda t: t.split("}")[-1]
     for it in root.iter():
         if strip(it.tag) not in ("item", "entry"): continue
