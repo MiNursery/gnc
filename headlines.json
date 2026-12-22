@@ -1,7 +1,7 @@
 {
-"collected": "2026-12-22T15:23+02:00",
+"collected": "2026-12-22T15:24+02:00",
 "sources_ok": 75,
-"sources": 83,
+"sources": 82,
 "count": 2119,
 "status": {
 "Business Daily": {
@@ -45,12 +45,6 @@
 "n": 40,
 "feed": "https://www.insider.gr/rss.xml",
 "err": null
-},
-"Insomnia": {
-"ok": false,
-"n": 0,
-"feed": null,
-"err": "HTTPError: HTTP Error 403: Forbidden"
 },
 "Jenny.gr": {
 "ok": true,
@@ -757,6 +751,20 @@
 "time": "22/12 15:30"
 },
 {
+"src": "Ναυτεμπορική",
+"grp": "Οικονομία",
+"title": "Μαζικό ξεπούλημα στις μετοχές των chip – Ο αμερικανικός νόμος που πυροδοτεί ρευστοποιήσεις σε 3 ηπείρους",
+"url": "https://www.naftemporiki.gr/finance/markets/2206806/maziko-xepoylima-stis-metoches-ton-chip-o-amerikanikos-nomos-poy-pyrodotei-reystopoiiseis-se-3-ipeiroys/?utm_source=rss&utm_medium=rss&utm_campaign=maziko-xepoylima-stis-metoches-ton-chip-o-amerikanikos-nomos-poy-pyrodotei-reystopoiiseis-se-3-ipeiroys",
+"time": "22/12 15:24"
+},
+{
+"src": "Athens Voice",
+"grp": "Lifestyle",
+"title": "Λαμπρινή Καρκαντζού: Η γυναικοκτονία στην Πάτρα και ο σύντροφος που την αναζητούσε στη Νικολούλη",
+"url": "https://www.athensvoice.gr/epikairotita/koinonia/1005259/lamprini-karkantzou-gynaikoktonia-patra-2000/?utm_source=rss",
+"time": "22/12 15:23"
+},
+{
 "src": "Parapolitika",
 "grp": "Ειδησεογραφικά",
 "title": "Κατερίνα Παπουτσάκη: Οι εξομολογήσεις για την ομορφιά, τους ρόλους της και τους άντρες - \"Δεν έχω νιώσει ένας άντρας να με έχει βασίλισσα\" (Βίντεο)",
@@ -834,13 +842,6 @@
 "time": "22/12 15:21"
 },
 {
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Συνθήκες ασφυξίας με τους μετανάστες στην Κρήτη",
-"url": "https://www.alphatv.gr/koinonia/sinthikes-asfixias-me-tous-metanastes-stin-kriti/",
-"time": "22/12 15:21"
-},
-{
 "src": "Eurohoops",
 "grp": "Αθλητικά",
 "title": "Ολυμπιακός: “Ο υιός της προέδρου του Α’ Τμήματος του ΑΣΕΑΔ εργαζόταν στη ΒΙΑΝΕΞ”",
@@ -864,7 +865,7 @@
 {
 "src": "Mononews",
 "grp": "Οικονομία",
-"title": "Υποκλοπές: Η διαδρομή του Predator προς την ΕΥΠ: Τα παραστατικά, οι συμβάσεις και οι αποκαλυπτικές συνομιλίες",
+"title": "Υποκλοπές: Η διαδρομή του Predator προς την ΕΥΠ – Τα παραστατικά, οι συμβάσεις και οι αποκαλυπτικές συνομιλίες",
 "url": "https://www.mononews.gr/society/ypoklopes-i-diadromi-tou-predator-pros-tin-efp-ta-parastatika-oi-symvaseis-kai-oi-apokalyptikes-synomilies",
 "time": "22/12 15:20"
 },
@@ -922,13 +923,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Ανακοίνωση της ΚΑΕ Ολυμπιακός για την πρόεδρο του ΑΣΕΑΔ: «Έχει σχέση εργασίας με εταιρία συμφερόντων Γιαννακόπουλου»",
 "url": "https://www.tanea.gr/2026/12/22/sports/basketball/anakoinosi-tis-kae-olympiakos-gia-tin-proedro-tou-asead-exei-sxesi-ergasias-me-etairia-symferonton-giannakopoulou/",
-"time": "22/12 15:20"
-},
-{
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Ρώμη – Ζημιές σε 23 έργα τέχνης 11 εκατ. ευρώ στη Βίλα Αλμπάνι",
-"url": "https://www.alphatv.gr/kosmos/romi-zimies-se-23-erga-texnis-11-ekat-evro-sti-vila-almpani/",
 "time": "22/12 15:20"
 },
 {
@@ -1002,6 +996,13 @@
 "time": "22/12 15:19"
 },
 {
+"src": "Enikos",
+"grp": "Ειδησεογραφικά",
+"title": "Δώρο 20 δισ. δολαρίων από τον Έλον Μασκ – Δίνει μετοχές της SpaceX στους «λογαριασμούς Τραμπ» για τα παιδιά",
+"url": "https://www.enikos.gr/international/doro-20-dis-dolarion-apo-ton-elon-mask-dinei-metoches-tis-spacex-stous-logariasmous-trab-gia-ta-paidia/2696583/",
+"time": "22/12 15:18"
+},
+{
 "src": "ieidiseis",
 "grp": "Ειδησεογραφικά",
 "title": "Σπίτι μου 3: Όλη η ΚΥΑ – Οι προϋποθέσεις, οι αιτήσεις και οι όροι των τραπεζών",
@@ -1037,24 +1038,10 @@
 "time": "22/12 15:18"
 },
 {
-"src": "Capital",
-"grp": "Οικονομία",
-"title": "ΜΤΠΥ: Πληρωμές 87,86 εκατ. ευρώ σε 312.309 δικαιούχους – Πότε μπαίνουν τα χρήματα",
-"url": "https://www.capital.gr/oikonomia/4037646/mtpu-pliromes-8786-ekat-euro-se-312309-merismatouxous-pote-mpainoun-ta-xrimata/",
-"time": "22/12 15:18"
-},
-{
 "src": "France 24",
 "grp": "Διεθνή μέσα",
 "title": "US pacific northwest hit by snowstorm",
 "url": "https://www.france24.com/en/us-pacific-northwest-hit-by-snowstorm",
-"time": "22/12 15:18"
-},
-{
-"src": "The Guardian",
-"grp": "Διεθνή μέσα",
-"title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live",
-"url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
 "time": "22/12 15:18"
 },
 {
@@ -1076,13 +1063,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Ο χωρισμός έγινε πολυτέλεια λόγω… στεγαστικού: Γιατί ολοένα περισσότερα ζευγάρια μένουν μαζί μόνο για οικονομικούς λόγους",
 "url": "https://www.protothema.gr/economy/article/1931314/o-horismos-egine-poluteleia-logo-stegastikou-giati-oloena-perissotera-zeugaria-menoun-mazi-mono-gia-oikonomikous-logous/?utm_source=rss",
-"time": "22/12 15:17"
-},
-{
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Νίκος Δένδιας – Μηνύματα από τον Έβρο",
-"url": "https://www.alphatv.gr/politika/nikos-dendias-minimata-apo-ton-evro/",
 "time": "22/12 15:17"
 },
 {
@@ -1142,6 +1122,13 @@
 "time": "22/12 15:16"
 },
 {
+"src": "Iatropedia",
+"grp": "Υγεία",
+"title": "Ο Κυριάκος Μητσοτάκης ανακοίνωσε την έναρξη λειτουργίας του autism.gov.gr – Τα βήματα μετά τη διάγνωση, τα δικαιώματα και οι παροχές",
+"url": "https://www.iatropedia.gr/eidiseis/o-kyriakos-mitsotakis-anakoinose-tin-enarksi-leitourgias-tou-autism-gov-gr-ta-vimata-meta-ti-diagnosi-ta-dikaiomata-kai-oi-paroxes/502789/",
+"time": "22/12 15:15"
+},
+{
 "src": "Mononews",
 "grp": "Οικονομία",
 "title": "ΜΤΠΥ: Στις 29 Δεκεμβρίου τα μερίσματα – Πότε πληρώνονται τα αναδρομικά 6.175 νέων δικαιούχων",
@@ -1191,13 +1178,6 @@
 "time": "22/12 15:15"
 },
 {
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "«Παγωμένες» πολιτείες στις ΗΠΑ",
-"url": "https://www.alphatv.gr/kosmos/pagomenes-politeies-stis-ipa/",
-"time": "22/12 15:15"
-},
-{
 "src": "Gazzetta",
 "grp": "Αθλητικά",
 "title": "Αθανασίου στους Galacticos by Elabet: «Αθανασίου: «Ο Παναθηναϊκός έχει μπει δυνατά για Τσερνίκοφ»",
@@ -1240,13 +1220,6 @@
 "time": "22/12 15:14"
 },
 {
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Βέλγιο – Βάνδαλοι αποκεφάλισαν αγάλματα της Παναγίας",
-"url": "https://www.alphatv.gr/kosmos/velgio-vandaloi-apokefalisan-agalmata-tis-panagias/",
-"time": "22/12 15:14"
-},
-{
 "src": "ΣΚΑΪ",
 "grp": "Τηλεοπτικά",
 "title": "Στάνλεϊ Κιούμπρικ: Στο σφυρί η ιστορική καρέκλα του θρυλικού σκηνοθέτη – Πόσο εκτιμάται η αξία της",
@@ -1286,13 +1259,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Μπέος: «Υποβιβασμός και όχι αφαίρεση βαθμών για στημένα»",
 "url": "https://www.tanea.gr/2026/12/22/sports/football/mpeos-ypovivasmos-kai-oxi-afairesi-vathmon-gia-stimena/",
-"time": "22/12 15:13"
-},
-{
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Εξαιρετικά μεταδοτικός ο κορονοϊός MERS",
-"url": "https://www.alphatv.gr/kosmos/exairetika-metadotikos-o-koronoios-mers/",
 "time": "22/12 15:13"
 },
 {
@@ -1412,13 +1378,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Αθήνα: Ο νέος χριστουγεννιάτικος στολισμός της Βασιλίσσης Σοφίας",
 "url": "https://www.lifo.gr/now/greece/athina-o-neos-hristoygenniatikos-stolismos-tis-basilissis-sofias",
-"time": "22/12 15:10"
-},
-{
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Επίδειξη θάρρους από 13χρονη στο Ιράν",
-"url": "https://www.alphatv.gr/koinonia/epideixi-tharrous-apo-13xroni-sto-iran/",
 "time": "22/12 15:10"
 },
 {
@@ -2010,6 +1969,13 @@
 "time": "22/12 15:00"
 },
 {
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Από μέρα σε μέρα η προκαταβολή του επιδόματος θέρμανσης",
+"url": "https://www.alphatv.gr/oikonomia/apo-mera-se-mera-i-prokatavoli-tou-epidomatos-thermansis/",
+"time": "22/12 15:00"
+},
+{
 "src": "ΕΡΤnews",
 "grp": "Τηλεοπτικά",
 "title": "Η καρέκλα σκηνοθέτη του Στάνλεϊ Κιούμπρικ σε δημοπρασία – Αναμένεται να φτάσει τις 12.000 λίρες",
@@ -2061,7 +2027,7 @@
 {
 "src": "The Guardian",
 "grp": "Διεθνή μέσα",
-"title": "No evidence UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
+"title": "No evidence the UUP was aware of Jeffrey Donaldson’s child sexual abuse, internal investigation finds",
 "url": "https://www.theguardian.com/society/2026/dec/22/uup-jeffrey-donaldson-child-sexual-abuse-internal-investigation",
 "time": "22/12 15:00"
 },
@@ -2360,6 +2326,20 @@
 "time": "22/12 14:56"
 },
 {
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Εορταστικό ωράριο 2026: Πώς θα λειτουργήσουν τα καταστήματα μέχρι την Πρωτοχρονιά",
+"url": "https://www.alphatv.gr/koinonia/eortastiko-orario-2026-pos-tha-leitourgisoun-ta-katastimata-mexri-tin-protoxronia/",
+"time": "22/12 14:56"
+},
+{
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Κέρκυρα – Σαρωτική η επέλαση της κακοκαιρίας",
+"url": "https://www.alphatv.gr/koinonia/kerkira-sarotiki-i-epelasi-tis-kakokairias/",
+"time": "22/12 14:56"
+},
+{
 "src": "Ναυτεμπορική",
 "grp": "Οικονομία",
 "title": "Ο Ινφαντίνο υποσχέθηκε 75 εκ. δολάρια στο «Συμβούλιο Ειρήνης» του Τραμπ, χωρίς να ενημερώσει την ηγεσία της FIFA",
@@ -2423,6 +2403,13 @@
 "time": "22/12 14:54"
 },
 {
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Ινδία – Τουριστικό λεωφορείο ανετράπη σε χαράδρα στο Κασμίρ",
+"url": "https://www.alphatv.gr/kosmos/india-touristiko-leoforeio-anetrapi-se-xaradra-sto-kasmir/",
+"time": "22/12 14:54"
+},
+{
 "src": "ΣΚΑΪ",
 "grp": "Τηλεοπτικά",
 "title": "Παραμένει η ιστιοπλοΐα στους Ολυμπιακούς Αγώνες του 2032 - Τεράστια η συμβολή της Ελλάδας",
@@ -2448,6 +2435,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Αντίστροφη μέτρηση στην Αργεντινή: Εντός της μέρας αναμένεται η απόφαση στη δίκη των γιατρών",
 "url": "https://www.tanea.gr/2026/12/22/sports/football/antistrofi-metrisi-stin-argentini-entos-tis-meras-anamenetai-i-apofasi-sti-diki-ton-giatron/",
+"time": "22/12 14:53"
+},
+{
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Καιρός – Συνεχίζονται αύριο οι βροχές",
+"url": "https://www.alphatv.gr/koinonia/kairos-sinexizontai-avrio-oi-vroxes/",
 "time": "22/12 14:53"
 },
 {
@@ -2546,6 +2540,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Πασχάλης Τσαρούχας: «Είμαι πολύ ερωτευμένος με την Κατερίνα Νοτοπούλου» – «Έχει έναν απύθμενο ψυχικό κόσμο»",
 "url": "https://www.tanea.gr/2026/12/22/lifestyle/pasxalis-tsarouxas-eimai-poly-eroteymenos-me-tin-katerina-notopoulou-exei-enan-apythmeno-psyxiko-kosmo/",
+"time": "22/12 14:51"
+},
+{
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "«Κλείνουμε μάτια και αυτιά» το μήνυμα Μητσοτάκη για υποκλοπές",
+"url": "https://www.alphatv.gr/koinonia/kleinoume-matia-kai-aftia-to-minima-mitsotaki-gia-ipoklopes/",
 "time": "22/12 14:51"
 },
 {
@@ -2777,6 +2778,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Έως 11 Ιανουαρίου οι αιτήσεις για πρόσληψη 5.000 ανέργων άνω των 50 ετών",
 "url": "https://www.protothema.gr/greece/article/1931289/eos-11-ianouariou-oi-aitiseis-gia-proslipsi-5000-anergon-ano-ton-50-eton/?utm_source=rss",
+"time": "22/12 14:46"
+},
+{
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Σερβία: Έκδοση 23χρονου για ληστεία με λεία άνω των 50.000 ευρώ σε κρυπτονομίσματα",
+"url": "https://www.alphatv.gr/kosmos/servia-ekdosi-23xronou-gia-listeia-me-leia-ano-ton-50-000-evro-se-kriptonomismata/",
 "time": "22/12 14:46"
 },
 {
@@ -3099,6 +3107,13 @@
 "grp": "Τηλεοπτικά",
 "title": "Δ. Τσαλικάκης στην ΕΡΤ3: Ριζική αναμόρφωση στα ΤΕΠ του νοσ. «Παπανικολάου»– Σημαντικές διακρίσεις για την 3η ΥΠΕ",
 "url": "https://www.ertnews.gr/ert3/thessaloniki/d-tsalikakis-stin-ert3-riziki-anamorfosi-sta-tep-tou-nos-papanikolaou-simantikes-diakriseis-gia-tin-3i-ype/",
+"time": "22/12 14:40"
+},
+{
+"src": "The Guardian",
+"grp": "Διεθνή μέσα",
+"title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – live",
+"url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
 "time": "22/12 14:40"
 },
 {
@@ -5624,7 +5639,7 @@
 {
 "src": "Εφημερίδα των Συντακτών",
 "grp": "Ειδησεογραφικά",
-"title": "Εξαρτημένος από τον Ζίβκοβιτς",
+"title": "ΠΑΟΚ: Εξαρτημένος από τον Ζίβκοβιτς",
 "url": "https://www.efsyn.gr/athlitismos/1535719/exartimenos-apo-ton-zivkovits/",
 "time": "22/12 13:55"
 },
@@ -6753,13 +6768,6 @@
 "grp": "Οικονομία",
 "title": "65% of workers fall short on AI skills",
 "url": "https://www.naftemporiki.gr/english/2206740/65-of-workers-fall-short-on-ai-skills/?utm_source=rss&utm_medium=rss&utm_campaign=65-of-workers-fall-short-on-ai-skills",
-"time": "22/12 13:34"
-},
-{
-"src": "Ναυτεμπορική",
-"grp": "Οικονομία",
-"title": "Δεκατρείς σύλλογοι ελέγχουν το 44% των εσόδων στα πέντε κορυφαία πρωταθλήματα",
-"url": "https://www.naftemporiki.gr/sports/2206735/dekatreis-syllogoi-elegchoyn-to-44-ton-esodon-sta-pente-koryfaia-protathlimata/?utm_source=rss&utm_medium=rss&utm_campaign=dekatreis-syllogoi-elegchoyn-to-44-ton-esodon-sta-pente-koryfaia-protathlimata",
 "time": "22/12 13:34"
 },
 {
@@ -9745,6 +9753,13 @@
 "time": "22/12 12:20"
 },
 {
+"src": "Capital",
+"grp": "Οικονομία",
+"title": "Reuters: Η Intel κλείνει μεγάλες συμφωνίες για τσιπ τεχνητής νοημοσύνης στην Κίνα",
+"url": "https://www.capital.gr/diethni/4037592/reuters-i-intel-kleinei-megales-sumfonies-gia-tsip-texnitis-noimosunis-stin-kina/",
+"time": "22/12 12:19"
+},
+{
 "src": "Novasports",
 "grp": "Αθλητικά",
 "title": "Νέο έκτακτο δελτίο επιδείνωσης από την ΕΜΥ, πώς θα εξελιχθεί η κακοκαιρία τις επόμενες ώρες – Καταιγίδες και χαλάζι σε 6 περιοχές",
@@ -11404,13 +11419,6 @@
 "time": "22/12 11:19"
 },
 {
-"src": "Enikos",
-"grp": "Ειδησεογραφικά",
-"title": "Θεσσαλονίκη: 17χρονος δέχτηκε άγρια επίθεση από 4 ανήλικους – Τον τραυμάτισαν με αιχμηρό αντικείμενο στον μηρό",
-"url": "https://www.enikos.gr/society/thessaloniki-17chronos-dechtike-agria-epithesi-apo-4-anilikous-ton-travmatisan-me-aichmiro-antikeimeno-ston-miro/2696426/",
-"time": "22/12 11:18"
-},
-{
 "src": "Τα Νέα",
 "grp": "Ειδησεογραφικά",
 "title": "ΗΠΑ: Viral η ιστορία φοιτήτριας που δεν κατάφερε να πάρει το ψάρι της μαζί στο αεροπλάνο (video)",
@@ -11877,13 +11885,6 @@
 "grp": "Οικονομία",
 "title": "Lamda Development – Trade Estate: Έπεσαν οι υπογραφές για την ανάπτυξη του Retail Park – Στα 31 εκατ. ευρώ το τίμημα",
 "url": "https://www.ot.gr/2026/12/22/epixeiriseis/lamda-development-trade-estate-epesan-oi-ypografes-gia-tin-anaptyksi-tou-retail-park-sta-31-ekat-eyro-to-timima/",
-"time": "22/12 10:47"
-},
-{
-"src": "Athens Voice",
-"grp": "Lifestyle",
-"title": "30 χρόνια μετά τη δολοφονία της 6χρονης «βασίλισσας της ομορφιάς» η οικογένειά της ακόμη ελπίζει",
-"url": "https://www.athensvoice.gr/epikairotita/diethni/1005226/30-hronia-meta-ti-dolofonia-tis-6hronis-vasilissas-tis-omorfias-i-oikogeneia-tis-akomi-elpizei/?utm_source=rss",
 "time": "22/12 10:47"
 },
 {
@@ -14615,13 +14616,6 @@
 "title": "Η δημόσια αντιπαράθεση Ελένης Χατζίδου - Ζήνας Κουτσελίνη και οι φράσεις που δεν έπρεπε να ειπωθούν",
 "url": "https://www.queen.gr/culture/thleorash/story/323661/i-dimosia-antiparathesi-elenis-xatzidou-zinas-koutselini-kai-oi-fraseis-pou-den-eprepe-na-eipothoyn",
 "time": "21/12 17:05"
-},
-{
-"src": "Iatropedia",
-"grp": "Υγεία",
-"title": "Μισοφωνία: Όταν ο ήχος κάποιου που μασάει μπορεί να μας βγάλει από τα ρούχα μας",
-"url": "https://www.iatropedia.gr/wellness/psychiki-ygeia/misofonia-otan-o-ixos-kapoiou-pou-masaei-mporei-na-mas-vgalei-apo-ta-rouxa-mas/502695/",
-"time": "21/12 17:01"
 },
 {
 "src": "Jenny.gr",
