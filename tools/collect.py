@@ -7,6 +7,7 @@ import urllib.request, urllib.parse, email.utils, datetime as dt
 import xml.etree.ElementTree as ET
 
 SOURCES = [
+ ("The Athletic","Αθλητικά – διεθνή","https://www.nytimes.com/athletic/",["https://www.nytimes.com/athletic/rss/news/"]),
  ("Business Daily","Οικονομία","https://www.businessdaily.gr",["https://www.businessdaily.gr/rss.xml"]),
  ("Dnews","Ειδησεογραφικά","https://www.dnews.gr",["https://www.dnews.gr/rss"]),
  ("Enikos","Ειδησεογραφικά","https://www.enikos.gr",["https://www.enikos.gr/feed/"]),
@@ -39,7 +40,7 @@ SOURCES = [
  ("Τα Νέα","Ειδησεογραφικά","https://www.tanea.gr",["https://www.tanea.gr/feed/"]),
  ("Το Βήμα","Ειδησεογραφικά","https://www.tovima.gr",["https://www.tovima.gr/feed/"]),
  ("Alpha","Τηλεοπτικά","https://www.alphatv.gr",["https://www.alphatv.gr/feed/"]),
- ("ANT1","Τηλεοπτικά","https://www.ant1news.gr",["https://www.ant1news.gr/rss","https://www.ant1news.gr/feed"]),
+ ("ANT1","Τηλεοπτικά","https://www.antenna.gr/news",["https://www.ant1news.gr/rss","https://www.ant1news.gr/feed"]),
  ("ΕΡΤnews","Τηλεοπτικά","https://www.ertnews.gr",["https://www.ertnews.gr/feed/"]),
  ("MEGA","Τηλεοπτικά","https://www.megatv.com",["https://www.megatv.com/feed/"]),
  ("OPEN","Τηλεοπτικά","https://www.tvopen.gr",["https://www.tvopen.gr/feed"]),
@@ -61,7 +62,6 @@ SOURCES = [
  ("Sport-FM","Αθλητικά","https://www.sport-fm.gr",["https://www.sport-fm.gr/rss"]),
  ("Sportime","Αθλητικά","https://www.sportime.gr",["https://www.sportime.gr/feed/"]),
  ("BBC Sport","Αθλητικά – διεθνή","https://www.bbc.com/sport",["https://feeds.bbci.co.uk/sport/rss.xml"]),
- ("ESPN","Αθλητικά – διεθνή","https://www.espn.com",["https://www.espn.com/espn/rss/news"]),
  ("Gazzetta dello Sport","Αθλητικά – διεθνή","https://www.gazzetta.it",["https://www.gazzetta.it/rss/home.xml"]),
  ("L'Équipe","Αθλητικά – διεθνή","https://www.lequipe.fr",["https://dwh.lequipe.fr/api/edito/rss?path=/"]),
  ("Marca","Αθλητικά – διεθνή","https://www.marca.com",["https://e00-marca.uecdn.es/rss/portada.xml"]),
@@ -81,14 +81,12 @@ SOURCES = [
  ("The Guardian","Διεθνή μέσα","https://www.theguardian.com",["https://www.theguardian.com/world/rss"]),
  ("The New York Times","Διεθνή μέσα","https://www.nytimes.com",["https://rss.nytimes.com/services/xml/rss/nyt/World.xml"]),
  ("The Telegraph","Διεθνή μέσα","https://www.telegraph.co.uk",["https://www.telegraph.co.uk/rss.xml"]),
- ("The Wall Street Journal","Διεθνή μέσα","https://www.wsj.com",["https://feeds.a.dj.com/rss/RSSWorldNews.xml"]),
  ("Athens Voice","Lifestyle","https://www.athensvoice.gr",["https://www.athensvoice.gr/rss.xml"]),
  ("Gossip-tv","Lifestyle","https://www.gossip-tv.gr",["https://www.gossip-tv.gr/feed"]),
  ("Ladylike","Lifestyle","https://www.ladylike.gr",["https://www.ladylike.gr/feed/"]),
  ("Madame Figaro","Lifestyle","https://www.madamefigaro.gr",["https://www.madamefigaro.gr/feed/"]),
  ("Queen","Lifestyle","https://www.queen.gr",["https://www.queen.gr/feed/"]),
  ("TLife","Lifestyle","https://www.tlife.gr",["https://www.tlife.gr/feed/"]),
- ("ΕΜΥ","Καιρός","https://www.emy.gr",[]),
  ("Meteo","Καιρός","https://www.meteo.gr",["https://www.meteo.gr/rss/news.cfm"]),
 ]
 UA = "Mozilla/5.0 (compatible; GNC-headlines/1.0; +https://gnc.gr)"
@@ -210,6 +208,20 @@ def fill_titles(items, limit=15):
         except Exception: pass
     return out
 
+PAGE_ONLY = {"ΑΠΕ-ΜΠΕ", "ANT1", "Euro2day"}   # χωρίς ροή ή χάρτη: τίτλοι από την αρχική σελίδα (το επιτρέπει το robots.txt τους)
+
+def from_page(home):
+    b, base = get(home, 3_000_000); h = b.decode("utf-8", "ignore")
+    host = urllib.parse.urlsplit(base).netloc.replace("www.", ""); seen = set(); out = []
+    for m in re.finditer(r'<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', h, re.S | re.I):
+        u = urllib.parse.urljoin(base, html.unescape(m.group(1)))
+        t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
+        sp = urllib.parse.urlsplit(u)
+        if host not in sp.netloc or len(t) < 25 or len(t) > 220 or u in seen: continue
+        if sp.path.count("/") < 2 and not re.search(r"\d{4,}", sp.path): continue   # μόνο σελίδες άρθρων
+        seen.add(u); out.append((t, u, None))
+    return out[:30]
+
 def one(src, known):
     name, grp, home, feeds = src
     tried = [known.get(name)] if known.get(name) else []
@@ -234,6 +246,11 @@ def one(src, known):
                 last_err = "η ροή δεν έχει τίτλους των τελευταίων %d ωρών" % HOURS
             except Exception as e:
                 last_err = type(e).__name__ + ": " + str(e)[:120]
+    if name in PAGE_ONLY:
+        try:
+            out = [{"src": name, "grp": grp, "title": t, "url": l, "time": "", "via": "page"} for t, l, d in from_page(home)]
+            if out: return name, "page", out, "ok"
+        except Exception as e: last_err += " · σελίδα: " + type(e).__name__ + ": " + str(e)[:80]
     return name, None, [], last_err
 
 def main():
@@ -244,7 +261,7 @@ def main():
         for r in ex.map(lambda s: one(s, known), SOURCES): res.append(r)
     heads, status = [], {}
     for name, u, items, st in res:
-        if u: known[name] = u
+        if u and u != "page": known[name] = u
         status[name] = {"ok": st == "ok", "n": len(items), "feed": u, "err": None if st == "ok" else st}
         heads += items
     heads.sort(key=lambda h: h["time"][3:5] + h["time"][:2] + h["time"][6:], reverse=True)
