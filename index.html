@@ -998,7 +998,7 @@ ck.addEventListener("click",e=>{const a=e.target.closest("[data-ck]")?.dataset.c
  else if(a==="save")save({stats:$("ckStats").checked,ads:$("ckAds").checked})});
 addEventListener("click",e=>{if(e.target.id==="ckOpen"){e.preventDefault();showCk(true)}});
 /* ---------- εγκατάσταση ως εφαρμογή ---------- */
-if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).catch(()=>{}));
 const inst=$("inst");let bip=null;
 const standalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 const mobile=()=>/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
