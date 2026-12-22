@@ -1,9 +1,15 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="el">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>GNC – Greek News Center</title>
+<meta property="og:site_name" content="GNC – Greek News Center">
+<meta property="og:title" content="GNC – Greek News Center">
+<meta property="og:description" content="Μία είδηση. Όλες οι οπτικές.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <meta name="description" content="GNC – Greek News Center: μία είδηση, όλες οι οπτικές. Οι μεγάλες ειδήσεις από ελληνικά και διεθνή μέσα, με όλες τις πηγές και το GNC 360°.">
 <meta property="og:title" content="GNC – Greek News Center">
 <meta property="og:description" content="Μία είδηση. Όλες οι οπτικές.">
@@ -34,21 +40,32 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
 .strip{background:var(--navy);color:#fff;font-size:13px}
 .strip .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;min-height:44px}
 .strip .r{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.strip .wrap{padding-top:8px;padding-bottom:8px}
+#today{order:2;margin-left:auto;padding:4px 8px 0;text-align:right}
 .lang button,.tbtn{min-height:36px;min-width:40px;padding:0 10px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:none;color:#fff;font-weight:600;font-size:13px;cursor:pointer}
 .lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
 .tbtn{text-decoration:none;display:inline-flex;align-items:center}
-.mast{padding:22px 0 16px;text-align:center;border-bottom:1px solid var(--line)}
-.brand{display:inline-flex;align-items:flex-end;gap:2px;padding-left:.4em}
-.sig{width:clamp(40px,7vw,70px);height:auto;flex:none;overflow:visible;margin-bottom:.04em}
-.sig .dt{fill:var(--red);animation:live 1.8s ease-in-out infinite}
-.sig path{fill:none;stroke:var(--red);stroke-width:4.5;stroke-linecap:round;opacity:0}
-.sig .w1{animation:wave 1.8s ease-out infinite}.sig .w2{animation:wave 1.8s ease-out .3s infinite}
+.mast{padding:16px 0 14px;text-align:center;border-bottom:1px solid var(--line);transition:padding .2s}
+#top{position:sticky;top:0;z-index:10;background:var(--bg)}
+#top.compact{box-shadow:0 2px 10px rgba(0,0,0,.12)}
+#top.compact .strip,#top.compact .sub,#top.compact .slogan,#top.compact .upd{display:none!important}
+.upd{margin:8px 0 0;font-size:12px;color:var(--mute)}
+.nw{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--red);margin-inline-end:8px;vertical-align:.15em;box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 22%,transparent)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#top.compact .mast{padding:6px 0}
+#top.compact .brand{font-size:26px;box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--red)}
+#top.compact .tick{margin:6px 0 0}
+.brand{transition:font-size .2s;text-decoration:none;color:#fff;cursor:pointer}a.flogo{text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:.12em;background:var(--navy);padding:.1em .28em .1em .34em;font-size:clamp(46px,8vw,78px);box-shadow:0 0 0 .05em var(--bg),0 0 0 .08em var(--red)}
+.sig{width:.62em;height:auto;flex:none;overflow:visible}
+.sig .dt{fill:var(--red)}
+.sig path{fill:none;stroke:#fff;stroke-width:4.5;stroke-linecap:round;opacity:.85}.sig .w2{opacity:.5}
 @keyframes wave{0%{opacity:0}40%{opacity:1}100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.sig path{opacity:1}}
-.logo{font:400 clamp(54px,9.5vw,90px)/.9 "Archivo Black",Inter,sans-serif;letter-spacing:-.02em;color:var(--navy);margin:0}
-:root[data-theme=dark] .logo{color:#fff}
+.logo{font:400 1em/1 "Archivo Black",Inter,sans-serif;letter-spacing:-.01em;color:#fff;margin:0}
+
 @keyframes live{0%,100%{opacity:1}50%{opacity:.4}}
-.sub{margin:10px 0 0;font-weight:700;font-size:clamp(11px,2.2vw,14px);letter-spacing:.45em;color:var(--navy);padding-left:.45em}
+.sub{margin:14px auto 0;width:max-content;max-width:100%;border-top:2px solid var(--navy);padding-top:8px;font-weight:700;font-size:clamp(11px,2.2vw,14px);letter-spacing:.45em;color:var(--navy);padding-left:.45em}
 :root[data-theme=dark] .sub{color:#c9d6ee}
 .slogan{margin:8px 0 0;font:italic 700 clamp(17px,2.6vw,21px) "Noto Serif",serif;color:var(--red)}
 .upd{margin:10px 0 0;font-size:13px;color:var(--mute)}
@@ -57,7 +74,7 @@ nav.cats{display:flex;gap:4px;border-bottom:3px solid var(--navy);overflow-y:hid
 nav.cats button{flex:none;min-height:46px;padding:0 14px;border:0;background:none;font-weight:600;cursor:pointer;border-bottom:3px solid transparent}
 nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--red)}
 .parties{display:flex;gap:6px;align-items:center;padding:10px 0}
-.parties .lbl{flex:none;font-size:13px;font-weight:700;color:var(--mute)}
+.parties .lbl{flex:none;font-size:13px;font-weight:700;color:var(--mute);position:sticky;left:0;z-index:1;background:var(--bg);align-self:stretch;display:flex;align-items:center;padding-inline-end:8px;box-shadow:8px 0 8px -4px var(--bg)}
 .parties button{flex:none;min-height:38px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:none;font-size:14px;cursor:pointer}
 .parties button small{color:var(--mute);margin-inline-start:5px}
 .parties button[disabled]{opacity:.4;cursor:default}
@@ -78,20 +95,27 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 .house .hs{font-size:14px;opacity:.9;margin:0}
 .house .hc{font-size:13px;opacity:.75}
 .s-mid .house .hl{font-size:20px}
+.house{position:relative;background:linear-gradient(110deg,var(--navy),#1a4a94,var(--red),var(--navy));background-size:300% 100%;animation:hzbg 9s ease-in-out infinite}
+.house::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.3) 50%,transparent 70%);transform:translateX(-100%);animation:hzsh 3.4s ease-in-out infinite;pointer-events:none}
+.house .hl i{display:inline-block;color:#fff;animation:live 1.4s ease-in-out infinite}
+.house .hs{animation:hzup .8s ease-out both .2s}
+@keyframes hzbg{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+@keyframes hzsh{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+@keyframes hzup{from{opacity:0;transform:translateY(8px)}to{opacity:.9;transform:none}}
 @media(max-width:700px){.s-top,.s-mid{max-width:320px}.s-top .house{aspect-ratio:320/100;padding:8px;flex-direction:column;gap:4px}.s-top .house .hs{display:none}.s-mid{max-width:300px}.s-mid .house{aspect-ratio:300/250;flex-direction:column}.house .hl{font-size:22px}}
 .ad small{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
 </style>
-<header>
+<header id="top">
 <div class="strip"><div class="wrap">
 <span id="today"></span>
 <div class="r">
 <div class="lang" id="langs" role="group" aria-label="Language"></div>
 <button class="tbtn" id="theme" type="button"></button>
-<a class="tbtn" id="adminLink" href="#admin" hidden></a>
 </div>
 </div></div>
+<div class="wrap"><div id="day" class="tick" hidden></div></div>
 <div class="wrap mast">
-<div class="brand"><h1 class="logo">GNC</h1><svg class="sig" viewBox="0 0 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></div>
+<a class="brand" href="#" data-home aria-label="GNC – Greek News Center"><h1 class="logo lt" data-t="GNC">GNC</h1><svg class="sig" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a>
 <p class="sub">GREEK NEWS CENTER</p>
 <p class="slogan" id="slogan">Μία είδηση. Όλες οι οπτικές.</p>
 <p class="upd" id="upd"></p>
@@ -173,8 +197,8 @@ footer{background:var(--navy);color:#fff;padding:30px 0;font-size:14px}
 footer h3{font:700 15px Inter,sans-serif;margin-bottom:8px}
 footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
 footer p{margin:0 0 8px;opacity:.88}
-footer .flogo{font:400 32px "Archivo Black",Inter,sans-serif;letter-spacing:-.02em}
-footer .fs{width:30px;margin-left:2px;vertical-align:baseline}
+footer .flogo{display:inline-flex;align-items:center;gap:.12em;font:400 30px/1 "Archivo Black",Inter,sans-serif;letter-spacing:-.01em;color:#fff;background:var(--navy);padding:.1em .28em .1em .34em;margin:4px 0 12px 4px;box-shadow:0 0 0 3px var(--navy),0 0 0 5px #ff4d63}
+footer .fs{width:.62em}
 footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:#ff4d63;margin-left:.06em;vertical-align:baseline}
 .cred{margin-top:22px;opacity:.6;font-size:13px}
 </style>
@@ -187,7 +211,7 @@ footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;ba
 </div>
 
 <style>
-#adm{padding:20px 0 40px}
+#adm{padding:20px 16px 40px}
 .adm{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px}
 @media(max-width:760px){.adm{grid-template-columns:minmax(0,1fr)}}
 .side{display:flex;flex-direction:column;gap:2px}
@@ -218,10 +242,11 @@ footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;ba
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;font-size:14px;z-index:9}
 </style>
 <style>
-#story{padding:24px 0 48px;max-width:860px}
+#story{padding:24px 16px 48px;max-width:860px}
 #story .bk{display:flex;width:max-content;margin-bottom:8px;align-items:center;min-height:44px;font-weight:600;color:var(--lnk);text-decoration:none}
 #story h1{font-size:clamp(30px,5vw,46px);margin:14px 0 12px}
 #story .lede{font-size:19px;margin:0}
+#story .body{margin-top:18px;border-top:1px solid var(--line);padding-top:6px}#story .body p{font-size:18px;line-height:1.7;margin:14px 0;max-width:68ch}
 .rd{margin-top:28px;padding:18px;background:var(--card);border-radius:4px;border-top:4px solid var(--red)}
 .rd h3{font:700 18px Inter,sans-serif;margin-bottom:4px}
 .rd p{margin:0 0 12px;color:var(--mute);font-size:14px}
@@ -230,35 +255,66 @@ footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;ba
 .rel{margin-top:30px}
 .rel h3{font:700 15px Inter,sans-serif;border-top:3px solid var(--navy);padding-top:10px}
 .rel a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;text-decoration:none}
+.mrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px}.mrow .meta{margin:0}
+.shb{flex:none;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--lnk);cursor:pointer}.shb:hover{border-color:var(--navy);background:var(--card)}
+#shmbg{position:fixed;inset:0;z-index:20;background:transparent}
+#shm{position:fixed;z-index:21;width:300px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:12px}
+.shm-h{display:flex;justify-content:space-between;align-items:center}.shm-x{width:40px;height:40px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:var(--mute)}
+.shm-t{margin:2px 0 10px;font-size:13px;color:var(--mute);line-height:1.4}.shm-t span{color:var(--ink);font-weight:600}
+.shm-l{display:grid;grid-template-columns:1fr 1fr;gap:6px}.shm-l a,.shm-l button{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;cursor:pointer}.shm-l button{grid-column:1/-1}.shm-l a:hover,.shm-l button:hover{border-color:var(--navy)}
+@media(max-width:700px){#shmbg{background:rgba(0,0,0,.35)}#shm{left:0;right:0;bottom:0;width:auto;border-radius:14px 14px 0 0;padding:14px 16px 22px}}
+.tick{display:flex;align-items:stretch;margin:8px 0 0;background:var(--navy);color:#fff;border-radius:3px;overflow:hidden;min-height:44px}
+.tick-l{flex:none;display:flex;align-items:center;gap:6px;padding:0 12px;background:var(--red);font-weight:800;font-size:13px;letter-spacing:.02em;white-space:nowrap}
+.tick-v{flex:1;overflow:hidden;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.tick-t{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform}
+.tick-t>*,.tick-t>span>*{flex:none;white-space:nowrap}
+.tick-t a{color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:0 4px}.tick-t a:hover{text-decoration:underline}.tick-t a small{color:#9cc0ff;font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em;margin-inline-end:6px}
+.tsep{display:inline-flex;align-items:center;gap:3px;margin:0 18px;padding:2px 6px;border:1.5px solid #ff4d63;font:400 12px/1 "Archivo Black",Inter,sans-serif;color:#fff}.tsep i{width:5px;height:5px;border-radius:50%;background:#ff4d63}
+.tick-p{flex:none;width:44px;border:0;border-inline-start:1px solid rgba(255,255,255,.15);background:none;color:#fff;font-size:14px;cursor:pointer}
+@media(max-width:600px){.tick-l b{display:none}}
+.dtag{display:inline-block;margin:14px 0 -6px;padding:3px 8px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:2px}
 .tl{text-decoration:none}.tl:hover{text-decoration:underline}
+.pls{transform-box:fill-box;transform-origin:center;animation:pls 2.2s ease-out infinite}
+@keyframes pls{0%{transform:scale(.35);opacity:.55}100%{transform:scale(1.6);opacity:0}}
 </style>
 <article id="story" class="wrap" hidden></article>
 <div id="adm" class="wrap" hidden></div>
 <div id="toast" role="status" hidden></div>
+<style>
+.ka{background:var(--navy);padding:6px 16px 14px;text-align:center}
+#site:not([hidden])~.ka{margin-top:-1px}
+.ka img{width:140px;height:auto;opacity:.75;display:inline-block;vertical-align:middle;transition:opacity .2s}
+.ka img:hover{opacity:1}
+.ka a{display:block;width:max-content;margin:6px auto 0;padding:6px 10px;font-size:12px;color:#fff;opacity:.5;text-decoration:none}
+.ka a:hover{opacity:.9;text-decoration:underline}
+</style>
+<div class="ka"><img src="ka-group.png" alt="KA Group" width="140" height="34"><a id="adminLink" href="#admin" hidden></a></div>
 
 <script>
 {
 const LANGS=["el","en","fr","es"];
 const UI={
-el:{today:"",upd:"Τελευταία ενημέρωση",auto:"ενημερώνεται αυτόματα κάθε 2 ώρες",all:"Όλα",parties:"Κόμματα",search:"Αναζητήστε είδηση ή #θέμα, π.χ. #κόσμος",hot:"Σημαντικότερες πρώτα",az:"Αλφαβητικά (Α–Ω)",most:"Τα πιο διαβασμένα τώρα",pop:"Δημοφιλές",src:"Πηγές:",indep:"ανεξάρτητες πηγές",orig:"Πρώτη πηγή",x:"οπτικές",x1:"Μία οπτική",facts:"Τι αναφέρουν όλες οι πηγές",views:"Οι οπτικές",noViews:"Οι πηγές παρουσιάζουν το θέμα με τον ίδιο τρόπο.",ai:"Σύνοψη από AI, με βάση τα δημοσιεύματα. Για το πλήρες κείμενο, παρακαλούμε ανοίξτε την πηγή.",aiT:"Σύνοψη και μετάφραση από AI, με βάση τα ελληνικά δημοσιεύματα. Για το πλήρες κείμενο, παρακαλούμε ανοίξτε την πηγή.",empty:"Δεν βρέθηκαν ειδήσεις. Δοκιμάστε άλλη λέξη, θέμα ή κατηγορία.",ad:"Διαφήμιση",dark:"Σκούρο",light:"Ανοιχτό",admin:"Διαχείριση",how:"Πώς λειτουργεί",howT:"Το GNC διαβάζει ελληνικά και διεθνή ειδησεογραφικά sites. Όταν πολλά sites γράφουν για το ίδιο γεγονός, δείχνουμε μία είδηση με όλες τις πηγές από κάτω.",howT2:"Το GNC 360° ξεχωρίζει τα κοινά γεγονότα από τις διαφορετικές οπτικές. Δεν χαρακτηρίζουμε μέσα· η ανάλυση γίνεται ανά δημοσίευμα. Όταν πολλά sites αναδημοσιεύουν το ίδιο τηλεγράφημα, το μετράμε ως μία πηγή.",srcs:"Πηγές που παρακολουθούμε",hT:"Διαφημιστείτε στο GNC",hS:"Η θέση αυτή είναι διαθέσιμη για τη δική σας επιχείρηση.",hC:"Επικοινωνία:",back:"← Όλες οι ειδήσεις",read:"Διαβάστε ολόκληρο το άρθρο",readT:"Το πλήρες κείμενο ανήκει στο μέσο που το δημοσίευσε. Επιλέξτε πηγή:",rel:"Σχετικές ειδήσεις",nf:"Η είδηση δεν είναι πλέον διαθέσιμη.",loadErr:"Οι ειδήσεις δεν φόρτωσαν. Παρακαλούμε ανανεώστε τη σελίδα.",slogan:"Μία είδηση. Όλες οι οπτικές."},
-en:{upd:"Last updated",auto:"updates automatically every 2 hours",all:"All",parties:"Parties",search:"Search news or #topic, e.g. #world",hot:"Most important first",az:"Alphabetical (A–Z)",most:"Most read now",pop:"Popular",src:"Sources:",indep:"independent sources",orig:"Original source",x:"perspectives",x1:"One perspective",facts:"What all sources report",views:"Perspectives",noViews:"The sources present the story the same way.",ai:"AI summary based on the articles. For the full text, please open the source.",aiT:"AI summary and translation, based on the Greek articles. For the full text, please open the source.",empty:"No news found. Please try another word, topic or section.",ad:"Advertisement",dark:"Dark",light:"Light",admin:"Admin",how:"How it works",howT:"GNC reads Greek and international news sites. When many sites cover the same event, we show one story with all the sources underneath.",howT2:"GNC 360° separates shared facts from differing perspectives. We do not label outlets; each article is analysed on its own. When many sites republish the same wire story, we count it as one source.",srcs:"Sources we follow",hT:"Advertise on GNC",hS:"This space is available for your business.",hC:"Contact:",back:"← All news",read:"Read the full article",readT:"The full text belongs to the outlet that published it. Choose a source:",rel:"Related news",nf:"This story is no longer available.",loadErr:"The news could not load. Please refresh the page.",slogan:"One story. Every perspective."},
-fr:{upd:"Dernière mise à jour",auto:"mise à jour automatique toutes les 2 heures",all:"Tout",parties:"Partis",search:"Rechercher une info ou un #sujet, ex. #monde",hot:"Les plus importantes d'abord",az:"Alphabétique (A–Z)",most:"Les plus lus",pop:"Populaire",src:"Sources :",indep:"sources indépendantes",orig:"Source d'origine",x:"points de vue",x1:"Un seul point de vue",facts:"Ce que rapportent toutes les sources",views:"Les points de vue",noViews:"Les sources présentent le sujet de la même manière.",ai:"Résumé par IA à partir des articles. Pour le texte complet, veuillez ouvrir la source.",aiT:"Résumé et traduction par IA, à partir des articles grecs. Pour le texte complet, veuillez ouvrir la source.",empty:"Aucune info trouvée. Veuillez essayer un autre mot, sujet ou rubrique.",ad:"Publicité",dark:"Sombre",light:"Clair",admin:"Administration",how:"Comment ça marche",howT:"GNC lit les sites d'information grecs et internationaux. Quand plusieurs sites couvrent le même fait, nous affichons une seule info avec toutes les sources.",howT2:"GNC 360° distingue les faits communs des différents points de vue. Nous ne qualifions pas les médias ; chaque article est analysé séparément. Une même dépêche reprise par plusieurs sites compte pour une source.",srcs:"Sources suivies",hT:"Annoncez sur GNC",hS:"Cet espace est disponible pour votre entreprise.",hC:"Contact :",back:"← Toutes les infos",read:"Lire l'article complet",readT:"Le texte complet appartient au média qui l'a publié. Choisissez une source :",rel:"À lire aussi",nf:"Cette info n'est plus disponible.",loadErr:"Les infos n'ont pas pu être chargées. Veuillez actualiser la page.",slogan:"Une info. Tous les points de vue."},
-es:{upd:"Última actualización",auto:"se actualiza automáticamente cada 2 horas",all:"Todo",parties:"Partidos",search:"Buscar noticia o #tema, p. ej. #mundo",hot:"Más importantes primero",az:"Alfabético (A–Z)",most:"Lo más leído",pop:"Popular",src:"Fuentes:",indep:"fuentes independientes",orig:"Fuente original",x:"perspectivas",x1:"Una perspectiva",facts:"Lo que recogen todas las fuentes",views:"Las perspectivas",noViews:"Las fuentes presentan la noticia de la misma forma.",ai:"Resumen por IA basado en los artículos. Para el texto completo, abra la fuente.",aiT:"Resumen y traducción por IA, basados en los artículos griegos. Para el texto completo, abra la fuente.",empty:"No se encontraron noticias. Pruebe otra palabra, tema o sección.",ad:"Publicidad",dark:"Oscuro",light:"Claro",admin:"Administración",how:"Cómo funciona",howT:"GNC lee sitios de noticias griegos e internacionales. Cuando muchos sitios cubren el mismo hecho, mostramos una sola noticia con todas las fuentes debajo.",howT2:"GNC 360° separa los hechos comunes de las distintas perspectivas. No etiquetamos medios; cada artículo se analiza por separado. Si muchos sitios reproducen el mismo teletipo, cuenta como una fuente.",srcs:"Fuentes que seguimos",hT:"Anúnciese en GNC",hS:"Este espacio está disponible para su empresa.",hC:"Contacto:",back:"← Todas las noticias",read:"Leer el artículo completo",readT:"El texto completo pertenece al medio que lo publicó. Elija una fuente:",rel:"Noticias relacionadas",nf:"Esta noticia ya no está disponible.",loadErr:"No se pudieron cargar las noticias. Actualice la página.",slogan:"Una noticia. Todas las perspectivas."}};
-const CATS=["Αθλητικά","Κοινωνία","Κόσμος","Lifestyle & Gossip","Οικονομία","Πολιτική","Πολιτισμός"];
-const CATT={en:{"Lifestyle & Gossip":"Lifestyle & Gossip","Αθλητικά":"Sport","Κοινωνία":"Society","Κόσμος":"World","Οικονομία":"Economy","Πολιτική":"Politics","Πολιτισμός":"Culture"},fr:{"Lifestyle & Gossip":"Lifestyle & People","Αθλητικά":"Sport","Κοινωνία":"Société","Κόσμος":"Monde","Οικονομία":"Économie","Πολιτική":"Politique","Πολιτισμός":"Culture"},es:{"Lifestyle & Gossip":"Estilo de vida y corazón","Αθλητικά":"Deportes","Κοινωνία":"Sociedad","Κόσμος":"Mundo","Οικονομία":"Economía","Πολιτική":"Política","Πολιτισμός":"Cultura"}};
-const PARTIES=["ΕΛΑΣ","Ελληνική Λύση","Ελπίδα για τη Δημοκρατία","ΚΚΕ","ΜέΡΑ25","Νέα Αριστερά","ΝΔ","Νίκη","ΠΑΣΟΚ","Πλεύση Ελευθερίας","ΣΥΡΙΖΑ","Φωνή της Λογικής"];
+el:{today:"",upd:"Τελευταία ενημέρωση",auto:"ενημερώνεται αυτόματα κάθε 2 ώρες",all:"Όλα",parties:"Κόμματα",search:"Αναζητήστε είδηση ή #θέμα, π.χ. #κόσμος",hot:"Σημαντικότερες πρώτα",new:"Νεότερες πρώτα",az:"Αλφαβητικά (Α–Ω)",most:"Οι πιο δημοφιλείς ειδήσεις",pop:"Δημοφιλές",src:"Πηγές:",indep:"ανεξάρτητες πηγές",orig:"Πρώτη πηγή",x:"οπτικές",x1:"Μία οπτική",facts:"Τι αναφέρουν όλες οι πηγές",views:"Οι οπτικές",noViews:"Οι πηγές παρουσιάζουν το θέμα με τον ίδιο τρόπο.",ai:"Σύνοψη από AI, με βάση τα δημοσιεύματα. Για το πλήρες κείμενο, παρακαλούμε ανοίξτε την πηγή.",aiT:"Σύνοψη και μετάφραση από AI, με βάση τα ελληνικά δημοσιεύματα. Για το πλήρες κείμενο, παρακαλούμε ανοίξτε την πηγή.",empty:"Δεν βρέθηκαν ειδήσεις. Δοκιμάστε άλλη λέξη, θέμα ή κατηγορία.",ad:"Διαφήμιση",dark:"Σκούρο",light:"Ανοιχτό",admin:"Διαχείριση",how:"Πώς λειτουργεί",howT:"Το GNC διαβάζει ελληνικά και διεθνή ειδησεογραφικά sites. Όταν πολλά sites γράφουν για το ίδιο γεγονός, δείχνουμε μία είδηση με όλες τις πηγές από κάτω.",howT2:"Το GNC 360° ξεχωρίζει τα κοινά γεγονότα από τις διαφορετικές οπτικές. Δεν χαρακτηρίζουμε μέσα· η ανάλυση γίνεται ανά δημοσίευμα. Όταν πολλά sites αναδημοσιεύουν το ίδιο τηλεγράφημα, το μετράμε ως μία πηγή.",srcs:"Πηγές που παρακολουθούμε",hT:"Διαφημιστείτε στο GNC",hS:"Η θέση αυτή είναι διαθέσιμη για τη δική σας επιχείρηση.",hC:"Επικοινωνία:",back:"← Όλες οι ειδήσεις",read:"Διαβάστε ολόκληρο το άρθρο",readT:"Το πλήρες κείμενο ανήκει στο μέσο που το δημοσίευσε. Επιλέξτε πηγή:",rel:"Σχετικές ειδήσεις",nf:"Η είδηση δεν είναι πλέον διαθέσιμη.",loadErr:"Οι ειδήσεις δεν φόρτωσαν. Παρακαλούμε ανανεώστε τη σελίδα.",slogan:"Μία είδηση. Όλες οι οπτικές.",share:"Κοινοποίηση",updA:"Ενημερώθηκε",newL:"Νέο",day:"Η ημέρα σε 1 λεπτό",dtag:"Θέμα της ημέρας",dayN:"θέματα",close:"Κλείσιμο",copy:"Αντιγραφή συνδέσμου",copied:"Ο σύνδεσμος αντιγράφηκε"},
+en:{upd:"Last updated",auto:"updates automatically every 2 hours",all:"All",parties:"Parties",search:"Search news or #topic, e.g. #world",hot:"Most important first",new:"Newest first",az:"Alphabetical (A–Z)",most:"Most popular stories",pop:"Popular",src:"Sources:",indep:"independent sources",orig:"Original source",x:"perspectives",x1:"One perspective",facts:"What all sources report",views:"Perspectives",noViews:"The sources present the story the same way.",ai:"AI summary based on the articles. For the full text, please open the source.",aiT:"AI summary and translation, based on the Greek articles. For the full text, please open the source.",empty:"No news found. Please try another word, topic or section.",ad:"Advertisement",dark:"Dark",light:"Light",admin:"Admin",how:"How it works",howT:"GNC reads Greek and international news sites. When many sites cover the same event, we show one story with all the sources underneath.",howT2:"GNC 360° separates shared facts from differing perspectives. We do not label outlets; each article is analysed on its own. When many sites republish the same wire story, we count it as one source.",srcs:"Sources we follow",hT:"Advertise on GNC",hS:"This space is available for your business.",hC:"Contact:",back:"← All news",read:"Read the full article",readT:"The full text belongs to the outlet that published it. Choose a source:",rel:"Related news",nf:"This story is no longer available.",loadErr:"The news could not load. Please refresh the page.",slogan:"One story. Every perspective.",share:"Share",updA:"Updated",newL:"New",day:"The day in 1 minute",dtag:"Story of the day",dayN:"stories",close:"Close",copy:"Copy link",copied:"Link copied"},
+fr:{upd:"Dernière mise à jour",auto:"mise à jour automatique toutes les 2 heures",all:"Tout",parties:"Partis",search:"Rechercher une info ou un #sujet, ex. #monde",hot:"Les plus importantes d'abord",new:"Les plus récentes d'abord",az:"Alphabétique (A–Z)",most:"Les infos les plus populaires",pop:"Populaire",src:"Sources :",indep:"sources indépendantes",orig:"Source d'origine",x:"points de vue",x1:"Un seul point de vue",facts:"Ce que rapportent toutes les sources",views:"Les points de vue",noViews:"Les sources présentent le sujet de la même manière.",ai:"Résumé par IA à partir des articles. Pour le texte complet, veuillez ouvrir la source.",aiT:"Résumé et traduction par IA, à partir des articles grecs. Pour le texte complet, veuillez ouvrir la source.",empty:"Aucune info trouvée. Veuillez essayer un autre mot, sujet ou rubrique.",ad:"Publicité",dark:"Sombre",light:"Clair",admin:"Administration",how:"Comment ça marche",howT:"GNC lit les sites d'information grecs et internationaux. Quand plusieurs sites couvrent le même fait, nous affichons une seule info avec toutes les sources.",howT2:"GNC 360° distingue les faits communs des différents points de vue. Nous ne qualifions pas les médias ; chaque article est analysé séparément. Une même dépêche reprise par plusieurs sites compte pour une source.",srcs:"Sources suivies",hT:"Annoncez sur GNC",hS:"Cet espace est disponible pour votre entreprise.",hC:"Contact :",back:"← Toutes les infos",read:"Lire l'article complet",readT:"Le texte complet appartient au média qui l'a publié. Choisissez une source :",rel:"À lire aussi",nf:"Cette info n'est plus disponible.",loadErr:"Les infos n'ont pas pu être chargées. Veuillez actualiser la page.",slogan:"Une info. Tous les points de vue.",share:"Partager",updA:"Mis à jour",newL:"Nouveau",day:"La journée en 1 minute",dtag:"Le sujet du jour",dayN:"sujets",close:"Fermer",copy:"Copier le lien",copied:"Lien copié"},
+es:{upd:"Última actualización",auto:"se actualiza automáticamente cada 2 horas",all:"Todo",parties:"Partidos",search:"Buscar noticia o #tema, p. ej. #mundo",hot:"Más importantes primero",new:"Más recientes primero",az:"Alfabético (A–Z)",most:"Las noticias más populares",pop:"Popular",src:"Fuentes:",indep:"fuentes independientes",orig:"Fuente original",x:"perspectivas",x1:"Una perspectiva",facts:"Lo que recogen todas las fuentes",views:"Las perspectivas",noViews:"Las fuentes presentan la noticia de la misma forma.",ai:"Resumen por IA basado en los artículos. Para el texto completo, abra la fuente.",aiT:"Resumen y traducción por IA, basados en los artículos griegos. Para el texto completo, abra la fuente.",empty:"No se encontraron noticias. Pruebe otra palabra, tema o sección.",ad:"Publicidad",dark:"Oscuro",light:"Claro",admin:"Administración",how:"Cómo funciona",howT:"GNC lee sitios de noticias griegos e internacionales. Cuando muchos sitios cubren el mismo hecho, mostramos una sola noticia con todas las fuentes debajo.",howT2:"GNC 360° separa los hechos comunes de las distintas perspectivas. No etiquetamos medios; cada artículo se analiza por separado. Si muchos sitios reproducen el mismo teletipo, cuenta como una fuente.",srcs:"Fuentes que seguimos",hT:"Anúnciese en GNC",hS:"Este espacio está disponible para su empresa.",hC:"Contacto:",back:"← Todas las noticias",read:"Leer el artículo completo",readT:"El texto completo pertenece al medio que lo publicó. Elija una fuente:",rel:"Noticias relacionadas",nf:"Esta noticia ya no está disponible.",loadErr:"No se pudieron cargar las noticias. Actualice la página.",slogan:"Una noticia. Todas las perspectivas.",share:"Compartir",updA:"Actualizado",newL:"Nuevo",day:"El día en 1 minuto",dtag:"El tema del día",dayN:"temas",close:"Cerrar",copy:"Copiar enlace",copied:"Enlace copiado"}};
+const CATS=["Ελλάδα","Πολιτική","Οικονομία","Κόσμος","Αθλητικά","Πολιτισμός","Υγεία","Τεχνολογία & Επιστήμη","Καιρός","Lifestyle"];
+const CATFIX={"Κοινωνία":"Ελλάδα","Lifestyle & Gossip":"Lifestyle"};
+const CATT={en:{"Lifestyle":"Lifestyle","Αθλητικά":"Sport","Κοινωνία":"Greece","Ελλάδα":"Greece","Υγεία":"Health","Τεχνολογία & Επιστήμη":"Tech & Science","Καιρός":"Weather","Κόσμος":"World","Οικονομία":"Economy","Πολιτική":"Politics","Πολιτισμός":"Culture"},fr:{"Lifestyle":"Lifestyle","Αθλητικά":"Sport","Κοινωνία":"Grèce","Ελλάδα":"Grèce","Υγεία":"Santé","Τεχνολογία & Επιστήμη":"Tech & Sciences","Καιρός":"Météo","Κόσμος":"Monde","Οικονομία":"Économie","Πολιτική":"Politique","Πολιτισμός":"Culture"},es:{"Lifestyle":"Estilo de vida","Αθλητικά":"Deportes","Κοινωνία":"Grecia","Ελλάδα":"Grecia","Υγεία":"Salud","Τεχνολογία & Επιστήμη":"Tecnología y Ciencia","Καιρός":"Tiempo","Κόσμος":"Mundo","Οικονομία":"Economía","Πολιτική":"Política","Πολιτισμός":"Cultura"}};
+/* σειρά με βάση τον μέσο όρο πρόθεσης ψήφου στις δημοσκοπήσεις 16–21/12/2026 */
+const PARTIES=["ΝΔ","ΕΛΑΣ","ΠΑΣΟΚ","Ελληνική Λύση","ΚΚΕ","Πλεύση Ελευθερίας","Συμμαχία Ελλήνων","Ελπίδα για τη Δημοκρατία","Φωνή της Λογικής","ΜέΡΑ25","ΣΥΡΙΖΑ","Νίκη","Νέα Αριστερά"];
+const tkey=n=>{const m=String(n.t||"").match(/(\d{1,2})\/(\d{1,2})(?:,\s*(\d{1,2}):(\d{2}))?/);if(!m)return 0;let mo=+m[2];if(mo>=11&&new Date().getMonth()<=1)mo-=12;return ((mo+12)*100+ +m[1])*10000+(m[3]?+m[3]*100+ +m[4]:0)};
 const GROUPS={"Ειδησεογραφικά sites":[["ΑΠΕ-ΜΠΕ","amna.gr"],["Αυγή","avgi.gr"],["CNN Greece","cnn.gr"],["Δημοκρατία","dimokratianews.gr"],["Documento","documentonews.gr"],["Έθνος","ethnos.gr"],["Ελεύθερος Τύπος","eleftherostypos.gr"],["Εφημερίδα των Συντακτών","efsyn.gr"],["Η Καθημερινή","kathimerini.gr"],["iefimerida","iefimerida.gr"],["in.gr","in.gr"],["Liberal","liberal.gr"],["LiFO","lifo.gr"],["News 247","news247.gr"],["News.gr","news.gr"],["Newsbomb","newsbomb.gr"],["Newsit","newsit.gr"],["Πρώτο Θέμα","protothema.gr"],["Reader","reader.gr"],["Τα Νέα","tanea.gr"],["Το Βήμα","tovima.gr"]],
 "Τηλεοπτικά μέσα":[["Alpha","alphatv.gr"],["ANT1","antenna.gr"],["ΕΡΤnews","ertnews.gr"],["MEGA","megatv.com"],["OPEN","tvopen.gr"],["ΣΚΑΪ","skai.gr"],["STAR","star.gr"]],
 "Οικονομία":[["Capital","capital.gr"],["Euro2day","euro2day.gr"],["Money Review","moneyreview.gr"],["Ναυτεμπορική","naftemporiki.gr"],["Newmoney","newmoney.gr"],["Οικονομικός Ταχυδρόμος","ot.gr"]],
-"Lifestyle & Gossip":[["Athens Voice","athensvoice.gr"],["Gossip-tv","gossip-tv.gr"],["Ladylike","ladylike.gr"],["Madame Figaro","madamefigaro.gr"],["Queen","queen.gr"],["TLife","tlife.gr"]],
+"Lifestyle":[["Athens Voice","athensvoice.gr"],["Gossip-tv","gossip-tv.gr"],["Ladylike","ladylike.gr"],["Madame Figaro","madamefigaro.gr"],["Queen","queen.gr"],["TLife","tlife.gr"]],
 "Αθλητικά":[["Contra","contra.gr"],["Eurohoops","eurohoops.net"],["Gazzetta","gazzetta.gr"],["Novasports","novasports.gr"],["Onsports","onsports.gr"],["Πανιώνια Νέα","panionianea.gr"],["SDNA","sdna.gr"],["Sport24","sport24.gr"],["Sportday","sportday.gr"],["Sport-FM","sport-fm.gr"],["Sportime","sportime.gr"]],
 "Αθλητικά – διεθνή":[["BBC Sport","bbc.com/sport"],["ESPN","espn.com"],["Gazzetta dello Sport","gazzetta.it"],["L'Équipe","lequipe.fr"],["Marca","marca.com"],["Sky Sports","skysports.com"],["The Athletic","nytimes.com/athletic"]],
 "Διεθνή μέσα":[["Al Jazeera","aljazeera.com"],["AP","apnews.com"],["BBC","bbc.com"],["Bloomberg","bloomberg.com"],["CNN","cnn.com"],["Deutsche Welle","dw.com"],["El País","elpais.com"],["Euronews","euronews.com"],["Financial Times","ft.com"],["Fox News","foxnews.com"],["France 24","france24.com"],["Le Monde","lemonde.fr"],["Politico Europe","politico.eu"],["Reuters","reuters.com"],["The Guardian","theguardian.com"],["The New York Times","nytimes.com"],["The Telegraph","telegraph.co.uk"],["The Wall Street Journal","wsj.com"]]};
-const GT={en:{"Αθλητικά – διεθνή":"International sport","Διεθνή μέσα":"International media","Lifestyle & Gossip":"Lifestyle & Gossip","Ειδησεογραφικά sites":"News sites","Τηλεοπτικά μέσα":"TV newsrooms","Οικονομία":"Business","Αθλητικά":"Sport"},fr:{"Αθλητικά – διεθνή":"Sport international","Διεθνή μέσα":"Médias internationaux","Lifestyle & Gossip":"Lifestyle & People","Ειδησεογραφικά sites":"Sites d'information","Τηλεοπτικά μέσα":"Chaînes de télévision","Οικονομία":"Économie","Αθλητικά":"Sport"},es:{"Αθλητικά – διεθνή":"Deporte internacional","Διεθνή μέσα":"Medios internacionales","Lifestyle & Gossip":"Estilo de vida y corazón","Ειδησεογραφικά sites":"Sitios de noticias","Τηλεοπτικά μέσα":"Cadenas de televisión","Οικονομία":"Economía","Αθλητικά":"Deportes"}};
+const GT={en:{"Αθλητικά – διεθνή":"International sport","Διεθνή μέσα":"International media","Lifestyle":"Lifestyle","Ειδησεογραφικά sites":"News sites","Τηλεοπτικά μέσα":"TV newsrooms","Οικονομία":"Business","Αθλητικά":"Sport"},fr:{"Αθλητικά – διεθνή":"Sport international","Διεθνή μέσα":"Médias internationaux","Lifestyle":"Lifestyle","Ειδησεογραφικά sites":"Sites d'information","Τηλεοπτικά μέσα":"Chaînes de télévision","Οικονομία":"Économie","Αθλητικά":"Sport"},es:{"Αθλητικά – διεθνή":"Deporte internacional","Διεθνή μέσα":"Medios internacionales","Lifestyle":"Estilo de vida","Ειδησεογραφικά sites":"Sitios de noticias","Τηλεοπτικά μέσα":"Cadenas de televisión","Οικονομία":"Economía","Αθλητικά":"Deportes"}};
 const coll=new Intl.Collator("el");
 const byName=(a,b)=>coll.compare(a[0],b[0]);
 for(const g in GROUPS)GROUPS[g].sort(byName);
-PARTIES.sort(coll.compare);
 const ALLSRC=Object.values(GROUPS).flat().map(x=>x[0]).sort(coll.compare);
 const $=i=>document.getElementById(i);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -267,7 +323,8 @@ const norm=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u03
 const hash=t=>"#"+String(t).replace(/\s+/g,"_");
 const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 
-let S={lang:store.get("gnc-lang")||"el",cat:"",party:"",q:"",sort:"hot",sec:"Ειδήσεις",tlang:"en",editId:"",adEdit:""};
+const autoLang=()=>{try{for(const l of (navigator.languages||[navigator.language||""])){const k=String(l).slice(0,2).toLowerCase();if(["el","en","fr","es"].includes(k))return k}}catch(e){}return "el"};
+let S={lang:store.get("gnc-lang")||autoLang(),cat:"",party:"",q:"",sort:"hot",sec:"Ειδήσεις",tlang:"en",editId:"",adEdit:""};
 let data=[],updated="",ver="";
 let ads={},edits={},cfg={look:{},rights:{},ai:{},ads:{}},clicks={};
 const SB=window.supabase?window.supabase.createClient("https://cplqjrkonrtxvqvcpkpn.supabase.co","sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl"):null;const ADMIN="alamanosalex1@gmail.com";
@@ -285,8 +342,189 @@ const ART={
 "Κόσμος":'<rect width="320" height="180" fill="#13315c"/><circle cx="160" cy="90" r="62" fill="none" stroke="#fff" stroke-width="4"/><ellipse cx="160" cy="90" rx="26" ry="62" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M98 90h124M106 60h108M106 120h108" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="214" cy="52" r="8" fill="#c8102e"/>',
 "Κοινωνία":'<rect width="320" height="180" fill="#1d4e89"/>'+[[90,1],[130,.85],[170,1],[210,.85],[250,1]].map(([x,o],i)=>`<circle cx="${x-20}" cy="${78+(i%2)*10}" r="15" fill="#fff" opacity="${o}"/><path d="M${x-44} ${140+(i%2)*10}q24-44 48 0" fill="#fff" opacity="${o}"/>`).join("")+'<rect x="0" y="160" width="320" height="20" fill="#c8102e"/>',
 "Αθλητικά":'<rect width="320" height="180" fill="#0f5132"/><rect x="30" y="25" width="260" height="130" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M160 25v130" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="160" cy="90" r="28" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="208" cy="108" r="13" fill="#fff"/><circle cx="208" cy="108" r="5" fill="#c8102e"/>',
-"Πολιτισμός":'<rect width="320" height="180" fill="#3b1f5c"/><path d="M110 50h60v40a30 30 0 0 1-60 0Z" fill="#fff"/><path d="M160 70h60v40a30 30 0 0 1-60 0Z" fill="#ff4d63"/><circle cx="128" cy="70" r="4" fill="#3b1f5c"/><circle cx="152" cy="70" r="4" fill="#3b1f5c"/><circle cx="178" cy="90" r="4" fill="#fff"/><circle cx="202" cy="90" r="4" fill="#fff"/>'};
-const pic=(n,big)=>{const e=edits[n.id]||{};return e.img?`<div class="pic"><img src="${esc(e.img)}" alt=""><span class="cl">${esc(catName(n.c))}</span></div>`:`<span class="kat">${esc(catName(n.c))}</span>`};
+"Πολιτισμός":'<rect width="320" height="180" fill="#3b1f5c"/><path d="M110 50h60v40a30 30 0 0 1-60 0Z" fill="#fff"/><path d="M160 70h60v40a30 30 0 0 1-60 0Z" fill="#ff4d63"/><circle cx="128" cy="70" r="4" fill="#3b1f5c"/><circle cx="152" cy="70" r="4" fill="#3b1f5c"/><circle cx="178" cy="90" r="4" fill="#fff"/><circle cx="202" cy="90" r="4" fill="#fff"/>',
+"Lifestyle":'<rect width="320" height="180" fill="#5c1a4a"/><path d="M160 38 171 74 208 74 178 96 189 132 160 110 131 132 142 96 112 74 149 74Z" fill="#fff" opacity=".92"/><circle cx="82" cy="52" r="5" fill="#ff4d63"/><circle cx="246" cy="46" r="3" fill="#fff"/><circle cx="252" cy="128" r="7" fill="#fff" opacity=".55"/><circle cx="70" cy="132" r="4" fill="#fff" opacity=".7"/><path d="M234 70l6 6m0-6-6 6M90 92l6 6m0-6-6 6" stroke="#fff" stroke-width="2"/><rect x="0" y="166" width="320" height="14" fill="#c8102e"/>'};
+/* ---------- editorial illustrations: line art, landmarks and locator maps (Natural Earth, public domain) ---------- */
+const PAL={"Πολιτική":["#12336b","#071a3d"],"Οικονομία":["#0f4250","#062530"],"Κόσμος":["#123a6e","#081c3c"],"Κοινωνία":["#1d4e89","#0b2a52"],"Ελλάδα":["#1d4e89","#0b2a52"],"Καιρός":["#1f5f8b","#0a2a45"],"Υγεία":["#0f5c5a","#06302f"],"Τεχνολογία & Επιστήμη":["#2a2f6b","#11142f"],"Αθλητικά":["#0f5a3a","#062e1d"],"Πολιτισμός":["#432463","#1e0f33"],"Lifestyle":["#5e1f4d","#2b0c24"]};
+const RED="#ff4d63",GOLD="#e8c26a",SKY="#8fb8ff";
+const L=(d,x="")=>`<path d="${d}" ${x}/>`;
+const rng=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join("");
+const MOT={
+vouli:L("M40 142h240",'opacity=".5"')+L("M58 140V74h204v66")+L("M54 74h212M58 80h204")+rng(4,i=>`<rect x="${68+i*14}" y="88" width="7" height="13" rx="1"/><rect x="${68+i*14}" y="112" width="7" height="13" rx="1"/><rect x="${199+i*14}" y="88" width="7" height="13" rx="1"/><rect x="${199+i*14}" y="112" width="7" height="13" rx="1"/>`)+`<rect x="120" y="64" width="80" height="9" fill="#0b1f45"/>`+rng(6,i=>L(`M${129+i*12.4} 74V134`))+L("M116 134h88M110 140h100")+L("M160 64V36")+`<rect x="160" y="36" width="20" height="13" fill="#2f6fd6" stroke="none"/>${L("M160 39h20M160 42.5h20M160 46h20",'stroke-width="1.2"')}`,
+acropolis:`<path d="M24 152C54 134 76 128 98 126L232 124C256 126 278 136 296 152Z" fill="#fff" fill-opacity=".06"/>`+L("M24 152C54 134 76 128 98 126L232 124C256 126 278 136 296 152")+L("M100 118h120M96 124h128")+rng(8,i=>L(`M${108+i*14.9} 84V118`))+L("M102 76h116v8H102z")+L("M100 76 160 56 220 76")+`<circle cx="252" cy="44" r="10" fill="${GOLD}" fill-opacity=".85" stroke="none"/>`,
+kallimarmaro:rng(5,k=>{const rx=56+k*13,ry=20+k*6,y=98-k*5;return L(`M${160-rx} 146V${y}A${rx} ${ry} 0 0 1 ${160+rx} ${y}V146`,`opacity="${1-k*.13}"`)})+`<path d="M112 146V104A48 16 0 0 1 208 104V146Z" fill="${GOLD}" fill-opacity=".12" stroke="${GOLD}"/>`+L("M84 146v-14M236 146v-14")+L("M30 146h260",'opacity=".5"'),
+basket:`<g stroke="#f39a3d" stroke-width="2"><circle cx="138" cy="102" r="40"/>${L("M138 62v80M98 102h80M110 74q28 28 0 56M166 74q-28 28 0 56",'opacity=".85"')}</g><rect x="204" y="32" width="66" height="44" rx="2"/><rect x="225" y="50" width="24" height="16"/><ellipse cx="237" cy="78" rx="15" ry="3.5" stroke="${RED}" stroke-width="2.4"/>`+L("M223 79l4 22h20l4-22M230 79l2 22M244 79l-2 22",'opacity=".7"'),
+football:`<path d="M40 150 92 50H228L280 150Z" fill="#fff" fill-opacity=".05"/>`+L("M40 150 92 50H228L280 150Z")+L("M66 100H254")+`<ellipse cx="160" cy="100" rx="32" ry="10"/>`+L("M130 50V61H190V50M116 150V135H204V150")+`<circle cx="204" cy="124" r="7" fill="#fff" stroke="none"/>`,
+trophy:`<g stroke="${GOLD}" stroke-width="2">${L("M128 42h64v24a32 32 0 0 1-64 0z")+L("M128 50h-14a14 14 0 0 0 14 22M192 50h14a14 14 0 0 1-14 22")+L("M160 98v18")+L("M138 116h44v12h-44z")}</g>`+`<path d="M160 52l4.5 9 10 1.4-7.3 7 1.8 10-9-4.8-9 4.8 1.8-10-7.3-7 10-1.4z" fill="${GOLD}" stroke="none"/>`+L("M110 140h100",'opacity=".5"'),
+court:L("M160 42v94M110 58h100")+`<circle cx="160" cy="40" r="4.5" fill="${RED}" stroke="none"/>`+L("M110 58 92 100M110 58 128 100M210 58 192 100M210 58 228 100")+`<path d="M88 100a22 8 0 0 0 44 0z" fill="#fff" fill-opacity=".12"/><path d="M188 100a22 8 0 0 0 44 0z" fill="#fff" fill-opacity=".12"/>`+L("M132 136h56M140 130h40"),
+ballot:`<g transform="rotate(-8 160 60)"><rect x="140" y="30" width="42" height="54" fill="#0b1f45"/>${L("M147 42h28M147 49h20",'opacity=".5"')}${L("M149 62l8 8 16-18",`stroke="${RED}" stroke-width="2.6"`)}</g><rect x="102" y="88" width="116" height="58" rx="3" fill="#0b1f45"/>`+L("M134 88h52",'stroke-width="3"')+L("M102 112h116",`stroke="${RED}"`)+L("M80 152h160",'opacity=".5"'),
+weather:L("M96 108a22 22 0 0 1 6-43 34 34 0 0 1 64-10 26 26 0 0 1 46 22 20 20 0 0 1-6 31z")+`<path d="M166 100l-15 26h12l-8 24 25-33h-12l10-17z" fill="${GOLD}" stroke="none"/>`+L("M110 122l-6 14M128 122l-6 14M206 122l-6 14M224 122l-6 14",`stroke="${SKY}"`),
+flame:`<path d="M160 30c10 30 44 46 44 84a44 44 0 0 1-88 0c0-25 15-35 20-55 8 15 12 22 24-29z" stroke="#ff8a3d" stroke-width="2" fill="#ff8a3d" fill-opacity=".12"/><path d="M160 86c5 15 21 22 21 41a21 21 0 0 1-42 0c0-12 10-18 12-28 4 6 6 10 9-13z" fill="${GOLD}" fill-opacity=".9" stroke="none"/>`,
+money:`<g stroke="${GOLD}" stroke-width="2">${rng(4,i=>`<ellipse cx="112" cy="${132-i*12}" rx="38" ry="10" fill="#0b2a33"/>`)}<circle cx="208" cy="88" r="44" fill="${GOLD}" fill-opacity=".1"/><circle cx="208" cy="88" r="36" opacity=".6"/></g><text x="208" y="106" text-anchor="middle" font-size="52" font-weight="700" fill="${GOLD}" stroke="none" font-family="Inter,sans-serif">€</text>`,
+stock:`<defs><linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${RED}" stop-opacity=".35"/><stop offset="1" stop-color="${RED}" stop-opacity="0"/></linearGradient></defs>`+rng(5,i=>L(`M70 ${46+i*24}H256`,'opacity=".12"'))+rng(8,i=>`<rect x="${76+i*23}" y="${142-[30,44,38,60,52,74,68,88][i]}" width="11" height="${[30,44,38,60,52,74,68,88][i]}" fill="#fff" fill-opacity=".1" stroke="none"/>`)+`<path d="M70 128 98 112 124 118 150 92 176 100 204 72 230 80 256 50V142H70Z" fill="url(#gArea)" stroke="none"/>`+L("M70 128 98 112 124 118 150 92 176 100 204 72 230 80 256 50",`stroke="${RED}" stroke-width="2.4"`)+`<circle cx="256" cy="50" r="4" fill="${RED}" stroke="none"/>`+L("M70 142H260",'opacity=".6"'),
+health:`<path d="M142 40h36v34h34v36h-34v34h-36v-34h-34v-36h34z" stroke="#3ddc84" stroke-width="2.2" fill="#3ddc84" fill-opacity=".12"/>`+L("M160 56v72M124 92h72",'stroke="#3ddc84" opacity=".45"'),
+candle:`<defs><radialGradient id="gGlow"><stop offset="0" stop-color="${GOLD}" stop-opacity=".45"/><stop offset="1" stop-color="${GOLD}" stop-opacity="0"/></radialGradient></defs><circle cx="160" cy="62" r="46" fill="url(#gGlow)" stroke="none"/><rect x="148" y="84" width="24" height="60" rx="2"/>`+`<path d="M160 44c8 11 10 20 0 30-10-10-8-19 0-30z" fill="${GOLD}" stroke="none"/>`+L("M160 84v-8")+L("M124 144h72"),
+music:rng(5,i=>L(`M50 ${62+i*12}H270`,'opacity=".15"'))+L("M132 122V62l66-12v58")+L("M132 76l66-12",'stroke-width="3"')+`<ellipse cx="120" cy="123" rx="13" ry="9" fill="#fff" stroke="none" transform="rotate(-20 120 123)"/><ellipse cx="186" cy="109" rx="13" ry="9" fill="${RED}" stroke="none" transform="rotate(-20 186 109)"/>`,
+tv:`<rect x="92" y="42" width="136" height="88" rx="6" fill="#fff" fill-opacity=".05"/>`+L("M140 146h40M160 130v16")+L("M138 36l22-14 22 14",'opacity=".6"')+`<path d="M150 70v32l28-16z" fill="${RED}" stroke="none"/>`,
+theatre:`<path d="M100 48h58v40a29 29 0 0 1-58 0z" fill="#fff" fill-opacity=".06"/>`+L("M100 48h58v40a29 29 0 0 1-58 0z")+L("M112 70q6-5 12 0M134 70q6-5 12 0M116 96q13 10 26 0")+`<path d="M162 64h58v40a29 29 0 0 1-58 0z" fill="${RED}" fill-opacity=".1" stroke="${RED}"/>`+L("M174 84q6 5 12 0M196 84q6 5 12 0M178 116q13-10 26 0",`stroke="${RED}"`),
+spotlight:`<path d="M44 18 128 146H170Z" fill="#fff" fill-opacity=".06" stroke="none"/><path d="M276 18 192 146H150Z" fill="#fff" fill-opacity=".06" stroke="none"/>`+L("M60 150h200",'opacity=".5"')+`<path d="M160 70l7.6 15.4 17 2.5-12.3 12 2.9 16.9-15.2-8-15.2 8 2.9-16.9-12.3-12 17-2.5z" stroke="${GOLD}" stroke-width="2" fill="${GOLD}" fill-opacity=".15"/>`,
+gift:`<rect x="108" y="84" width="104" height="62" fill="${RED}" fill-opacity=".12" stroke="${RED}"/><rect x="100" y="68" width="120" height="18"/>`+L("M160 68v78",`stroke="${GOLD}" stroke-width="2.4"`)+L("M160 68c-28-28-48-6-24 0M160 68c28-28 48-6 24 0",`stroke="${GOLD}" stroke-width="2"`),
+tree:L("M160 34 206 90H184L216 130H104L136 90H114Z")+L("M160 130v18M144 148h32")+`<path d="M160 22l3.5 7 7.7 1.1-5.6 5.4 1.3 7.7-6.9-3.6-6.9 3.6 1.3-7.7-5.6-5.4 7.7-1.1z" fill="${GOLD}" stroke="none"/>`+[[142,104,RED],[178,114,GOLD],[166,74,"#fff"],[150,122,"#fff"]].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="${c}" stroke="none"/>`).join(""),
+cart:L("M74 52h22l20 66h90l14-46H104")+`<circle cx="128" cy="134" r="8"/><circle cx="194" cy="134" r="8"/><rect x="132" y="80" width="24" height="24" fill="${RED}" fill-opacity=".2" stroke="${RED}"/><rect x="164" y="86" width="22" height="18" fill="${GOLD}" fill-opacity=".2" stroke="${GOLD}"/>`,
+car:L("M70 132v-16l14-6 18-22h90l24 22 20 6v16")+L("M108 92h36v18H94zM152 92h34l18 18h-52z",'opacity=".7"')+`<circle cx="108" cy="134" r="12" fill="#0b2a52"/><circle cx="214" cy="134" r="12" fill="#0b2a52"/>`+`<rect x="72" y="116" width="10" height="5" fill="${GOLD}" stroke="none"/><rect x="238" y="116" width="10" height="5" fill="${RED}" stroke="none"/>`+L("M40 150h240",'opacity=".5"'),
+protest:`<path d="M98 76h30l68-32v104l-68-32H98z" fill="#fff" fill-opacity=".06"/>`+L("M98 76h30l68-32v104l-68-32H98zM128 76v40M110 116l6 30h14l-4-30")+L("M214 78q12 18 0 36M230 66q22 30 0 60",`stroke="${RED}" stroke-width="2.2"`),
+ship:L("M84 112h152l-20 30H104z")+L("M118 112V86h72v26M136 86V64h20v22")+`<rect x="136" y="64" width="20" height="8" fill="${RED}" stroke="none"/>`+L("M20 154q20-9 40 0t40 0 40 0 40 0 40 0 40 0 40 0",`stroke="${SKY}"`),
+chip:`<rect x="122" y="52" width="76" height="76" rx="6" fill="#fff" fill-opacity=".08"/><rect x="142" y="72" width="36" height="36" rx="3" fill="${SKY}" fill-opacity=".35" stroke="${SKY}"/>`+rng(4,i=>L(`M${134+i*17} 52V38M${134+i*17} 128V142M122 ${64+i*17}H108M198 ${64+i*17}H212`)),
+capitol:L("M112 94a48 42 0 0 1 96 0")+L("M160 52V34M152 34h16")+L("M100 94h120M104 100h112")+rng(6,i=>L(`M${112+i*19.2} 100V138`))+L("M92 138h136M86 144h148")
+};
+const ICON_RULES=[[/hall of fame|βραβει|τροπαι|κυπελλ/,"trophy"],[/μπασκετ|nba|fiba|euroleague|ευρωλιγκ|καλαθοσφαιρ/,"basket"],[/ποδοσφαιρ|super ?league|champions|uefa|μουντιαλ|γκολ/,"football"]];
+const LATE_RULES=[[/(^|[^α-ω])δικη|δικαστ|υποκλοπ|εισαγγελ|predator/,"court"],[/εκλογ|δημοσκοπ|καλπ/,"ballot"],[/καιρ|κακοκαιρ|καταιγ|χιονι|πλημμυρ/,"weather"],[/θερμανσ|πετρελαι|ενεργει|ρευμα/,"flame"],[/χρηματιστηρ|αγορες|μετοχ|economist|οικονομια/,"stock"],[/επιδομ|δωρο|συνταξ|πληρωμ|φορολ|μισθ/,"money"],[/φαρμακ|νοσοκ|υγει|γιατρ|ατυχημα|εμβολ/,"health"],[/μουσικ|συναυλ|τραγουδ|λυρα/,"music"],[/κηδει|πεθανε|θανατ|κηδευ/,"candle"],[/τηλεορασ|εκπομπ|σειρα|reality/,"tv"],[/θεατρ|κινηματογρ|σινεμα|εκθεσ|μουσει/,"theatre"],[/εμπορι|temu|σουπερ ?μαρκετ|καταστημ|ακριβεια/,"cart"],[/οδηγ|τροχαι|οδικη|αυτοκιν/,"car"],[/γενεθλ|ευχες/,"gift"],[/χριστουγενν|πρωτοχρον/,"tree"],[/διαδηλωσ|απεργ|συλλαλητηρ|κινητοποιησ/,"protest"]];
+const AFTER_MAP=[[/βουλη|κυβερνησ|υπουργ|κομμα/,"vouli"],[/αθηνα/,"acropolis"],[/ναυτιλ|πλοι|λιμενικ|μεταναστ|ναυαγ/,"ship"],[/ηπα|γερουσια|λευκος οικος|κογκρεσ/,"capitol"]];
+const FALLBACK={"Πολιτική":"vouli","Οικονομία":"stock","Κοινωνία":"acropolis","Ελλάδα":"acropolis","Καιρός":"weather","Υγεία":"health","Τεχνολογία & Επιστήμη":"chip","Αθλητικά":"football","Πολιτισμός":"theatre","Lifestyle":"spotlight"};
+const G=[300];
+const PLACES=[
+["ορμουζ","me",56.3,26.6,[364],"Στενά του Ορμούζ|Strait of Hormuz|Détroit d'Ormuz|Estrecho de Ormuz"],
+["ιραν|τεχεραν","me",51.4,35.7,[364],"Τεχεράνη|Tehran|Téhéran|Teherán"],
+["γαζα","em",34.4,31.45,[376],"Γάζα|Gaza|Gaza|Gaza"],
+["ισραηλ|τελ αβιβ|ιερουσαλημ","em",34.9,32.0,[376],"Ισραήλ|Israel|Israël|Israel"],
+["λιβαν|βηρυτ","em",35.5,33.9,[422],"Βηρυτός|Beirut|Beyrouth|Beirut"],
+["συρια|δαμασκ","em",36.3,33.5,[760],"Δαμασκός|Damascus|Damas|Damasco"],
+["ανατολικη μεσογει","em",29.5,34.3,[300,196],"Ανατολική Μεσόγειος|Eastern Mediterranean|Méditerranée orientale|Mediterráneo oriental"],
+["κυπρ|λευκωσια|λαρνακα","em",33.36,35.17,[196],"Κύπρος|Cyprus|Chypre|Chipre"],
+["κωνσταντινουπολ","em",28.98,41.01,[792],"Κωνσταντινούπολη|Istanbul|Istanbul|Estambul"],
+["τουρκ|αγκυρα|ερντογαν","em",32.85,39.93,[792],"Άγκυρα|Ankara|Ankara|Ankara"],
+["κριμαι|κερτς","eu",36.5,45.3,[804,643],"Γέφυρα του Κερτς|Kerch Bridge|Pont de Kertch|Puente de Kerch"],
+["ουκραν|κιεβ","eu",30.52,50.45,[804],"Κίεβο|Kyiv|Kyiv|Kiev"],
+["ρωσ|μοσχα|πουτιν","eu",37.62,55.75,[643],"Μόσχα|Moscow|Moscou|Moscú"],
+["γερμαν|βερολιν|afd","eu",13.4,52.52,[276],"Βερολίνο|Berlin|Berlin|Berlín"],
+["γαλλι|παρισι|μακρον","eu",2.35,48.86,[250],"Παρίσι|Paris|Paris|París"],
+["λαμπεντουζ","eu",12.6,35.5,[380],"Λαμπεντούζα|Lampedusa|Lampedusa|Lampedusa"],
+["ιταλ|ρωμη|μελονι","eu",12.5,41.9,[380],"Ρώμη|Rome|Rome|Roma"],
+["ισπανι|μαδριτη|σαντσεθ","eu",-3.7,40.42,[724],"Μαδρίτη|Madrid|Madrid|Madrid"],
+["βρεταν|λονδιν","eu",-0.13,51.5,[826],"Λονδίνο|London|Londres|Londres"],
+["βρυξελλ|κομισιον|ευρωπαικη ενωση","eu",4.35,50.85,[],"Βρυξέλλες|Brussels|Bruxelles|Bruselas"],
+["ουασιγκτον|γερουσια|λευκος οικος|κογκρεσ","us",-77.04,38.9,[840],"Ουάσιγκτον|Washington|Washington|Washington"],
+["ηπα|τραμπ|βανς|αριζον|νεα υορκη","us",-98,39,[840],"ΗΠΑ|United States|États-Unis|Estados Unidos"],
+["κινα|πεκινο","wd",116.4,39.9,[156],"Πεκίνο|Beijing|Pékin|Pekín"],
+["ιαπωνι|τοκιο","wd",139.7,35.7,[392],"Τόκιο|Tokyo|Tokyo|Tokio"],
+["κορε|σεουλ","wd",126.98,37.57,[410],"Σεούλ|Seoul|Séoul|Seúl"],
+["ινδια|δελχι","wd",77.2,28.6,[356],"Νέο Δελχί|New Delhi|New Delhi|Nueva Delhi"],
+["μαλαισι","wd",101.7,3.14,[458],"Κουάλα Λουμπούρ|Kuala Lumpur|Kuala Lumpur|Kuala Lumpur"],
+["ισημεριν|εκουαδορ","wd",-78.5,-0.2,[218],"Ισημερινός|Ecuador|Équateur|Ecuador"],
+["βενεζουελ","wd",-66.9,10.5,[862],"Βενεζουέλα|Venezuela|Venezuela|Venezuela"],
+["αργεντιν|μπουενος|μπομπονερα","wd",-58.4,-34.6,[32],"Μπουένος Άιρες|Buenos Aires|Buenos Aires|Buenos Aires"],
+["βραζιλ","wd",-47.9,-15.8,[76],"Βραζιλία|Brazil|Brésil|Brasil"],
+["κρητη|ηρακλει|χανια|ρεθυμν|λασιθ","gr",24.9,35.25,G,"Κρήτη|Crete|Crète|Creta"],
+["θεσσαλονικ","gr",22.94,40.64,G,"Θεσσαλονίκη|Thessaloniki|Thessalonique|Tesalónica"],
+["περιστερ","gr",23.69,38.01,G,"Περιστέρι|Peristeri|Peristeri|Peristeri"],
+["πειραια","gr",23.64,37.94,G,"Πειραιάς|Piraeus|Le Pirée|El Pireo"],
+["(^|[^α-ω])αργο(ς|υ)","gr",22.73,37.63,G,"Άργος|Argos|Argos|Argos"],
+["ναυπλι","gr",22.8,37.57,G,"Ναύπλιο|Nafplio|Nauplie|Nauplia"],
+["πατρα","gr",21.73,38.25,G,"Πάτρα|Patras|Patras|Patras"],
+["λαρισα","gr",22.42,39.64,G,"Λάρισα|Larissa|Larissa|Larisa"],
+["(^|[^α-ω])βολο(ς|υ)","gr",22.95,39.36,G,"Βόλος|Volos|Volos|Volos"],
+["ιωαννιν","gr",20.85,39.67,G,"Ιωάννινα|Ioannina|Ioannina|Ioánina"],
+["καλαματα","gr",22.11,37.04,G,"Καλαμάτα|Kalamata|Kalamata|Kalamata"],
+["(^|[^α-ω])ροδο(ς|υ)","gr",28.0,36.2,G,"Ρόδος|Rhodes|Rhodes|Rodas"],
+["κερκυρα","gr",19.92,39.62,G,"Κέρκυρα|Corfu|Corfou|Corfú"],
+["κεφαλονι","gr",20.5,38.2,G,"Κεφαλονιά|Kefalonia|Céphalonie|Cefalonia"],
+["λεσβο|μυτιλην","gr",26.55,39.1,G,"Λέσβος|Lesbos|Lesbos|Lesbos"],
+["(^|[^α-ω])χιο(ς|υ)","gr",26.0,38.37,G,"Χίος|Chios|Chios|Quíos"],
+["(^|[^α-ω])σαμο(ς|υ)","gr",26.97,37.75,G,"Σάμος|Samos|Samos|Samos"],
+["σαντορινη|(^|[^α-ω])θηρα","gr",25.43,36.4,G,"Σαντορίνη|Santorini|Santorin|Santorini"],
+["μυκονο","gr",25.33,37.45,G,"Μύκονος|Mykonos|Mykonos|Míkonos"],
+["εβρο|αλεξανδρουπολ","gr",25.87,40.85,G,"Έβρος|Evros|Évros|Evros"],
+["ευβοια|χαλκιδα","gr",23.6,38.46,G,"Εύβοια|Evia|Eubée|Eubea"],
+["καμενα βουρλα","gr",22.78,38.78,G,"Καμένα Βούρλα|Kamena Vourla|Kamena Vourla|Kamena Vourla"],
+["τρικαλ","gr",21.77,39.55,G,"Τρίκαλα|Trikala|Trikala|Trikala"],
+["αττικη","gr",23.73,37.98,G,"Αττική|Attica|Attique|Ática"]
+].map(([r,f,lon,lat,iso,l])=>({r:new RegExp(r),f,lon,lat,iso,l:l.split("|")}));
+let MAPS=null;
+async function loadMaps(){try{const r=await fetch("maps.json");MAPS=await r.json();render()}catch(e){}}
+const strip=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function pick(n){
+  const t=strip([...(n.tags||[]),n.L?.el?.title||""].join(" "));
+  const hit=rs=>{for(const[r,k]of rs)if(r.test(t))return k};
+  const place=MAPS&&PLACES.find(p=>p.r.test(t));
+  let k=hit(ICON_RULES);if(k)return{k};
+  if(/καλλιμαρμαρ|παναθηναικο σταδιο/.test(t))return{k:"kallimarmaro"};
+  if(n.c==="Κόσμος"&&place)return{place};
+  k=hit(LATE_RULES);if(k)return{k};
+  if(place)return{place};
+  k=hit(AFTER_MAP);if(k)return{k};
+  if(n.c==="Κόσμος")return MAPS?{world:1}:{k:"capitol"};
+  return{k:FALLBACK[n.c]||"acropolis"};
+}
+const LI=()=>({el:0,en:1,fr:2,es:3}[S.lang]??0);
+function frameSvg(fk,focus){
+  const f=MAPS.frames[fk],[tx,ty]=f.t,s=f.s,R=Math.PI/180;
+  const P=(lon,lat)=>[tx+s*lon*R,ty-s*Math.log(Math.tan(Math.PI/4+lat*R/2))];
+  const step={gr:2,em:5,me:5,eu:10,us:10,wd:30}[fk];
+  let g="";for(let lon=-180;lon<=180;lon+=step){const x=P(lon,0)[0];if(x>0&&x<640)g+=`M${x.toFixed(1)} 0V360`}
+  for(let lat=-75;lat<=80;lat+=step){const y=P(0,lat)[1];if(y>0&&y<360)g+=`M0 ${y.toFixed(1)}H640`}
+  const land=f.c.map(([id,d])=>{const on=focus.includes(id);return `<path d="${d}" fill="${on?"#2e5fa8":"#17355f"}" stroke="#fff" stroke-opacity="${on?.5:.2}" stroke-width="${on?1:.7}"/>`}).join("");
+  return {P,svg:`<defs><linearGradient id="gSea" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2650"/><stop offset="1" stop-color="#05132b"/></linearGradient></defs><rect width="640" height="360" fill="url(#gSea)"/><path d="${g}" stroke="#fff" stroke-opacity=".06" stroke-width="1" fill="none"/>${land}`};
+}
+function mapArt(p){
+  const {P,svg}=frameSvg(p.f,p.iso);const [x,y]=P(p.lon,p.lat),lbl=esc(p.l[LI()]||p.l[0]),right=x>440;
+  return svg+`<circle class="pls" cx="${x}" cy="${y}" r="26" fill="${RED}" opacity=".25"/><circle cx="${x}" cy="${y}" r="7" fill="${RED}" stroke="#fff" stroke-width="2.5"/><text x="${right?x-16:x+16}" y="${y+7}" text-anchor="${right?"end":"start"}" font-family="Inter,sans-serif" font-weight="700" font-size="24" fill="#fff" stroke="#05132b" stroke-width="5" stroke-linejoin="round" paint-order="stroke">${lbl}</text>`+VIG;
+}
+const VIG=`<radialGradient id="gVig" cx=".5" cy=".45" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".4"/></radialGradient><rect width="640" height="360" fill="url(#gVig)"/>`;
+/* ---------- sport illustrations: full-colour, high-contrast ---------- */
+const SPORT={
+football:(()=>{
+  const crowd=Array.from({length:120},(_,i)=>{const x=(i*53)%640,y=96+((i*37)%48),c=["#ffffff","#ff4d63","#8fb8ff","#ffd166"][i%4];return `<circle cx="${x}" cy="${y}" r="3.2" fill="${c}" opacity=".55"/>`}).join("");
+  const stripes=Array.from({length:8},(_,i)=>{const y0=150+Math.pow(i/8,1.35)*210,y1=150+Math.pow((i+1)/8,1.35)*210;return `<rect x="-80" y="${y0.toFixed(1)}" width="800" height="${(y1-y0).toFixed(1)}" fill="${i%2?"#2a9d45":"#34b552"}"/>`}).join("");
+  return `<defs><linearGradient id="sfSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061631"/><stop offset="1" stop-color="#14386b"/></linearGradient><radialGradient id="sfLamp"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="#fff6c8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient><clipPath id="sfPitch"><path d="M130 150H510L720 360H-80Z"/></clipPath><radialGradient id="sfBall" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#c9d1dc"/></radialGradient></defs>
+  <rect width="640" height="360" fill="url(#sfSky)"/>
+  <path d="M60 46 0 150H190Z" fill="#fff6c8" opacity=".1"/><path d="M580 46 640 150H450Z" fill="#fff6c8" opacity=".1"/>
+  <rect x="0" y="88" width="640" height="64" fill="#0b1d3a"/>${crowd}<rect x="0" y="144" width="640" height="8" fill="#c8102e"/>
+  <rect x="57" y="40" width="6" height="60" fill="#94a3b8"/><rect x="577" y="40" width="6" height="60" fill="#94a3b8"/>
+  <circle cx="60" cy="40" r="46" fill="url(#sfLamp)"/><circle cx="580" cy="40" r="46" fill="url(#sfLamp)"/>
+  <g clip-path="url(#sfPitch)">${stripes}</g>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round" opacity=".95"><path d="M130 150H510L720 360H-80Z"/><path d="M42 232H598"/><ellipse cx="320" cy="232" rx="96" ry="28"/><path d="M250 150 238 178H402L390 150"/></g>
+  <circle cx="320" cy="232" r="5" fill="#fff"/>
+  <g stroke="#fff" stroke-width="4" fill="none"><path d="M282 150V118H358V150"/></g><path d="M286 122H354V150H286Z" fill="#fff" opacity=".18"/>
+  <ellipse cx="452" cy="300" rx="40" ry="9" fill="#000" opacity=".3"/>
+  <g transform="translate(452 260)"><circle r="38" fill="url(#sfBall)" stroke="#14171c" stroke-width="3"/><path d="M0-13 12-4 8 11H-8L-12-4Z" fill="#14171c"/><path d="M0-13V-36M12-4 33-13M8 11 20 30M-8 11-20 30M-12-4-33-13" stroke="#14171c" stroke-width="3"/><path d="M-6-36 6-36 0-38ZM28-24 37-8 33-20ZM14 34 28 22 20 33ZM-14 34-28 22-20 33ZM-28-24-37-8-33-20Z" fill="#14171c"/></g>`;
+})(),
+basket:(()=>{
+  const planks=Array.from({length:9},(_,i)=>`<path d="M${-40+i*90} 360 ${120+i*50} 210" stroke="#a5602a" stroke-width="2" opacity=".45"/>`).join("");
+  return `<defs><linearGradient id="sbArena" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140c2e"/><stop offset="1" stop-color="#3a1a5c"/></linearGradient><linearGradient id="sbFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e0a060"/><stop offset="1" stop-color="#b86b2e"/></linearGradient><radialGradient id="sbBall" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffb35c"/><stop offset=".6" stop-color="#f2741b"/><stop offset="1" stop-color="#b9470a"/></radialGradient><radialGradient id="sbSpot"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+  <rect width="640" height="360" fill="url(#sbArena)"/><ellipse cx="460" cy="60" rx="220" ry="120" fill="url(#sbSpot)"/>
+  <path d="M0 210H640V360H0Z" fill="url(#sbFloor)"/>${planks}
+  <path d="M360 210H560L600 300H320Z" fill="#0b2a5b" opacity=".85"/><path d="M360 210H560L600 300H320Z" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M200 210Q460 400 720 210" fill="none" stroke="#fff" stroke-width="4"/><ellipse cx="460" cy="300" rx="52" ry="12" fill="none" stroke="#fff" stroke-width="4"/>
+  <rect x="456" y="96" width="8" height="114" fill="#cbd5e1"/>
+  <rect x="380" y="44" width="160" height="100" rx="6" fill="#fff" fill-opacity=".92" stroke="#e2e8f0" stroke-width="3"/><rect x="430" y="82" width="60" height="44" fill="none" stroke="#c8102e" stroke-width="5"/>
+  <path d="M428 146l10 46h44l10-46M444 146l4 46M476 146l-4 46M432 164h56M436 180h48" stroke="#fff" stroke-width="3" fill="none"/>
+  <ellipse cx="460" cy="146" rx="36" ry="8" fill="none" stroke="#ff4d1a" stroke-width="7"/>
+  <ellipse cx="190" cy="330" rx="88" ry="14" fill="#000" opacity=".28"/>
+  <g transform="translate(190 210) rotate(-18)"><circle r="96" fill="url(#sbBall)"/><g fill="none" stroke="#2b1206" stroke-width="6" stroke-linecap="round"><path d="M0-96V96M-96 0H96"/><path d="M-62-73Q-18 0-62 73"/><path d="M62-73Q18 0 62 73"/></g><circle r="96" fill="none" stroke="#2b1206" stroke-width="4"/></g>
+  <path d="M300 92q30-40 70-30" stroke="#ffd166" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/>`;
+})(),
+trophy:(()=>{
+  const conf=Array.from({length:40},(_,i)=>{const x=(i*97)%640,y=(i*61)%300,c=["#ffd166","#ff4d63","#8fb8ff","#ffffff","#3ddc84"][i%5];return `<rect x="${x}" y="${y}" width="10" height="5" fill="${c}" transform="rotate(${(i*47)%180} ${x} ${y})" opacity=".85"/>`}).join("");
+  return `<defs><radialGradient id="stGlow" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#2f5fb0"/><stop offset="1" stop-color="#071634"/></radialGradient><linearGradient id="stGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b8860b"/><stop offset=".45" stop-color="#ffe08a"/><stop offset=".6" stop-color="#f4c542"/><stop offset="1" stop-color="#9c6f07"/></linearGradient></defs>
+  <rect width="640" height="360" fill="url(#stGlow)"/>${conf}
+  <g transform="translate(320 0)"><path d="M-110 70h-30a40 40 0 0 0 40 62M110 70h30a40 40 0 0 1-40 62" fill="none" stroke="url(#stGold)" stroke-width="14"/>
+  <path d="M-100 50H100V110A100 100 0 0 1-100 110Z" fill="url(#stGold)"/><path d="M-70 62V108A70 80 0 0 0-30 176" stroke="#fff" stroke-opacity=".45" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M-16 205H16L22 246H-22Z" fill="url(#stGold)"/><rect x="-70" y="246" width="140" height="22" rx="4" fill="url(#stGold)"/><rect x="-86" y="268" width="172" height="44" rx="6" fill="#1b1f2e"/><rect x="-46" y="280" width="92" height="20" rx="3" fill="url(#stGold)"/>
+  <path d="M0 76l11 22 24 3.5-17.5 17 4 24L0 131l-21.5 11.5 4-24L-35 101.5l24-3.5Z" fill="#fff" opacity=".9"/></g>`;
+})()
+};
+function iconArt(k,c){
+  if(SPORT[k])return SPORT[k]+VIG;
+  const [a,b]=k==="candle"?["#2c3240","#12151c"]:PAL[c]||PAL["Κοινωνία"];
+  return `<defs><linearGradient id="gBg${a.slice(1)}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><pattern id="gDot" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" fill-opacity=".07"/></pattern></defs><rect width="640" height="360" fill="url(#gBg${a.slice(1)})"/><rect width="640" height="360" fill="url(#gDot)"/><ellipse cx="320" cy="306" rx="210" ry="18" fill="#000" opacity=".18"/><g transform="scale(2)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${MOT[k]||MOT.acropolis}</g>`+VIG;
+}
+function artFor(n){const p=pick(n);if(p.place)return mapArt(p.place);if(p.world)return frameSvg("wd",[]).svg+VIG;return iconArt(p.k,n.c)}
+/* "new since your last visit" */
+let seenBase=null;try{const s=JSON.parse(store.get("gnc-seen")||"null");if(Array.isArray(s))seenBase=new Set(s)}catch(e){}
+const newDot=n=>seenBase&&!seenBase.has(n.id)?`<span class="nw" aria-hidden="true"></span><span class="vh">${esc(T("newL"))}: </span>`:"";
+const saveSeen=()=>{if(data.length)store.set("gnc-seen",JSON.stringify(data.map(n=>n.id).slice(0,200)))};
+addEventListener("pagehide",saveSeen);document.addEventListener("visibilitychange",()=>{if(document.hidden)saveSeen()});
+const pic=(n,big)=>{const e=edits[n.id]||{};return e.img?`<div class="pic"><img src="${esc(e.img)}" alt=""><span class="cl">${esc(catName(n.c))}</span></div>`:`<div class="pic"><svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artFor(n)}</svg><span class="cl">${esc(catName(n.c))}</span></div>`};
 
 /* ---------- data helpers ---------- */
 const rightOf=name=>cfg.rights?.[name]||"full";
@@ -324,7 +562,64 @@ function x360(n,open){
   <h4>${esc(T("views"))}</h4>${v.length?`<div class="vw">${v.map(w=>`<div class="v"><b>${esc(w.who)}</b><p>${esc(w.sum)}</p><small>${esc([...(w.src||[])].sort(coll.compare).join(" · "))}</small></div>`).join("")}</div>`:`<p>${esc(T("noViews"))}</p>`}
   <p class="ai">${esc(S.lang==="el"?T("ai"):T("aiT"))}</p></div></details>`;
 }
-function meta(n){const k=n.s.length;return `<p class="meta">${esc(n.t)}${k>1?` · <b>${new Set(n.s.map(x=>x.n)).size}</b> sites`:""}${n.p?` · ${esc(T("pop"))}`:""}</p>`}
+function meta(n){const k=n.s.length;return `<div class="mrow"><p class="meta">${esc(n.t)}${k>1?` · <b>${new Set(n.s.map(x=>x.n)).size}</b> sites`:""}${n.p?` · ${esc(T("pop"))}`:""}</p>${shareBtn(n)}</div>`}
+
+/* ---------- share ---------- */
+const SITE_URL="https://gnc.gr/";
+const storyUrl=n=>SITE_URL+"#s-"+encodeURIComponent(n.id);
+const shareText=n=>"GNC – Greek News Center\n"+n.V.title;
+const SHARE_ICON=`<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>`;
+const shareBtn=n=>`<button type="button" class="shb" data-share="${esc(n.id)}" aria-label="${esc(T("share"))}" title="${esc(T("share"))}">${SHARE_ICON}</button>`;
+function shareLinks(n){
+  const u=encodeURIComponent(storyUrl(n)),t=encodeURIComponent(shareText(n)),tu=encodeURIComponent(shareText(n)+"\n"+storyUrl(n));
+  return [["Facebook","https://www.facebook.com/sharer/sharer.php?u="+u],["X","https://twitter.com/intent/tweet?text="+t+"&url="+u],["WhatsApp","https://wa.me/?text="+tu],["Viber","viber://forward?text="+tu],["Messenger","fb-messenger://share/?link="+u],["Telegram","https://t.me/share/url?url="+u+"&text="+t],["LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+u],["Email","mailto:?subject="+encodeURIComponent(n.V.title+" – GNC")+"&body="+tu]];
+}
+function openShareMenu(n,btn){
+  closeShareMenu();
+  const m=document.createElement("div");m.id="shm";m.setAttribute("role","dialog");m.setAttribute("aria-label",T("share"));
+  m.innerHTML=`<div class="shm-h"><b>${esc(T("share"))}</b><button type="button" class="shm-x" data-shclose aria-label="×">×</button></div><p class="shm-t">GNC – Greek News Center<br><span>${esc(n.V.title)}</span></p><div class="shm-l">${shareLinks(n).map(([k,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener" data-shclose>${k}</a>`).join("")}<button type="button" data-copy="${esc(n.id)}">${esc(T("copy"))}</button></div>`;
+  const bg=document.createElement("div");bg.id="shmbg";bg.setAttribute("data-shclose","");
+  document.body.append(bg,m);
+  if(innerWidth>700){const r=btn.getBoundingClientRect();const w=300;m.style.left=Math.max(12,Math.min(innerWidth-w-12,r.right-w))+"px";const top=r.bottom+8;m.style.top=(top+m.offsetHeight>innerHeight-12?Math.max(12,r.top-m.offsetHeight-8):top)+"px"}
+  m.querySelector("a,button:not(.shm-x)")?.focus();
+}
+function closeShareMenu(){$("shm")?.remove();$("shmbg")?.remove()}
+addEventListener("keydown",e=>{if(e.key==="Escape")closeShareMenu()});
+addEventListener("scroll",()=>{if(innerWidth>700)closeShareMenu()},{passive:true});
+async function copyText(s){try{await navigator.clipboard.writeText(s);return true}catch(e){try{const a=document.createElement("textarea");a.value=s;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();const ok=document.execCommand("copy");a.remove();return ok}catch(e2){return false}}}
+
+/* ---------- the day in 1 minute: ticker ---------- */
+let tickPaused=false;
+const nSites=n=>indep(n.s);
+const tmin=n=>{const m=String(n.t||"").match(/(\d{1,2})\/(\d{1,2})(?:,\s*(\d{1,2}):(\d{2}))?/);if(!m)return 0;const now=new Date();let y=now.getFullYear();if(+m[2]===12&&now.getMonth()===0)y--;return new Date(y,+m[2]-1,+m[1],m[3]?+m[3]:12,m[4]?+m[4]:0).getTime()/60000};
+const dayStory=vis=>{const last=Math.max(0,...vis.map(tmin));const c=vis.filter(n=>last-tmin(n)<=18*60);return (c.length?c:vis).reduce((b,n)=>!b||nSites(n)>nSites(b)||(nSites(n)===nSites(b)&&n.h>b.h)?n:b,null)};
+function renderDay(vis){
+  const el=$("day");
+  if(vis.length<3){el.hidden=true;return}
+  const top=[...vis].sort((a,b)=>(b.h+indep(b.s)*3)-(a.h+indep(a.s)*3)).slice(0,8);
+  const sep=`<span class="tsep" aria-hidden="true">GNC<i></i></span>`;
+  const run=top.map(n=>`<a href="#s-${esc(n.id)}"><small>${esc(catName(n.c))}</small>${esc(n.V.title)}</a>`).join(sep)+sep;
+  const chars=top.reduce((s,n)=>s+n.V.title.length+12,0);
+  el.hidden=false;el.className="tick";
+  if(tickPaused)el.setAttribute("data-paused","");else el.removeAttribute("data-paused");
+  const html=`<span class="tick-l">⏱ <b>${esc(T("day"))}</b></span><div class="tick-v"><div class="tick-t">${run}<span aria-hidden="true" style="display:inline-flex;align-items:center">${run}</span></div></div><button type="button" class="tick-p" data-tickp aria-label="${tickPaused?"▶":"Pause"}">${tickPaused?"▶":"❚❚"}</button>`;
+  if(el._h!==html){el.innerHTML=html;el._h=html;const t=el.querySelector(".tick-t");if(t)t.style.transform=`translate3d(${tickX.toFixed(1)}px,0,0)`}
+}
+
+/* ticker motion in JS: works even when the phone's power saving turns CSS animations off */
+let tickX=0,tickHover=false,tickLast=0;
+function tickLoop(ts){
+  const t=document.querySelector("#day .tick-t");
+  const dt=tickLast?Math.min(100,ts-tickLast):0;tickLast=ts;
+  if(t&&!tickPaused&&!tickHover&&!document.hidden){
+    const half=t.scrollWidth/2;
+    if(half>0){tickX-=dt*0.055;if(-tickX>=half)tickX+=half;t.style.transform=`translate3d(${tickX.toFixed(1)}px,0,0)`}
+  }
+  requestAnimationFrame(tickLoop);
+}
+requestAnimationFrame(tickLoop);
+document.addEventListener("pointerover",e=>{if(e.pointerType==="mouse"&&e.target.closest("#day .tick-v"))tickHover=true});
+document.addEventListener("pointerout",e=>{if(e.pointerType==="mouse"&&e.target.closest("#day .tick-v")&&!e.relatedTarget?.closest?.("#day .tick-v"))tickHover=false});
 
 /* ---------- ads ---------- */
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
@@ -354,34 +649,37 @@ function renderChrome(){
   $("today").textContent=new Date().toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[S.lang],{weekday:"long",day:"numeric",month:"long",year:"numeric"});
   $("slogan").textContent=T("slogan");
   const d=new Date(updated);
-  $("upd").textContent=updated?`${T("upd")}: ${isNaN(d)?"":d.toLocaleString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[S.lang],{weekday:"long",hour:"2-digit",minute:"2-digit"})} · ${T("auto")}`:"";
+  if(data.length&&updated){const m=Math.max(0,Math.round((Date.now()-new Date(updated).getTime())/60000));let s;try{const rtf=new Intl.RelativeTimeFormat({el:"el",en:"en",fr:"fr",es:"es"}[S.lang]||"el",{numeric:"auto"});s=m<1?rtf.format(0,"minute"):m<60?rtf.format(-m,"minute"):m<1440?rtf.format(-Math.round(m/60),"hour"):rtf.format(-Math.round(m/1440),"day")}catch(e){s=""}$("upd").textContent=s?T("updA")+" "+s:"";$("upd").hidden=!s}
   $("q").placeholder=T("search");
-  $("sort").innerHTML=`<option value="hot">${esc(T("hot"))}</option><option value="az">${esc(T("az"))}</option>`;$("sort").value=S.sort;
+  $("sort").innerHTML=`<option value="hot">${esc(T("hot"))}</option><option value="new">${esc(T("new"))}</option><option value="az">${esc(T("az"))}</option>`;$("sort").value=S.sort;
 }
 function render(){
   renderChrome();
+  renderDay(visible());
   if(!location.hash.startsWith("#s-"))document.title="GNC – Greek News Center";
   if(location.hash==="#admin"){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=false;renderAdmin();return}
   if(location.hash.startsWith("#s-")){$("site").hidden=true;$("adm").hidden=true;$("story").hidden=false;renderStory(location.hash.slice(3));return}
   $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
   const vis=visible();
-  $("cats").innerHTML=["",...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c?catName(c):T("all"))}</button>`).join("");
+  $("cats").innerHTML=["",...CATS.filter(c=>c===S.cat||vis.some(n=>n.c===c))].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c?catName(c):T("all"))}</button>`).join("");
   $("parties").innerHTML=`<span class="lbl">${esc(T("parties"))}</span>`+PARTIES.map(p=>{const k=vis.filter(n=>has(n,p)).length;return `<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.party}" ${k?"":"disabled"}>${esc(p)}<small>${k}</small></button>`}).join("");
   if($("q").value!==S.q)$("q").value=S.q;
   const raw=S.q.trim(),isTag=raw.startsWith("#"),q=isTag?norm(raw):raw.toLowerCase();
   let list=vis.filter(n=>(!S.cat||n.c===S.cat)&&(!S.party||has(n,S.party))&&(!q||(isTag?[...(n.tags||[]),...(n.V.tg||[]),n.c,catName(n.c)].some(t=>norm(t).startsWith(q)):(n.V.title+" "+n.V.sum+" "+(n.tags||[]).join(" ")+" "+(n.V.tg||[]).join(" ")).toLowerCase().includes(q))));
-  list.sort(S.sort==="az"?(a,b)=>coll.compare(a.V.title,b.V.title):(a,b)=>(b.h+indep(b.s)*3)-(a.h+indep(a.s)*3));
+  list.sort(S.sort==="az"?(a,b)=>coll.compare(a.V.title,b.V.title):S.sort==="new"?(a,b)=>tkey(b)-tkey(a):(a,b)=>(b.h+indep(b.s)*3)-(a.h+indep(a.s)*3));
   placeAd($("ad-top"),"top");
   if(!data.length){$("lead").innerHTML="";$("grid").innerHTML="";return}
   if(!list.length){$("lead").innerHTML="";$("grid").innerHTML=`<p class="empty">${esc(T("empty"))}</p>`;return}
+  let isDay=false;
+  if(S.sort==="hot"&&!S.cat&&!S.party&&!S.q.trim()){const d=dayStory(list);if(d){list=[d,...list.filter(x=>x!==d)];isDay=true}}
   const [f,...rest]=list;
   const pop=vis.filter(n=>n.p).sort((a,b)=>b.h-a.h).slice(0,5);
   const sideAd=adFor("side");
-  $("lead").innerHTML=`<article class="hero">${pic(f,1)}<h2><a class="tl" href="#s-${esc(f.id)}">${esc(f.V.title)}</a></h2>${f.showSum?`<p>${esc(f.V.sum)}</p>`:""}${meta(f)}${tagHtml(f)}${srcHtml(f.s)}${x360(f)}</article>
+  $("lead").innerHTML=`<article class="hero">${pic(f,1)}${isDay?`<span class="dtag">${esc(T("dtag"))}</span>`:""}<h2><a class="tl" href="#s-${esc(f.id)}">${newDot(f)}${esc(f.V.title)}</a></h2>${f.showSum?`<p>${esc(f.V.sum)}</p>`:""}${meta(f)}${tagHtml(f)}${srcHtml(f.s)}${x360(f)}</article>
   <aside class="pop"><h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${esc([...new Set(n.s.map(x=>x.n))].sort(coll.compare).join(" · "))}</small></div></li>`).join("")}</ol>${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
   const mid=adFor("mid");
-  $("grid").innerHTML=rest.map((n,i)=>(i===6&&mid?`<div class="ad">${mid}</div>`:"")+`<article class="card">${pic(n)}<h3><a class="tl" href="#s-${esc(n.id)}">${esc(n.V.title)}</a></h3>${n.showSum?`<p>${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${srcHtml(n.s)}${x360(n)}</article>`).join("");
-  $("fcols").innerHTML=`<div><div class="flogo">GNC<svg class="sig fs" viewBox="0 0 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5" style="fill:#ff4d63"/><path class="w1" d="M19 15a14 14 0 0 1 0 22" style="stroke:#ff4d63"/><path class="w2" d="M27 7a25 25 0 0 1 0 38" style="stroke:#ff4d63"/></svg></div><p>${esc(T("slogan"))}</p></div><div><h3>${esc(T("how"))}</h3><p>${esc(T("howT"))}</p><p>${esc(T("howT2"))}</p></div><div><h3>${esc(T("srcs"))}</h3>${Object.entries(GROUPS).sort(byName).map(([g,l])=>`<p><b>${esc(S.lang==="el"?g:(GT[S.lang]||{})[g]||g)}:</b> ${esc(l.filter(x=>rightOf(x[0])!=="off").map(x=>x[0]).join(" · "))}</p>`).join("")}</div>`;
+  $("grid").innerHTML=rest.map((n,i)=>(i===6&&mid?`<div class="ad">${mid}</div>`:"")+`<article class="card">${pic(n)}<h3><a class="tl" href="#s-${esc(n.id)}">${newDot(n)}${esc(n.V.title)}</a></h3>${n.showSum?`<p>${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${srcHtml(n.s)}${x360(n)}</article>`).join("");
+  $("fcols").innerHTML=`<div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>`;
 }
 
 function renderStory(id){
@@ -390,7 +688,7 @@ function renderStory(id){
   const dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}};
   const m=new Map();n.s.forEach(x=>{if(!m.has(x.n))m.set(x.n,x.u)});
   const rel=vis.filter(x=>x.id!==n.id&&(x.c===n.c||(x.tags||[]).some(t=>has(n,t)))).sort((a,b)=>b.h-a.h).slice(0,4);
-  st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a>${pic(n,1)}<h1>${esc(n.V.title)}</h1>${n.showSum?`<p class="lede">${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${x360(n,1)}
+  st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a>${pic(n,1)}<h1>${esc(n.V.title)}</h1>${n.showSum?`<p class="lede">${esc(n.V.sum)}</p>`:""}${n.showSum&&Array.isArray(n.V.txt)&&n.V.txt.length?`<div class="body">${n.V.txt.map(t=>`<p>${esc(t)}</p>`).join("")}</div>`:""}${meta(n)}${tagHtml(n)}${x360(n,1)}
   <div class="rd"><h3>${esc(T("read"))}</h3><p>${esc(T("readT"))}</p>${[...m].sort(byName).map(([nm,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(nm)}<small>${esc(dom(u))} ↗</small></a>`).join("")}</div>
   ${rel.length?`<div class="rel"><h3>${esc(T("rel"))}</h3>${rel.map(x=>`<a href="#s-${esc(x.id)}">${esc(x.V.title)}</a>`).join("")}</div>`:""}`;
   document.title=n.V.title+" – GNC";
@@ -451,8 +749,16 @@ async function upload(input){
   try{const ext=(f.name.split(".").pop()||"jpg").toLowerCase().replace(/[^a-z0-9]/g,"");const path=Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,8)+"."+ext;const {error}=await SB.storage.from("media").upload(path,f,{contentType:f.type,upsert:false});if(error)throw error;return SB.storage.from("media").getPublicUrl(path).data.publicUrl}catch(e){toast("Το ανέβασμα απέτυχε: "+(e?.message||""));return null}
 }
 document.addEventListener("click",async e=>{
-  const t=e.target.closest("[data-tag],[data-c],[data-p],[data-l],[data-sec],[data-act],[data-ad]");
+  if(e.target.closest("[data-home]")){e.preventDefault();S.cat="";S.party="";S.q="";S.sort="hot";closeShareMenu();if(location.hash&&location.hash!=="#"){history.pushState(null,"",location.pathname+location.search)}render();scrollTo({top:0,behavior:"smooth"});return}
+  if(e.target.closest("[data-tickp]")){tickPaused=!tickPaused;render();return}
+  if(e.target.closest("[data-shclose]")){setTimeout(closeShareMenu,0);if(!e.target.closest("a"))return}
+  const t=e.target.closest("[data-tag],[data-c],[data-p],[data-l],[data-sec],[data-act],[data-ad],[data-share],[data-copy]");
   if(!t)return;
+  if(t.dataset.copy!==undefined||t.dataset.share!==undefined){const n=visible().find(x=>x.id===(t.dataset.copy??t.dataset.share));if(!n)return;
+    if(t.dataset.share!==undefined){
+      if(navigator.share&&matchMedia("(pointer:coarse)").matches){try{await navigator.share({title:n.V.title+" – GNC",text:shareText(n),url:storyUrl(n)});return}catch(err){if(err&&err.name==="AbortError")return}}
+      openShareMenu(n,t);return}
+    closeShareMenu();toast(await copyText(shareText(n)+"\n"+storyUrl(n))?T("copied"):storyUrl(n));return}
   if(t.dataset.ad){const id=t.dataset.ad;if(SB)SB.rpc("ad_click",{ad_id:id}).then(()=>{},()=>{});return}
   if(t.dataset.tag!==undefined){S.q=hash(t.dataset.tag);if(location.hash.startsWith("#s-")){location.hash="";return}render();scrollTo({top:0,behavior:"smooth"});return}
   if(t.dataset.c!==undefined){S.cat=t.dataset.c;render();return}
@@ -495,15 +801,18 @@ document.addEventListener("change",async e=>{
 });
 $("q").addEventListener("input",()=>{S.q=$("q").value;render()});
 $("theme").addEventListener("click",()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;store.set("gnc-theme",d);render()});
+{let c=false;const onS=()=>{const y=scrollY;if(!c&&y>140){c=true;$("top").classList.add("compact")}else if(c&&y<30){c=false;$("top").classList.remove("compact")}};addEventListener("scroll",onS,{passive:true})}
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});
 
 function applyLook(){
   const l=cfg.look||{},r=document.documentElement.style;
   l.navy?r.setProperty("--navy",l.navy):r.removeProperty("--navy");
   l.red?r.setProperty("--red",l.red):r.removeProperty("--red");
-  if(!store.get("gnc-theme"))document.documentElement.dataset.theme=l.theme==="dark"?"dark":"light";
+  if(!store.get("gnc-theme"))document.documentElement.dataset.theme=(sysDark()||l.theme==="dark")?"dark":"light";
 }
-document.documentElement.dataset.theme=store.get("gnc-theme")||"light";
+function sysDark(){try{return matchMedia("(prefers-color-scheme: dark)").matches}catch(e){return false}}
+document.documentElement.dataset.theme=store.get("gnc-theme")||(sysDark()?"dark":"light");
+try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",()=>{if(!store.get("gnc-theme")){applyLook();render()}})}catch(e){}
 
 async function load(){
   try{
@@ -511,7 +820,8 @@ async function load(){
     const j=await r.json();
     if(j.updated===ver)return;
     ver=j.updated;updated=j.updated;
-    data=(j.items||[]).filter(n=>n&&n.id&&n.L&&Array.isArray(n.s));
+    if(Array.isArray(j.parties)&&j.parties.length){const o=j.parties.filter(x=>typeof x==="string"&&x.trim());PARTIES.splice(0,PARTIES.length,...o,...PARTIES.filter(x=>!o.includes(x)))}
+    data=(j.items||[]).filter(n=>n&&n.id&&n.L&&Array.isArray(n.s));data.forEach(n=>{if(CATFIX[n.c])n.c=CATFIX[n.c]});
     render();
   }catch(e){if(!data.length){$("upd").textContent=T("loadErr")}}
 }
@@ -521,7 +831,7 @@ async function loadDb(){
     const [a,e,c]=await Promise.all([SB.from("ads").select("*"),SB.from("edits").select("*"),SB.from("config").select("*")]);
     if(!a.error){ads={};clicks={};a.data.forEach(r=>{ads[r.id]={title:r.title||"",slot:r.slot,link:r.link||"",from:r.date_from||"",to:r.date_to||"",on:r.active,img:okUrl(r.img)?r.img:"",imgM:okUrl(r.img_m)?r.img_m:""};clicks[r.id]=r.clicks||0})}
     if(!e.error){edits={};e.data.forEach(r=>{const d=Object.assign({},r.data);if(d.img&&!okUrl(d.img))delete d.img;edits[r.id]=d})}
-    if(!c.error){const m={};c.data.forEach(r=>m[r.key]=r.data||{});cfg={look:m.look||{},rights:m.rights||{},ai:m.ai||{},ads:m.ads||{}};applyLook()}
+    if(!c.error){const m={};c.data.forEach(r=>m[r.key]=r.data||{});cfg=Object.assign({},cfg,{look:m.look||{},rights:m.rights||{},ai:m.ai||{},ads:m.ads||{}});applyLook()}
   }catch(err){}
   render();
 }
@@ -532,9 +842,11 @@ async function connect(){
   SB.auth.onAuthStateChange((_ev,sess)=>{setUser(sess);render()});
   await loadDb();
 }
-const start=d=>{if(d&&d.lang)Object.assign(S,d);load();connect();setInterval(()=>{load();loadDb()},10*60*1000)};
+const start=d=>{if(d&&d.lang)Object.assign(S,d);load();connect();loadMaps();setInterval(()=>{load();loadDb()},10*60*1000);setInterval(()=>{if(data.length)renderChrome()},60*1000)};
 start({});
 }
 </script>
 </body>
 </html>
+
+</body></html>
