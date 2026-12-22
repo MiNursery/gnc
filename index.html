@@ -129,6 +129,7 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 <p class="slogan" id="slogan">Μία είδηση. Όλες οι οπτικές.</p>
 <p class="upd" id="upd"></p>
 </div>
+<div class="wrap"><nav class="cats mini scroll" id="tcats" aria-label="Κατηγορίες"></nav></div>
 </header>
 
 <div id="site">
@@ -210,14 +211,20 @@ footer .flogo{display:inline-flex;align-items:center;gap:.12em;font:400 30px/1 "
 footer .fs{width:.62em}
 footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:#ff4d63;margin-left:.06em;vertical-align:baseline}
 .cred{margin-top:22px;opacity:.6;font-size:13px}
+#top:not(.compact) #tcats{display:none}
+nav.cats.mini{border-bottom:0;margin-top:4px}nav.cats.mini button{min-height:38px;font-size:14px;padding:0 11px}
+#top.compact{border-bottom:3px solid var(--navy)}
+footer .cols{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr))!important;gap:22px 28px}
+footer .fl{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+footer .fl a,footer .fl button{color:#fff;opacity:.88;text-decoration:none;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-align:left}
+footer .fl a:hover,footer .fl button:hover{opacity:1;text-decoration:underline}
+footer .fbrand{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:14px;margin-bottom:4px}
+footer .fbrand p{margin:0}
+#page{max-width:820px;padding-top:8px;padding-bottom:40px;line-height:1.65}#page h2{font:800 30px/1.2 "Noto Serif",Georgia,serif;margin:10px 0 16px}#page h3{margin:24px 0 8px;font-size:18px}#page a{color:var(--lnk)}#page .note{color:var(--mute);font-size:14px}
+
 </style>
-<footer>
-<div class="wrap">
-<div class="cols" id="fcols"></div>
-<p class="cred">© 2026 KA Group · Alman Group · <a href="#" id="ckOpen" style="color:inherit">Ρυθμίσεις cookies</a></p>
 </div>
-</footer>
-</div>
+
 
 <style>
 #adm{padding:20px 16px 40px}
@@ -287,8 +294,15 @@ footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;ba
 @keyframes pls{0%{transform:scale(.35);opacity:.55}100%{transform:scale(1.6);opacity:0}}
 </style>
 <article id="story" class="wrap" hidden></article>
+<article id="page" class="wrap" hidden></article>
 <div id="adm" class="wrap" hidden></div>
 <div id="toast" role="status" hidden></div>
+<footer>
+<div class="wrap">
+<div class="cols" id="fcols"></div>
+<p class="cred">© 2026 KA Group · Alman Group</p>
+</div>
+</footer>
 <style>
 .ka{background:var(--navy);padding:6px 16px 14px;text-align:center}
 #site:not([hidden])~.ka{margin-top:-1px}
@@ -657,15 +671,62 @@ function renderChrome(){
   $("adminLink").textContent=T("admin");$("adminLink").hidden=!isAdmin;
   $("today").textContent=new Date().toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[S.lang],{weekday:"long",day:"numeric",month:"long",year:"numeric"});
   $("slogan").textContent=T("slogan");
+  $("tcats").innerHTML=["",...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat&&!location.hash.startsWith("#s-")&&!location.hash.startsWith("#p-")}">${esc(c?catName(c):T("all"))}</button>`).join("");
   const d=new Date(updated);
   if(data.length&&updated){const m=Math.max(0,Math.round((Date.now()-new Date(updated).getTime())/60000));let s;try{const rtf=new Intl.RelativeTimeFormat({el:"el",en:"en",fr:"fr",es:"es"}[S.lang]||"el",{numeric:"auto"});s=m<1?rtf.format(0,"minute"):m<60?rtf.format(-m,"minute"):m<1440?rtf.format(-Math.round(m/60),"hour"):rtf.format(-Math.round(m/1440),"day")}catch(e){s=""}$("upd").textContent=s?T("updA")+" "+s:"";$("upd").hidden=!s}
   $("q").placeholder=T("search");
   $("sort").innerHTML=`<option value="hot">${esc(T("hot"))}</option><option value="new">${esc(T("new"))}</option><option value="az">${esc(T("az"))}</option>`;$("sort").value=S.sort;
 }
+const PAGES={
+about:["Ποιοι είμαστε",`<p>Το <b>GNC – Greek News Center</b> συγκεντρώνει σε ένα σημείο τις σημαντικότερες ειδήσεις της ημέρας από ελληνικά και διεθνή μέσα ενημέρωσης. Κάτω από κάθε θέμα βλέπετε ποια μέσα το έχουν δημοσιεύσει, με συνδέσμους προς τα πρωτότυπα άρθρα.</p>
+<p>Το σύνθημά μας είναι <b>«Μία είδηση. Όλες οι οπτικές.»</b> Δεν θέλουμε να σας πούμε τι να σκεφτείτε. Θέλουμε να βλέπετε, με μια ματιά, τι αναφέρουν όλες οι πηγές και πού διαφωνούν.</p>
+<h3>Ανεξαρτησία</h3>
+<p>Το GNC δεν ανήκει σε κόμμα, δεν πρόσκειται σε καμία πολιτική παράταξη και δεν χαρακτηρίζει μέσα ενημέρωσης. Όλα τα κόμματα αντιμετωπίζονται με τον ίδιο τρόπο, και τα κουμπιά των κομμάτων εμφανίζονται με την ίδια μορφή.</p>
+<h3>Ποιος βρίσκεται πίσω από το GNC</h3>
+<p>Το GNC είναι προϊόν της KA Group, σε συνεργασία με την Alman Group. Για οτιδήποτε μπορείτε να μας γράψετε στο <a href="mailto:info@gnc.gr">info@gnc.gr</a>.</p>`],
+method:["Πώς διαλέγουμε τις ειδήσεις · GNC 360°",`<p>Αρκετές φορές την ημέρα διαβάζουμε τα κύρια θέματα και τα «πιο διαβασμένα» από περισσότερα από 70 ελληνικά και διεθνή μέσα: ειδησεογραφικά site, τηλεοπτικούς σταθμούς, οικονομικά, αθλητικά, lifestyle και μεγάλα διεθνή πρακτορεία.</p>
+<h3>Ένα θέμα, όλες οι πηγές</h3>
+<p>Όταν πολλά μέσα γράφουν για το ίδιο γεγονός, το εμφανίζουμε ως <b>ένα</b> θέμα με όλες τις πηγές του. Όσο περισσότερες ανεξάρτητες πηγές έχει ένα θέμα, τόσο πιο ψηλά εμφανίζεται. Όταν ένα άρθρο είναι αναδημοσίευση τηλεγραφήματος (π.χ. ΑΠΕ-ΜΠΕ, Reuters, AP, AFP), το σημειώνουμε, ώστε να μη μετράει ως ξεχωριστή πηγή.</p>
+<h3>GNC 360°</h3>
+<p>Για τα σημαντικά θέματα, το GNC 360° δείχνει:</p>
+<ul><li><b>Τα γεγονότα</b> που αναφέρουν όλες οι πηγές.</li><li><b>Τις διαφορετικές οπτικές</b>, δηλαδή πώς παρουσιάζει το θέμα κάθε πλευρά (π.χ. κυβέρνηση, αντιπολίτευση, εργαζόμενοι, διεθνή μέσα) και σε ποια άρθρα στηρίζεται η καθεμία.</li></ul>
+<p>Οι οπτικές αναλύονται ανά δημοσίευμα, όχι ανά μέσο. Δεν βάζουμε ετικέτες του τύπου «φιλοκυβερνητικό» ή «αντιπολιτευόμενο». Όταν μια πλευρά δεν τεκμηριώνει έναν ισχυρισμό, το αναφέρουμε, για να μην παρουσιάζεται ως ισότιμος με επιβεβαιωμένο γεγονός.</p>
+<h3>Τεχνητή νοημοσύνη και δικά μας λόγια</h3>
+<p>Οι τίτλοι, οι περιλήψεις και οι μεταφράσεις στα αγγλικά, γαλλικά και ισπανικά γράφονται με τη βοήθεια τεχνητής νοημοσύνης, πάντα με δικά μας λόγια. Δεν αντιγράφουμε κείμενα ή φωτογραφίες των μέσων· για όλο το άρθρο σας στέλνουμε στο πρωτότυπο. Παρά τη φροντίδα μας, μπορεί να υπάρξουν λάθη. Αν εντοπίσετε κάποιο, γράψτε μας στο <a href="mailto:info@gnc.gr">info@gnc.gr</a> και θα το διορθώσουμε.</p>
+<h3>Ευαίσθητα θέματα</h3>
+<p>Θέματα που αφορούν ανηλίκους, αυτοκτονίες, θύματα εγκλημάτων ή την υγεία προσώπων δεν δημοσιεύονται αυτόματα· τα ελέγχει πρώτα άνθρωπος.</p>`],
+contact:["Επικοινωνία",`<p>Θα χαρούμε να σας ακούσουμε: για παρατηρήσεις, διορθώσεις, ιδέες ή συνεργασίες.</p>
+<p><b>Γενικές πληροφορίες:</b> <a href="mailto:info@gnc.gr">info@gnc.gr</a><br><b>Διαφήμιση:</b> <a href="mailto:ads@gnc.gr">ads@gnc.gr</a></p>
+<p class="note">Αν είστε μέσο ενημέρωσης και δεν επιθυμείτε να εμφανίζονται τα άρθρα σας στο GNC, ή θέλετε να εμφανίζεται μόνο ο τίτλος, γράψτε μας και θα το προσαρμόσουμε άμεσα.</p>`],
+advertise:["Διαφημιστείτε στο GNC",`<p>Το GNC απευθύνεται σε αναγνώστες που θέλουν πλήρη εικόνα της επικαιρότητας, σε τέσσερις γλώσσες. Οι διαφημίσεις εμφανίζονται διακριτικά, <b>χωρίς pop-up</b> και χωρίς να διακόπτουν την ανάγνωση.</p>
+<h3>Θέσεις και διαστάσεις banner</h3>
+<ul><li><b>Επάνω από τις ειδήσεις:</b> υπολογιστής 970×90 · κινητό 320×100</li><li><b>Ανάμεσα στις ειδήσεις:</b> υπολογιστής 728×90 · κινητό 300×250</li><li><b>Δίπλα στα δημοφιλή:</b> 300×250</li></ul>
+<p>Κάθε καμπάνια έχει ημερομηνίες έναρξης και λήξης, σύνδεσμο προς τη σελίδα σας και μέτρηση κλικ.</p>
+<p>Για τιμές και διαθεσιμότητα: <a href="mailto:ads@gnc.gr">ads@gnc.gr</a></p>`],
+terms:["Όροι χρήσης",`<p class="note">Τελευταία ενημέρωση: 22 Δεκεμβρίου 2026</p>
+<h3>1. Τι είναι το GNC</h3><p>Το gnc.gr είναι υπηρεσία συγκέντρωσης ειδήσεων. Παρουσιάζει σύντομους τίτλους και περιλήψεις, γραμμένες από εμάς, για θέματα που δημοσίευσαν τρίτα μέσα ενημέρωσης, μαζί με συνδέσμους προς τα πρωτότυπα άρθρα.</p>
+<h3>2. Πνευματική ιδιοκτησία</h3><p>Τα πρωτότυπα άρθρα, οι φωτογραφίες και τα σήματα των μέσων ανήκουν στους δικαιούχους τους. Δεν αναπαράγουμε τα κείμενά τους. Ο σχεδιασμός, το λογότυπο και τα κείμενα του GNC ανήκουν στην KA Group και δεν επιτρέπεται η αναπαραγωγή τους χωρίς άδεια.</p>
+<h3>3. Ακρίβεια</h3><p>Οι περιλήψεις, οι οπτικές GNC 360° και οι μεταφράσεις δημιουργούνται με τη βοήθεια τεχνητής νοημοσύνης και ενδέχεται να περιέχουν λάθη ή παραλείψεις. Για την πλήρη και ακριβή πληροφόρηση ανατρέξτε στα πρωτότυπα άρθρα. Το GNC δεν ευθύνεται για το περιεχόμενο των ιστοσελίδων τρίτων στις οποίες παραπέμπει.</p>
+<h3>4. Διαφημίσεις</h3><p>Οι διαφημίσεις σημειώνονται ως «Διαφήμιση». Την ευθύνη για το περιεχόμενό τους έχει ο διαφημιζόμενος.</p>
+<h3>5. Αιτήματα μέσων</h3><p>Κάθε μέσο μπορεί να ζητήσει να μην εμφανίζεται ή να εμφανίζεται μόνο με τίτλο, γράφοντας στο <a href="mailto:info@gnc.gr">info@gnc.gr</a>.</p>
+<h3>6. Εφαρμοστέο δίκαιο</h3><p>Για τους παρόντες όρους ισχύει το ελληνικό δίκαιο. Αρμόδια είναι τα δικαστήρια της Αθήνας.</p>`],
+privacy:["Πολιτική απορρήτου",`<p class="note">Τελευταία ενημέρωση: 22 Δεκεμβρίου 2026</p>
+<h3>1. Υπεύθυνος επεξεργασίας</h3><p>KA Group · email: <a href="mailto:info@gnc.gr">info@gnc.gr</a></p>
+<h3>2. Τι δεδομένα συλλέγουμε</h3><p>Για να διαβάσετε το GNC δεν χρειάζεται λογαριασμός και δεν σας ζητάμε προσωπικά στοιχεία.</p>
+<ul><li><b>Στη συσκευή σας</b> αποθηκεύονται η γλώσσα, το σκούρο ή ανοιχτό θέμα και η επιλογή σας για τα cookies.</li>
+<li><b>Κλικ σε διαφημίσεις:</b> μετράμε μόνο πόσα κλικ έγιναν, χωρίς να καταγράφουμε ποιος τα έκανε.</li>
+<li><b>Τεχνικά αρχεία καταγραφής:</b> οι πάροχοι φιλοξενίας (GitHub Pages) και βάσης δεδομένων (Supabase, με διακομιστές στη Φρανκφούρτη) μπορεί να καταγράφουν προσωρινά τη διεύθυνση IP για λόγους ασφάλειας και λειτουργίας.</li>
+<li><b>Γραμματοσειρές και βιβλιοθήκες:</b> για την εμφάνιση της σελίδας φορτώνονται γραμματοσειρές από τη Google Fonts και βιβλιοθήκη από το jsDelivr, οι οποίοι λαμβάνουν τη διεύθυνση IP σας.</li></ul>
+<h3>3. Cookies</h3><p>Χρησιμοποιούμε μόνο τα απαραίτητα για τη λειτουργία του site. Cookies στατιστικών ή διαφήμισης θα ενεργοποιούνται μόνο εφόσον τα αποδεχτείτε. Μπορείτε να αλλάξετε την επιλογή σας οποιαδήποτε στιγμή από τις «Ρυθμίσεις cookies».</p>
+<h3>4. Τα δικαιώματά σας</h3><p>Έχετε δικαίωμα πρόσβασης, διόρθωσης, διαγραφής, περιορισμού και εναντίωσης στην επεξεργασία, σύμφωνα με τον Γενικό Κανονισμό Προστασίας Δεδομένων (ΓΚΠΔ). Γράψτε μας στο <a href="mailto:info@gnc.gr">info@gnc.gr</a>. Έχετε επίσης δικαίωμα να υποβάλετε καταγγελία στην Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (<a href="https://www.dpa.gr" target="_blank" rel="noopener">www.dpa.gr</a>).</p>`]};
+function renderPage(k){const pg=PAGES[k];const a=$("page");if(!pg){a.innerHTML=`<p><a href="#">← Επιστροφή στις ειδήσεις</a></p><p>Η σελίδα δεν βρέθηκε.</p>`;return}
+ document.title=pg[0]+" – GNC";a.innerHTML=`<p><a href="#">← Επιστροφή στις ειδήσεις</a></p><h2>${pg[0]}</h2>${pg[1]}`}
 function render(){
   renderChrome();
   renderDay(visible());
   if(!location.hash.startsWith("#s-"))document.title="GNC – Greek News Center";
+  $("page").hidden=!location.hash.startsWith("#p-");
+  if(!$("page").hidden){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=true;renderPage(location.hash.slice(3));return}
   if(location.hash==="#admin"){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=false;renderAdmin();return}
   if(location.hash.startsWith("#s-")){$("site").hidden=true;$("adm").hidden=true;$("story").hidden=false;renderStory(location.hash.slice(3));return}
   $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
@@ -688,7 +749,10 @@ function render(){
   <aside class="pop"><h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${esc([...new Set(n.s.map(x=>x.n))].sort(coll.compare).join(" · "))}</small></div></li>`).join("")}</ol>${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
   const mid=adFor("mid");
   $("grid").innerHTML=rest.map((n,i)=>(i===6&&mid?`<div class="ad">${mid}</div>`:"")+`<article class="card">${pic(n)}<h3><a class="tl" href="#s-${esc(n.id)}">${newDot(n)}${esc(n.V.title)}</a></h3>${n.showSum?`<p>${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${srcHtml(n.s)}${x360(n)}</article>`).join("");
-  $("fcols").innerHTML=`<div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>`;
+  {const FH={el:["Κατηγορίες","Κόμματα","Γλώσσα","Το GNC","Νομικά"],en:["Sections","Parties","Language","About GNC","Legal"],fr:["Rubriques","Partis","Langue","À propos","Mentions légales"],es:["Secciones","Partidos","Idioma","Sobre GNC","Legal"]}[S.lang]||[];
+  const li=a=>`<ul class="fl">${a.join("")}</ul>`,LN={el:"Ελληνικά",en:"English",fr:"Français",es:"Español"};
+  const PG=[["about","Ποιοι είμαστε"],["method","Πώς διαλέγουμε τις ειδήσεις · GNC 360°"],["contact","Επικοινωνία"],["advertise","Διαφημιστείτε στο GNC"]],LG=[["terms","Όροι χρήσης"],["privacy","Πολιτική απορρήτου"]];
+  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div></div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
 }
 
 function renderStory(id){
@@ -770,9 +834,9 @@ document.addEventListener("click",async e=>{
     closeShareMenu();toast(await copyText(shareText(n)+"\n"+storyUrl(n))?T("copied"):storyUrl(n));return}
   if(t.dataset.ad){const id=t.dataset.ad;if(SB)SB.rpc("ad_click",{ad_id:id}).then(()=>{},()=>{});return}
   if(t.dataset.tag!==undefined){S.q=hash(t.dataset.tag);if(location.hash.startsWith("#s-")){location.hash="";return}render();scrollTo({top:0,behavior:"smooth"});return}
-  if(t.dataset.c!==undefined){S.cat=t.dataset.c;render();return}
-  if(t.dataset.p!==undefined){S.party=S.party===t.dataset.p?"":t.dataset.p;render();return}
-  if(t.dataset.l){S.lang=t.dataset.l;store.set("gnc-lang",S.lang);render();return}
+  if(t.dataset.c!==undefined){S.cat=t.dataset.c;S.party="";if(location.hash&&location.hash!=="#"){history.pushState(null,"",location.pathname+location.search)}render();if(t.closest("#tcats,footer"))scrollTo({top:0,behavior:"smooth"});return}
+  if(t.dataset.p!==undefined){S.party=t.closest("footer")?t.dataset.p:(S.party===t.dataset.p?"":t.dataset.p);if(location.hash&&location.hash!=="#"){history.pushState(null,"",location.pathname+location.search)}render();if(t.closest("footer"))scrollTo({top:0,behavior:"smooth"});return}
+  if(t.dataset.l){S.lang=t.dataset.l;store.set("gnc-lang",S.lang);render();if(t.closest("footer"))scrollTo({top:0,behavior:"smooth"});return}
   if(t.dataset.sec){S.sec=t.dataset.sec;S.editId="";render();return}
   const id=t.dataset.id,act=t.dataset.act;
   if(act==="toggleHide"){await saveEdit(id,{hidden:!(edits[id]||{}).hidden});render()}
