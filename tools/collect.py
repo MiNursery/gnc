@@ -217,6 +217,8 @@ def from_page(home):
         u = urllib.parse.urljoin(base, html.unescape(m.group(1)))
         t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
         sp = urllib.parse.urlsplit(u)
+        t = re.sub(r"^(Σήμερα\s+)?\d{1,2}:\d{2}\s+", "", t)
+        if re.match(r"(Δείτε|Για επιλεγμένες|Περισσότερ|Διαβάστε)", t) or "videoplay" in u or "/members/" in u: continue
         if host not in sp.netloc or len(t) < 25 or len(t) > 220 or u in seen: continue
         if sp.path.count("/") < 2 and not re.search(r"\d{4,}", sp.path): continue   # μόνο σελίδες άρθρων
         seen.add(u); out.append((t, u, None))
