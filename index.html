@@ -46,7 +46,7 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
 .lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
 .tbtn{text-decoration:none;display:inline-flex;align-items:center}
 .mast{padding:16px 0 14px;text-align:center;border-bottom:1px solid var(--line);transition:padding .2s}
-#top{position:sticky;top:0;z-index:10;background:var(--bg)}
+#top{position:sticky;top:0;z-index:10;background:var(--bg)}html{overflow-anchor:none}
 #top.compact{box-shadow:0 2px 10px rgba(0,0,0,.12)}
 #top.compact .strip,#top.compact .sub,#top.compact .slogan,#top.compact .upd{display:none!important}
 .upd{margin:8px 0 0;font-size:12px;color:var(--mute)}
@@ -804,7 +804,7 @@ document.addEventListener("change",async e=>{
 });
 $("q").addEventListener("input",()=>{S.q=$("q").value;render()});
 $("theme").addEventListener("click",()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;store.set("gnc-theme",d);render()});
-{let c=false;const onS=()=>{const y=scrollY;if(!c&&y>140){c=true;$("top").classList.add("compact")}else if(c&&y<30){c=false;$("top").classList.remove("compact")}};addEventListener("scroll",onS,{passive:true})}
+{let c=false,busy=false;const top=$("top"),sp=document.createElement("div");sp.setAttribute("aria-hidden","true");top.after(sp);const set=on=>{const h0=top.offsetHeight;top.classList.toggle("compact",on);sp.style.height=on?Math.max(0,h0-top.offsetHeight)+"px":"0px"};const onS=()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{busy=false;const y=scrollY;if(!c&&y>160){c=true;set(true)}else if(c&&y<20){c=false;set(false)}})};addEventListener("scroll",onS,{passive:true});addEventListener("resize",()=>{if(c){top.classList.remove("compact");const h=top.offsetHeight;top.classList.add("compact");sp.style.height=Math.max(0,h-top.offsetHeight)+"px"}})}
 addEventListener("hashchange",()=>{render();scrollTo(0,0)});
 
 function applyLook(){
