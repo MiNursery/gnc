@@ -10,8 +10,8 @@ SOURCES = [
  # (όνομα όπως στο news.json, ομάδα, αρχική σελίδα, [γνωστές ροές προς δοκιμή])
  ("ΑΠΕ-ΜΠΕ","Ειδησεογραφικά","https://www.amna.gr",["https://www.amna.gr/feed"]),
  ("Αυγή","Ειδησεογραφικά","https://www.avgi.gr",["https://www.avgi.gr/rss.xml"]),
- ("CNN Greece","Ειδησεογραφικά","https://www.cnn.gr",["https://www.cnn.gr/?format=feed&type=rss"]),
- ("Δημοκρατία","Ειδησεογραφικά","https://www.dimokratianews.gr",["https://www.dimokratianews.gr/feed/"]),
+ ("CNN Greece","Ειδησεογραφικά","https://www.cnn.gr",["https://www.cnn.gr/eidhseis?format=feed&type=rss","https://www.cnn.gr/?format=feed&type=rss"]),
+ ("Δημοκρατία","Ειδησεογραφικά","https://www.dimokratia.gr",["https://www.dimokratia.gr/feed/"]),
  ("Documento","Ειδησεογραφικά","https://www.documentonews.gr",["https://www.documentonews.gr/feed/"]),
  ("Έθνος","Ειδησεογραφικά","https://www.ethnos.gr",["https://www.ethnos.gr/rss"]),
  ("Ελεύθερος Τύπος","Ειδησεογραφικά","https://eleftherostypos.gr",["https://eleftherostypos.gr/feed/"]),
@@ -30,7 +30,7 @@ SOURCES = [
  ("Τα Νέα","Ειδησεογραφικά","https://www.tanea.gr",["https://www.tanea.gr/feed/"]),
  ("Το Βήμα","Ειδησεογραφικά","https://www.tovima.gr",["https://www.tovima.gr/feed/"]),
  ("Alpha","Τηλεοπτικά","https://www.alphatv.gr",["https://www.alphatv.gr/feed/"]),
- ("ANT1","Τηλεοπτικά","https://www.antenna.gr",["https://www.antenna.gr/rss"]),
+ ("ANT1","Τηλεοπτικά","https://www.ant1news.gr",["https://www.ant1news.gr/rss","https://www.ant1news.gr/feed"]),
  ("ΕΡΤnews","Τηλεοπτικά","https://www.ertnews.gr",["https://www.ertnews.gr/feed/"]),
  ("MEGA","Τηλεοπτικά","https://www.megatv.com",["https://www.megatv.com/feed/"]),
  ("OPEN","Τηλεοπτικά","https://www.tvopen.gr",["https://www.tvopen.gr/feed"]),
@@ -106,8 +106,17 @@ def discover(home):
         if re.search(r'type=["\']application/(rss|atom)\+xml', t, re.I):
             h = re.search(r'href=["\']([^"\']+)', t)
             if h: out.append(urllib.parse.urljoin(base, html.unescape(h.group(1))))
-    root = home.rstrip("/")
-    return out + [root + p for p in ("/feed/", "/rss", "/rss.xml", "/feed", "/rss/")]
+    u = urllib.parse.urlsplit(home); root = u.scheme + "://" + u.netloc; base = home.rstrip("/")
+    pats = ("/feed/", "/rss", "/rss.xml", "/feed", "/rss/", "/feeds/", "/rss/news", "/rss/all", "/rss/latest", "/index.php?format=feed&type=rss",
+            "/?format=feed&type=rss", "/feed/rss/", "/rss.ashx", "/feeds/all.rss", "/atom.xml")
+    out += [base + p for p in pats] + ([root + p for p in pats] if root != base else [])
+    try:
+        rb, _ = get(root + "/robots.txt", 200_000)
+        sm = re.findall(r"(?im)^\s*sitemap:\s*(\S+)", rb.decode("utf-8", "ignore"))
+        out += [x for x in sm if "news" in x.lower()] + [x for x in sm if "news" not in x.lower()][:2]
+    except Exception: pass
+    out += [root + p for p in ("/news-sitemap.xml", "/sitemap_news.xml", "/sitemap-news.xml", "/news_sitemap.xml")]
+    return out
 
 def txt(e):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", "".join(e.itertext()) if e is not None else ""))).strip()
@@ -141,9 +150,28 @@ def parse_loose(b):
         if t and l.startswith("http"): items.append((t, html.unescape(l), d))
     return items
 
+def parse_sitemap(root, b):
+    strip = lambda t: t.split("}")[-1]; items = []; subs = []
+    for el in root:
+        tag = strip(el.tag); f = {}
+        for c in el.iter(): f.setdefault(strip(c.tag), c)
+        if tag == "sitemap" and "loc" in f: subs.append((f["loc"].text or "").strip())
+        if tag == "url" and "loc" in f:
+            t = txt(f.get("title")); d = when((f.get("publication_date").text if f.get("publication_date") is not None else "") or (f.get("lastmod").text if f.get("lastmod") is not None else ""))
+            if t: items.append(((t, (f["loc"].text or "").strip(), d)))
+    if not items and subs:   # ευρετήριο sitemap: διάβασε το πρώτο με «news» ή το πιο πρόσφατο
+        pick = [x for x in subs if "news" in x.lower()] or subs[-1:]
+        for u in pick[:2]:
+            try:
+                b2, _ = get(u); r2 = ET.fromstring(b2)
+                if strip(r2.tag) == "urlset": items += parse_sitemap(r2, b2)
+            except Exception: pass
+    return items
+
 def parse(b):
     try: root = ET.fromstring(b)
     except ET.ParseError: return parse_loose(b)
+    if root.tag.split("}")[-1] in ("urlset", "sitemapindex"): return parse_sitemap(root, b)
     items = []
     strip = lambda t: t.split("}")[-1]
     for it in root.iter():
@@ -178,7 +206,8 @@ def one(src, known):
                     if d and (now - d).total_seconds() > HOURS * 3600: continue
                     out.append({"src": name, "grp": grp, "title": t[:220], "url": l,
                                 "time": d.astimezone(dt.timezone(dt.timedelta(hours=2))).strftime("%d/%m %H:%M") if d else ""})
-                return name, u, out[:PER_SOURCE], "ok"
+                if out: return name, u, out[:PER_SOURCE], "ok"
+                last_err = "η ροή δεν έχει τίτλους των τελευταίων %d ωρών" % HOURS
             except Exception as e:
                 last_err = type(e).__name__ + ": " + str(e)[:120]
     return name, None, [], last_err
