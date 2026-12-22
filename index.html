@@ -277,7 +277,7 @@ footer .fbrand p{margin:0}
 #shm{position:fixed;z-index:21;width:300px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:12px}
 .shm-h{display:flex;justify-content:space-between;align-items:center}.shm-x{width:40px;height:40px;border:0;background:none;font-size:24px;line-height:1;cursor:pointer;color:var(--mute)}
 .shm-t{margin:2px 0 10px;font-size:13px;color:var(--mute);line-height:1.4}.shm-t span{color:var(--ink);font-weight:600}
-.shm-l{display:grid;grid-template-columns:1fr 1fr;gap:6px}.shm-l a,.shm-l button{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;cursor:pointer}.shm-l button{grid-column:1/-1}.shm-l a:hover,.shm-l button:hover{border-color:var(--navy)}
+.shm-l{display:grid;grid-template-columns:1fr 1fr;gap:6px}.shm-l .shm-ig{grid-column:1/-1;background:linear-gradient(45deg,#f9ce34,#ee2a7b 45%,#6228d7);color:#fff;border:0;font-weight:700}.shm-l a,.shm-l button{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font-weight:600;font-size:14px;text-decoration:none;cursor:pointer}.shm-l button{grid-column:1/-1}.shm-l a:hover,.shm-l button:hover{border-color:var(--navy)}
 @media(max-width:700px){#shmbg{background:rgba(0,0,0,.35)}#shm{left:0;right:0;bottom:0;width:auto;border-radius:14px 14px 0 0;padding:14px 16px 22px}}
 .tick{display:flex;align-items:stretch;margin:8px 0 0;background:var(--navy);color:#fff;border-radius:3px;overflow:hidden;min-height:44px}
 .tick-l{flex:none;display:flex;align-items:center;gap:6px;padding:0 12px;background:var(--red);font-weight:800;font-size:13px;letter-spacing:.02em;white-space:nowrap}
@@ -597,10 +597,52 @@ function shareLinks(n){
   const u=encodeURIComponent(storyUrl(n)),t=encodeURIComponent(shareText(n)),tu=encodeURIComponent(shareText(n)+"\n"+storyUrl(n));
   return [["Facebook","https://www.facebook.com/sharer/sharer.php?u="+u],["X","https://twitter.com/intent/tweet?text="+t+"&url="+u],["WhatsApp","https://wa.me/?text="+tu],["Viber","viber://forward?text="+tu],["Messenger","fb-messenger://share/?link="+u],["Telegram","https://t.me/share/url?url="+u+"&text="+t],["LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+u],["Email","mailto:?subject="+encodeURIComponent(n.V.title+" – GNC")+"&body="+tu]];
 }
+
+const IGL={el:["Instagram Story","Περισσότερες εφαρμογές","Ο σύνδεσμος αντιγράφηκε· στο Instagram προσθέστε τον με το αυτοκόλλητο «Σύνδεσμος».","Η εικόνα αποθηκεύτηκε· ανεβάστε τη στο Instagram Story.","Από","μέσα","Διαβάστε όλες τις οπτικές στο"],
+ en:["Instagram Story","More apps","Link copied — add it in Instagram with the “Link” sticker.","Image saved — upload it to your Instagram Story.","From","outlets","Read every perspective at"],
+ fr:["Story Instagram","Autres applications","Lien copié — ajoutez-le dans Instagram avec l’autocollant « Lien ».","Image enregistrée — publiez-la dans votre story Instagram.","Selon","médias","Toutes les perspectives sur"],
+ es:["Historia de Instagram","Más aplicaciones","Enlace copiado: añádalo en Instagram con el sticker «Enlace».","Imagen guardada: súbala a su historia de Instagram.","Según","medios","Todas las perspectivas en"]};
+const igT=i=>(IGL[S.lang]||IGL.el)[i];
+function wrapLines(c,text,maxW,maxL){const w=String(text||"").split(/\s+/);const out=[];let line="";for(const x of w){const t=line?line+" "+x:x;if(c.measureText(t).width<=maxW||!line)line=t;else{out.push(line);line=x;if(out.length===maxL)break}}if(out.length<maxL&&line)out.push(line);if(out.length===maxL&&w.join(" ").length>out.join(" ").length)out[maxL-1]=out[maxL-1].replace(/\s*\S*$/,"")+"…";return out}
+async function storyImage(n){
+  try{await document.fonts.ready;await Promise.all(['400 100px "Archivo Black"','800 80px "Noto Serif"','600 40px Inter'].map(f=>document.fonts.load(f)))}catch(e){}
+  const W=1080,H=1920,cv=document.createElement("canvas");cv.width=W;cv.height=H;const c=cv.getContext("2d");
+  const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,"#0b2a5b");g.addColorStop(1,"#06173a");c.fillStyle=g;c.fillRect(0,0,W,H);
+  c.fillStyle="#c8102e";c.fillRect(0,0,W,16);
+  // λογότυπο
+  c.fillStyle="#fff";c.font='400 150px "Archivo Black", Inter, sans-serif';c.textBaseline="alphabetic";const lw=c.measureText("GNC").width;const lx=(W-lw-90)/2;c.fillText("GNC",lx,330);
+  c.fillStyle="#c8102e";c.beginPath();c.arc(lx+lw+34,285,20,0,7);c.fill();c.strokeStyle="#c8102e";c.lineWidth=11;c.lineCap="round";
+  c.beginPath();c.arc(lx+lw+34,285,48,-0.8,0.8);c.stroke();c.beginPath();c.arc(lx+lw+34,285,78,-0.8,0.8);c.stroke();
+  c.fillStyle="#c9d6ee";c.font='600 30px Inter, sans-serif';c.textAlign="center";c.fillText("G R E E K   N E W S   C E N T E R",W/2,395);c.textAlign="left";
+  // κατηγορία
+  const cat=catName(n.c).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase();c.font='800 34px Inter, sans-serif';const cw=c.measureText(cat).width+56;c.fillStyle="#c8102e";c.fillRect(90,560,cw,66);c.fillStyle="#fff";c.fillText(cat,118,605);
+  // τίτλος
+  c.font='800 82px "Noto Serif", Georgia, serif';const tl=wrapLines(c,n.V.title,W-180,6);let y=740;c.fillStyle="#fff";for(const l of tl){c.fillText(l,90,y);y+=104}
+  // περίληψη
+  if(n.V.sum){c.font='400 40px Inter, sans-serif';c.fillStyle="#d7e0f0";y+=30;for(const l of wrapLines(c,n.V.sum,W-180,5)){c.fillText(l,90,y);y+=58}}
+  // πηγές
+  const k=new Set((n.s||[]).map(x=>x.n)).size;if(k){y+=50;c.font='700 38px Inter, sans-serif';c.fillStyle="#ff6b80";c.fillText(igT(4)+" "+k+" "+igT(5)+" · GNC 360°",90,y)}
+  // κάτω μέρος
+  c.fillStyle="rgba(255,255,255,.12)";c.fillRect(90,H-330,W-180,2);
+  c.textAlign="center";c.fillStyle="#c9d6ee";c.font='500 36px Inter, sans-serif';c.fillText(igT(6),W/2,H-250);
+  c.fillStyle="#fff";c.font='400 84px "Archivo Black", Inter, sans-serif';c.fillText("gnc.gr",W/2,H-150);
+  c.fillStyle="#ff6b80";c.font='italic 700 38px "Noto Serif", Georgia, serif';c.fillText(T("slogan"),W/2,H-80);c.textAlign="left";
+  return await new Promise(r=>cv.toBlob(r,"image/png"));
+}
+async function shareStory(n){
+  const link=storyUrl(n);const copied=await copyText(link);
+  const blob=await storyImage(n);if(!blob){toast("Error");return}
+  const file=new File([blob],"gnc-"+n.id+".png",{type:"image/png"});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){
+    try{await navigator.share({files:[file]});if(copied)toast(igT(2));return}catch(err){if(err&&err.name==="AbortError")return}
+  }
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+  toast(igT(3)+(copied?" "+igT(2):""));
+}
 function openShareMenu(n,btn){
   closeShareMenu();
   const m=document.createElement("div");m.id="shm";m.setAttribute("role","dialog");m.setAttribute("aria-label",T("share"));
-  m.innerHTML=`<div class="shm-h"><b>${esc(T("share"))}</b><button type="button" class="shm-x" data-shclose aria-label="×">×</button></div><p class="shm-t">GNC – Greek News Center<br><span>${esc(n.V.title)}</span></p><div class="shm-l">${shareLinks(n).map(([k,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener" data-shclose>${k}</a>`).join("")}<button type="button" data-copy="${esc(n.id)}">${esc(T("copy"))}</button></div>`;
+  m.innerHTML=`<div class="shm-h"><b>${esc(T("share"))}</b><button type="button" class="shm-x" data-shclose aria-label="×">×</button></div><p class="shm-t">GNC – Greek News Center<br><span>${esc(n.V.title)}</span></p><div class="shm-l"><button type="button" class="shm-ig" data-igstory="${esc(n.id)}">${esc(igT(0))}</button>${navigator.share?`<button type="button" data-native="${esc(n.id)}">${esc(igT(1))}</button>`:""}${shareLinks(n).map(([k,h])=>`<a href="${esc(h)}" target="_blank" rel="noopener" data-shclose>${k}</a>`).join("")}<button type="button" data-copy="${esc(n.id)}">${esc(T("copy"))}</button></div>`;
   const bg=document.createElement("div");bg.id="shmbg";bg.setAttribute("data-shclose","");
   document.body.append(bg,m);
   if(innerWidth>700){const r=btn.getBoundingClientRect();const w=300;m.style.left=Math.max(12,Math.min(innerWidth-w-12,r.right-w))+"px";const top=r.bottom+8;m.style.top=(top+m.offsetHeight>innerHeight-12?Math.max(12,r.top-m.offsetHeight-8):top)+"px"}
@@ -825,11 +867,13 @@ document.addEventListener("click",async e=>{
   if(e.target.closest("[data-home]")){e.preventDefault();S.cat="";S.party="";S.q="";S.sort="hot";closeShareMenu();if(location.hash&&location.hash!=="#"){history.pushState(null,"",location.pathname+location.search)}render();scrollTo({top:0,behavior:"smooth"});return}
   if(e.target.closest("[data-tickp]")){tickPaused=!tickPaused;render();return}
   if(e.target.closest("[data-shclose]")){setTimeout(closeShareMenu,0);if(!e.target.closest("a"))return}
+  const sx=e.target.closest("[data-igstory],[data-native]");
+  if(sx){const n=visible().find(x=>x.id===(sx.dataset.igstory??sx.dataset.native));if(!n)return;closeShareMenu();
+    if(sx.dataset.igstory!==undefined){await shareStory(n)}else{try{await navigator.share({title:n.V.title+" – GNC",text:shareText(n),url:storyUrl(n)})}catch(err){}}return}
   const t=e.target.closest("[data-tag],[data-c],[data-p],[data-l],[data-sec],[data-act],[data-ad],[data-share],[data-copy]");
   if(!t)return;
   if(t.dataset.copy!==undefined||t.dataset.share!==undefined){const n=visible().find(x=>x.id===(t.dataset.copy??t.dataset.share));if(!n)return;
     if(t.dataset.share!==undefined){
-      if(navigator.share&&matchMedia("(pointer:coarse)").matches){try{await navigator.share({title:n.V.title+" – GNC",text:shareText(n),url:storyUrl(n)});return}catch(err){if(err&&err.name==="AbortError")return}}
       openShareMenu(n,t);return}
     closeShareMenu();toast(await copyText(shareText(n)+"\n"+storyUrl(n))?T("copied"):storyUrl(n));return}
   if(t.dataset.ad){const id=t.dataset.ad;if(SB)SB.rpc("ad_click",{ad_id:id}).then(()=>{},()=>{});return}
