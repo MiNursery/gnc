@@ -163,7 +163,9 @@ def parse_sitemap(root, b):
         if tag == "sitemap" and "loc" in f: subs.append((f["loc"].text or "").strip())
         if tag == "url" and "loc" in f:
             t = txt(f.get("title")); d = when((f.get("publication_date").text if f.get("publication_date") is not None else "") or (f.get("lastmod").text if f.get("lastmod") is not None else ""))
-            if t: items.append(((t, (f["loc"].text or "").strip(), d)))
+            loc = (f["loc"].text or "").strip()
+            if t: items.append((t, loc, d))
+            elif d and urllib.parse.urlsplit(loc).path.strip("/"): items.append((None, loc, d))   # απλό sitemap: ο τίτλος θα διαβαστεί από τη σελίδα
     if not items and subs:   # ευρετήριο sitemap: διάβασε το πρώτο με «news» ή το πιο πρόσφατο
         pick = [x for x in subs if "news" in x.lower()] or subs[-1:]
         for u in pick[:2]:
@@ -192,6 +194,22 @@ def parse(b):
         if title and link.startswith("http"): items.append((title, link, d))
     return items
 
+def page_title(url):
+    b, _ = get(url, 600_000); h = b.decode("utf-8", "ignore")
+    m = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]+content=["\']([^"\']+)', h, re.I) or re.search(r"<title[^>]*>(.*?)</title>", h, re.S | re.I)
+    return re.sub(r"\s+", " ", html.unescape(m.group(1))).strip() if m else None
+
+def fill_titles(items, limit=15):
+    now = dt.datetime.now(dt.timezone.utc)
+    recent = sorted([x for x in items if x[0] is None and x[2] and (now - x[2]).total_seconds() <= HOURS * 3600], key=lambda x: x[2], reverse=True)[:limit]
+    out = [x for x in items if x[0]]
+    for _, u, d in recent:
+        try:
+            t = page_title(u)
+            if t: out.append((t, u, d))
+        except Exception: pass
+    return out
+
 def one(src, known):
     name, grp, home, feeds = src
     tried = [known.get(name)] if known.get(name) else []
@@ -203,8 +221,9 @@ def one(src, known):
             if not u or u in seen: continue
             seen.add(u)
             try:
-                b, _ = get(u)
+                b, _ = get(u, 12_000_000)
                 items = parse(b)
+                if any(x[0] is None for x in items): items = fill_titles(items)
                 if not items: last_err = "κενή ροή"; continue
                 out = []
                 for t, l, d in items:
