@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GNC – Greek News Center</title>
+<meta name="description" content="GNC – Greek News Center: μία είδηση, όλες οι οπτικές. Οι μεγάλες ειδήσεις από ελληνικά και διεθνή μέσα, με όλες τις πηγές και το GNC 360°.">
+<meta property="og:title" content="GNC – Greek News Center">
+<meta property="og:description" content="Μία είδηση. Όλες οι οπτικές.">
+<meta property="og:url" content="https://gnc.gr/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 40%22%3E%3Crect width=%2240%22 height=%2240%22 rx=%228%22 fill=%22%230b2a5b%22/%3E%3Ccircle cx=%2213%22 cy=%2224%22 r=%225%22 fill=%22%23c8102e%22/%3E%3Cpath d=%22M21 15a11 11 0 0 1 0 18M27 9a19 19 0 0 1 0 30%22 fill=%22none%22 stroke=%22%23c8102e%22 stroke-width=%223.5%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Serif:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#0b2a5b;--red:#c8102e;--bg:#ffffff;--ink:#14171c;--mute:#5c6470;--line:#e2e5ea;--card:#f3f5f8;--lnk:#0b2a5b}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1218;--ink:#eef1f5;--mute:#9aa4b1;--line:#252c36;--card:#161c25;--lnk:#9cc0ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Noto Serif",Georgia,serif;line-height:1.12;margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.scroll{overflow-x:auto}
+button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:var(--navy);color:#fff;font-size:13px}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;min-height:44px}
+.strip .r{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.lang button,.tbtn{min-height:36px;min-width:40px;padding:0 10px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:none;color:#fff;font-weight:600;font-size:13px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.tbtn{text-decoration:none;display:inline-flex;align-items:center}
+.mast{padding:22px 0 16px;text-align:center;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:flex-end;gap:2px;padding-left:.4em}
+.sig{width:clamp(40px,7vw,70px);height:auto;flex:none;overflow:visible;margin-bottom:.04em}
+.sig .dt{fill:var(--red);animation:live 1.8s ease-in-out infinite}
+.sig path{fill:none;stroke:var(--red);stroke-width:4.5;stroke-linecap:round;opacity:0}
+.sig .w1{animation:wave 1.8s ease-out infinite}.sig .w2{animation:wave 1.8s ease-out .3s infinite}
+@keyframes wave{0%{opacity:0}40%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.sig path{opacity:1}}
+.logo{font:400 clamp(54px,9.5vw,90px)/.9 "Archivo Black",Inter,sans-serif;letter-spacing:-.02em;color:var(--navy);margin:0}
+:root[data-theme=dark] .logo{color:#fff}
+@keyframes live{0%,100%{opacity:1}50%{opacity:.4}}
+.sub{margin:10px 0 0;font-weight:700;font-size:clamp(11px,2.2vw,14px);letter-spacing:.45em;color:var(--navy);padding-left:.45em}
+:root[data-theme=dark] .sub{color:#c9d6ee}
+.slogan{margin:8px 0 0;font:italic 700 clamp(17px,2.6vw,21px) "Noto Serif",serif;color:var(--red)}
+.upd{margin:10px 0 0;font-size:13px;color:var(--mute)}
+nav.cats{display:flex;gap:4px;border-bottom:3px solid var(--navy);overflow-y:hidden;scrollbar-width:none}
+.parties{scrollbar-width:thin}
+nav.cats button{flex:none;min-height:46px;padding:0 14px;border:0;background:none;font-weight:600;cursor:pointer;border-bottom:3px solid transparent}
+nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--red)}
+.parties{display:flex;gap:6px;align-items:center;padding:10px 0}
+.parties .lbl{flex:none;font-size:13px;font-weight:700;color:var(--mute)}
+.parties button{flex:none;min-height:38px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:none;font-size:14px;cursor:pointer}
+.parties button small{color:var(--mute);margin-inline-start:5px}
+.parties button[disabled]{opacity:.4;cursor:default}
+.parties button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.parties button[aria-pressed=true] small{color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 14px}
+.bar input{flex:1 1 240px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.bar select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
+.ad{margin:14px 0;text-align:center}
+.ad a{display:block}
+.ad img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:4px}
+.slot{margin:0 auto;width:100%}
+.s-top{max-width:970px}.s-mid{max-width:728px}.s-side{max-width:300px}
+.house{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--navy);color:#fff;border-radius:4px;padding:12px 16px;text-align:center;overflow:hidden}
+.s-top .house{aspect-ratio:970/90;flex-direction:row;gap:18px}.s-mid .house{aspect-ratio:728/90;flex-direction:row;gap:18px}.s-side .house{aspect-ratio:300/250}
+.house .hl{font:800 clamp(20px,3vw,30px)/1.1 Inter,sans-serif;letter-spacing:-.01em}
+.house .hl i{color:#ff4d63;font-style:normal}
+.house .hs{font-size:14px;opacity:.9;margin:0}
+.house .hc{font-size:13px;opacity:.75}
+.s-mid .house .hl{font-size:20px}
+@media(max-width:700px){.s-top,.s-mid{max-width:320px}.s-top .house{aspect-ratio:320/100;padding:8px;flex-direction:column;gap:4px}.s-top .house .hs{display:none}.s-mid{max-width:300px}.s-mid .house{aspect-ratio:300/250;flex-direction:column}.house .hl{font-size:22px}}
+.ad small{display:block;font-size:11px;color:var(--mute);margin-bottom:4px}
+</style>
+<header>
+<div class="strip"><div class="wrap">
+<span id="today"></span>
+<div class="r">
+<div class="lang" id="langs" role="group" aria-label="Language"></div>
+<button class="tbtn" id="theme" type="button"></button>
+<a class="tbtn" id="adminLink" href="#admin" hidden></a>
+</div>
+</div></div>
+<div class="wrap mast">
+<div class="brand"><h1 class="logo">GNC</h1><svg class="sig" viewBox="0 0 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></div>
+<p class="sub">GREEK NEWS CENTER</p>
+<p class="slogan" id="slogan">Μία είδηση. Όλες οι οπτικές.</p>
+<p class="upd" id="upd"></p>
+</div>
+</header>
+
+<div id="site">
+<div class="wrap">
+<div class="ad" id="ad-top" hidden></div>
+<nav class="cats scroll" id="cats"></nav>
+<div class="parties scroll" id="parties"></div>
+<div class="bar">
+<input id="q" type="search">
+<select id="sort"></select>
+</div>
+</div>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;padding:10px 0 26px}
+@media(max-width:860px){.lead{grid-template-columns:minmax(0,1fr)}}
+.pic{position:relative;aspect-ratio:16/9;max-height:420px;width:100%;border-radius:4px;overflow:hidden;background:var(--navy)}
+.pic svg,.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.kat{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 8px;border-radius:2px}
+.hero{border-top:4px solid var(--navy);padding-top:14px}
+.card{border-top:1px solid var(--line);padding-top:12px}
+.pic .cl{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 8px;border-radius:2px}
+.hero h2{font-size:clamp(28px,4vw,44px);margin:16px 0 10px}
+.hero > p{font-size:18px;margin:0;max-width:66ch}
+.meta{font-size:13px;color:var(--mute);margin-top:10px}
+.meta b{color:var(--red)}
+.src{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;font-size:13px;align-items:center}
+.src span{color:var(--mute)}
+.src a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:3px;background:var(--card);text-decoration:none;font-weight:600;color:var(--lnk)}
+.src a:hover{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:0 12px;margin-top:6px}
+.tags button{border:0;background:none;padding:6px 0;min-height:32px;color:var(--lnk);font-weight:600;font-size:14px;cursor:pointer}
+.tags button:hover{text-decoration:underline}
+.pop h3{font:700 15px Inter,sans-serif;border-top:3px solid var(--red);padding-top:10px;margin-bottom:4px}
+.pop ol{list-style:none;margin:0;padding:0}
+.pop li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pop li b{font:800 24px/1 "Noto Serif",serif;color:var(--red)}
+.pop a{font-weight:600;text-decoration:none;line-height:1.35}
+.pop a:hover{text-decoration:underline}
+.pop small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+</style>
+<main class="wrap">
+<section class="lead" id="lead"></section>
+
+<style>
+.x{margin-top:12px;border:1px solid var(--line);border-radius:4px}
+.x summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;padding:0 12px;font-weight:700;font-size:14px}
+.x summary::-webkit-details-marker{display:none}
+.x summary .o{color:var(--red);font-weight:800}
+.x summary .n{color:var(--mute);font-weight:500}
+.x summary::after{content:"+";margin-inline-start:auto;font-size:20px;color:var(--mute)}
+.x[open] summary::after{content:"−"}
+.xb{padding:4px 14px 14px;font-size:15px}
+.xb h4{font:700 13px Inter,sans-serif;color:var(--mute);margin:12px 0 6px}
+.xb ul{margin:0;padding-inline-start:18px}
+.xb li{margin:3px 0}
+.vw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
+.v{background:var(--card);border-top:3px solid var(--navy);padding:10px 12px;border-radius:0 0 4px 4px}
+.v b{display:block;font-size:14px;margin-bottom:4px}
+.v p{margin:0}
+.v small{display:block;color:var(--mute);margin-top:6px;font-size:13px}
+.ai{font-size:12px;color:var(--mute);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:26px 24px;padding:20px 0 36px;border-top:1px solid var(--line)}
+.card h3{font-size:21px;margin:12px 0 6px}
+.card > p{margin:0;color:var(--mute);font-size:15px}
+.card .pic{aspect-ratio:16/8}
+.grid .ad{grid-column:1/-1}
+.empty{padding:40px 0;color:var(--mute)}
+</style>
+<section class="grid" id="grid"></section>
+</main>
+
+<style>
+footer{background:var(--navy);color:#fff;padding:30px 0;font-size:14px}
+footer h3{font:700 15px Inter,sans-serif;margin-bottom:8px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+footer p{margin:0 0 8px;opacity:.88}
+footer .flogo{font:400 32px "Archivo Black",Inter,sans-serif;letter-spacing:-.02em}
+footer .fs{width:30px;margin-left:2px;vertical-align:baseline}
+footer .flogo i{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:#ff4d63;margin-left:.06em;vertical-align:baseline}
+.cred{margin-top:22px;opacity:.6;font-size:13px}
+</style>
+<footer>
+<div class="wrap">
+<div class="cols" id="fcols"></div>
+<p class="cred">© 2026 KA Group · Alman Group</p>
+</div>
+</footer>
+</div>
+
+<style>
+#adm{padding:20px 0 40px}
+.adm{display:grid;grid-template-columns:230px minmax(0,1fr);gap:24px}
+@media(max-width:760px){.adm{grid-template-columns:minmax(0,1fr)}}
+.side{display:flex;flex-direction:column;gap:2px}
+@media(max-width:760px){.side{flex-direction:row;overflow-x:auto}}
+.side button{flex:none;text-align:start;min-height:44px;padding:0 12px;border:0;border-radius:4px;background:none;cursor:pointer;font-weight:600}
+.side button[aria-pressed=true]{background:var(--navy);color:#fff}
+.pane h2{font-size:28px;margin-bottom:6px}
+.pane .lead2{color:var(--mute);margin:0 0 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.row .t{flex:1 1 260px;font-weight:600}
+.row .t small{display:block;font-weight:400;color:var(--mute)}
+.b{min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:4px;background:var(--bg);cursor:pointer;font-weight:600;font-size:14px}
+.b.p{background:var(--navy);border-color:var(--navy);color:#fff}
+.b.d{color:var(--red)}
+.f{display:grid;gap:12px;max-width:620px;background:var(--card);padding:16px;border-radius:4px;margin:12px 0}
+.f label{display:grid;gap:4px;font-size:14px;font-weight:600}
+.f input,.f select,.f textarea{min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-weight:400}
+.f textarea{min-height:90px}
+.f .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
+.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-bottom:18px}
+.kv div{background:var(--card);padding:14px;border-radius:4px}
+.kv b{display:block;font:800 30px "Noto Serif",serif;color:var(--navy)}
+:root[data-theme=dark] .kv b{color:#9cc0ff}
+.bars div{display:grid;grid-template-columns:150px minmax(0,1fr) 40px;gap:10px;align-items:center;font-size:14px;margin:6px 0}
+.bars i{display:block;height:12px;background:var(--navy);border-radius:2px}
+.note{font-size:14px;color:var(--mute);background:var(--card);padding:12px;border-radius:4px;border-inline-start:3px solid var(--red)}
+.thumb{width:72px;height:40px;object-fit:cover;border-radius:2px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:4px;font-size:14px;z-index:9}
+</style>
+<style>
+#story{padding:24px 0 48px;max-width:860px}
+#story .bk{display:flex;width:max-content;margin-bottom:8px;align-items:center;min-height:44px;font-weight:600;color:var(--lnk);text-decoration:none}
+#story h1{font-size:clamp(30px,5vw,46px);margin:14px 0 12px}
+#story .lede{font-size:19px;margin:0}
+.rd{margin-top:28px;padding:18px;background:var(--card);border-radius:4px;border-top:4px solid var(--red)}
+.rd h3{font:700 18px Inter,sans-serif;margin-bottom:4px}
+.rd p{margin:0 0 12px;color:var(--mute);font-size:14px}
+.rd a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:52px;padding:0 16px;margin-top:8px;background:var(--navy);color:#fff;border-radius:4px;text-decoration:none;font-weight:700}
+.rd a small{font-weight:400;opacity:.8}
+.rel{margin-top:30px}
+.rel h3{font:700 15px Inter,sans-serif;border-top:3px solid var(--navy);padding-top:10px}
+.rel a{display:block;padding:12px 0;border-bottom:1px solid var(--line);font-weight:600;text-decoration:none}
+.tl{text-decoration:none}.tl:hover{text-decoration:underline}
+</style>
+<article id="story" class="wrap" hidden></article>
+<div id="adm" class="wrap" hidden></div>
+<div id="toast" role="status" hidden></div>
+
+<script>
+{
+const LANGS=["el","en","fr","es"];
+const UI={
+el:{today:"",upd:"Τελευταία ενημέρωση",auto:"ενημερώνεται αυτόματα κάθε 2 ώρες",all:"Όλα",parties:"Κόμματα",search:"Αναζητήστε είδηση ή #θέμα, π.χ. #κόσμος",hot:"Σημαντικότερες πρώτα",az:"Αλφαβητικά (Α–Ω)",most:"Τα πιο διαβασμένα τώρα",pop:"Δημοφιλές",src:"Πηγές:",indep:"ανεξάρτητες πηγές",orig:"Πρώτη πηγή",x:"οπτικές",x1:"Μία οπτική",facts:"Τι αναφέρουν όλες οι πηγές",views:"Οι οπτικές",noViews:"Οι πηγές παρουσιάζουν το θέμα με τον ίδιο τρόπο.",ai:"Σύνοψη από AI, με βάση τα δημοσιεύματα. Για το πλήρες κείμενο, παρακαλούμε ανοίξτε την πηγή.",aiT:"Σύνοψη και μετάφραση από AI, με βάση τα ελληνικά δημοσιεύματα. Για το πλήρες κείμενο, παρακαλούμε ανοίξτε την πηγή.",empty:"Δεν βρέθηκαν ειδήσεις. Δοκιμάστε άλλη λέξη, θέμα ή κατηγορία.",ad:"Διαφήμιση",dark:"Σκούρο",light:"Ανοιχτό",admin:"Διαχείριση",how:"Πώς λειτουργεί",howT:"Το GNC διαβάζει ελληνικά και διεθνή ειδησεογραφικά sites. Όταν πολλά sites γράφουν για το ίδιο γεγονός, δείχνουμε μία είδηση με όλες τις πηγές από κάτω.",howT2:"Το GNC 360° ξεχωρίζει τα κοινά γεγονότα από τις διαφορετικές οπτικές. Δεν χαρακτηρίζουμε μέσα· η ανάλυση γίνεται ανά δημοσίευμα. Όταν πολλά sites αναδημοσιεύουν το ίδιο τηλεγράφημα, το μετράμε ως μία πηγή.",srcs:"Πηγές που παρακολουθούμε",hT:"Διαφημιστείτε στο GNC",hS:"Η θέση αυτή είναι διαθέσιμη για τη δική σας επιχείρηση.",hC:"Επικοινωνία:",back:"← Όλες οι ειδήσεις",read:"Διαβάστε ολόκληρο το άρθρο",readT:"Το πλήρες κείμενο ανήκει στο μέσο που το δημοσίευσε. Επιλέξτε πηγή:",rel:"Σχετικές ειδήσεις",nf:"Η είδηση δεν είναι πλέον διαθέσιμη.",loadErr:"Οι ειδήσεις δεν φόρτωσαν. Παρακαλούμε ανανεώστε τη σελίδα.",slogan:"Μία είδηση. Όλες οι οπτικές."},
+en:{upd:"Last updated",auto:"updates automatically every 2 hours",all:"All",parties:"Parties",search:"Search news or #topic, e.g. #world",hot:"Most important first",az:"Alphabetical (A–Z)",most:"Most read now",pop:"Popular",src:"Sources:",indep:"independent sources",orig:"Original source",x:"perspectives",x1:"One perspective",facts:"What all sources report",views:"Perspectives",noViews:"The sources present the story the same way.",ai:"AI summary based on the articles. For the full text, please open the source.",aiT:"AI summary and translation, based on the Greek articles. For the full text, please open the source.",empty:"No news found. Please try another word, topic or section.",ad:"Advertisement",dark:"Dark",light:"Light",admin:"Admin",how:"How it works",howT:"GNC reads Greek and international news sites. When many sites cover the same event, we show one story with all the sources underneath.",howT2:"GNC 360° separates shared facts from differing perspectives. We do not label outlets; each article is analysed on its own. When many sites republish the same wire story, we count it as one source.",srcs:"Sources we follow",hT:"Advertise on GNC",hS:"This space is available for your business.",hC:"Contact:",back:"← All news",read:"Read the full article",readT:"The full text belongs to the outlet that published it. Choose a source:",rel:"Related news",nf:"This story is no longer available.",loadErr:"The news could not load. Please refresh the page.",slogan:"One story. Every perspective."},
+fr:{upd:"Dernière mise à jour",auto:"mise à jour automatique toutes les 2 heures",all:"Tout",parties:"Partis",search:"Rechercher une info ou un #sujet, ex. #monde",hot:"Les plus importantes d'abord",az:"Alphabétique (A–Z)",most:"Les plus lus",pop:"Populaire",src:"Sources :",indep:"sources indépendantes",orig:"Source d'origine",x:"points de vue",x1:"Un seul point de vue",facts:"Ce que rapportent toutes les sources",views:"Les points de vue",noViews:"Les sources présentent le sujet de la même manière.",ai:"Résumé par IA à partir des articles. Pour le texte complet, veuillez ouvrir la source.",aiT:"Résumé et traduction par IA, à partir des articles grecs. Pour le texte complet, veuillez ouvrir la source.",empty:"Aucune info trouvée. Veuillez essayer un autre mot, sujet ou rubrique.",ad:"Publicité",dark:"Sombre",light:"Clair",admin:"Administration",how:"Comment ça marche",howT:"GNC lit les sites d'information grecs et internationaux. Quand plusieurs sites couvrent le même fait, nous affichons une seule info avec toutes les sources.",howT2:"GNC 360° distingue les faits communs des différents points de vue. Nous ne qualifions pas les médias ; chaque article est analysé séparément. Une même dépêche reprise par plusieurs sites compte pour une source.",srcs:"Sources suivies",hT:"Annoncez sur GNC",hS:"Cet espace est disponible pour votre entreprise.",hC:"Contact :",back:"← Toutes les infos",read:"Lire l'article complet",readT:"Le texte complet appartient au média qui l'a publié. Choisissez une source :",rel:"À lire aussi",nf:"Cette info n'est plus disponible.",loadErr:"Les infos n'ont pas pu être chargées. Veuillez actualiser la page.",slogan:"Une info. Tous les points de vue."},
+es:{upd:"Última actualización",auto:"se actualiza automáticamente cada 2 horas",all:"Todo",parties:"Partidos",search:"Buscar noticia o #tema, p. ej. #mundo",hot:"Más importantes primero",az:"Alfabético (A–Z)",most:"Lo más leído",pop:"Popular",src:"Fuentes:",indep:"fuentes independientes",orig:"Fuente original",x:"perspectivas",x1:"Una perspectiva",facts:"Lo que recogen todas las fuentes",views:"Las perspectivas",noViews:"Las fuentes presentan la noticia de la misma forma.",ai:"Resumen por IA basado en los artículos. Para el texto completo, abra la fuente.",aiT:"Resumen y traducción por IA, basados en los artículos griegos. Para el texto completo, abra la fuente.",empty:"No se encontraron noticias. Pruebe otra palabra, tema o sección.",ad:"Publicidad",dark:"Oscuro",light:"Claro",admin:"Administración",how:"Cómo funciona",howT:"GNC lee sitios de noticias griegos e internacionales. Cuando muchos sitios cubren el mismo hecho, mostramos una sola noticia con todas las fuentes debajo.",howT2:"GNC 360° separa los hechos comunes de las distintas perspectivas. No etiquetamos medios; cada artículo se analiza por separado. Si muchos sitios reproducen el mismo teletipo, cuenta como una fuente.",srcs:"Fuentes que seguimos",hT:"Anúnciese en GNC",hS:"Este espacio está disponible para su empresa.",hC:"Contacto:",back:"← Todas las noticias",read:"Leer el artículo completo",readT:"El texto completo pertenece al medio que lo publicó. Elija una fuente:",rel:"Noticias relacionadas",nf:"Esta noticia ya no está disponible.",loadErr:"No se pudieron cargar las noticias. Actualice la página.",slogan:"Una noticia. Todas las perspectivas."}};
+const CATS=["Αθλητικά","Κοινωνία","Κόσμος","Lifestyle & Gossip","Οικονομία","Πολιτική","Πολιτισμός"];
+const CATT={en:{"Lifestyle & Gossip":"Lifestyle & Gossip","Αθλητικά":"Sport","Κοινωνία":"Society","Κόσμος":"World","Οικονομία":"Economy","Πολιτική":"Politics","Πολιτισμός":"Culture"},fr:{"Lifestyle & Gossip":"Lifestyle & People","Αθλητικά":"Sport","Κοινωνία":"Société","Κόσμος":"Monde","Οικονομία":"Économie","Πολιτική":"Politique","Πολιτισμός":"Culture"},es:{"Lifestyle & Gossip":"Estilo de vida y corazón","Αθλητικά":"Deportes","Κοινωνία":"Sociedad","Κόσμος":"Mundo","Οικονομία":"Economía","Πολιτική":"Política","Πολιτισμός":"Cultura"}};
+const PARTIES=["ΕΛΑΣ","Ελληνική Λύση","Ελπίδα για τη Δημοκρατία","ΚΚΕ","ΜέΡΑ25","Νέα Αριστερά","ΝΔ","Νίκη","ΠΑΣΟΚ","Πλεύση Ελευθερίας","ΣΥΡΙΖΑ","Φωνή της Λογικής"];
+const GROUPS={"Ειδησεογραφικά sites":[["ΑΠΕ-ΜΠΕ","amna.gr"],["Αυγή","avgi.gr"],["CNN Greece","cnn.gr"],["Δημοκρατία","dimokratianews.gr"],["Documento","documentonews.gr"],["Έθνος","ethnos.gr"],["Ελεύθερος Τύπος","eleftherostypos.gr"],["Εφημερίδα των Συντακτών","efsyn.gr"],["Η Καθημερινή","kathimerini.gr"],["iefimerida","iefimerida.gr"],["in.gr","in.gr"],["Liberal","liberal.gr"],["LiFO","lifo.gr"],["News 247","news247.gr"],["News.gr","news.gr"],["Newsbomb","newsbomb.gr"],["Newsit","newsit.gr"],["Πρώτο Θέμα","protothema.gr"],["Reader","reader.gr"],["Τα Νέα","tanea.gr"],["Το Βήμα","tovima.gr"]],
+"Τηλεοπτικά μέσα":[["Alpha","alphatv.gr"],["ANT1","antenna.gr"],["ΕΡΤnews","ertnews.gr"],["MEGA","megatv.com"],["OPEN","tvopen.gr"],["ΣΚΑΪ","skai.gr"],["STAR","star.gr"]],
+"Οικονομία":[["Capital","capital.gr"],["Euro2day","euro2day.gr"],["Money Review","moneyreview.gr"],["Ναυτεμπορική","naftemporiki.gr"],["Newmoney","newmoney.gr"],["Οικονομικός Ταχυδρόμος","ot.gr"]],
+"Lifestyle & Gossip":[["Athens Voice","athensvoice.gr"],["Gossip-tv","gossip-tv.gr"],["Ladylike","ladylike.gr"],["Madame Figaro","madamefigaro.gr"],["Queen","queen.gr"],["TLife","tlife.gr"]],
+"Αθλητικά":[["Contra","contra.gr"],["Eurohoops","eurohoops.net"],["Gazzetta","gazzetta.gr"],["Novasports","novasports.gr"],["Onsports","onsports.gr"],["Πανιώνια Νέα","panionianea.gr"],["SDNA","sdna.gr"],["Sport24","sport24.gr"],["Sportday","sportday.gr"],["Sport-FM","sport-fm.gr"],["Sportime","sportime.gr"]],
+"Αθλητικά – διεθνή":[["BBC Sport","bbc.com/sport"],["ESPN","espn.com"],["Gazzetta dello Sport","gazzetta.it"],["L'Équipe","lequipe.fr"],["Marca","marca.com"],["Sky Sports","skysports.com"],["The Athletic","nytimes.com/athletic"]],
+"Διεθνή μέσα":[["Al Jazeera","aljazeera.com"],["AP","apnews.com"],["BBC","bbc.com"],["Bloomberg","bloomberg.com"],["CNN","cnn.com"],["Deutsche Welle","dw.com"],["El País","elpais.com"],["Euronews","euronews.com"],["Financial Times","ft.com"],["Fox News","foxnews.com"],["France 24","france24.com"],["Le Monde","lemonde.fr"],["Politico Europe","politico.eu"],["Reuters","reuters.com"],["The Guardian","theguardian.com"],["The New York Times","nytimes.com"],["The Telegraph","telegraph.co.uk"],["The Wall Street Journal","wsj.com"]]};
+const GT={en:{"Αθλητικά – διεθνή":"International sport","Διεθνή μέσα":"International media","Lifestyle & Gossip":"Lifestyle & Gossip","Ειδησεογραφικά sites":"News sites","Τηλεοπτικά μέσα":"TV newsrooms","Οικονομία":"Business","Αθλητικά":"Sport"},fr:{"Αθλητικά – διεθνή":"Sport international","Διεθνή μέσα":"Médias internationaux","Lifestyle & Gossip":"Lifestyle & People","Ειδησεογραφικά sites":"Sites d'information","Τηλεοπτικά μέσα":"Chaînes de télévision","Οικονομία":"Économie","Αθλητικά":"Sport"},es:{"Αθλητικά – διεθνή":"Deporte internacional","Διεθνή μέσα":"Medios internacionales","Lifestyle & Gossip":"Estilo de vida y corazón","Ειδησεογραφικά sites":"Sitios de noticias","Τηλεοπτικά μέσα":"Cadenas de televisión","Οικονομία":"Economía","Αθλητικά":"Deportes"}};
+const coll=new Intl.Collator("el");
+const byName=(a,b)=>coll.compare(a[0],b[0]);
+for(const g in GROUPS)GROUPS[g].sort(byName);
+PARTIES.sort(coll.compare);
+const ALLSRC=Object.values(GROUPS).flat().map(x=>x[0]).sort(coll.compare);
+const $=i=>document.getElementById(i);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl=u=>/^https:\/\//.test(u||"");
+const norm=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[\s._#\-]/g,"");
+const hash=t=>"#"+String(t).replace(/\s+/g,"_");
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+let S={lang:store.get("gnc-lang")||"el",cat:"",party:"",q:"",sort:"hot",sec:"Ειδήσεις",tlang:"en",editId:"",adEdit:""};
+let data=[],updated="",ver="";
+let ads={},edits={},cfg={look:{},rights:{},ai:{},ads:{}},clicks={};
+const SB=window.supabase?window.supabase.createClient("https://cplqjrkonrtxvqvcpkpn.supabase.co","sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl"):null;const ADMIN="alamanosalex1@gmail.com";
+let isAdmin=false,me="";const db=SB;
+const T=k=>(UI[S.lang]||UI.el)[k]??UI.el[k];
+const catName=c=>S.lang==="el"?c:(CATT[S.lang]||{})[c]||c;
+const langsOn=()=>LANGS.filter(l=>l==="el"||cfg.ai.langs?.[l]!==false);
+
+function toast(m){const t=$("toast");t.textContent=m;t.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>t.hidden=true,2600)}
+
+/* ---------- artwork per category ---------- */
+const ART={
+"Πολιτική":'<rect width="320" height="180" fill="#0b2a5b"/><path d="M60 70 160 30 260 70Z" fill="#fff" opacity=".9"/><rect x="70" y="74" width="180" height="8" fill="#fff" opacity=".9"/>'+[0,1,2,3,4,5].map(i=>`<rect x="${82+i*30}" y="88" width="14" height="56" fill="#fff" opacity=".8"/>`).join("")+'<rect x="60" y="146" width="200" height="10" fill="#fff" opacity=".9"/><rect x="0" y="166" width="320" height="14" fill="#c8102e"/>',
+"Οικονομία":'<rect width="320" height="180" fill="#0d3b46"/>'+[40,70,55,95,80,120,110].map((h,i)=>`<rect x="${50+i*32}" y="${150-h}" width="20" height="${h}" fill="#fff" opacity="${.45+i*.07}"/>`).join("")+'<path d="M50 110 90 90 130 100 170 66 210 76 250 40" stroke="#ff4d63" stroke-width="5" fill="none"/><rect x="40" y="150" width="240" height="3" fill="#fff"/>',
+"Κόσμος":'<rect width="320" height="180" fill="#13315c"/><circle cx="160" cy="90" r="62" fill="none" stroke="#fff" stroke-width="4"/><ellipse cx="160" cy="90" rx="26" ry="62" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M98 90h124M106 60h108M106 120h108" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="214" cy="52" r="8" fill="#c8102e"/>',
+"Κοινωνία":'<rect width="320" height="180" fill="#1d4e89"/>'+[[90,1],[130,.85],[170,1],[210,.85],[250,1]].map(([x,o],i)=>`<circle cx="${x-20}" cy="${78+(i%2)*10}" r="15" fill="#fff" opacity="${o}"/><path d="M${x-44} ${140+(i%2)*10}q24-44 48 0" fill="#fff" opacity="${o}"/>`).join("")+'<rect x="0" y="160" width="320" height="20" fill="#c8102e"/>',
+"Αθλητικά":'<rect width="320" height="180" fill="#0f5132"/><rect x="30" y="25" width="260" height="130" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M160 25v130" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="160" cy="90" r="28" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="208" cy="108" r="13" fill="#fff"/><circle cx="208" cy="108" r="5" fill="#c8102e"/>',
+"Πολιτισμός":'<rect width="320" height="180" fill="#3b1f5c"/><path d="M110 50h60v40a30 30 0 0 1-60 0Z" fill="#fff"/><path d="M160 70h60v40a30 30 0 0 1-60 0Z" fill="#ff4d63"/><circle cx="128" cy="70" r="4" fill="#3b1f5c"/><circle cx="152" cy="70" r="4" fill="#3b1f5c"/><circle cx="178" cy="90" r="4" fill="#fff"/><circle cx="202" cy="90" r="4" fill="#fff"/>'};
+const pic=(n,big)=>{const e=edits[n.id]||{};return e.img?`<div class="pic"><img src="${esc(e.img)}" alt=""><span class="cl">${esc(catName(n.c))}</span></div>`:`<span class="kat">${esc(catName(n.c))}</span>`};
+
+/* ---------- data helpers ---------- */
+const rightOf=name=>cfg.rights?.[name]||"full";
+function view(n){
+  const e=edits[n.id]||{};
+  const L=Object.assign({},n.L?.el||{},n.L?.[S.lang]||{});
+  const eo=e.L?.[S.lang]||{};
+  if(eo.title)L.title=eo.title; if(eo.sum)L.sum=eo.sum;
+  const s=(n.s||[]).filter(x=>okUrl(x.u)&&rightOf(x.n)!=="off");
+  const showSum=s.some(x=>rightOf(x.n)==="full");
+  return {...n,V:L,s,showSum};
+}
+function visible(){
+  return data.filter(n=>{const e=edits[n.id]||{};if(e.hidden)return false;if(n.sens&&!e.ok)return false;return true}).map(view).filter(n=>n.s.length);
+}
+const has=(n,t)=>(n.tags||[]).some(x=>norm(x)===norm(t));
+function indep(s){const names=new Set(),origs=new Set();s.forEach(x=>x.o?origs.add(x.o):names.add(x.n));return names.size+origs.size}
+function srcHtml(s){
+  const m=new Map();s.forEach(x=>{if(!m.has(x.n))m.set(x.n,x.u)});
+  return `<div class="src"><span>${esc(T("src"))}</span>`+[...m].sort(byName).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")+"</div>";
+}
+function tagHtml(n){
+  const tg=n.V.tg&&n.V.tg.length===(n.tags||[]).length?n.V.tg:n.tags||[];
+  const pairs=(n.tags||[]).map((t,i)=>[tg[i]||t,t]).sort(byName);
+  return '<div class="tags">'+pairs.map(([d,t])=>`<button type="button" data-tag="${esc(t)}">${esc(hash(d))}</button>`).join("")+"</div>";
+}
+function x360(n,open){
+  if(cfg.ai.x360===false)return "";
+  const v=n.V.views||[],f=n.V.facts||[];
+  if(!v.length&&!f.length)return "";
+  const k=indep(n.s),orig=[...new Set(n.s.filter(x=>x.o).map(x=>x.o))];
+  return `<details class="x" ${open?"open":""}><summary><span class="o">GNC 360°</span><span class="n">${v.length>1?v.length+" "+esc(T("x")):esc(T("x1"))} · ${k} ${esc(T("indep"))}</span></summary><div class="xb">
+  ${orig.length?`<p class="meta">${esc(T("orig"))}: <b>${esc(orig.join(", "))}</b></p>`:""}
+  ${f.length?`<h4>${esc(T("facts"))}</h4><ul>${f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+  <h4>${esc(T("views"))}</h4>${v.length?`<div class="vw">${v.map(w=>`<div class="v"><b>${esc(w.who)}</b><p>${esc(w.sum)}</p><small>${esc([...(w.src||[])].sort(coll.compare).join(" · "))}</small></div>`).join("")}</div>`:`<p>${esc(T("noViews"))}</p>`}
+  <p class="ai">${esc(S.lang==="el"?T("ai"):T("aiT"))}</p></div></details>`;
+}
+function meta(n){const k=n.s.length;return `<p class="meta">${esc(n.t)}${k>1?` · <b>${new Set(n.s.map(x=>x.n)).size}</b> sites`:""}${n.p?` · ${esc(T("pop"))}`:""}</p>`}
+
+/* ---------- ads ---------- */
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+function adFor(slot){
+  const t=today();
+  const list=Object.entries(ads).filter(([,a])=>a.on&&a.slot===slot&&(a.img||a.imgM)&&(!a.from||a.from<=t)&&(!a.to||a.to>=t));
+  if(!list.length){
+    if(cfg.ads?.house===false)return "";
+    const em=String(cfg.ads?.email||"").trim();
+    return `<div class="slot s-${slot}"><small>${esc(T("ad"))}</small><div class="house"><span class="hl">${esc(T("hT"))}<i>.</i></span><p class="hs">${esc(T("hS"))}</p>${em?`<span class="hc">${esc(T("hC"))} ${esc(em)}</span>`:""}</div></div>`;
+  }
+  const [id,a]=list[Math.floor(Math.random()*list.length)];
+  const alt=esc(a.title||T("ad"));
+  const img=`<picture>${a.imgM?`<source media="(max-width:700px)" srcset="${esc(a.imgM)}">`:""}<img src="${esc(a.img||a.imgM)}" alt="${alt}"></picture>`;
+  return `<div class="slot s-${slot}"><small>${esc(T("ad"))}</small>`+(okUrl(a.link)?`<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored" data-ad="${esc(id)}">${img}</a>`:img)+"</div>";
+}
+function placeAd(el,slot){const h=adFor(slot);el.innerHTML=h;el.hidden=!h}
+
+/* ---------- public render ---------- */
+function renderChrome(){
+  document.documentElement.lang=S.lang;
+  if(!langsOn().includes(S.lang))S.lang="el";
+  $("langs").innerHTML=langsOn().map(l=>`<button type="button" data-l="${l}" aria-pressed="${l===S.lang}">${l.toUpperCase()}</button>`).join("");
+  const dark=document.documentElement.dataset.theme==="dark";
+  $("theme").textContent=dark?T("light"):T("dark");
+  $("adminLink").textContent=T("admin");$("adminLink").hidden=!isAdmin;
+  $("today").textContent=new Date().toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[S.lang],{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  $("slogan").textContent=T("slogan");
+  const d=new Date(updated);
+  $("upd").textContent=updated?`${T("upd")}: ${isNaN(d)?"":d.toLocaleString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[S.lang],{weekday:"long",hour:"2-digit",minute:"2-digit"})} · ${T("auto")}`:"";
+  $("q").placeholder=T("search");
+  $("sort").innerHTML=`<option value="hot">${esc(T("hot"))}</option><option value="az">${esc(T("az"))}</option>`;$("sort").value=S.sort;
+}
+function render(){
+  renderChrome();
+  if(!location.hash.startsWith("#s-"))document.title="GNC – Greek News Center";
+  if(location.hash==="#admin"){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=false;renderAdmin();return}
+  if(location.hash.startsWith("#s-")){$("site").hidden=true;$("adm").hidden=true;$("story").hidden=false;renderStory(location.hash.slice(3));return}
+  $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
+  const vis=visible();
+  $("cats").innerHTML=["",...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c?catName(c):T("all"))}</button>`).join("");
+  $("parties").innerHTML=`<span class="lbl">${esc(T("parties"))}</span>`+PARTIES.map(p=>{const k=vis.filter(n=>has(n,p)).length;return `<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.party}" ${k?"":"disabled"}>${esc(p)}<small>${k}</small></button>`}).join("");
+  if($("q").value!==S.q)$("q").value=S.q;
+  const raw=S.q.trim(),isTag=raw.startsWith("#"),q=isTag?norm(raw):raw.toLowerCase();
+  let list=vis.filter(n=>(!S.cat||n.c===S.cat)&&(!S.party||has(n,S.party))&&(!q||(isTag?[...(n.tags||[]),...(n.V.tg||[]),n.c,catName(n.c)].some(t=>norm(t).startsWith(q)):(n.V.title+" "+n.V.sum+" "+(n.tags||[]).join(" ")+" "+(n.V.tg||[]).join(" ")).toLowerCase().includes(q))));
+  list.sort(S.sort==="az"?(a,b)=>coll.compare(a.V.title,b.V.title):(a,b)=>(b.h+indep(b.s)*3)-(a.h+indep(a.s)*3));
+  placeAd($("ad-top"),"top");
+  if(!data.length){$("lead").innerHTML="";$("grid").innerHTML="";return}
+  if(!list.length){$("lead").innerHTML="";$("grid").innerHTML=`<p class="empty">${esc(T("empty"))}</p>`;return}
+  const [f,...rest]=list;
+  const pop=vis.filter(n=>n.p).sort((a,b)=>b.h-a.h).slice(0,5);
+  const sideAd=adFor("side");
+  $("lead").innerHTML=`<article class="hero">${pic(f,1)}<h2><a class="tl" href="#s-${esc(f.id)}">${esc(f.V.title)}</a></h2>${f.showSum?`<p>${esc(f.V.sum)}</p>`:""}${meta(f)}${tagHtml(f)}${srcHtml(f.s)}${x360(f)}</article>
+  <aside class="pop"><h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${esc([...new Set(n.s.map(x=>x.n))].sort(coll.compare).join(" · "))}</small></div></li>`).join("")}</ol>${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
+  const mid=adFor("mid");
+  $("grid").innerHTML=rest.map((n,i)=>(i===6&&mid?`<div class="ad">${mid}</div>`:"")+`<article class="card">${pic(n)}<h3><a class="tl" href="#s-${esc(n.id)}">${esc(n.V.title)}</a></h3>${n.showSum?`<p>${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${srcHtml(n.s)}${x360(n)}</article>`).join("");
+  $("fcols").innerHTML=`<div><div class="flogo">GNC<svg class="sig fs" viewBox="0 0 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5" style="fill:#ff4d63"/><path class="w1" d="M19 15a14 14 0 0 1 0 22" style="stroke:#ff4d63"/><path class="w2" d="M27 7a25 25 0 0 1 0 38" style="stroke:#ff4d63"/></svg></div><p>${esc(T("slogan"))}</p></div><div><h3>${esc(T("how"))}</h3><p>${esc(T("howT"))}</p><p>${esc(T("howT2"))}</p></div><div><h3>${esc(T("srcs"))}</h3>${Object.entries(GROUPS).sort(byName).map(([g,l])=>`<p><b>${esc(S.lang==="el"?g:(GT[S.lang]||{})[g]||g)}:</b> ${esc(l.filter(x=>rightOf(x[0])!=="off").map(x=>x[0]).join(" · "))}</p>`).join("")}</div>`;
+}
+
+function renderStory(id){
+  const vis=visible(),n=vis.find(x=>x.id===id),st=$("story");
+  if(!n){st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a><p class="empty">${esc(data.length?T("nf"):"…")}</p>`;return}
+  const dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}};
+  const m=new Map();n.s.forEach(x=>{if(!m.has(x.n))m.set(x.n,x.u)});
+  const rel=vis.filter(x=>x.id!==n.id&&(x.c===n.c||(x.tags||[]).some(t=>has(n,t)))).sort((a,b)=>b.h-a.h).slice(0,4);
+  st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a>${pic(n,1)}<h1>${esc(n.V.title)}</h1>${n.showSum?`<p class="lede">${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${x360(n,1)}
+  <div class="rd"><h3>${esc(T("read"))}</h3><p>${esc(T("readT"))}</p>${[...m].sort(byName).map(([nm,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(nm)}<small>${esc(dom(u))} ↗</small></a>`).join("")}</div>
+  ${rel.length?`<div class="rel"><h3>${esc(T("rel"))}</h3>${rel.map(x=>`<a href="#s-${esc(x.id)}">${esc(x.V.title)}</a>`).join("")}</div>`:""}`;
+  document.title=n.V.title+" – GNC";
+}
+/* ---------- admin ---------- */
+const SECS={
+"Αυτοματισμοί":"Συχνότητα συλλογής ειδήσεων",
+"Δικαιώματα πηγών":"Έλεγχος επιτρεπόμενης χρήσης",
+"Διαφημίσεις":"Διαχείριση θέσεων",
+"Ειδήσεις":"Επεξεργασία, απόκρυψη, φωτογραφίες",
+"Έλεγχος περιεχομένου":"Έγκριση ευαίσθητων δημοσιευμάτων",
+"Εμφάνιση":"Χρώματα και θέμα",
+"Μεταφράσεις":"Έλεγχος και διορθώσεις",
+"Ρυθμίσεις AI και κόστος":"Γλώσσες, GNC 360°, κατανάλωση",
+"Στατιστικά":"Θέματα, πηγές, hashtags"};
+const SECORDER=Object.keys(SECS).sort(coll.compare);
+const RUNS=[0,6,8,10,12,14,16,18,20,22];const nextRun=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());const h=+p.find(x=>x.type==="hour").value,m=+p.find(x=>x.type==="minute").value,now=h*60+m;const nx=RUNS.find(r=>r*60+37>now);return String(nx??0).padStart(2,"0")+":37"};
+const el=n=>(n.L&&n.L.el)||{};
+function renderAdmin(){
+  const a=$("adm");
+  if(!isAdmin){a.innerHTML=`<p><a href="#">← Επιστροφή στις ειδήσεις</a></p><h2>Διαχείριση GNC</h2>${me?`<p class="note">Είστε συνδεδεμένοι ως ${esc(me)}, που δεν έχει δικαίωμα διαχείρισης.</p><p><button class="b" data-act="logout">Αποσύνδεση</button></p>`:`<div class="f"><label>Email διαχειριστή<input id="lgEmail" type="email" autocomplete="email"></label><div><button class="b p" data-act="login">Στείλτε μου σύνδεσμο εισόδου</button></div><small style="color:var(--mute)">Θα λάβετε email με σύνδεσμο· πατώντας τον μπαίνετε στη Διαχείριση.</small></div>`}`;return}
+  const pend=data.filter(n=>n.sens&&!(edits[n.id]||{}).ok&&!(edits[n.id]||{}).hidden).length;
+  a.innerHTML=`<p style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><a href="#">← Επιστροφή στις ειδήσεις</a><span style="font-size:14px;color:var(--mute)">${esc(me)} <button class="b" data-act="logout">Αποσύνδεση</button></span></p><div class="adm"><div class="side">${SECORDER.map(s=>`<button type="button" data-sec="${esc(s)}" aria-pressed="${s===S.sec}">${esc(s)}${s==="Έλεγχος περιεχομένου"&&pend?` (${pend})`:""}</button>`).join("")}</div><div class="pane"><h2>${esc(S.sec)}</h2><p class="lead2">${esc(SECS[S.sec])}</p>${(PANES[S.sec]||(()=>""))()}</div></div>`;
+}
+const PANES={
+"Ειδήσεις":()=>[...data].sort((x,y)=>coll.compare(el(x).title||"",el(y).title||"")).map(n=>{const e=edits[n.id]||{};const ed=S.editId===n.id;return `<div class="row">${e.img?`<img class="thumb" src="${esc(e.img)}" alt="">`:""}<div class="t">${esc((e.L?.el?.title)||el(n).title)}<small>${esc(n.c)} · ${esc(n.t)}${e.hidden?" · Κρυφή":""}${n.sens&&!e.ok?" · Αναμένει έγκριση":""}</small></div><button class="b" data-act="toggleHide" data-id="${esc(n.id)}">${e.hidden?"Εμφάνιση":"Απόκρυψη"}</button><button class="b" data-act="edit" data-id="${esc(n.id)}">${ed?"Κλείσιμο":"Επεξεργασία"}</button></div>${ed?`<div class="f"><label>Τίτλος<input id="eTitle" value="${esc((e.L?.el?.title)||el(n).title)}"></label><label>Περίληψη<textarea id="eSum">${esc((e.L?.el?.sum)||el(n).sum)}</textarea></label><label>Φωτογραφία (δική σας ή με άδεια χρήσης)<input id="eImg" type="file" accept="image/*"></label><div><button class="b p" data-act="saveEdit" data-id="${esc(n.id)}">Αποθήκευση</button> ${e.img?`<button class="b d" data-act="rmImg" data-id="${esc(n.id)}">Αφαίρεση φωτογραφίας</button>`:""}</div></div>`:""}`}).join("")||'<p class="note">Δεν υπάρχουν ειδήσεις ακόμη.</p>',
+"Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"Πάνω από τις ειδήσεις",mid:"Ανάμεσα στις ειδήσεις",side:"Πλάι, κάτω από τα πιο διαβασμένα"};const SZ={top:["970×90","320×100"],mid:["728×90","300×250"],side:["300×250","300×250"]};const h=cfg.ads||{};
+  return `<h3>Μεγέθη banner</h3><div class="bars" style="margin-bottom:14px">${Object.entries(slots).map(([k,v])=>`<div style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(v)}</span><span><b>PC</b> ${SZ[k][0]} · <b>Κινητό</b> ${SZ[k][1]}</span></div>`).join("")}</div>
+  <div class="f"><b>Έτοιμα banner GNC</b><label style="display:flex;gap:8px;align-items:center"><input id="hOn" type="checkbox" ${h.house!==false?"checked":""} style="min-height:auto"> Δείξε «Διαφημιστείτε στο GNC» όπου δεν υπάρχει διαφήμιση</label><label>Email επικοινωνίας για διαφημιστές (προαιρετικό)<input id="hEmail" type="email" value="${esc(h.email||"")}"></label><div><button class="b p" data-act="saveHouse">Αποθήκευση</button></div></div>
+  <p class="note">Αν απενεργοποιήσετε τα έτοιμα banner, οι κενές θέσεις μένουν κρυφές. Δεν υπάρχουν αναδυόμενες διαφημίσεις.</p>
+  <div class="f"><b>${S.adEdit?"Επεξεργασία διαφήμισης":"Νέα διαφήμιση"}</b><label>Όνομα<input id="adTitle" value="${esc(a.title||"")}"></label><div class="two"><label>Θέση<select id="adSlot">${Object.entries(slots).map(([k,v])=>`<option value="${k}" ${a.slot===k?"selected":""}>${esc(v)}</option>`).join("")}</select></label><label>Σύνδεσμος (https://)<input id="adLink" value="${esc(a.link||"")}"></label></div><div class="two"><label>Από<input id="adFrom" type="date" value="${esc(a.from||"")}"></label><label>Έως<input id="adTo" type="date" value="${esc(a.to||"")}"></label></div><div class="two"><label>Banner για PC ${a.img?"(κενό = μένει το ίδιο)":""}<input id="adFile" type="file" accept="image/*"></label><label>Banner για κινητό ${a.imgM?"(κενό = μένει το ίδιο)":""}<input id="adFileM" type="file" accept="image/*"></label></div><small style="color:var(--mute)">Αν ανεβάσετε μόνο ένα, θα εμφανίζεται και στις δύο συσκευές.</small><label style="display:flex;gap:8px;align-items:center"><input id="adOn" type="checkbox" ${a.on!==false?"checked":""} style="min-height:auto"> Ενεργή</label><div><button class="b p" data-act="saveAd">Αποθήκευση</button> ${S.adEdit?`<button class="b" data-act="newAd">Νέα</button>`:""}</div></div>
+  ${Object.entries(ads).sort((x,y)=>coll.compare(x[1].title||"",y[1].title||"")).map(([id,a])=>`<div class="row">${a.img?`<img class="thumb" src="${esc(a.img)}" alt="PC">`:""}${a.imgM?`<img class="thumb" style="width:40px" src="${esc(a.imgM)}" alt="Κινητό">`:""}<div class="t">${esc(a.title||"Χωρίς όνομα")}<small>${esc(slots[a.slot]||"")} · ${esc(a.from||"…")} έως ${esc(a.to||"…")} · ${a.on?"Ενεργή":"Ανενεργή"} · Κλικ: ${clicks[id]||0}</small></div><button class="b" data-act="editAd" data-id="${esc(id)}">Επεξεργασία</button><button class="b d" data-act="delAd" data-id="${esc(id)}">Διαγραφή</button></div>`).join("")||'<p class="note">Δεν έχετε ανεβάσει ακόμη διαφήμιση.</p>'}
+  <p class="note">Τα κλικ κάθε διαφήμισης μετρώνται αυτόματα.</p>`},
+"Έλεγχος περιεχομένου":()=>{const l=data.filter(n=>n.sens);return `<p class="note">Ειδήσεις με ευαίσθητο περιεχόμενο (π.χ. ανήλικοι, θάνατοι, εγκλήματα) δεν δημοσιεύονται μέχρι να τις εγκρίνετε.</p>`+(l.map(n=>{const e=edits[n.id]||{};return `<div class="row"><div class="t">${esc(el(n).title)}<small>${esc(el(n).sum)} · ${e.ok?"Εγκρίθηκε":e.hidden?"Απορρίφθηκε":"Αναμένει έγκριση"}</small></div><button class="b p" data-act="approve" data-id="${esc(n.id)}">Έγκριση</button><button class="b d" data-act="reject" data-id="${esc(n.id)}">Απόρριψη</button></div>`}).join("")||'<p class="note">Δεν υπάρχουν ευαίσθητα δημοσιεύματα σε αναμονή.</p>')},
+"Μεταφράσεις":()=>`<div class="f" style="max-width:none;background:none;padding:0"><label>Γλώσσα<select id="tlang">${[["en","English"],["es","Español"],["fr","Français"]].map(([k,v])=>`<option value="${k}" ${S.tlang===k?"selected":""}>${v}</option>`).join("")}</select></label></div>`+[...data].sort((x,y)=>coll.compare(el(x).title||"",el(y).title||"")).map(n=>{const e=edits[n.id]?.L?.[S.tlang]||{};const o=n.L?.[S.tlang]||{};return `<div class="f" style="max-width:none"><small>${esc(el(n).title)}</small><label>Τίτλος<input data-tt="${esc(n.id)}" value="${esc(e.title||o.title||"")}"></label><label>Περίληψη<textarea data-ts="${esc(n.id)}">${esc(e.sum||o.sum||"")}</textarea></label><div><button class="b p" data-act="saveTr" data-id="${esc(n.id)}">Αποθήκευση διόρθωσης</button>${e.title||e.sum?" <small>Διορθωμένο</small>":""}</div></div>`}).join(""),
+"Ρυθμίσεις AI και κόστος":()=>{const ai=cfg.ai||{};return `<div class="kv"><div><b>10</b>ενημερώσεις την ημέρα</div><div><b>${langsOn().length}</b>γλώσσες</div><div><b>${ALLSRC.length}</b>πηγές</div></div>
+  <div class="f"><b>Γλώσσες στο site</b>${[["en","English"],["es","Español"],["fr","Français"]].map(([k,v])=>`<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" data-langon="${k}" ${ai.langs?.[k]!==false?"checked":""} style="min-height:auto"> ${v}</label>`).join("")}<label style="display:flex;gap:8px;align-items:center"><input type="checkbox" id="aiX" ${ai.x360!==false?"checked":""} style="min-height:auto"> Εμφάνιση GNC 360°</label><div><button class="b p" data-act="saveAi">Αποθήκευση</button></div></div>
+  <p class="note">Κάθε ενημέρωση εκτελείται από το Claude και μετράει στα όρια χρήσης του λογαριασμού σας· δεν υπάρχει ξεχωριστή χρέωση ανά ενημέρωση. Λιγότερες γλώσσες ή αραιότερη ενημέρωση μειώνουν την κατανάλωση. Για ένα δημόσιο site με πολλή κίνηση θα χρειαστεί δικός σας server και API, με κόστος ανάλογο του όγκου.</p>`},
+"Στατιστικά":()=>{const vis=visible();const cnt=(arr)=>{const m={};arr.forEach(k=>m[k]=(m[k]||0)+1);return Object.entries(m).sort((a,b)=>b[1]-a[1]||coll.compare(a[0],b[0]))};const bars=(l)=>{const mx=Math.max(1,...l.map(x=>x[1]));return `<div class="bars">${l.map(([k,v])=>`<div><span>${esc(k)}</span><i style="width:${v/mx*100}%"></i><span>${v}</span></div>`).join("")}</div>`};
+  return `<div class="kv"><div><b>${vis.length}</b>δημοσιευμένες ειδήσεις</div><div><b>${new Set(data.flatMap(n=>n.s.map(x=>x.n))).size}</b>πηγές σήμερα</div><div><b>${data.filter(n=>(n.L?.el?.views||[]).length>1).length}</b>θέματα με πολλές οπτικές</div></div><h3>Ειδήσεις ανά κατηγορία</h3>${bars(cnt(vis.map(n=>n.c)))}<h3>Πηγές με τα περισσότερα θέματα</h3>${bars(cnt(data.flatMap(n=>[...new Set(n.s.map(x=>x.n))])).slice(0,10))}<h3>Δημοφιλέστερα hashtags</h3>${bars(cnt(data.flatMap(n=>n.tags||[])).slice(0,10))}<p class="note">Οι επισκέψεις ανά σελίδα θα μετρώνται όταν το site μεταφερθεί στο δικό του domain με εργαλείο στατιστικών.</p>`},
+"Αυτοματισμοί":()=>`<div class="kv"><div><b>2 ώρες</b>συχνότητα συλλογής</div><div><b>${esc(nextRun())}</b>επόμενη ενημέρωση</div><div><b>${updated?new Date(updated).toLocaleTimeString("el-GR",{hour:"2-digit",minute:"2-digit"}):"–"}</b>τελευταία ενημέρωση</div></div><p class="note">Η συλλογή γίνεται αυτόματα κάθε 2 ώρες, στις 06:37, 08:37 … 22:37 και 00:37 (ώρα Ελλάδας). Από 01:00 έως 06:00 σταματά. Για έκτακτη ενημέρωση ή αλλαγή συχνότητας, ζητήστε το από το Claude.</p>`,
+"Εμφάνιση":()=>{const l=cfg.look||{};return `<div class="f"><div class="two"><label>Κύριο χρώμα (λογότυπο)<input id="lkNavy" type="color" value="${esc(l.navy||"#0b2a5b")}"></label><label>Χρώμα λεπτομερειών<input id="lkRed" type="color" value="${esc(l.red||"#c8102e")}"></label></div><label>Προεπιλεγμένο θέμα<select id="lkTheme"><option value="light" ${l.theme!=="dark"?"selected":""}>Ανοιχτόχρωμο</option><option value="dark" ${l.theme==="dark"?"selected":""}>Σκούρο</option></select></label><div><button class="b p" data-act="saveLook">Αποθήκευση</button> <button class="b" data-act="resetLook">Επαναφορά</button></div></div><p class="note">Ο επισκέπτης μπορεί πάντα να αλλάξει θέμα με ένα πάτημα από την πάνω μπάρα.</p>`},
+"Δικαιώματα πηγών":()=>`<p class="note">Ορίστε τι επιτρέπεται να δείχνει το GNC από κάθε πηγή. Οι αλλαγές ισχύουν αμέσως στο site και στην επόμενη αυτόματη συλλογή.</p>`+Object.entries(GROUPS).sort(byName).map(([g,l])=>`<h3>${esc(g)}</h3>`+l.map(([n,d])=>`<div class="row"><div class="t">${esc(n)}<small>${esc(d)}</small></div><select class="b" data-right="${esc(n)}"><option value="full" ${rightOf(n)==="full"?"selected":""}>Τίτλος, περίληψη, σύνδεσμος</option><option value="title" ${rightOf(n)==="title"?"selected":""}>Μόνο τίτλος και σύνδεσμος</option><option value="off" ${rightOf(n)==="off"?"selected":""}>Εξαίρεση</option></select></div>`).join("")).join("")};
+
+async function saveEdit(id,patch){
+  if(!db){toast("Η αποθήκευση δεν είναι διαθέσιμη εδώ.");return false}
+  const cur=JSON.parse(JSON.stringify(edits[id]||{}));
+  const next=Object.assign(cur,patch);
+  try{const {error}=await SB.from("edits").upsert({id,data:next,updated_at:new Date().toISOString()});if(error)throw error;edits[id]=next;toast("Αποθηκεύτηκε");return true}catch(e){toast("Η αποθήκευση απέτυχε");return false}
+}
+async function saveCfg(name,val){
+  if(!db){toast("Η αποθήκευση δεν είναι διαθέσιμη εδώ.");return}
+  try{const {error}=await SB.from("config").upsert({key:name,data:val,updated_at:new Date().toISOString()});if(error)throw error;cfg[name]=val;applyLook();toast("Αποθηκεύτηκε");render()}catch(e){toast("Η αποθήκευση απέτυχε")}
+}
+async function upload(input){
+  const f=input?.files?.[0];if(!f)return null;
+  if(!SB||!isAdmin){toast("Παρακαλούμε συνδεθείτε ως διαχειριστής.");return null}
+  try{const ext=(f.name.split(".").pop()||"jpg").toLowerCase().replace(/[^a-z0-9]/g,"");const path=Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,8)+"."+ext;const {error}=await SB.storage.from("media").upload(path,f,{contentType:f.type,upsert:false});if(error)throw error;return SB.storage.from("media").getPublicUrl(path).data.publicUrl}catch(e){toast("Το ανέβασμα απέτυχε: "+(e?.message||""));return null}
+}
+document.addEventListener("click",async e=>{
+  const t=e.target.closest("[data-tag],[data-c],[data-p],[data-l],[data-sec],[data-act],[data-ad]");
+  if(!t)return;
+  if(t.dataset.ad){const id=t.dataset.ad;if(SB)SB.rpc("ad_click",{ad_id:id}).then(()=>{},()=>{});return}
+  if(t.dataset.tag!==undefined){S.q=hash(t.dataset.tag);if(location.hash.startsWith("#s-")){location.hash="";return}render();scrollTo({top:0,behavior:"smooth"});return}
+  if(t.dataset.c!==undefined){S.cat=t.dataset.c;render();return}
+  if(t.dataset.p!==undefined){S.party=S.party===t.dataset.p?"":t.dataset.p;render();return}
+  if(t.dataset.l){S.lang=t.dataset.l;store.set("gnc-lang",S.lang);render();return}
+  if(t.dataset.sec){S.sec=t.dataset.sec;S.editId="";render();return}
+  const id=t.dataset.id,act=t.dataset.act;
+  if(act==="toggleHide"){await saveEdit(id,{hidden:!(edits[id]||{}).hidden});render()}
+  else if(act==="edit"){S.editId=S.editId===id?"":id;render()}
+  else if(act==="saveEdit"){const img=await upload($("eImg"));const L=JSON.parse(JSON.stringify((edits[id]||{}).L||{}));L.el={title:$("eTitle").value.trim(),sum:$("eSum").value.trim()};const p={L};if(img)p.img=img;if(await saveEdit(id,p)){S.editId="";render()}}
+  else if(act==="rmImg"){const cur=JSON.parse(JSON.stringify(edits[id]||{}));delete cur.img;edits[id]={};await saveEdit(id,cur);render()}
+  else if(act==="approve"){await saveEdit(id,{ok:true,hidden:false});render()}
+  else if(act==="reject"){await saveEdit(id,{ok:false,hidden:true});render()}
+  else if(act==="saveTr"){const L=JSON.parse(JSON.stringify((edits[id]||{}).L||{}));L[S.tlang]={title:document.querySelector(`[data-tt="${CSS.escape(id)}"]`).value.trim(),sum:document.querySelector(`[data-ts="${CSS.escape(id)}"]`).value.trim()};await saveEdit(id,{L});render()}
+  else if(act==="saveAi"){const langs={};document.querySelectorAll("[data-langon]").forEach(c=>langs[c.dataset.langon]=c.checked);await saveCfg("ai",{langs,x360:$("aiX").checked})}
+  else if(act==="saveLook"){await saveCfg("look",{navy:$("lkNavy").value,red:$("lkRed").value,theme:$("lkTheme").value})}
+  else if(act==="resetLook"){await saveCfg("look",{})}
+  else if(act==="saveHouse"){const em=$("hEmail").value.trim();await saveCfg("ads",{house:$("hOn").checked,email:em})}
+  else if(act==="login"){const em=$("lgEmail").value.trim();if(!/^\S+@\S+\.\S+$/.test(em)){toast("Παρακαλούμε γράψτε ένα έγκυρο email");return}if(!SB)return;const {error}=await SB.auth.signInWithOtp({email:em,options:{emailRedirectTo:location.origin+"/#admin",shouldCreateUser:true}});toast(error?"Η αποστολή απέτυχε: "+error.message:"Σας στείλαμε email με τον σύνδεσμο εισόδου.")}
+  else if(act==="logout"){if(SB)await SB.auth.signOut();isAdmin=false;me="";render()}
+  else if(act==="newAd"){S.adEdit="";render()}
+  else if(act==="editAd"){S.adEdit=id;render();scrollTo({top:0,behavior:"smooth"})}
+  else if(act==="delAd"){if(!db)return;try{const {error}=await SB.from("ads").delete().eq("id",id);if(error)throw error;delete ads[id];if(S.adEdit===id)S.adEdit="";toast("Διαγράφηκε");render()}catch(err){toast("Η διαγραφή απέτυχε")}}
+  else if(act==="saveAd"){
+    if(!db){toast("Η αποθήκευση δεν είναι διαθέσιμη εδώ.");return}
+    const link=$("adLink").value.trim();
+    if(link&&!okUrl(link)){toast("Ο σύνδεσμος πρέπει να ξεκινά με https://");return}
+    const old=ads[S.adEdit]||{};const img=await upload($("adFile"))||old.img||"";const imgM=await upload($("adFileM"))||old.imgM||"";
+    if(!img&&!imgM){toast("Παρακαλούμε επιλέξτε εικόνα banner");return}
+    const aid=S.adEdit||("ad"+Date.now().toString(36));
+    const val={title:$("adTitle").value.trim(),slot:$("adSlot").value,link,from:$("adFrom").value,to:$("adTo").value,on:$("adOn").checked,img,imgM};
+    try{const {error}=await SB.from("ads").upsert({id:aid,title:val.title,slot:val.slot,link:val.link,date_from:val.from||null,date_to:val.to||null,active:val.on,img:val.img,img_m:val.imgM,updated_at:new Date().toISOString()});if(error)throw error;ads[aid]=val;S.adEdit="";toast("Αποθηκεύτηκε");render()}catch(err){toast("Η αποθήκευση απέτυχε")}
+  }
+});
+document.addEventListener("change",async e=>{
+  const t=e.target;
+  if(t.id==="tlang"){S.tlang=t.value;render()}
+  else if(t.dataset.right){const r=Object.assign({},cfg.rights,{[t.dataset.right]:t.value});await saveCfg("rights",r)}
+  else if(t.id==="sort"){S.sort=t.value;render()}
+});
+$("q").addEventListener("input",()=>{S.q=$("q").value;render()});
+$("theme").addEventListener("click",()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;store.set("gnc-theme",d);render()});
+addEventListener("hashchange",()=>{render();scrollTo(0,0)});
+
+function applyLook(){
+  const l=cfg.look||{},r=document.documentElement.style;
+  l.navy?r.setProperty("--navy",l.navy):r.removeProperty("--navy");
+  l.red?r.setProperty("--red",l.red):r.removeProperty("--red");
+  if(!store.get("gnc-theme"))document.documentElement.dataset.theme=l.theme==="dark"?"dark":"light";
+}
+document.documentElement.dataset.theme=store.get("gnc-theme")||"light";
+
+async function load(){
+  try{
+    const r=await fetch("news.json?ts="+Date.now(),{cache:"no-store"});
+    const j=await r.json();
+    if(j.updated===ver)return;
+    ver=j.updated;updated=j.updated;
+    data=(j.items||[]).filter(n=>n&&n.id&&n.L&&Array.isArray(n.s));
+    render();
+  }catch(e){if(!data.length){$("upd").textContent=T("loadErr")}}
+}
+async function loadDb(){
+  if(!SB)return;
+  try{
+    const [a,e,c]=await Promise.all([SB.from("ads").select("*"),SB.from("edits").select("*"),SB.from("config").select("*")]);
+    if(!a.error){ads={};clicks={};a.data.forEach(r=>{ads[r.id]={title:r.title||"",slot:r.slot,link:r.link||"",from:r.date_from||"",to:r.date_to||"",on:r.active,img:okUrl(r.img)?r.img:"",imgM:okUrl(r.img_m)?r.img_m:""};clicks[r.id]=r.clicks||0})}
+    if(!e.error){edits={};e.data.forEach(r=>{const d=Object.assign({},r.data);if(d.img&&!okUrl(d.img))delete d.img;edits[r.id]=d})}
+    if(!c.error){const m={};c.data.forEach(r=>m[r.key]=r.data||{});cfg={look:m.look||{},rights:m.rights||{},ai:m.ai||{},ads:m.ads||{}};applyLook()}
+  }catch(err){}
+  render();
+}
+async function connect(){
+  if(!SB){render();return}
+  const setUser=sess=>{me=sess?.user?.email||"";isAdmin=me.toLowerCase()===ADMIN};
+  try{const {data}=await SB.auth.getSession();setUser(data.session)}catch(e){}
+  SB.auth.onAuthStateChange((_ev,sess)=>{setUser(sess);render()});
+  await loadDb();
+}
+const start=d=>{if(d&&d.lang)Object.assign(S,d);load();connect();setInterval(()=>{load();loadDb()},10*60*1000)};
+start({});
+}
+</script>
+</body>
+</html>
