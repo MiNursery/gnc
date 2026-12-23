@@ -747,7 +747,7 @@ function adFor(slot){
   const t=today();
   const list=Object.entries(ads).filter(([,a])=>a.on&&a.slot===slot&&(a.img||a.imgM)&&(!a.from||a.from<=t)&&(!a.to||a.to>=t));
   if(!list.length){
-    if(cfg.ads?.house===false||slot!=="mid")return "";
+    if(cfg.ads?.house===false||!["mid","railL","railR"].includes(slot))return "";
     const em=String(cfg.ads?.email||"").trim();
     return `<div class="slot s-${slot}"><small>${esc(T("ad"))}</small><div class="house"><span class="hl">${esc(T("hT"))}<i>.</i></span><p class="hs">${esc(T("hS"))}</p>${em?`<span class="hc">${esc(T("hC"))} ${esc(em)}</span>`:""}</div></div>`;
   }
@@ -755,7 +755,8 @@ function adFor(slot){
   const alt=esc(a.title||T("ad"));
   const img=`<picture>${a.imgM?`<source media="(max-width:700px)" srcset="${esc(a.imgM)}">`:""}<img src="${esc(a.img||a.imgM)}" alt="${alt}"></picture>`;
   return `<div class="slot s-${slot}"><small>${esc(T("ad"))}</small>`+(okUrl(a.link)?`<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored" data-ad="${esc(id)}">${img}</a>`:img)+"</div>";
-}
+}window.gncAdFor=adFor;
+
 function placeAd(el,slot){const h=adFor(slot);el.innerHTML=h;el.hidden=!h}
 
 /* ---------- ροή τίτλων ---------- */
@@ -961,7 +962,7 @@ function renderAdmin(){
 }
 const PANES={
 "Ειδήσεις":()=>[...data].sort((x,y)=>coll.compare(el(x).title||"",el(y).title||"")).map(n=>{const e=edits[n.id]||{};const ed=S.editId===n.id;return `<div class="row">${e.img?`<img class="thumb" src="${esc(e.img)}" alt="">`:""}<div class="t">${esc((e.L?.el?.title)||el(n).title)}<small>${esc(n.c)} · ${esc(n.t)}${e.hidden?" · Κρυφή":""}${n.sens&&!e.ok?" · Αναμένει έγκριση":""}</small></div><button class="b" data-act="toggleHide" data-id="${esc(n.id)}">${e.hidden?"Εμφάνιση":"Απόκρυψη"}</button><button class="b" data-act="edit" data-id="${esc(n.id)}">${ed?"Κλείσιμο":"Επεξεργασία"}</button></div>${ed?`<div class="f"><label>Τίτλος<input id="eTitle" value="${esc((e.L?.el?.title)||el(n).title)}"></label><label>Περίληψη<textarea id="eSum">${esc((e.L?.el?.sum)||el(n).sum)}</textarea></label><label>Φωτογραφία (δική σας ή με άδεια χρήσης)<input id="eImg" type="file" accept="image/*"></label><div><button class="b p" data-act="saveEdit" data-id="${esc(n.id)}">Αποθήκευση</button> ${e.img?`<button class="b d" data-act="rmImg" data-id="${esc(n.id)}">Αφαίρεση φωτογραφίας</button>`:""}</div></div>`:""}`}).join("")||'<p class="note">Δεν υπάρχουν ειδήσεις ακόμη.</p>',
-"Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"Πάνω από τις ειδήσεις",mid:"Ανάμεσα στις ειδήσεις",side:"Πλάι, κάτω από τα πιο διαβασμένα"};const SZ={top:["970×90","320×100"],mid:["728×90","300×250"],side:["300×250","300×250"]};const h=cfg.ads||{};
+"Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"Πάνω από τις ειδήσεις",mid:"Ανάμεσα στις ειδήσεις",side:"Πλάι, κάτω από τα πιο διαβασμένα",railL:"Κάθετο αριστερά (στα κενά της οθόνης)",railR:"Κάθετο δεξιά (στα κενά της οθόνης)"};const SZ={top:["970×90","320×100"],mid:["728×90","300×250"],side:["300×250","300×250"],railL:["160×600","300×250 μέσα στις ειδήσεις"],railR:["160×600","300×250 μέσα στις ειδήσεις"]};const h=cfg.ads||{};
   return `<h3>Μεγέθη banner</h3><div class="bars" style="margin-bottom:14px">${Object.entries(slots).map(([k,v])=>`<div style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(v)}</span><span><b>PC</b> ${SZ[k][0]} · <b>Κινητό</b> ${SZ[k][1]}</span></div>`).join("")}</div>
   <div class="f"><b>Έτοιμα banner GNC</b><label style="display:flex;gap:8px;align-items:center"><input id="hOn" type="checkbox" ${h.house!==false?"checked":""} style="min-height:auto"> Δείξε «Διαφημιστείτε στο GNC» όπου δεν υπάρχει διαφήμιση</label><label>Email επικοινωνίας για διαφημιστές (προαιρετικό)<input id="hEmail" type="email" value="${esc(h.email||"")}"></label><div><button class="b p" data-act="saveHouse">Αποθήκευση</button></div></div>
   <p class="note">Αν απενεργοποιήσετε τα έτοιμα banner, οι κενές θέσεις μένουν κρυφές. Δεν υπάρχουν αναδυόμενες διαφημίσεις.</p>
@@ -1127,6 +1128,17 @@ start({});
 .otd .od{position:absolute;right:22px;bottom:12px;display:flex;gap:6px}.otd .od i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.otd .od i.on{background:#fff}
 .otd button{position:absolute;inset:0;background:none;border:0;cursor:pointer}
 @media(max-width:860px){.otd{grid-template-columns:1fr;gap:8px;padding:18px 18px 30px;min-height:0}.otd h4{border:0;padding:0;flex-direction:row;justify-content:space-between;align-items:center}.otd h4 b{font-size:15px}.otd .oy{font-size:44px}.otd p{font-size:15.5px}}
+</style>
+<style>
+.rail{position:fixed;z-index:4;display:none}
+.rail.on{display:block}
+.rail .slot{margin:0}.rail small{display:block;font-size:10px;color:var(--mute);text-align:center;margin-bottom:3px;letter-spacing:.06em;text-transform:uppercase}
+.rail img{display:block;width:100%;height:auto;border-radius:4px}
+.rail .house{aspect-ratio:160/600;flex-direction:column;gap:14px;padding:18px 10px}
+.rail .house .hl{font-size:20px;line-height:1.15}
+.rail .house .hs{display:block;font-size:13px}
+.railm{margin:6px 0 18px;grid-column:1/-1}.railm img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:4px}
+.railm small{display:block;font-size:10px;color:var(--mute);text-align:center;margin-bottom:3px;letter-spacing:.06em;text-transform:uppercase}
 </style>
 <div id="ck" class="gx" role="dialog" aria-live="polite" aria-label="Cookies" hidden></div>
 <div id="inst" class="gx" role="dialog" aria-label="Εγκατάσταση εφαρμογής" hidden></div>
@@ -1320,6 +1332,37 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
   draw(box);clearInterval(tm);tm=setInterval(()=>{const b=document.querySelector(".otd");if(b&&!paused&&!document.hidden){k++;draw(b)}},10000)}
  let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(place,120)}).observe(document.body,{childList:true,subtree:true});
  new MutationObserver(()=>{const b=document.querySelector(".otd");if(b){b.remove();place()}}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+})();
+</script>
+<script>
+/* ---------- κάθετα banner στα κενά δεξιά/αριστερά (μόνο σε φαρδιές οθόνες· στο κινητό γίνονται banner μέσα στις ειδήσεις) ---------- */
+(()=>{
+ const mk=id=>{const d=document.createElement("aside");d.className="rail";d.id=id;d.setAttribute("aria-label","Διαφήμιση");document.body.appendChild(d);return d};
+ const L=mk("railL"),R=mk("railR");let last={};
+ const ref=()=>document.querySelector("main.wrap")||document.querySelector(".lead")||document.querySelector("#top .mast");
+ const at={};const fill=(el,slot)=>{const f=window.gncAdFor;if(!f)return false;if(last[slot]===undefined||Date.now()-(at[slot]||0)>90000){const h=f(slot);at[slot]=Date.now();if(last[slot]!==h){el.innerHTML=h;last[slot]=h}}return !!last[slot]};
+ function lay(){
+  const m=ref();if(!m||!window.gncAdFor){L.classList.remove("on");R.classList.remove("on");return}
+  const r=m.getBoundingClientRect();const cs=getComputedStyle(m);const left=r.left+parseFloat(cs.paddingLeft||0),right=r.right-parseFloat(cs.paddingRight||0);
+  const gap=Math.min(left,innerWidth-right);const w=Math.min(160,Math.floor(gap-24));
+  const adm=location.hash.startsWith("#admin");
+  if(w>=120&&!adm){
+   const top=Math.max(16,(document.getElementById("top")?.getBoundingClientRect().bottom||0)+16);
+   const hL=fill(L,"railL"),hR=fill(R,"railR");
+   [[L,hL,left-w-12],[R,hR,right+12]].forEach(([el,has,x])=>{el.style.width=w+"px";el.style.left=Math.round(x)+"px";el.style.top=Math.round(top)+"px";el.classList.toggle("on",has)});
+   document.querySelectorAll(".railm").forEach(x=>x.remove());
+  }else{
+   L.classList.remove("on");R.classList.remove("on");
+   /* στενή οθόνη: μόνο πραγματικές διαφημίσεις, ως banner μέσα στη ροή μετά την 6η είδηση */
+   const cards=[...document.querySelectorAll("article.card")];if(cards.length<7||adm)return;
+   if(document.querySelector(".railm"))return;
+   const f=window.gncAdFor;const parts=["railL","railR"].map(s=>f(s)).filter(h=>h&&!h.includes('class="house"'));
+   if(!parts.length)return;const b=document.createElement("div");b.className="railm";b.innerHTML=parts[0];cards[5].after(b);
+  }}
+ let t=0;const q=()=>{cancelAnimationFrame(t);t=requestAnimationFrame(lay)};
+ addEventListener("resize",q);addEventListener("scroll",q,{passive:true});addEventListener("hashchange",q);
+ let mt=0;new MutationObserver(()=>{clearTimeout(mt);mt=setTimeout(q,200)}).observe(document.body,{childList:true,subtree:true});
+ setTimeout(q,800);setTimeout(q,3000);
 })();
 </script>
 </body>
