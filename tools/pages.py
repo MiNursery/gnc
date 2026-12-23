@@ -84,7 +84,7 @@ h1{font:800 clamp(26px,5vw,38px)/1.2 'Noto Serif',Georgia,serif;margin:8px 0 10p
 h2{font:700 19px/1.3 'Noto Serif',Georgia,serif;margin:26px 0 8px}.v{background:var(--card);border-radius:10px;padding:12px 14px;margin:10px 0}.v b{display:block}.v small{color:var(--mute)}
 .src a{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--navy);text-decoration:none;font-size:14px}
 .cta{display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;margin:28px 0}
-.more a{color:var(--navy);text-decoration:none;font-weight:600}.more li{margin:8px 0}.ai{color:var(--mute);font-size:13px}footer{text-align:center;color:var(--mute);font-size:13px;padding:20px;border-top:1px solid var(--line)}"""
+.vb{display:block;text-align:center;background:#7360f2;color:#fff;text-decoration:none;font-weight:600;padding:12px;border-radius:12px;margin:-14px 0 28px}.more a{color:var(--navy);text-decoration:none;font-weight:600}.more li{margin:8px 0}.ai{color:var(--mute);font-size:13px}footer{text-align:center;color:var(--mute);font-size:13px;padding:20px;border-top:1px solid var(--line)}"""
 
 HIT = """<script>(()=>{if(navigator.webdriver||/bot|crawl|spider|headless|preview/i.test(navigator.userAgent)||!/(^|\\.)gnc\\.gr$/.test(location.hostname))return;
 const K="sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl",U="https://cplqjrkonrtxvqvcpkpn.supabase.co/rest/v1/rpc/hit";
@@ -129,6 +129,7 @@ def page(n, upd, more):
         body.append('<h2>Διαβάστε το στα μέσα</h2><div class="src">' + "".join(
             f'<a href="{E(s["u"])}" target="_blank" rel="noopener">{E(s["n"])}</a>' for s in srcs) + '</div>')
     body.append(f'<a class="cta" href="/#s-{E(n["id"])}">Δείτε το στο GNC με όλες τις οπτικές →</a>')
+    body.append('<a class="vb" href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Ακολουθήστε το GNC στο Viber — τα κύρια θέματα στο κινητό σας</a>')
     if more:
         body.append('<h2>Περισσότερες ειδήσεις</h2><ul class="more">' + "".join(
             f'<li><a href="/n/{E(m["id"])}/">{E(m["L"]["el"]["title"])}</a></li>' for m in more) + '</ul>')
