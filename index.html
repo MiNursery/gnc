@@ -1143,7 +1143,7 @@ start({});
 .otd .os.w{background:rgba(255,255,255,.18)}
 .otd p{margin:0;font-size:17px;line-height:1.5;max-width:62ch}
 .otd .od{position:absolute;right:22px;bottom:12px;display:flex;gap:6px}.otd .od i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.otd .od i.on{background:#fff}
-.otd button{position:absolute;inset:0;background:none;border:0;cursor:pointer}
+.otd button,.otd button:hover,.otd button:active,.otd button:focus{position:absolute;inset:0;background:none!important;border:0;box-shadow:none;outline:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.otd button:focus-visible{outline:2px solid #fff;outline-offset:-4px;border-radius:14px}
 @media(max-width:860px){.otd{grid-template-columns:1fr;gap:8px;padding:18px 18px 30px;min-height:0}.otd h4{border:0;padding:0;flex-direction:row;justify-content:space-between;align-items:center}.otd h4 b{font-size:15px}.otd .oy{font-size:44px}.otd p{font-size:15.5px}}
 </style>
 <div id="ck" class="gx" role="dialog" aria-live="polite" aria-label="Cookies" hidden></div>
@@ -1341,7 +1341,7 @@ inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.d
   lead.after(box);
   box.addEventListener("mouseenter",()=>paused=true);box.addEventListener("mouseleave",()=>paused=false);
   box.querySelector("button").addEventListener("click",()=>{k++;draw(box)});
-  draw(box);clearInterval(tm);tm=setInterval(()=>{const b=document.querySelector(".otd");if(b&&!paused&&!document.hidden){k++;draw(b)}},10000)}
+  draw(box);clearInterval(tm);tm=setInterval(()=>{const b=document.querySelector(".otd");if(b&&!paused&&!document.hidden){k++;draw(b)}},6000)}
  let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(place,120)}).observe(document.body,{childList:true,subtree:true});
  new MutationObserver(()=>{const b=document.querySelector(".otd");if(b){b.remove();place()}}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 })();
