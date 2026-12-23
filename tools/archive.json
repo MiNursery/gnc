@@ -21,14 +21,14 @@
 },
 "afganistan-pakistan": {
 "c": "Κόσμος",
-"k": "Πακιστάν: επιβεβαιώνει πλήγματα στο Αφγανιστάν, κάνει λόγο για 19 νεκρούς|11",
+"k": "Πακιστάν: επιβεβαιώνει πλήγματα στο Αφγανιστάν, κάνει λόγο για 19 νεκρούς|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:37:00+02:00",
+"mod": "2026-12-23T14:11:00+02:00",
 "pub": "2026-12-23T08:01:00+02:00",
 "tags": [
 "Αφγανιστάν",
@@ -43,16 +43,41 @@
 "fr": "Le Pakistan confirme des frappes en Afghanistan et fait état de 19 morts"
 }
 },
-"anthropic-agents": {
-"c": "Τεχνολογία & Επιστήμη",
-"k": "Τεχνητή νοημοσύνη: έρευνα βρίσκει ανεπαρκείς τους ελέγχους της Anthropic|6",
+"agrotes-rythmiseis": {
+"c": "Οικονομία",
+"k": "Αγρότες και κτηνοτρόφοι: παράταση έως 30 Ιουνίου 2027 για οφειλές και πλειστηριασμούς|7",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:30:00+02:00",
+"mod": "2026-12-23T14:41:00+02:00",
+"pub": "2026-12-23T14:41:00+02:00",
+"tags": [
+"Αγρότες",
+"Κτηνοτρόφοι",
+"Καββαδάς",
+"Οφειλές"
+],
+"title": "Αγρότες και κτηνοτρόφοι: παράταση έως 30 Ιουνίου 2027 για οφειλές και πλειστηριασμούς",
+"titles": {
+"el": "Αγρότες και κτηνοτρόφοι: παράταση έως 30 Ιουνίου 2027 για οφειλές και πλειστηριασμούς",
+"en": "Farmers and breeders: debt and auction relief extended to 30 June 2027",
+"es": "Agricultores y ganaderos: prórroga de deudas y subastas hasta el 30 de junio de 2027",
+"fr": "Agriculteurs et éleveurs : sursis sur dettes et saisies jusqu’au 30 juin 2027"
+}
+},
+"anthropic-agents": {
+"c": "Τεχνολογία & Επιστήμη",
+"k": "Τεχνητή νοημοσύνη: έρευνα βρίσκει ανεπαρκείς τους ελέγχους της Anthropic|18",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:07:00+02:00",
 "pub": "2026-12-23T10:30:00+02:00",
 "tags": [
 "Τεχνητή νοημοσύνη",
@@ -105,14 +130,14 @@
 },
 "clint-eastwood": {
 "c": "Πολιτισμός",
-"k": "Κλιντ Ίστγουντ: πέθανε στα 96 του ο ηθοποιός και σκηνοθέτης|56",
+"k": "Κλιντ Ίστγουντ: πέθανε στα 96 του ο ηθοποιός και σκηνοθέτης|59",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:23:00+02:00",
+"mod": "2026-12-23T14:48:00+02:00",
 "pub": "2026-12-23T06:30:00+02:00",
 "tags": [
 "Κλιντ Ίστγουντ",
@@ -154,38 +179,89 @@
 },
 "dendias-metra": {
 "c": "Πολιτική",
-"k": "Δένδιας: έξι νέα μέτρα 116 εκατ. ευρώ για τις Ένοπλες Δυνάμεις|13",
+"k": "Δένδιας: πακέτο 116,3 εκατ. ευρώ για τις Ένοπλες Δυνάμεις, με έξι μέτρα|32",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:34:00+02:00",
+"mod": "2026-12-23T14:19:00+02:00",
 "pub": "2026-12-22T18:45:00+02:00",
 "tags": [
 "Δένδιας",
-"Έβρος",
-"Ένοπλες Δυνάμεις"
+"Ένοπλες Δυνάμεις",
+"ΝΔ",
+"Άμυνα",
+"ΠΑΣΟΚ"
 ],
-"title": "Δένδιας: έξι νέα μέτρα 116 εκατ. ευρώ για τις Ένοπλες Δυνάμεις",
+"title": "Δένδιας: πακέτο 116,3 εκατ. ευρώ για τις Ένοπλες Δυνάμεις, με έξι μέτρα",
 "titles": {
-"el": "Δένδιας: έξι νέα μέτρα 116 εκατ. ευρώ για τις Ένοπλες Δυνάμεις",
-"en": "Dendias unveils six new measures worth €116 million for the armed forces",
-"es": "Dendias anuncia seis medidas por 116 millones de euros para las Fuerzas Armadas",
-"fr": "Grèce : Dendias annonce six mesures à 116 millions d’euros pour les forces armées"
+"el": "Δένδιας: πακέτο 116,3 εκατ. ευρώ για τις Ένοπλες Δυνάμεις, με έξι μέτρα",
+"en": "Dendias unveils €116.3 million package of six measures for the armed forces",
+"es": "Dendias anuncia 116,3 millones de euros para las Fuerzas Armadas griegas",
+"fr": "Grèce : Dendias annonce 116,3 millions d’euros pour les forces armées"
+}
+},
+"dimitrokallis-symmachia-vouli": {
+"c": "Πολιτική",
+"k": "Συμμαχία Ελλήνων: ένταση στη Βουλή για τον τίτλο του Δημητροκάλλη|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-13T14:00:00+02:00",
+"pub": "2026-12-13T14:00:00+02:00",
+"tags": [
+"Συμμαχία Ελλήνων",
+"Γιάννης Δημητροκάλλης",
+"Προϋπολογισμός 2027",
+"Βουλή"
+],
+"title": "Συμμαχία Ελλήνων: ένταση στη Βουλή για τον τίτλο του Δημητροκάλλη",
+"titles": {
+"el": "Συμμαχία Ελλήνων: ένταση στη Βουλή για τον τίτλο του Δημητροκάλλη",
+"en": "Alliance of Greeks: row in Parliament over Dimitrokallis' title",
+"es": "Alianza de Griegos: tensión en el Parlamento por el título de Dimitrokallis",
+"fr": "Alliance des Grecs : tension au Parlement sur le titre de Dimitrokallis"
+}
+},
+"ee-israil": {
+"c": "Κόσμος",
+"k": "ΕΕ – Ισραήλ: συμφωνία σε οδικό χάρτη για την αποκατάσταση των σχέσεων|4",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:39:00+02:00",
+"pub": "2026-12-23T14:39:00+02:00",
+"tags": [
+"ΕΕ",
+"Ισραήλ",
+"Διπλωματία"
+],
+"title": "ΕΕ – Ισραήλ: συμφωνία σε οδικό χάρτη για την αποκατάσταση των σχέσεων",
+"titles": {
+"el": "ΕΕ – Ισραήλ: συμφωνία σε οδικό χάρτη για την αποκατάσταση των σχέσεων",
+"en": "EU and Israel agree roadmap to repair relations",
+"es": "UE e Israel acuerdan una hoja de ruta para restablecer relaciones",
+"fr": "UE–Israël : accord sur une feuille de route pour rétablir les relations"
 }
 },
 "eisenkot-trump": {
 "c": "Κόσμος",
-"k": "Άιζενκοτ μετά τη συνάντηση με Τραμπ: προτεραιότητα τα πυρηνικά του Ιράν|50",
+"k": "Άιζενκοτ μετά τη συνάντηση με Τραμπ: προτεραιότητα τα πυρηνικά του Ιράν|53",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:12:00+02:00",
+"mod": "2026-12-23T14:45:00+02:00",
 "pub": "2026-12-23T06:30:00+02:00",
 "tags": [
 "Άιζενκοτ",
@@ -211,12 +287,13 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:19:00+02:00",
+"mod": "2026-12-23T13:26:00+02:00",
 "pub": "2026-12-23T06:20:00+02:00",
 "tags": [
 "Εκλογικός νόμος",
 "Μαρινάκης",
-"Εκλογές"
+"Εκλογές",
+"ΝΔ"
 ],
 "title": "Εκλογές: σενάρια για κάλπες στις 7 Μαρτίου, διαφωνίες στη ΝΔ για τον νόμο",
 "titles": {
@@ -246,16 +323,66 @@
 "fr": "Suisse : 73 personnes en quarantaine après des cas de rougeole"
 }
 },
-"epidoma-thermansis": {
+"entoka-examina": {
 "c": "Οικονομία",
-"k": "Επίδομα θέρμανσης: σήμερα, Τετάρτη, η πληρωμή της προκαταβολής|23",
+"k": "Έντοκα γραμμάτια: στο 2,75% η απόδοση των εξάμηνων, αντλήθηκαν 500 εκατ. ευρώ|11",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:35:00+02:00",
+"mod": "2026-12-23T14:39:00+02:00",
+"pub": "2026-12-23T14:39:00+02:00",
+"tags": [
+"Έντοκα γραμμάτια",
+"ΟΔΔΗΧ",
+"Ομόλογα",
+"Οικονομία"
+],
+"title": "Έντοκα γραμμάτια: στο 2,75% η απόδοση των εξάμηνων, αντλήθηκαν 500 εκατ. ευρώ",
+"titles": {
+"el": "Έντοκα γραμμάτια: στο 2,75% η απόδοση των εξάμηνων, αντλήθηκαν 500 εκατ. ευρώ",
+"en": "Treasury bills: six-month yield at 2.75%, €500 million raised",
+"es": "Letras griegas: rendimiento del 2,75% a seis meses y 500 millones captados",
+"fr": "Bons du Trésor grecs : 2,75 % à six mois, 500 millions d’euros levés"
+}
+},
+"eortastiko-orario": {
+"c": "Οικονομία",
+"k": "Εορταστικό ωράριο: νωρίτερα κλείνουν τα καταστήματα την παραμονή|6",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T13:20:00+02:00",
+"pub": "2026-12-23T13:20:00+02:00",
+"tags": [
+"Εορταστικό ωράριο",
+"Καταστήματα",
+"Σούπερ μάρκετ",
+"Χριστούγεννα"
+],
+"title": "Εορταστικό ωράριο: νωρίτερα κλείνουν τα καταστήματα την παραμονή",
+"titles": {
+"el": "Εορταστικό ωράριο: νωρίτερα κλείνουν τα καταστήματα την παραμονή",
+"en": "Greek holiday hours: shops close earlier on Christmas Eve",
+"es": "Horario festivo en Grecia: las tiendas cierran antes en Nochebuena",
+"fr": "Horaires de fête en Grèce : fermeture anticipée des magasins le 24 décembre"
+}
+},
+"epidoma-thermansis": {
+"c": "Οικονομία",
+"k": "Επίδομα θέρμανσης: σήμερα, Τετάρτη, η πληρωμή της προκαταβολής|33",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T12:33:00+02:00",
 "pub": "2026-12-23T05:26:00+02:00",
 "tags": [
 "Επίδομα θέρμανσης",
@@ -307,16 +434,41 @@
 "fr": "États-Unis : la Croix-Rouge dénonce la vente de son siège à une entité de Trump"
 }
 },
-"farmakeio-aytokinitou": {
-"c": "Ελλάδα",
-"k": "Αυτοκίνητο: υποχρεωτικό το νέο φαρμακείο από 1η Ιανουαρίου 2027|9",
+"eurovision-ispania": {
+"c": "Πολιτισμός",
+"k": "Eurovision 2027: εκτός και πάλι η Ισπανία λόγω συμμετοχής του Ισραήλ|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:13:00+02:00",
+"mod": "2026-12-23T14:47:00+02:00",
+"pub": "2026-12-23T14:47:00+02:00",
+"tags": [
+"Eurovision",
+"Ισπανία",
+"Ισραήλ",
+"Μουσική"
+],
+"title": "Eurovision 2027: εκτός και πάλι η Ισπανία λόγω συμμετοχής του Ισραήλ",
+"titles": {
+"el": "Eurovision 2027: εκτός και πάλι η Ισπανία λόγω συμμετοχής του Ισραήλ",
+"en": "Eurovision 2027: Spain stays out again over Israel’s participation",
+"es": "Eurovisión 2027: España vuelve a ausentarse por la participación de Israel",
+"fr": "Eurovision 2027 : l’Espagne encore absente à cause de la participation d’Israël"
+}
+},
+"farmakeio-aytokinitou": {
+"c": "Ελλάδα",
+"k": "Αυτοκίνητο: υποχρεωτικό το νέο φαρμακείο από 1η Ιανουαρίου 2027|12",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T12:50:00+02:00",
 "pub": "2026-12-23T08:31:00+02:00",
 "tags": [
 "Φαρμακείο αυτοκινήτου",
@@ -329,6 +481,30 @@
 "en": "Greece: new car first-aid kit mandatory from 1 January 2027",
 "es": "Grecia: nuevo botiquín obligatorio en el coche desde el 1 de enero de 2027",
 "fr": "Grèce : nouvelle trousse de secours obligatoire en voiture dès le 1er janvier"
+}
+},
+"finlandia-drone": {
+"c": "Κόσμος",
+"k": "Φινλανδία: μαχητικά κατέρριψαν ύποπτο drone στον εναέριο χώρο της|16",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:26:00+02:00",
+"pub": "2026-12-23T14:26:00+02:00",
+"tags": [
+"Φινλανδία",
+"Drones",
+"Άμυνα"
+],
+"title": "Φινλανδία: μαχητικά κατέρριψαν ύποπτο drone στον εναέριο χώρο της",
+"titles": {
+"el": "Φινλανδία: μαχητικά κατέρριψαν ύποπτο drone στον εναέριο χώρο της",
+"en": "Finland: fighter jets shoot down suspected drone in its airspace",
+"es": "Finlandia: cazas derriban un dron sospechoso en su espacio aéreo",
+"fr": "Finlande : des chasseurs abattent un drone suspect dans l’espace aérien"
 }
 },
 "flavio-mpolsonarou": {
@@ -374,6 +550,30 @@
 "fr": "Grèce : un contribuable échappe à 4,6 M€ d’impôts et d’amendes par prescription"
 }
 },
+"gennisis-elstat": {
+"c": "Ελλάδα",
+"k": "ΕΛΣΤΑΤ: 48.446 γεννήσεις στο εννεάμηνο, 1,6% λιγότερες από πέρυσι|17",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:39:00+02:00",
+"pub": "2026-12-23T14:39:00+02:00",
+"tags": [
+"Γεννήσεις",
+"ΕΛΣΤΑΤ",
+"Δημογραφικό"
+],
+"title": "ΕΛΣΤΑΤ: 48.446 γεννήσεις στο εννεάμηνο, 1,6% λιγότερες από πέρυσι",
+"titles": {
+"el": "ΕΛΣΤΑΤ: 48.446 γεννήσεις στο εννεάμηνο, 1,6% λιγότερες από πέρυσι",
+"en": "Greece: 48,446 births in nine months, down 1.6% on last year",
+"es": "Grecia: 48.446 nacimientos en nueve meses, un 1,6 % menos que hace un año",
+"fr": "Grèce : 48 446 naissances en neuf mois, en baisse de 1,6 % sur un an"
+}
+},
 "glyfada-ekrixeis": {
 "c": "Ελλάδα",
 "k": "Γλυφάδα: βίντεο δείχνει δύο αδέρφια να τοποθετούν εκρηκτικό σε εστιατόριο|20",
@@ -400,14 +600,14 @@
 },
 "gripi-ioseis": {
 "c": "Υγεία",
-"k": "Γρίπη και κορωνοϊός: υπό πίεση τα νοσοκομεία πριν από τα Χριστούγεννα|26",
+"k": "Γρίπη και κορωνοϊός: υπό πίεση τα νοσοκομεία πριν από τα Χριστούγεννα|28",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:26:00+02:00",
+"mod": "2026-12-23T12:39:00+02:00",
 "pub": "2026-12-22T23:18:00+02:00",
 "tags": [
 "Γρίπη",
@@ -538,38 +738,38 @@
 },
 "kairos-xristougenna": {
 "c": "Καιρός",
-"k": "Καιρός: βροχές σήμερα και την παραμονή, χιόνια στα ορεινά|33",
+"k": "Καιρός: Χριστούγεννα με βροχές και καταιγίδες, πέφτει η θερμοκρασία|35",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:47:00+02:00",
+"mod": "2026-12-23T14:21:00+02:00",
 "pub": "2026-12-23T06:31:00+02:00",
 "tags": [
 "Καιρός",
 "Κακοκαιρία",
 "Χριστούγεννα"
 ],
-"title": "Καιρός: βροχές σήμερα και την παραμονή, χιόνια στα ορεινά",
+"title": "Καιρός: Χριστούγεννα με βροχές και καταιγίδες, πέφτει η θερμοκρασία",
 "titles": {
-"el": "Καιρός: βροχές σήμερα και την παραμονή, χιόνια στα ορεινά",
-"en": "Greece weather: rain today and on Christmas Eve, snow on high ground",
-"es": "Tiempo en Grecia: lluvia hoy y en Nochebuena, nieve en las montañas",
-"fr": "Météo en Grèce : pluie aujourd’hui et le 24, neige en altitude"
+"el": "Καιρός: Χριστούγεννα με βροχές και καταιγίδες, πέφτει η θερμοκρασία",
+"en": "Greece weather: rain and storms at Christmas as temperatures drop",
+"es": "El tiempo en Grecia: Navidad con lluvia y tormentas y bajada de temperaturas",
+"fr": "Météo en Grèce : Noël sous la pluie et les orages, températures en baisse"
 }
 },
 "kampouri": {
 "c": "Lifestyle",
-"k": "Δέσποινα Καμπούρη: μιλά για πρώτη φορά για το διαζύγιό της|5",
+"k": "Δέσποινα Καμπούρη: μιλά για πρώτη φορά για το διαζύγιό της|11",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:44:00+02:00",
+"mod": "2026-12-23T14:22:00+02:00",
 "pub": "2026-12-23T09:44:00+02:00",
 "tags": [
 "Δέσποινα Καμπούρη",
@@ -609,14 +809,14 @@
 },
 "karampeti": {
 "c": "Lifestyle",
-"k": "Καρυοφυλλιά Καραμπέτη: «η δημοσιότητα πιέζει έναν εσωστρεφή άνθρωπο»|7",
+"k": "Καρυοφυλλιά Καραμπέτη: «η δημοσιότητα πιέζει έναν εσωστρεφή άνθρωπο»|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-22T23:30:00+02:00",
+"mod": "2026-12-23T11:41:00+02:00",
 "pub": "2026-12-22T23:30:00+02:00",
 "tags": [
 "Καρυοφυλλιά Καραμπέτη",
@@ -675,14 +875,14 @@
 },
 "kouva-gymnasia": {
 "c": "Κόσμος",
-"k": "Κούβα: αμερικανικά στρατιωτικά γυμνάσια κοντά στο νησί, κλιμακώνεται η ένταση|17",
+"k": "Κούβα: αμερικανικά στρατιωτικά γυμνάσια κοντά στο νησί, κλιμακώνεται η ένταση|20",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:30:00+02:00",
+"mod": "2026-12-23T13:27:00+02:00",
 "pub": "2026-12-23T05:58:00+02:00",
 "tags": [
 "Κούβα",
@@ -700,38 +900,39 @@
 },
 "kriti-metanastes": {
 "c": "Ελλάδα",
-"k": "Κρήτη: διασώθηκαν 58 μετανάστες, πάνω από 1.000 αφίξεις σε ένα 24ωρο|10",
+"k": "Μεταναστευτικό: σύσκεψη στο Μαξίμου για τις αυξημένες ροές στην Κρήτη|18",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T08:50:00+02:00",
+"mod": "2026-12-23T13:38:00+02:00",
 "pub": "2026-12-23T04:39:00+02:00",
 "tags": [
 "Κρήτη",
-"Ιεράπετρα",
-"Μεταναστευτικό"
+"Μεταναστευτικό",
+"Μητσοτάκης",
+"Λιβύη"
 ],
-"title": "Κρήτη: διασώθηκαν 58 μετανάστες, πάνω από 1.000 αφίξεις σε ένα 24ωρο",
+"title": "Μεταναστευτικό: σύσκεψη στο Μαξίμου για τις αυξημένες ροές στην Κρήτη",
 "titles": {
-"el": "Κρήτη: διασώθηκαν 58 μετανάστες, πάνω από 1.000 αφίξεις σε ένα 24ωρο",
-"en": "Crete: 58 migrants rescued, more than 1,000 arrivals in 24 hours",
-"es": "Creta: rescatados 58 migrantes, más de 1.000 llegadas en 24 horas",
-"fr": "Crète : 58 migrants secourus, plus de 1 000 arrivées en 24 heures"
+"el": "Μεταναστευτικό: σύσκεψη στο Μαξίμου για τις αυξημένες ροές στην Κρήτη",
+"en": "Migration: Greek PM holds meeting on rising arrivals in Crete",
+"es": "Migración: reunión del Gobierno griego por el aumento de llegadas a Creta",
+"fr": "Migrations : réunion à Athènes sur la hausse des arrivées en Crète"
 }
 },
 "kypello-elladas": {
 "c": "Αθλητικά",
-"k": "Κύπελλο Ελλάδας: με απουσίες ο ΠΑΟΚ κόντρα στην ΑΕΛ στην Τούμπα|10",
+"k": "Κύπελλο Ελλάδας: με απουσίες ο ΠΑΟΚ κόντρα στην ΑΕΛ στην Τούμπα|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:05:00+02:00",
+"mod": "2026-12-23T14:48:00+02:00",
 "pub": "2026-12-23T06:00:00+02:00",
 "tags": [
 "Κύπελλο Ελλάδας",
@@ -748,16 +949,41 @@
 "fr": "Coupe de Grèce : un PAOK diminué reçoit l’AEL à Toumba"
 }
 },
-"lazio-super-cup-mandas": {
-"c": "Αθλητικά",
-"k": "Σούπερ Καπ Ιταλίας: τρόπαιο για τη Λάτσιο με πρωταγωνιστή και τον Μανδά|15",
+"latinopoulou-market-pass": {
+"c": "Πολιτική",
+"k": "Λατινοπούλου: δηλώσεις κατά των Ρομά με αφορμή το Market Pass|11",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:32:00+02:00",
+"mod": "2026-12-23T13:37:00+02:00",
+"pub": "2026-12-23T13:37:00+02:00",
+"tags": [
+"Λατινοπούλου",
+"Φωνή της Λογικής",
+"Ρομά",
+"Market Pass"
+],
+"title": "Λατινοπούλου: δηλώσεις κατά των Ρομά με αφορμή το Market Pass",
+"titles": {
+"el": "Λατινοπούλου: δηλώσεις κατά των Ρομά με αφορμή το Market Pass",
+"en": "Latinopoulou makes remarks against Roma over the Market Pass benefit",
+"es": "Latinopoulou: declaraciones contra los romaníes por la ayuda Market Pass",
+"fr": "Latinopoulou : propos visant les Roms à propos de l’aide Market Pass"
+}
+},
+"lazio-super-cup-mandas": {
+"c": "Αθλητικά",
+"k": "Σούπερ Καπ Ιταλίας: τρόπαιο για τη Λάτσιο με πρωταγωνιστή και τον Μανδά|19",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:35:00+02:00",
 "pub": "2026-12-23T02:51:00+02:00",
 "tags": [
 "Λάτσιο",
@@ -794,14 +1020,14 @@
 },
 "livanos-diadiloseis": {
 "c": "Κόσμος",
-"k": "Λίβανος: υποστηρικτές της Χεζμπολάχ αποκλείουν δρόμους στη Βηρυτό|8",
+"k": "Λίβανος: υποστηρικτές της Χεζμπολάχ αποκλείουν δρόμους στη Βηρυτό|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:19:00+02:00",
+"mod": "2026-12-23T13:43:00+02:00",
 "pub": "2026-12-23T10:19:00+02:00",
 "tags": [
 "Λίβανος",
@@ -843,38 +1069,38 @@
 },
 "loverdos-kideia": {
 "c": "Πολιτική",
-"k": "Γιάννης Λοβέρδος: σήμερα στις 12:00 το τελευταίο αντίο στο Περιστέρι|21",
+"k": "Γιάννης Λοβέρδος: με στρατιωτικές τιμές η κηδεία του στο Περιστέρι|37",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:31:00+02:00",
+"mod": "2026-12-23T14:45:00+02:00",
 "pub": "2026-12-23T06:31:00+02:00",
 "tags": [
 "Γιάννης Λοβέρδος",
 "Περιστέρι",
 "Μητσοτάκης"
 ],
-"title": "Γιάννης Λοβέρδος: σήμερα στις 12:00 το τελευταίο αντίο στο Περιστέρι",
+"title": "Γιάννης Λοβέρδος: με στρατιωτικές τιμές η κηδεία του στο Περιστέρι",
 "titles": {
-"el": "Γιάννης Λοβέρδος: σήμερα στις 12:00 το τελευταίο αντίο στο Περιστέρι",
-"en": "Giannis Loverdos: funeral today at noon in Peristeri",
-"es": "Giannis Loverdos: último adiós hoy a las 12:00 en Peristeri",
-"fr": "Giannis Loverdos : obsèques aujourd’hui à midi à Peristeri"
+"el": "Γιάννης Λοβέρδος: με στρατιωτικές τιμές η κηδεία του στο Περιστέρι",
+"en": "Giannis Loverdos: funeral with military honours in Peristeri",
+"es": "Giannis Loverdos: funeral con honores militares en Peristeri",
+"fr": "Giannis Loverdos : obsèques avec les honneurs militaires à Peristeri"
 }
 },
 "maradona-diki": {
 "c": "Αθλητικά",
-"k": "Μαραντόνα: «δεν τελειώνει εδώ», λένε οι κόρες του μετά την καταδίκη των έξι|39",
+"k": "Μαραντόνα: «δεν τελειώνει εδώ», λένε οι κόρες του μετά την καταδίκη των έξι|42",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T08:18:00+02:00",
+"mod": "2026-12-23T12:55:00+02:00",
 "pub": "2026-12-23T06:00:00+02:00",
 "tags": [
 "Μαραντόνα",
@@ -888,6 +1114,30 @@
 "en": "Maradona: “it doesn’t end here”, say his daughters after six are convicted",
 "es": "Maradona: «no termina aquí», dicen sus hijas tras las seis condenas",
 "fr": "Maradona : « ce n’est pas fini », disent ses filles après les six condamnations"
+}
+},
+"martakis": {
+"c": "Lifestyle",
+"k": "Κώστας Μαρτάκης: «με έχουν πει ατάλαντο»|5",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T12:34:00+02:00",
+"pub": "2026-12-23T12:34:00+02:00",
+"tags": [
+"Κώστας Μαρτάκης",
+"Μουσική",
+"Συνέντευξη"
+],
+"title": "Κώστας Μαρτάκης: «με έχουν πει ατάλαντο»",
+"titles": {
+"el": "Κώστας Μαρτάκης: «με έχουν πει ατάλαντο»",
+"en": "Kostas Martakis: “I have been called talentless”",
+"es": "Kostas Martakis: «Me han llamado falto de talento»",
+"fr": "Kostas Martakis : « On m’a dit sans talent »"
 }
 },
 "mers-kina": {
@@ -959,14 +1209,14 @@
 },
 "mieza-psifidoto": {
 "c": "Πολιτισμός",
-"k": "Μίεζα: διεθνές ενδιαφέρον για το ψηφιδωτό στο Βασιλικό Γυμνάσιο|17",
+"k": "Μίεζα: διεθνές ενδιαφέρον για το ψηφιδωτό στο Βασιλικό Γυμνάσιο|18",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:00:00+02:00",
+"mod": "2026-12-23T11:46:00+02:00",
 "pub": "2026-12-22T23:44:00+02:00",
 "tags": [
 "Μίεζα",
@@ -984,14 +1234,14 @@
 },
 "mikrotsip-ipa-kina": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "Τσιπ τεχνητής νοημοσύνης: επιφυλάξεις Τραμπ για τους περιορισμούς εξαγωγών|27",
+"k": "Τσιπ: η Κίνα εξετάζει περιορισμούς στις σπάνιες γαίες ως απάντηση στις ΗΠΑ|28",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:25:00+02:00",
+"mod": "2026-12-23T14:30:00+02:00",
 "pub": "2026-12-23T06:30:00+02:00",
 "tags": [
 "Μικροτσίπ",
@@ -999,24 +1249,24 @@
 "Κίνα",
 "ΕΕ"
 ],
-"title": "Τσιπ τεχνητής νοημοσύνης: επιφυλάξεις Τραμπ για τους περιορισμούς εξαγωγών",
+"title": "Τσιπ: η Κίνα εξετάζει περιορισμούς στις σπάνιες γαίες ως απάντηση στις ΗΠΑ",
 "titles": {
-"el": "Τσιπ τεχνητής νοημοσύνης: επιφυλάξεις Τραμπ για τους περιορισμούς εξαγωγών",
-"en": "AI chips: Trump voices reservations over export curbs",
-"es": "Chips de IA: Trump expresa reservas sobre los límites a la exportación",
-"fr": "Puces d’IA : Trump émet des réserves sur les restrictions à l’exportation"
+"el": "Τσιπ: η Κίνα εξετάζει περιορισμούς στις σπάνιες γαίες ως απάντηση στις ΗΠΑ",
+"en": "Chips: China weighs rare earth curbs in response to the US",
+"es": "Chips: China estudia limitar las tierras raras en respuesta a EE. UU.",
+"fr": "Puces : la Chine envisage de limiter les terres rares en réponse aux États-Unis"
 }
 },
 "nai-panathinaikos-ntoumpai": {
 "c": "Αθλητικά",
-"k": "Euroleague: σήμερα στο Ντουμπάι ο Παναθηναϊκός, με το βλέμμα στην άμυνα|18",
+"k": "Euroleague: σήμερα στο Ντουμπάι ο Παναθηναϊκός, με το βλέμμα στην άμυνα|19",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:26:00+02:00",
+"mod": "2026-12-23T14:33:00+02:00",
 "pub": "2026-12-23T01:15:00+02:00",
 "tags": [
 "Παναθηναϊκός",
@@ -1030,6 +1280,32 @@
 "en": "EuroLeague: Panathinaikos play in Dubai today with defence in focus",
 "es": "Euroliga: el Panathinaikos juega hoy en Dubái, con la defensa como clave",
 "fr": "Euroligue : le Panathinaïkos joue à Dubaï aujourd’hui, priorité à la défense"
+}
+},
+"natsios-proypologismos-2027": {
+"c": "Πολιτική",
+"k": "Νίκη: ο Νατσιός για τις υποκλοπές στη συζήτηση του προϋπολογισμού|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-15T17:00:00+02:00",
+"pub": "2026-12-15T17:00:00+02:00",
+"tags": [
+"Νίκη",
+"Δημήτρης Νατσιός",
+"Προϋπολογισμός 2027",
+"Υποκλοπές",
+"Βουλή"
+],
+"title": "Νίκη: ο Νατσιός για τις υποκλοπές στη συζήτηση του προϋπολογισμού",
+"titles": {
+"el": "Νίκη: ο Νατσιός για τις υποκλοπές στη συζήτηση του προϋπολογισμού",
+"en": "Niki: Natsios on wiretapping in the budget debate",
+"es": "Niki: Natsios sobre las escuchas en el debate presupuestario",
+"fr": "Niki : Natsios sur les écoutes lors du débat budgétaire"
 }
 },
 "nba-las-vegas": {
@@ -1058,20 +1334,20 @@
 },
 "nd-kypseli-ekrixi": {
 "c": "Ελλάδα",
-"k": "Κυψέλη: εμπρηστική επίθεση στα γραφεία της ΝΔ – τι απαντά το κόμμα|32",
+"k": "Κυψέλη: εμπρηστική επίθεση στα γραφεία της ΝΔ – τι απαντά το κόμμα|33",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:34:00+02:00",
+"mod": "2026-12-23T10:37:00+02:00",
 "pub": "2026-12-23T08:36:00+02:00",
 "tags": [
 "ΝΔ",
 "Κυψέλη",
 "Αθήνα",
-"ΕΛ.ΑΣ."
+"Αστυνομία"
 ],
 "title": "Κυψέλη: εμπρηστική επίθεση στα γραφεία της ΝΔ – τι απαντά το κόμμα",
 "titles": {
@@ -1128,14 +1404,14 @@
 },
 "olympiakos-aek-ntermpi": {
 "c": "Αθλητικά",
-"k": "Super League: σήμερα το εξ αναβολής ντέρμπι Ολυμπιακός – ΑΕΚ στο Καραϊσκάκη|22",
+"k": "Super League: σήμερα το εξ αναβολής ντέρμπι Ολυμπιακός – ΑΕΚ στο Καραϊσκάκη|25",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:30:00+02:00",
+"mod": "2026-12-23T14:48:00+02:00",
 "pub": "2026-12-23T02:30:00+02:00",
 "tags": [
 "Ολυμπιακός",
@@ -1160,7 +1436,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:14:00+02:00",
+"mod": "2026-12-23T13:31:00+02:00",
 "pub": "2026-12-23T01:55:00+02:00",
 "tags": [
 "Ολυμπιακός",
@@ -1178,14 +1454,14 @@
 },
 "oukrania-drones-kievo": {
 "c": "Κόσμος",
-"k": "Ουκρανία: 10 νεκροί από ρωσικές επιθέσεις λίγες ώρες πριν από την εκεχειρία|28",
+"k": "Ουκρανία: φονικά ρωσικά πλήγματα λίγο πριν από την εκεχειρία των Χριστουγέννων|33",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:15:00+02:00",
+"mod": "2026-12-23T14:37:00+02:00",
 "pub": "2026-12-23T04:04:00+02:00",
 "tags": [
 "Ουκρανία",
@@ -1194,12 +1470,37 @@
 "Ζαπορίζια",
 "Drones"
 ],
-"title": "Ουκρανία: 10 νεκροί από ρωσικές επιθέσεις λίγες ώρες πριν από την εκεχειρία",
+"title": "Ουκρανία: φονικά ρωσικά πλήγματα λίγο πριν από την εκεχειρία των Χριστουγέννων",
 "titles": {
-"el": "Ουκρανία: 10 νεκροί από ρωσικές επιθέσεις λίγες ώρες πριν από την εκεχειρία",
-"en": "Ukraine: 10 killed in Russian attacks hours before Christmas ceasefire",
-"es": "Ucrania: 10 muertos en ataques rusos horas antes de la tregua de Navidad",
-"fr": "Ukraine : 10 morts dans des attaques russes à quelques heures de la trêve de Noël"
+"el": "Ουκρανία: φονικά ρωσικά πλήγματα λίγο πριν από την εκεχειρία των Χριστουγέννων",
+"en": "Ukraine: deadly Russian strikes shortly before the Christmas ceasefire",
+"es": "Ucrania: ataques rusos mortales poco antes de la tregua navideña",
+"fr": "Ukraine : frappes russes meurtrières juste avant la trêve de Noël"
+}
+},
+"oukrania-proypologismos": {
+"c": "Κόσμος",
+"k": "Ουκρανία: ρεκόρ αμυντικών δαπανών στον προϋπολογισμό του 2027|11",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T13:53:00+02:00",
+"pub": "2026-12-23T13:53:00+02:00",
+"tags": [
+"Ουκρανία",
+"Ζελένσκι",
+"Προϋπολογισμός",
+"ΔΝΤ"
+],
+"title": "Ουκρανία: ρεκόρ αμυντικών δαπανών στον προϋπολογισμό του 2027",
+"titles": {
+"el": "Ουκρανία: ρεκόρ αμυντικών δαπανών στον προϋπολογισμό του 2027",
+"en": "Ukraine: record defence spending in the 2027 budget",
+"es": "Ucrania: gasto récord en defensa en el presupuesto de 2027",
+"fr": "Ukraine : dépenses de défense record dans le budget 2027"
 }
 },
 "panellinies-2027-eve": {
@@ -1270,9 +1571,34 @@
 "fr": "EuroCup : le PAOK en Allemagne pour rejoindre la première place"
 }
 },
+"papathanasis-markogiannaki": {
+"c": "Πολιτική",
+"k": "Παπαθανάσης – Μαρκογιαννάκη: διαψεύδει ύβρεις ο ίδιος, επιμένει το ΠΑΣΟΚ|13",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:48:00+02:00",
+"pub": "2026-12-23T14:48:00+02:00",
+"tags": [
+"Παπαθανάσης",
+"Μαρκογιαννάκη",
+"ΠΑΣΟΚ",
+"ΝΔ"
+],
+"title": "Παπαθανάσης – Μαρκογιαννάκη: διαψεύδει ύβρεις ο ίδιος, επιμένει το ΠΑΣΟΚ",
+"titles": {
+"el": "Παπαθανάσης – Μαρκογιαννάκη: διαψεύδει ύβρεις ο ίδιος, επιμένει το ΠΑΣΟΚ",
+"en": "Papathanasis denies insulting Markogiannaki, PASOK presses on",
+"es": "Papathanasis niega insultos a Markogiannaki; el PASOK insiste",
+"fr": "Papathanasis dément avoir insulté Markogiannaki, le PASOK insiste"
+}
+},
 "pasok-dyspistia": {
 "c": "Πολιτική",
-"k": "ΠΑΣΟΚ: για μετά τις γιορτές η πρόταση δυσπιστίας κατά της κυβέρνησης|6",
+"k": "ΠΑΣΟΚ: για μετά τις γιορτές η πρόταση δυσπιστίας κατά της κυβέρνησης|8",
 "langs": [
 "el",
 "en",
@@ -1285,7 +1611,8 @@
 "ΠΑΣΟΚ",
 "Ανδρουλάκης",
 "Πρόταση δυσπιστίας",
-"Βουλή"
+"Βουλή",
+"ΝΔ"
 ],
 "title": "ΠΑΣΟΚ: για μετά τις γιορτές η πρόταση δυσπιστίας κατά της κυβέρνησης",
 "titles": {
@@ -1314,6 +1641,31 @@
 "fr": "Mitsotakis : les Patriot grecs restent en Arabie saoudite"
 }
 },
+"perama-fotia": {
+"c": "Ελλάδα",
+"k": "Πέραμα: υπό έλεγχο η φωτιά σε σκάφος μέσα σε ναυπηγείο|16",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:34:00+02:00",
+"pub": "2026-12-23T14:34:00+02:00",
+"tags": [
+"Πέραμα",
+"Φωτιά",
+"Ναυπηγεία",
+"Πυροσβεστική"
+],
+"title": "Πέραμα: υπό έλεγχο η φωτιά σε σκάφος μέσα σε ναυπηγείο",
+"titles": {
+"el": "Πέραμα: υπό έλεγχο η φωτιά σε σκάφος μέσα σε ναυπηγείο",
+"en": "Perama: fire on vessel in shipyard brought under control",
+"es": "Perama: controlado el fuego en un barco dentro de un astillero",
+"fr": "Perama : le feu à bord d’un navire en chantier est maîtrisé"
+}
+},
 "peru-katolisthisi": {
 "c": "Κόσμος",
 "k": "Περού: τουλάχιστον 23 νεκροί από κατολίσθηση στην περιφέρεια Πούνο|19",
@@ -1334,14 +1686,14 @@
 },
 "petrelaio-brent": {
 "c": "Οικονομία",
-"k": "Πετρέλαιο: υποχωρεί στα 93 δολάρια το Brent μετά τις δηλώσεις Τραμπ για το Ιράν|9",
+"k": "Πετρέλαιο: υποχωρεί στα 93 δολάρια το Brent μετά τις δηλώσεις Τραμπ για το Ιράν|10",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:26:00+02:00",
+"mod": "2026-12-23T11:29:00+02:00",
 "pub": "2026-12-23T05:37:00+02:00",
 "tags": [
 "Πετρέλαιο",
@@ -1407,10 +1759,116 @@
 "fr": "Anogeia : la Crète dit adieu à Psarantonis au son de la lyre"
 }
 },
+"quality-for-all": {
+"c": "Υγεία",
+"k": "ΕΣΥ: νέα πλατφόρμα μετρά την ποιότητα των υπηρεσιών με 190 δείκτες|10",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:21:00+02:00",
+"pub": "2026-12-23T14:21:00+02:00",
+"tags": [
+"ΕΣΥ",
+"Άδωνις Γεωργιάδης",
+"Νοσοκομεία",
+"Υπουργείο Υγείας"
+],
+"title": "ΕΣΥ: νέα πλατφόρμα μετρά την ποιότητα των υπηρεσιών με 190 δείκτες",
+"titles": {
+"el": "ΕΣΥ: νέα πλατφόρμα μετρά την ποιότητα των υπηρεσιών με 190 δείκτες",
+"en": "Greece launches platform tracking health service quality with 190 indicators",
+"es": "Grecia estrena una plataforma que mide la calidad sanitaria con 190 indicadores",
+"fr": "Grèce : une plateforme mesure la qualité des soins avec 190 indicateurs"
+}
+},
+"rosia-dimosiografos-13": {
+"c": "Κόσμος",
+"k": "Ρωσία: 13 χρόνια κάθειρξη σε πρώην δημοσιογράφο του Radio Free Europe|5",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T13:52:00+02:00",
+"pub": "2026-12-23T13:52:00+02:00",
+"tags": [
+"Ρωσία",
+"Ουκρανία",
+"Ελευθερία του Τύπου",
+"Radio Free Europe"
+],
+"title": "Ρωσία: 13 χρόνια κάθειρξη σε πρώην δημοσιογράφο του Radio Free Europe",
+"titles": {
+"el": "Ρωσία: 13 χρόνια κάθειρξη σε πρώην δημοσιογράφο του Radio Free Europe",
+"en": "Russia: 13 years in prison for former Radio Free Europe journalist",
+"es": "Rusia: 13 años de cárcel para un experiodista de Radio Free Europe",
+"fr": "Russie : 13 ans de prison pour un ex-journaliste de Radio Free Europe"
+}
+},
+"s400-erdogan": {
+"c": "Κόσμος",
+"k": "Ερντογάν για S-400: παραπέμπει στον υπουργό Άμυνας για την παράδοσή τους|9",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:45:00+02:00",
+"pub": "2026-12-23T14:45:00+02:00",
+"tags": [
+"Ερντογάν",
+"Τουρκία",
+"S-400",
+"Άμυνα"
+],
+"title": "Ερντογάν για S-400: παραπέμπει στον υπουργό Άμυνας για την παράδοσή τους",
+"titles": {
+"el": "Ερντογάν για S-400: παραπέμπει στον υπουργό Άμυνας για την παράδοσή τους",
+"en": "Erdogan on S-400s: refers handover question to defence minister",
+"es": "Erdogan sobre los S-400: remite la entrega al ministro de Defensa",
+"fr": "Erdogan sur les S-400 : il renvoie au ministre de la Défense"
+}
+},
+"seismikes-a2": {
+"c": "Οικονομία",
+"k": "Υδρογονάνθρακες: τέλος οι σεισμικές έρευνες στο Α2, σειρά έχει η νότια Πελοπόννησος|18",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:47:00+02:00",
+"pub": "2026-12-23T14:47:00+02:00",
+"tags": [
+"Υδρογονάνθρακες",
+"Παπασταύρου",
+"Πελοπόννησος",
+"Ενέργεια"
+],
+"title": "Υδρογονάνθρακες: τέλος οι σεισμικές έρευνες στο Α2, σειρά έχει η νότια Πελοπόννησος",
+"titles": {
+"el": "Υδρογονάνθρακες: τέλος οι σεισμικές έρευνες στο Α2, σειρά έχει η νότια Πελοπόννησος",
+"en": "Hydrocarbons: seismic surveys at A2 done, southern Peloponnese next",
+"es": "Hidrocarburos: acaban los sondeos sísmicos en A2, sigue el sur del Peloponeso",
+"fr": "Hydrocarbures : fin des levés sismiques au bloc A2, cap au sud du Péloponnèse"
+}
+},
 "servia-ekrixeis": {
 "c": "Κόσμος",
-"k": "Σερβία: δημοσίευμα των NYT για ρωσική εμπλοκή στις εκρήξεις, διαψεύδει η Μόσχα|23",
-"mod": "2026-12-22T23:48:00+02:00",
+"k": "Σερβία: δημοσίευμα των NYT για ρωσική εμπλοκή στις εκρήξεις, διαψεύδει η Μόσχα|26",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:35:00+02:00",
 "pub": "2026-12-22T23:48:00+02:00",
 "tags": [
 "Σερβία",
@@ -1427,14 +1885,14 @@
 },
 "servia-prothypourgos": {
 "c": "Κόσμος",
-"k": "Σερβία: το φοιτητικό κίνημα προτείνει τον Ντέγιαν Σόσκιτς για πρωθυπουργό|4",
+"k": "Σερβία: το φοιτητικό κίνημα προτείνει τον Ντέγιαν Σόσκιτς για πρωθυπουργό|18",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:03:00+02:00",
+"mod": "2026-12-23T14:47:00+02:00",
 "pub": "2026-12-23T07:54:00+02:00",
 "tags": [
 "Σερβία",
@@ -1451,14 +1909,14 @@
 },
 "spiti-mou-3": {
 "c": "Οικονομία",
-"k": "«Σπίτι μου ΙΙΙ»: τον Ιανουάριο οι αιτήσεις για δάνεια έως 230.000 ευρώ|30",
+"k": "«Σπίτι μου ΙΙΙ»: τον Ιανουάριο οι αιτήσεις για δάνεια έως 230.000 ευρώ|32",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:49:00+02:00",
+"mod": "2026-12-23T14:11:00+02:00",
 "pub": "2026-12-23T06:10:00+02:00",
 "tags": [
 "Σπίτι μου ΙΙΙ",
@@ -1475,8 +1933,14 @@
 },
 "starship-spacex": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "SpaceX: ανακτήθηκε για πρώτη φορά ολόκληρος ο πύραυλος Starship|26",
-"mod": "2026-12-23T02:47:00+02:00",
+"k": "SpaceX: ανακτήθηκε για πρώτη φορά ολόκληρος ο πύραυλος Starship|28",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T11:47:00+02:00",
 "pub": "2026-12-23T02:47:00+02:00",
 "tags": [
 "SpaceX",
@@ -1491,6 +1955,31 @@
 "en": "SpaceX recovers an entire Starship rocket for the first time",
 "es": "SpaceX recupera por primera vez un cohete Starship completo",
 "fr": "SpaceX récupère pour la première fois une fusée Starship entière"
+}
+},
+"stromata-anakyklosi": {
+"c": "Ελλάδα",
+"k": "Παλιά στρώματα: δωρεάν παράδοση και ανακύκλωση σε όλη τη χώρα|14",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:47:00+02:00",
+"pub": "2026-12-23T14:47:00+02:00",
+"tags": [
+"Ανακύκλωση",
+"Στρώματα",
+"Παπασταύρου",
+"Θεοδωρικάκος"
+],
+"title": "Παλιά στρώματα: δωρεάν παράδοση και ανακύκλωση σε όλη τη χώρα",
+"titles": {
+"el": "Παλιά στρώματα: δωρεάν παράδοση και ανακύκλωση σε όλη τη χώρα",
+"en": "Greece sets up free nationwide recycling for old mattresses",
+"es": "Grecia: entrega gratuita y reciclaje de colchones viejos en todo el país",
+"fr": "Grèce : reprise gratuite et recyclage des vieux matelas dans tout le pays"
 }
 },
 "sxolikes-ekdromes": {
@@ -1540,6 +2029,31 @@
 "en": "Greek January pensions: second round of payments tomorrow, 24 December",
 "es": "Grecia: segunda tanda de las pensiones de enero, mañana 24 de diciembre",
 "fr": "Grèce : deuxième vague des retraites de janvier demain, 24 décembre"
+}
+},
+"tameio-anakampsis-11dis": {
+"c": "Οικονομία",
+"k": "Ταμείο Ανάκαμψης: η ΕΕ κατέβαλε τα τελευταία 11,32 δισ. ευρώ στην Ελλάδα|6",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:46:00+02:00",
+"pub": "2026-12-23T14:46:00+02:00",
+"tags": [
+"Ταμείο Ανάκαμψης",
+"ΕΕ",
+"Επενδύσεις",
+"Οικονομία"
+],
+"title": "Ταμείο Ανάκαμψης: η ΕΕ κατέβαλε τα τελευταία 11,32 δισ. ευρώ στην Ελλάδα",
+"titles": {
+"el": "Ταμείο Ανάκαμψης: η ΕΕ κατέβαλε τα τελευταία 11,32 δισ. ευρώ στην Ελλάδα",
+"en": "Recovery Fund: EU pays Greece the final €11.32 billion",
+"es": "Fondo de Recuperación: la UE paga a Grecia los últimos 11.320 millones",
+"fr": "Fonds de relance : l’UE verse à la Grèce les derniers 11,32 milliards d’euros"
 }
 },
 "tokio-treno": {
@@ -1609,6 +2123,31 @@
 "fr": "Grèce : 24,39 milliards d’euros de recettes touristiques en dix mois, +9,4 %"
 }
 },
+"tourkia-saoudiki-amyna": {
+"c": "Κόσμος",
+"k": "Τουρκία – Σαουδική Αραβία: στόχος η κοινή παραγωγή μαχητικών και drones|5",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:39:00+02:00",
+"pub": "2026-12-23T14:39:00+02:00",
+"tags": [
+"Τουρκία",
+"Σαουδική Αραβία",
+"Άμυνα",
+"Drones"
+],
+"title": "Τουρκία – Σαουδική Αραβία: στόχος η κοινή παραγωγή μαχητικών και drones",
+"titles": {
+"el": "Τουρκία – Σαουδική Αραβία: στόχος η κοινή παραγωγή μαχητικών και drones",
+"en": "Turkey and Saudi Arabia aim to co-produce fighter jets and drones",
+"es": "Turquía y Arabia Saudí buscan coproducir cazas y drones",
+"fr": "Turquie et Arabie saoudite visent la coproduction de chasseurs et de drones"
+}
+},
 "trapezi-varvakeio": {
 "c": "Οικονομία",
 "k": "Χριστουγεννιάτικο τραπέζι: συγκρατημένες οι τιμές του κρέατος στη Βαρβάκειο|7",
@@ -1654,44 +2193,47 @@
 },
 "tsipras-ekloges": {
 "c": "Πολιτική",
-"k": "Τσίπρας: κρίνει ακατάλληλο τον Μητσοτάκη και ζητά εκλογές μετά τις γιορτές|24",
+"k": "Τσίπρας για υποκλοπές: «ήρθε η ώρα της κρίσης» από τον λαό|28",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T09:01:00+02:00",
+"mod": "2026-12-23T14:17:00+02:00",
 "pub": "2026-12-22T23:00:00+02:00",
 "tags": [
 "Τσίπρας",
 "Υποκλοπές",
 "Εκλογές",
-"Μητσοτάκης"
+"Μητσοτάκης",
+"ΕΛΑΣ",
+"ΝΔ"
 ],
-"title": "Τσίπρας: κρίνει ακατάλληλο τον Μητσοτάκη και ζητά εκλογές μετά τις γιορτές",
+"title": "Τσίπρας για υποκλοπές: «ήρθε η ώρα της κρίσης» από τον λαό",
 "titles": {
-"el": "Τσίπρας: κρίνει ακατάλληλο τον Μητσοτάκη και ζητά εκλογές μετά τις γιορτές",
-"en": "Tsipras calls Mitsotakis unfit to govern and wants elections after the holidays",
-"es": "Tsipras considera a Mitsotakis no apto para gobernar y pide elecciones tras las fiestas",
-"fr": "Tsipras juge Mitsotakis inapte à gouverner et réclame des élections après les fêtes"
+"el": "Τσίπρας για υποκλοπές: «ήρθε η ώρα της κρίσης» από τον λαό",
+"en": "Tsipras on wiretapping: time for the people to judge",
+"es": "Tsipras sobre las escuchas: es hora de que juzgue el pueblo",
+"fr": "Tsipras sur les écoutes : l’heure du jugement du peuple est venue"
 }
 },
 "tsipras-gynaikoktonies": {
 "c": "Πολιτική",
-"k": "Τσίπρας: συνάντηση με οικογένειες για τη νομική κατοχύρωση της γυναικοκτονίας|4",
+"k": "Τσίπρας: συνάντηση με οικογένειες για τη νομική κατοχύρωση της γυναικοκτονίας|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:36:00+02:00",
+"mod": "2026-12-23T12:48:00+02:00",
 "pub": "2026-12-23T10:36:00+02:00",
 "tags": [
 "Τσίπρας",
 "Γυναικοκτονία",
-"Νομοθεσία"
+"Νομοθεσία",
+"ΕΛΑΣ"
 ],
 "title": "Τσίπρας: συνάντηση με οικογένειες για τη νομική κατοχύρωση της γυναικοκτονίας",
 "titles": {
@@ -1699,6 +2241,32 @@
 "en": "Tsipras meets families over legal recognition of femicide",
 "es": "Tsipras se reúne con familias por el reconocimiento legal del feminicidio",
 "fr": "Tsipras rencontre des familles pour la reconnaissance juridique du féminicide"
+}
+},
+"velopoulos-proypologismos-2027": {
+"c": "Πολιτική",
+"k": "Ελληνική Λύση: ο Βελόπουλος στη συζήτηση του προϋπολογισμού 2027|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-15T18:00:00+02:00",
+"pub": "2026-12-15T18:00:00+02:00",
+"tags": [
+"Ελληνική Λύση",
+"Κυριάκος Βελόπουλος",
+"Προϋπολογισμός 2027",
+"Υποκλοπές",
+"Βουλή"
+],
+"title": "Ελληνική Λύση: ο Βελόπουλος στη συζήτηση του προϋπολογισμού 2027",
+"titles": {
+"el": "Ελληνική Λύση: ο Βελόπουλος στη συζήτηση του προϋπολογισμού 2027",
+"en": "Greek Solution: Velopoulos in the 2027 budget debate",
+"es": "Solución Griega: Velópulos en el debate del presupuesto 2027",
+"fr": "Solution grecque : Velopoulos lors du débat sur le budget 2027"
 }
 },
 "vkorea-iaponia": {
@@ -1788,6 +2356,35 @@
 "fr": "Votanikos (Athènes) : incendie dans un entrepôt abandonné"
 }
 },
+"vouli-georgiadis-predator": {
+"c": "Πολιτική",
+"k": "Βουλή: αντιπαράθεση κομμάτων με τον Άδωνι Γεωργιάδη για το Predator|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-21T21:49:00+02:00",
+"pub": "2026-12-21T21:49:00+02:00",
+"tags": [
+"Υποκλοπές",
+"Άδωνις Γεωργιάδης",
+"Βουλή",
+"Πλεύση Ελευθερίας",
+"ΠΑΣΟΚ",
+"ΣΥΡΙΖΑ",
+"ΚΚΕ",
+"ΝΔ"
+],
+"title": "Βουλή: αντιπαράθεση κομμάτων με τον Άδωνι Γεωργιάδη για το Predator",
+"titles": {
+"el": "Βουλή: αντιπαράθεση κομμάτων με τον Άδωνι Γεωργιάδη για το Predator",
+"en": "Parliament: parties clash with Adonis Georgiadis over Predator",
+"es": "Parlamento: los partidos chocan con Adonis Georgiadis por Predator",
+"fr": "Parlement : les partis face à Adonis Georgiadis au sujet de Predator"
+}
+},
 "vrazilia-zesti": {
 "c": "Κόσμος",
 "k": "Βραζιλία: 35,5 βαθμοί στο Σάο Πάολο, η υψηλότερη θερμοκρασία της χρονιάς|8",
@@ -1825,6 +2422,30 @@
 "en": "Wall Street: four-day rally ends as chip stocks come under pressure",
 "es": "Wall Street: fin a cuatro días de subidas, con presión sobre los chips",
 "fr": "Wall Street : fin de quatre séances de hausse, les puces sous pression"
+}
+},
+"xrimatistirio-2500": {
+"c": "Οικονομία",
+"k": "Χρηματιστήριο: πτωτική στροφή, με φόντο τις εξελίξεις για τις υποκλοπές|10",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:13:00+02:00",
+"pub": "2026-12-23T14:13:00+02:00",
+"tags": [
+"Χρηματιστήριο Αθηνών",
+"Τράπεζες",
+"Cenergy"
+],
+"title": "Χρηματιστήριο: πτωτική στροφή, με φόντο τις εξελίξεις για τις υποκλοπές",
+"titles": {
+"el": "Χρηματιστήριο: πτωτική στροφή, με φόντο τις εξελίξεις για τις υποκλοπές",
+"en": "Athens stocks turn lower amid wiretapping developments",
+"es": "Bolsa de Atenas: giro a la baja con las escuchas de fondo",
+"fr": "Bourse d’Athènes : repli sur fond d’affaire des écoutes"
 }
 },
 "yemeni-choythi": {
@@ -1866,14 +2487,14 @@
 },
 "yperpanselinos": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "Υπερπανσέληνος απόψε: η Σελήνη στην κοντινότερη απόσταση από το 2018|16",
+"k": "Υπερπανσέληνος απόψε: η Σελήνη στην κοντινότερη απόσταση από το 2018|21",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:29:00+02:00",
+"mod": "2026-12-23T12:02:00+02:00",
 "pub": "2026-12-23T08:31:00+02:00",
 "tags": [
 "Πανσέληνος",
@@ -1890,29 +2511,60 @@
 },
 "ypoklopes-diki": {
 "c": "Πολιτική",
-"k": "Υποκλοπές: κατέθεσε η Γεροβασίλη, στο δικαστήριο Δημητριάδης και Ανδρουλάκης|46",
+"k": "Υποκλοπές: το δικαστήριο διέταξε κράτηση και προσαγωγή του Γρηγόρη Δημητριάδη|47",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-23T10:37:00+02:00",
+"mod": "2026-12-23T14:35:00+02:00",
 "pub": "2026-12-23T06:27:00+02:00",
 "tags": [
 "Υποκλοπές",
 "Predator",
+"Γρηγόρης Δημητριάδης",
+"ΕΥΠ",
 "Μητσοτάκης",
-"Τσίπρας",
-"Βενιζέλος",
+"ΠΑΣΟΚ",
+"ΝΔ",
+"ΕΛΑΣ"
+],
+"title": "Υποκλοπές: το δικαστήριο διέταξε κράτηση και προσαγωγή του Γρηγόρη Δημητριάδη",
+"titles": {
+"el": "Υποκλοπές: το δικαστήριο διέταξε κράτηση και προσαγωγή του Γρηγόρη Δημητριάδη",
+"en": "Wiretapping: court orders Grigoris Dimitriadis held and brought before prosecutor",
+"es": "Escuchas: el tribunal ordena retener a Grigoris Dimitriadis y llevarlo ante la fiscalía",
+"fr": "Écoutes : la cour ordonne la rétention de Grigoris Dimitriadis et sa présentation au parquet"
+}
+},
+"ypoklopes-kommata": {
+"c": "Πολιτική",
+"k": "Υποκλοπές: τι λένε τα κόμματα μετά την κράτηση Δημητριάδη|18",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-23T14:31:00+02:00",
+"pub": "2026-12-23T14:31:00+02:00",
+"tags": [
+"Υποκλοπές",
+"ΕΛΑΣ",
+"ΠΑΣΟΚ",
+"ΚΚΕ",
+"ΣΥΡΙΖΑ",
+"Ελπίδα για τη Δημοκρατία",
+"Νέα Αριστερά",
 "ΝΔ"
 ],
-"title": "Υποκλοπές: κατέθεσε η Γεροβασίλη, στο δικαστήριο Δημητριάδης και Ανδρουλάκης",
+"title": "Υποκλοπές: τι λένε τα κόμματα μετά την κράτηση Δημητριάδη",
 "titles": {
-"el": "Υποκλοπές: κατέθεσε η Γεροβασίλη, στο δικαστήριο Δημητριάδης και Ανδρουλάκης",
-"en": "Wiretapping: Gerovasili testifies; Dimitriadis and Androulakis at court",
-"es": "Escuchas: declara Gerovasili; Dimitriadis y Androulakis, en el tribunal",
-"fr": "Écoutes : Gerovasili a témoigné, Dimitriadis et Androulakis au tribunal"
+"el": "Υποκλοπές: τι λένε τα κόμματα μετά την κράτηση Δημητριάδη",
+"en": "Wiretapping: what the parties say after Dimitriadis was held",
+"es": "Escuchas: qué dicen los partidos tras la retención de Dimitriadis",
+"fr": "Écoutes : les réactions des partis après la rétention de Dimitriadis"
 }
 },
 "zelenski-presveis": {
