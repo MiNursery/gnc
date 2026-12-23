@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS = os.path.join(ROOT, "news.json")
 OUT = os.path.join(ROOT, "tools", "photos.json")
 API = "https://api.openverse.org/v1/images/"
-MAX_NEW = 25  # νέες αναζητήσεις ανά εκτέλεση (όριο του Openverse χωρίς κλειδί)
+MAX_NEW = 65  # νέες αναζητήσεις ανά εκτέλεση
 
 def search(q):
     params = {"q": q, "license_type": "commercial", "mature": "false", "page_size": "8",
