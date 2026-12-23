@@ -87,7 +87,8 @@ img{max-width:100%}
 .slogan{margin:8px 0 0;font:italic 700 clamp(17px,2.6vw,21px) "Noto Serif",serif;color:var(--red)}
 .upd{margin:10px 0 0;font-size:13px;color:var(--mute)}
 nav.cats{display:flex;gap:4px;border-bottom:3px solid var(--navy);overflow-y:hidden;scrollbar-width:none}
-.parties{scrollbar-width:thin}
+.parties{scrollbar-width:none;scroll-behavior:smooth}.parties::-webkit-scrollbar{display:none}
+.pw{position:relative}.pa{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink,inherit);font:700 22px/1 Inter,sans-serif;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.12)}.pa:hover{border-color:var(--navy)}.pl{left:96px}.pr{right:0}.pw.fr::after{content:"";position:absolute;right:0;top:0;bottom:0;width:70px;pointer-events:none;background:linear-gradient(to right,transparent,var(--bg))}@media(hover:none){.pa{display:none}}
 nav.cats button{flex:none;min-height:46px;padding:0 14px;border:0;background:none;font-weight:600;cursor:pointer;border-bottom:3px solid transparent}
 nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--red)}
 .parties{display:flex;gap:6px;align-items:center;padding:10px 0}
@@ -148,7 +149,7 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 <nav class="cats scroll" id="cats"></nav>
 <button type="button" class="ftg" id="ftg" aria-expanded="false" aria-controls="tools"></button>
 <div id="tools">
-<div class="parties scroll" id="parties"></div>
+<div class="pw"><button type="button" class="pa pl" aria-label="Προηγούμενα" hidden>‹</button><div class="parties scroll" id="parties"></div><button type="button" class="pa pr" aria-label="Επόμενα" hidden>›</button></div>
 <div class="bar">
 <input id="q" type="search">
 <div id="sort" class="srt" role="group" aria-label="Ταξινόμηση"></div>
@@ -1347,6 +1348,12 @@ inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.d
 </script>
 <script>
 (()=>{const t=document.getElementById("top");if(!t)return;let r=0;const f=()=>{r=0;document.documentElement.style.setProperty("--toph",t.offsetHeight+"px")};const q=()=>{if(!r)r=requestAnimationFrame(f)};addEventListener("scroll",q,{passive:true});addEventListener("resize",q);f()})();
+</script>
+<script>
+(()=>{const p=document.getElementById("parties");if(!p)return;const w=p.parentNode,L=w.querySelector(".pl"),R=w.querySelector(".pr");
+const upd=()=>{const max=p.scrollWidth-p.clientWidth;L.hidden=p.scrollLeft<4;R.hidden=p.scrollLeft>=max-4;w.classList.toggle("fr",p.scrollLeft<max-4)};
+const go=d=>p.scrollBy({left:d*Math.max(200,p.clientWidth*.7)});L.onclick=()=>go(-1);R.onclick=()=>go(1);
+p.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);new MutationObserver(upd).observe(p,{childList:true});upd()})();
 </script>
 </body>
 </html>
