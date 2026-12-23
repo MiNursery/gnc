@@ -165,6 +165,7 @@ def main():
              and n.get("L", {}).get("el", {}).get("title")]
     top = sorted(items, key=lambda n: -n.get("h", 0))
     made = 0
+    changed = []
     for n in items:
         more = [m for m in top if m["id"] != n["id"] and m["c"] != "Καιρός"][:10]
         d = os.path.join(ROOT, "n", n["id"]); os.makedirs(d, exist_ok=True)
@@ -173,6 +174,7 @@ def main():
         old = open(p, encoding="utf-8").read() if os.path.exists(p) else None
         if old != html_s:
             open(p, "w", encoding="utf-8").write(html_s); made += 1
+            changed.append(f"{SITE}n/{n['id']}/")
         a = arch.get(n["id"], {})
         key = n["L"]["el"]["title"] + "|" + str(len(n.get("s", [])))
         if a.get("k") != key or not os.path.exists(os.path.join(d, "og.png")):
@@ -209,6 +211,7 @@ def main():
                       f'<news:title>{E(a["title"])}</news:title></news:news></url>')
     ns.append('</urlset>')
     open(os.path.join(ROOT, "news-sitemap.xml"), "w", encoding="utf-8").write("\n".join(ns) + "\n")
+    open(os.path.join(ROOT, "tools", "changed.txt"), "w").write("\n".join(changed))
     print(f"σελίδες: {len(items)} ενεργές ({made} άλλαξαν), αρχείο: {len(arch)}")
 
 

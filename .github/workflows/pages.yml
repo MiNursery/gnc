@@ -43,3 +43,18 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Viber $(TZ=Europe/Athens date +'%d/%m %H:%M')"
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
+      - name: IndexNow (Bing)
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          [ -s tools/changed.txt ] || { echo "IndexNow: τίποτα νέο"; exit 0; }
+          sleep 60
+          python - <<'PY'
+          import json, urllib.request
+          urls = [u for u in open("tools/changed.txt").read().split() if u][:9000]
+          body = json.dumps({"host": "gnc.gr", "key": "048f9d59cc96cb290083072b5346fac6", "keyLocation": "https://gnc.gr/048f9d59cc96cb290083072b5346fac6.txt", "urlList": urls + ["https://gnc.gr/"]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              r = urllib.request.urlopen(req, timeout=20); print("IndexNow:", r.status, len(urls), "σελίδες")
+          except Exception as e:
+              print("IndexNow σφάλμα:", e)
+          PY
