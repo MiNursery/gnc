@@ -48,16 +48,21 @@ def search_one(q):
             break
     return out
 
-def search(q):
-    words = q.split()
+def search(q, q2=""):
+    """Πρώτα η ακριβής περιγραφή (συχνά ελληνικά για ελληνικούς τόπους), μετά η εναλλακτική q2,
+    και μόνο τελευταία λύση μια συντομότερη εκδοχή (χωρίς να πέφτει κάτω από 2 λέξεις)."""
+    tries = [q] + ([q2] if q2 and q2 != q else [])
+    w = q.split()
+    if len(w) >= 4:
+        tries.append(" ".join(w[:-1]))
     seen, out = set(), []
-    for n in range(len(words), 1, -1):
+    for t in tries:
         try:
-            for c in search_one(" ".join(words[:n])):
+            for c in search_one(t):
                 if c["u"] not in seen:
                     seen.add(c["u"]); out.append(c)
         except Exception as e:
-            print("Commons:", q, e)
+            print("Commons:", t, e)
         if len(out) >= 3:
             break
         time.sleep(0.3)
@@ -73,6 +78,7 @@ def main():
     keep, done = {}, 0
     for it in items:
         q = (it.get("q") or "").strip()
+        q2 = (it.get("q2") or "").strip()
         if not q or it.get("sens"):
             continue
         old = cache.get(it["id"])
@@ -84,7 +90,7 @@ def main():
                 keep[it["id"]] = old
             continue
         try:
-            c = search(q)
+            c = search(q, q2)
             done += 1
             keep[it["id"]] = {"q": q, "c": c}
             time.sleep(0.5)
