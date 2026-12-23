@@ -1167,7 +1167,13 @@ const showCk=(details)=>{
 ck.addEventListener("click",e=>{const a=e.target.closest("[data-ck]")?.dataset.ck;if(!a)return;
  if(a==="all")save({stats:true,ads:true});else if(a==="none")save({stats:false,ads:false});else if(a==="more")showCk(true);
  else if(a==="save")save({stats:$("ckStats").checked,ads:$("ckAds").checked})});
-addEventListener("click",e=>{if(e.target.id==="ckOpen"){e.preventDefault();showCk(true)}});
+addEventListener("click",e=>{if(e.target.id==="ckOpen"){e.preventDefault();if(gfc&&window.googlefc?.showRevocationMessage){window.googlefc.showRevocationMessage()}else showCk(true)}});
+/* Μήνυμα συναίνεσης της Google (Ευρώπη): όταν υπάρχει, δεν δείχνουμε το δικό μας και παίρνουμε από εκεί τις επιλογές */
+let gfc=false;
+const bridge=()=>{gfc=true;ck.hidden=true;try{window.__tcfapi("addEventListener",2,(d,ok)=>{if(!ok||!d)return;if(d.gdprApplies===false){gfc=false;if(!window.gncConsent)showCk(false);return}
+ if(d.eventStatus!=="tcloaded"&&d.eventStatus!=="useractioncomplete")return;const P=d.purpose?.consents||{};
+ const c={stats:!!(P[1]&&P[8]),ads:!!(P[1]&&P[3]&&P[4]),src:"google"};const o=window.gncConsent||{};
+ if(o.stats!==c.stats||o.ads!==c.ads||o.src!=="google")save(c)})}catch(e){gfc=false}};
 /* ---------- εγκατάσταση ως εφαρμογή ---------- */
 if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js",{updateViaCache:"none"}).catch(()=>{}));
 const inst=$("inst");let bip=null;
@@ -1190,7 +1196,7 @@ function maybeInstall(force){
 inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.dataset.in;if(!a)return;
  if(a==="go"&&bip){bip.prompt();const r=await bip.userChoice.catch(()=>null);bip=null;inst.hidden=true;LS.set("gnc-inst",r&&r.outcome==="accepted"?"done":String(Date.now()))}
  else{inst.hidden=true;LS.set("gnc-inst",String(Date.now()))}});
-if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000);
+{let n=0;const w=()=>{if(typeof window.__tcfapi==="function"){bridge();if(consent)setTimeout(maybeInstall,3000);return}if(++n<16){setTimeout(w,250);return}if(!consent)showCk(false);else setTimeout(maybeInstall,3000)};w()}
 })();
 </script>
 <script>
