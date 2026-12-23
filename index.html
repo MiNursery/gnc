@@ -1135,7 +1135,9 @@ window.gncInstall=()=>{LS.set("gnc-inst","");maybeInstall(true)};
 function maybeInstall(force){
  if(force!==true&&(!mobile()||standalone()||!window.gncConsent||!ck.hidden||!inst.hidden||location.hash.startsWith("#admin")))return;
  if(force===true){if(standalone()){alert("Το GNC είναι ήδη εγκατεστημένο σε αυτή τη συσκευή.");return}inst.hidden=true}
- const st=LS.get("gnc-inst");if(force!==true&&(st==="done"||(st&&Date.now()-(+st)<14*864e5)))return;
+ const st=LS.get("gnc-inst");if(force!==true&&(st==="done"||(st&&Date.now()-(+st)<2*864e5)))return;
+  const inApp=/Viber|Instagram|FBAN|FBAV|FB_IAB|Line\/|; wv\)|MicroMessenger|TikTok|Snapchat/i.test(navigator.userAgent);
+  if(inApp&&!ios()){inst.innerHTML=`<button class="x" data-in="close" aria-label="Κλείσιμο">×</button><div class="ins"><img src="/icon-192.png" alt=""><div><h3>Το GNC ως εφαρμογή</h3><p style="margin:0">Για να το εγκαταστήσετε στην αρχική σας οθόνη, ανοίξτε το gnc.gr στο <b>Chrome</b>: πατήστε το μενού <b>⋮</b> επάνω δεξιά και μετά <b>«Άνοιγμα στο Chrome»</b> (ή «Άνοιγμα σε πρόγραμμα περιήγησης»).</p></div></div><div class="row2" style="margin-top:12px"><a class="b p" href="intent://gnc.gr/#Intent;scheme=https;package=com.android.chrome;end">Άνοιγμα στο Chrome</a><button class="b" data-in="close">Όχι τώρα</button></div>`;inst.hidden=false;return}
   inst.innerHTML=`<button class="x" data-in="close" aria-label="Κλείσιμο">×</button><div class="ins"><img src="/icon-192.png" alt=""><div><h3>Το GNC στην αρχική σας οθόνη</h3><p style="margin:0">Ανοίξτε τις ειδήσεις με ένα πάτημα, σαν εφαρμογή. Δωρεάν, χωρίς λήψη από το App Store ή το Google Play.</p></div></div>`
   +(!ios()&&!bip?`<p style="margin:12px 0 0">Πατήστε το μενού <b>⋮</b> του browser επάνω δεξιά και μετά <b>«Εγκατάσταση εφαρμογής»</b> ή <b>«Προσθήκη στην αρχική οθόνη»</b>.</p><div class="row2" style="margin-top:12px"><button class="b" data-in="close">Όχι τώρα</button></div>`:ios()?`<p style="margin:12px 0 0">Πατήστε <b>Κοινοποίηση</b> <svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:-3px" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5M5 12v8h14v-8"/></svg> στο κάτω μέρος του Safari και μετά <b>«Προσθήκη στην οθόνη Αφετηρίας»</b>.</p><div class="row2" style="margin-top:12px"><button class="b" data-in="close">Όχι τώρα</button></div>`
    :`<div class="row2" style="margin-top:12px"><button class="b p" data-in="go">Εγκατάσταση</button><button class="b" data-in="close">Όχι τώρα</button></div>`);
@@ -1143,7 +1145,7 @@ function maybeInstall(force){
 inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.dataset.in;if(!a)return;
  if(a==="go"&&bip){bip.prompt();const r=await bip.userChoice.catch(()=>null);bip=null;inst.hidden=true;LS.set("gnc-inst",r&&r.outcome==="accepted"?"done":String(Date.now()))}
  else{inst.hidden=true;LS.set("gnc-inst",String(Date.now()))}});
-if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,5000);
+if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000);
 })();
 </script>
 <script>
