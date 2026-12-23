@@ -122,7 +122,7 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 </style>
 <header id="top">
 <div class="strip"><div class="wrap">
-<span id="today"></span>
+<span id="today"></span><div class="dw" id="dw"><div class="dwd" id="dwd"></div><div class="dww" id="dww" aria-live="polite"></div></div>
 <div class="r">
 <div class="lang" id="langs" role="group" aria-label="Language"></div>
 <button class="tbtn" id="theme" type="button"></button><button class="tbtn" id="bell" type="button" hidden aria-label="Ειδοποιήσεις">🔔</button>
@@ -134,7 +134,6 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 <p class="sub">GREEK NEWS CENTER</p>
 <p class="slogan" id="slogan">Μία είδηση. Όλες οι οπτικές.</p>
 <p class="upd" id="upd"></p>
-<div class="dw" id="dw"><div class="dwd" id="dwd"></div><div class="dww" id="dww" aria-live="polite"></div></div>
 </div>
 <div class="wrap"><nav class="cats mini scroll" id="tcats" aria-label="Κατηγορίες"></nav></div>
 </header>
@@ -1108,13 +1107,12 @@ start({});
 </style>
 <style>
 #today{display:none!important}
-.dw{margin:10px auto 0;text-align:center}
-.dwd{font:700 19px/1.3 'Noto Serif',Georgia,serif;color:var(--navy);letter-spacing:.2px}
-.dwd span{font-weight:400;color:var(--mute)}
-.dww{display:inline-flex;align-items:center;gap:8px;margin-top:6px;min-height:30px;padding:3px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;transition:opacity .45s}
-.dww.f{opacity:0}.dww svg{width:24px;height:24px;flex:none}.dww b{font-size:16px}.dww small{color:var(--mute)}
-:root[data-theme=dark] .dwd{color:#dfe7f5}
-@media(max-width:700px){.dwd{font-size:16px}.dww{font-size:13px}.otd{aspect-ratio:auto;min-height:250px}}
+.dw{order:2;margin-left:auto;display:flex;align-items:center;gap:10px;color:#fff}
+.dwd{font:600 13px/1.2 'Noto Serif',Georgia,serif;color:#fff;white-space:nowrap}
+.dwd span{font-weight:400;color:#c9d3e6}
+.dww{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:2px 10px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:12.5px;white-space:nowrap;transition:opacity .45s}
+.dww.f{opacity:0}.dww svg{width:18px;height:18px;flex:none}.dww b{font-size:13px}.dww small{color:#c9d3e6}
+@media(max-width:700px){.dw{width:100%;justify-content:center;margin:2px 0 0;gap:8px}.dwd{font-size:12px}.dww{font-size:12px;min-height:24px}.otd{aspect-ratio:auto;min-height:250px}}
 #top.compact .dw{display:none}
 .otd{margin-top:22px;width:100%;box-sizing:border-box;border-radius:14px;overflow:hidden;background:linear-gradient(150deg,#0b2a5b 0%,#163f80 60%,#0b2a5b 100%);color:#fff;aspect-ratio:1/1;display:flex;flex-direction:column;padding:18px 18px 14px;position:relative;box-shadow:0 6px 18px rgba(11,42,91,.18)}
 .otd h4{margin:0;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c9d3e6;display:flex;justify-content:space-between}
