@@ -168,6 +168,8 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 .kat{display:inline-block;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 8px;border-radius:2px}
 .hero{border-top:4px solid var(--navy);padding-top:14px}
 .card{border-top:1px solid var(--line);padding-top:12px}
+.pic .pcr{position:absolute;right:6px;bottom:6px;max-width:70%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:rgba(0,0,0,.55);color:#fff;font-size:10.5px;padding:2px 6px;border-radius:3px;text-decoration:none}.card .pic .pcr{font-size:9.5px}
+.phr{border-top:1px solid var(--line);padding:14px 0}.phr h4{margin:0 0 8px;font-size:15px}.phg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}.phg figure{margin:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--card)}.phg figure.on{outline:3px solid #179045}.phg img,.phg .pic{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;max-height:none;border-radius:0}.phg figcaption{font-size:11.5px;color:var(--mute);padding:6px 8px;line-height:1.35}.phg .b{margin:0 8px 8px;width:calc(100% - 16px)}
 .pic .cl{position:absolute;left:12px;top:12px;background:var(--red);color:#fff;font-size:12px;font-weight:700;padding:4px 8px;border-radius:2px}
 .hero h2{font-size:clamp(28px,4vw,44px);margin:16px 0 10px}
 .hero > p{font-size:18px;margin:0;max-width:66ch}
@@ -595,7 +597,7 @@ let seenBase=null;try{const s=JSON.parse(store.get("gnc-seen")||"null");if(Array
 const newDot=n=>seenBase&&!seenBase.has(n.id)?`<span class="nw" aria-hidden="true"></span><span class="vh">${esc(T("newL"))}: </span>`:"";
 const saveSeen=()=>{if(data.length)store.set("gnc-seen",JSON.stringify(data.map(n=>n.id).slice(0,200)))};
 addEventListener("pagehide",saveSeen);document.addEventListener("visibilitychange",()=>{if(document.hidden)saveSeen()});
-const pic=(n,big)=>{const e=edits[n.id]||{};return e.img?`<div class="pic"><img src="${esc(e.img)}" alt=""><span class="cl">${esc(catName(n.c))}</span></div>`:`<div class="pic"><svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artFor(n)}</svg><span class="cl">${esc(catName(n.c))}</span></div>`};
+const pic=(n,big)=>{const e=edits[n.id]||{};return e.img?`<div class="pic"><img src="${esc(e.img)}" alt="" loading="lazy"><span class="cl">${esc(catName(n.c))}</span>${e.cr?`<a class="pcr" href="${esc(okUrl(e.cr.src)?e.cr.src:"#")}" target="_blank" rel="noopener">${esc([e.cr.by,e.cr.lic].filter(Boolean).join(" · "))}</a>`:""}</div>`:`<div class="pic"><svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artFor(n)}</svg><span class="cl">${esc(catName(n.c))}</span></div>`};
 
 /* ---------- data helpers ---------- */
 const rightOf=name=>cfg.rights?.[name]||"full";
@@ -970,8 +972,9 @@ const SECS={
 "Εμφάνιση":"Χρώματα και θέμα",
 "Μεταφράσεις":"Έλεγχος και διορθώσεις",
 "Ρυθμίσεις AI και κόστος":"Γλώσσες, GNC 360°, κατανάλωση",
-"Στατιστικά":"Θέματα, πηγές, hashtags"};
-const SECORDER=Object.keys(SECS).sort(coll.compare);
+"Στατιστικά":"Θέματα, πηγές, hashtags",
+"Φωτογραφίες":"Προτάσεις ανά άρθρο – εγκρίνετε ποια μπαίνει"};
+const SECORDER=Object.keys(SECS).sort(coll.compare);let PH=null;
 const RUNS=[0,6,8,10,12,14,16,18,20,22];const nextRun=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());const h=+p.find(x=>x.type==="hour").value,m=+p.find(x=>x.type==="minute").value,now=h*60+m;const nx=RUNS.find(r=>r*60+37>now);return String(nx??0).padStart(2,"0")+":37"};
 const el=n=>(n.L&&n.L.el)||{};
 function renderAdmin(){
@@ -981,6 +984,12 @@ function renderAdmin(){
   a.innerHTML=`<p style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><a href="#">← Επιστροφή στις ειδήσεις</a><span style="font-size:14px;color:var(--mute)">${esc(me)} <button class="b" data-act="logout">Αποσύνδεση</button></span></p><details class="f" style="max-width:none"><summary style="cursor:pointer;font-weight:700">Κωδικός πρόσβασης (Master login)</summary><div class="two" style="margin-top:10px"><label>Νέος κωδικός<input id="npw1" type="password" autocomplete="new-password"></label><label>Ξανά ο νέος κωδικός<input id="npw2" type="password" autocomplete="new-password"></label></div><div style="margin-top:10px"><button class="b p" data-act="setpw">Αποθήκευση κωδικού</button></div></details><div class="adm"><div class="side">${SECORDER.map(s=>`<button type="button" data-sec="${esc(s)}" aria-pressed="${s===S.sec}">${esc(s)}${s==="Έλεγχος περιεχομένου"&&pend?` (${pend})`:""}</button>`).join("")}</div><div class="pane"><h2>${esc(S.sec)}</h2><p class="lead2">${esc(SECS[S.sec])}</p>${(PANES[S.sec]||(()=>""))()}</div></div>`;
 }
 const PANES={
+"Φωτογραφίες":()=>{
+  if(PH===null){PH=false;fetch("/tools/photos.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).then(j=>{PH=j||{};if(S.sec==="Φωτογραφίες")render()}).catch(()=>{PH={};render()});return '<p class="note">Φόρτωση προτάσεων…</p>'}
+  if(PH===false)return '<p class="note">Φόρτωση προτάσεων…</p>';
+  const L=visible().slice().sort((a,b)=>b.h-a.h).slice(0,40);
+  return `<p class="note">Για κάθε θέμα σας προτείνω φωτογραφίες με ελεύθερη άδεια για εμπορική χρήση (Openverse / Wikimedia κ.ά.), χωρίς πρόσωπα. Μέχρι να εγκρίνετε κάποια, εμφανίζεται η εικονογράφηση του GNC. Το όνομα του φωτογράφου και η άδεια μπαίνουν αυτόματα πάνω στη φωτογραφία. Δική σας φωτογραφία ανεβάζετε από την ενότητα «Ειδήσεις».</p>`+L.map(n=>{const e=edits[n.id]||{},c=((PH[n.id]||{}).c||[]).filter(x=>okUrl(x.u)&&okUrl(x.th));
+   return `<div class="phr"><h4>${esc(n.V.title)}</h4><div class="phg"><figure class="${e.img?"":"on"}">${(()=>{const s=edits[n.id];edits[n.id]=Object.assign({},s||{},{img:""});const h=pic(n);if(s)edits[n.id]=s;else delete edits[n.id];return h})()}<figcaption>Εικονογράφηση GNC${e.img?"":" · σε χρήση"}</figcaption>${e.img?`<button class="b" data-act="phRm" data-id="${esc(n.id)}">Χρήση αυτής</button>`:""}</figure>${e.img&&!c.some(x=>x.u===e.img)?`<figure class="on"><img src="${esc(e.img)}" alt=""><figcaption>Σε χρήση${e.cr?" · "+esc([e.cr.by,e.cr.lic].filter(Boolean).join(" · ")):" (δική σας)"}</figcaption></figure>`:""}${c.map((x,k)=>`<figure class="${e.img===x.u?"on":""}"><img src="${esc(x.th)}" alt="" loading="lazy"><figcaption>${esc(x.by||"Άγνωστος δημιουργός")} · ${esc(x.lic)} · <a href="${esc(okUrl(x.src)?x.src:x.u)}" target="_blank" rel="noopener">πηγή</a></figcaption>${e.img===x.u?"":`<button class="b p" data-act="phOk" data-id="${esc(n.id)}" data-k="${k}">Έγκριση</button>`}</figure>`).join("")}</div>${c.length?"":'<p class="note" style="margin:6px 0 0">Δεν βρέθηκαν ακόμη προτάσεις για αυτό το θέμα· έρχονται με την επόμενη ενημέρωση.</p>'}</div>`}).join("")},
 "Ειδήσεις":()=>[...data].sort((x,y)=>coll.compare(el(x).title||"",el(y).title||"")).map(n=>{const e=edits[n.id]||{};const ed=S.editId===n.id;return `<div class="row">${e.img?`<img class="thumb" src="${esc(e.img)}" alt="">`:""}<div class="t">${esc((e.L?.el?.title)||el(n).title)}<small>${esc(n.c)} · ${esc(n.t)}${e.hidden?" · Κρυφή":""}${n.sens&&!e.ok?" · Αναμένει έγκριση":""}</small></div><button class="b" data-act="toggleHide" data-id="${esc(n.id)}">${e.hidden?"Εμφάνιση":"Απόκρυψη"}</button><button class="b" data-act="edit" data-id="${esc(n.id)}">${ed?"Κλείσιμο":"Επεξεργασία"}</button></div>${ed?`<div class="f"><label>Τίτλος<input id="eTitle" value="${esc((e.L?.el?.title)||el(n).title)}"></label><label>Περίληψη<textarea id="eSum">${esc((e.L?.el?.sum)||el(n).sum)}</textarea></label><label>Φωτογραφία (δική σας ή με άδεια χρήσης)<input id="eImg" type="file" accept="image/*"></label><div><button class="b p" data-act="saveEdit" data-id="${esc(n.id)}">Αποθήκευση</button> ${e.img?`<button class="b d" data-act="rmImg" data-id="${esc(n.id)}">Αφαίρεση φωτογραφίας</button>`:""}</div></div>`:""}`}).join("")||'<p class="note">Δεν υπάρχουν ειδήσεις ακόμη.</p>',
 "Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"1 · Μεγάλο banner κάτω από το μενού (στο κινητό μετά το κύριο θέμα)",side:"2 · Δεξιά στήλη, ακολουθεί το scroll",native:"3 · Χορηγούμενη κάρτα μέσα στις ειδήσεις (το «Όνομα» φαίνεται ως τίτλος)",mid:"3β · Banner ανάμεσα στις ειδήσεις",story:"4 · Μέσα στη σελίδα της είδησης"};const SZ={top:["970×250","300×250"],side:["300×600 ή 300×250","300×250"],native:["1200×600","1200×600"],mid:["728×90","300×250"],story:["728×90","300×250"]};const h=cfg.ads||{};
   return `<h3>Μεγέθη banner</h3><div class="bars" style="margin-bottom:14px">${Object.entries(slots).map(([k,v])=>`<div style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(v)}</span><span><b>PC</b> ${SZ[k][0]} · <b>Κινητό</b> ${SZ[k][1]}</span></div>`).join("")}</div>
@@ -1038,7 +1047,8 @@ document.addEventListener("click",async e=>{
   if(act==="toggleHide"){await saveEdit(id,{hidden:!(edits[id]||{}).hidden});render()}
   else if(act==="edit"){S.editId=S.editId===id?"":id;render()}
   else if(act==="saveEdit"){const img=await upload($("eImg"));const L=JSON.parse(JSON.stringify((edits[id]||{}).L||{}));L.el={title:$("eTitle").value.trim(),sum:$("eSum").value.trim()};const p={L};if(img)p.img=img;if(await saveEdit(id,p)){S.editId="";render()}}
-  else if(act==="rmImg"){const cur=JSON.parse(JSON.stringify(edits[id]||{}));delete cur.img;edits[id]={};await saveEdit(id,cur);render()}
+  else if(act==="rmImg"||act==="phRm"){const cur=JSON.parse(JSON.stringify(edits[id]||{}));delete cur.img;delete cur.cr;edits[id]={};await saveEdit(id,cur);render()}
+  else if(act==="phOk"){const x=(((PH||{})[id]||{}).c||[])[+t.dataset.k];if(x&&okUrl(x.u)){await saveEdit(id,{img:x.u,cr:{by:x.by||"",lic:x.lic||"",lu:x.lu||"",src:okUrl(x.src)?x.src:x.u}});render()}}
   else if(act==="approve"){await saveEdit(id,{ok:true,hidden:false});render()}
   else if(act==="reject"){await saveEdit(id,{ok:false,hidden:true});render()}
   else if(act==="saveTr"){const L=JSON.parse(JSON.stringify((edits[id]||{}).L||{}));L[S.tlang]={title:document.querySelector(`[data-tt="${CSS.escape(id)}"]`).value.trim(),sum:document.querySelector(`[data-ts="${CSS.escape(id)}"]`).value.trim()};await saveEdit(id,{L});render()}

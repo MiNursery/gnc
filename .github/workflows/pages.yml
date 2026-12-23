@@ -23,11 +23,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -q pillow
       - run: python tools/pages.py
+      - name: Προτάσεις φωτογραφιών
+        run: python tools/photos.py || echo "photos: παράλειψη"
       - name: Αποθήκευση
         run: |
           git config user.name "GNC"
           git config user.email "alamanosalex1@gmail.com"
-          git add -A n sitemap.xml news-sitemap.xml tools/archive.json
+          git add -A n sitemap.xml news-sitemap.xml tools/archive.json tools/photos.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Σελίδες θεμάτων $(TZ=Europe/Athens date +'%d/%m %H:%M')"
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
