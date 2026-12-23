@@ -1110,7 +1110,7 @@ start({});
 .dw{order:2;margin-left:auto;display:flex;align-items:center;gap:10px;color:#fff}
 .dwd{font:600 13px/1.2 'Noto Serif',Georgia,serif;color:#fff;white-space:nowrap}
 .dwd span{font-weight:400;color:#c9d3e6}
-.dww{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:2px 10px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:12.5px;white-space:nowrap;transition:opacity .45s}
+.dww{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:2px 10px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:12.5px;white-space:nowrap;transition:opacity .8s}
 .dww.f{opacity:0}.dww svg{width:18px;height:18px;flex:none}.dww b{font-size:13px}.dww small{color:#c9d3e6}
 @media(max-width:700px){.dw{width:100%;justify-content:center;margin:2px 0 0;gap:8px}.dwd{font-size:12px}.dww{font-size:12px;min-height:24px}.otd{aspect-ratio:auto;min-height:250px}}
 #top.compact .dw{display:none}
@@ -1290,8 +1290,8 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
   const u="https://api.open-meteo.com/v1/forecast?latitude="+C.map(x=>x[4]).join(",")+"&longitude="+C.map(x=>x[5]).join(",")+"&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FAthens&forecast_days=1";
   try{const r=await fetch(u);const j=await r.json();const a=Array.isArray(j)?j:[j];W=a.map(x=>({t:Math.round(x.current.temperature_2m),c:x.current.weather_code,dc:x.daily.weather_code[0],hi:Math.round(x.daily.temperature_2m_max[0]),lo:Math.round(x.daily.temperature_2m_min[0])}));try{sessionStorage.setItem("gnc-wx",JSON.stringify({t:Date.now(),d:W}))}catch(e){}}catch(e){W=null}};
  const show=()=>{if(!W||!W.length){dww.hidden=true;return}dww.hidden=false;const w=W[i%W.length],c=C[i%W.length];
-  dww.classList.add("f");setTimeout(()=>{dww.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${I[kind(w.dc)]}</svg><b>${w.t}°</b><span></span><small>↑${w.hi}° ↓${w.lo}°</small>`;dww.querySelector("span").textContent=c[LI[lg()]];dww.classList.remove("f")},250);i++};
- date();load().then(()=>{show();setInterval(show,4000)});
+  dww.classList.add("f");setTimeout(()=>{dww.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${I[kind(w.dc)]}</svg><b>${w.t}°</b><span></span><small>↑${w.hi}° ↓${w.lo}°</small>`;dww.querySelector("span").textContent=c[LI[lg()]];dww.classList.remove("f")},800);i++};
+ date();load().then(()=>{show();setInterval(show,10000)});
  new MutationObserver(()=>{date();i=Math.max(0,i-1);show()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
  setInterval(date,60000);
 })();
