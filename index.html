@@ -49,7 +49,7 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
 img{max-width:100%}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.upd:empty{display:none}
+.upd:empty{display:none}.upd{white-space:pre-line;line-height:1.45;padding:0 12px}
 </style>
 </head>
 <body>
@@ -877,7 +877,7 @@ function renderChrome(){
   $("slogan").textContent=T("slogan");
   $("tcats").innerHTML=roiIn(["",...CATS].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat&&!location.hash.startsWith("#s-")&&!location.hash.startsWith("#p-")&&location.hash!=="#roi"}">${esc(c?catName(c):T("all"))}</button>`)).join("");
   const d=new Date(updated);
-  $("upd").textContent="";if(false&&data.length&&updated){const m=Math.max(0,Math.round((Date.now()-new Date(updated).getTime())/60000));let s;try{const rtf=new Intl.RelativeTimeFormat({el:"el",en:"en",fr:"fr",es:"es"}[S.lang]||"el",{numeric:"auto"});s=m<1?rtf.format(0,"minute"):m<60?rtf.format(-m,"minute"):m<1440?rtf.format(-Math.round(m/60),"hour"):rtf.format(-Math.round(m/1440),"day")}catch(e){s=""}$("upd").textContent=s?T("updA")+" "+s:"";$("upd").hidden=!s}
+  $("upd").textContent=({el:"Οι ειδήσεις της ημέρας σε 4 γλώσσες\nΕλληνικά · English · Français · Español",en:"Today’s news in 4 languages\nΕλληνικά · English · Français · Español",fr:"L’actualité du jour en 4 langues\nΕλληνικά · English · Français · Español",es:"Las noticias del día en 4 idiomas\nΕλληνικά · English · Français · Español"})[S.lang]||"";if(false&&data.length&&updated){const m=Math.max(0,Math.round((Date.now()-new Date(updated).getTime())/60000));let s;try{const rtf=new Intl.RelativeTimeFormat({el:"el",en:"en",fr:"fr",es:"es"}[S.lang]||"el",{numeric:"auto"});s=m<1?rtf.format(0,"minute"):m<60?rtf.format(-m,"minute"):m<1440?rtf.format(-Math.round(m/60),"hour"):rtf.format(-Math.round(m/1440),"day")}catch(e){s=""}$("upd").textContent=s?T("updA")+" "+s:"";$("upd").hidden=!s}
   $("q").placeholder=T("search");
   $("sort").innerHTML=[["hot",T("hotS")],["new",T("newS")],["az","Α–Ω"]].map(([v,l])=>`<button type="button" data-sort="${v}" aria-pressed="${S.sort===v}">${esc(l)}</button>`).join("");$("sort").querySelectorAll("[data-sort]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.sort===S.sort));
 }
