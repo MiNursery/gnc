@@ -31,3 +31,15 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Σελίδες θεμάτων $(TZ=Europe/Athens date +'%d/%m %H:%M')"
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
+      - name: Viber
+        if: github.event_name == 'push' && contains(join(github.event.commits.*.modified, ','), 'news.json')
+        env:
+          VIBER_TOKEN: ${{ secrets.VIBER_TOKEN }}
+        run: |
+          [ -z "$VIBER_TOKEN" ] && { echo "Viber: χωρίς κωδικό"; exit 0; }
+          sleep 100
+          python tools/viber.py
+          git add tools/viber-sent.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Viber $(TZ=Europe/Athens date +'%d/%m %H:%M')"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
