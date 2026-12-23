@@ -399,7 +399,9 @@
      ]
     }
    },
-   "q": "Hollywood film set director chair"
+   "q": "Carmel-by-the-Sea",
+   "q2": "Hollywood sign",
+   "q3": "film director chair"
   },
   {
    "id": "eisenkot-trump",
@@ -841,7 +843,9 @@
     }
    },
    "sens": 0,
-   "q": "White House Washington exterior"
+   "q": "White House",
+   "q2": "White House Washington",
+   "q3": "Israel flag"
   },
   {
    "id": "ypoklopes-diki",
@@ -1359,7 +1363,8 @@
    "sens": 0,
    "lead": 1,
    "q": "Δικαστήρια Ευελπίδων",
-   "q2": "Athens Court of Appeal"
+   "q2": "Athens Court of Appeal",
+   "q3": "courtroom gavel"
   },
   {
    "id": "maradona-diki",
@@ -1711,7 +1716,9 @@
     "Δίκη",
     "Ποδόσφαιρο"
    ],
-   "q": "Buenos Aires courthouse"
+   "q": "Buenos Aires Palace of Justice",
+   "q2": "Buenos Aires courts",
+   "q3": "football ball grass"
   },
   {
    "id": "kairos-xristougenna",
@@ -2002,8 +2009,9 @@
    },
    "fs": "22/12",
    "sens": 0,
-   "q": "βροχή Αθήνα",
-   "q2": "rain Athens street"
+   "q": "βροχή Αθήνα δρόμος",
+   "q2": "rain Athens",
+   "q3": "rain umbrella street"
   },
   {
    "id": "epidoma-thermansis",
@@ -2294,7 +2302,9 @@
    },
    "fs": "23/12",
    "sens": 0,
-   "q": "heating oil radiator home"
+   "q": "καλοριφέρ",
+   "q2": "radiator heating",
+   "q3": "heating oil tank"
   },
   {
    "id": "nd-kypseli-ekrixi",
@@ -2578,7 +2588,8 @@
    "h": 99,
    "p": 1,
    "q": "Κυψέλη Αθήνα",
-   "q2": "Kypseli Athens"
+   "q2": "Kypseli Athens",
+   "q3": "police tape night"
   },
   {
    "id": "loverdos-kideia",
@@ -2873,8 +2884,9 @@
      ]
     }
    },
-   "q": "Περιστέρι Αθήνα",
-   "q2": "Peristeri Athens"
+   "q": "εκκλησία Περιστέρι Αθήνα",
+   "q2": "Orthodox church Athens",
+   "q3": "Orthodox church interior candles"
   },
   {
    "id": "olympiakos-bayern",
@@ -3150,7 +3162,9 @@
    },
    "fs": "22/12",
    "sens": 0,
-   "q": "basketball arena game night"
+   "q": "ΣΕΦ Φάληρο",
+   "q2": "Peace and Friendship Stadium",
+   "q3": "basketball arena game"
   },
   {
    "id": "spiti-mou-3",
@@ -3426,7 +3440,8 @@
    },
    "sens": 0,
    "q": "πολυκατοικίες Αθήνα",
-   "q2": "Athens apartment buildings"
+   "q2": "Athens apartment buildings",
+   "q3": "house keys"
   },
   {
    "id": "oukrania-drones-kievo",
@@ -3756,7 +3771,9 @@
      ]
     }
    },
-   "q": "Kyiv city skyline"
+   "q": "Maidan Nezalezhnosti",
+   "q2": "Kyiv city",
+   "q3": "air raid shelter"
   },
   {
    "id": "mikrotsip-ipa-kina",
@@ -4024,7 +4041,9 @@
    },
    "fs": "22/12",
    "sens": 0,
-   "q": "semiconductor wafer microchip"
+   "q": "semiconductor wafer",
+   "q2": "microchip",
+   "q3": "circuit board"
   },
   {
    "id": "dendias-metra",
@@ -4341,7 +4360,9 @@
     "Άμυνα",
     "ΠΑΣΟΚ"
    ],
-   "q": "Hellenic Navy frigate"
+   "q": "Ελληνικό Πολεμικό Ναυτικό φρεγάτα",
+   "q2": "Hellenic Navy frigate",
+   "q3": "military parade Athens"
   },
   {
    "id": "starship-spacex",
@@ -4602,7 +4623,9 @@
      ]
     }
    },
-   "q": "rocket launch pad"
+   "q": "SpaceX Starship",
+   "q2": "Starbase Texas",
+   "q3": "rocket launch"
   },
   {
    "id": "gripi-ioseis",
@@ -4862,7 +4885,9 @@
     "Μαγιορκίνης",
     "Εμβολιασμός"
    ],
-   "q": "hospital corridor"
+   "q": "νοσοκομείο Αθήνα",
+   "q2": "Evangelismos Hospital Athens",
+   "q3": "hospital corridor"
   },
   {
    "id": "tsipras-ekloges",
@@ -5132,7 +5157,9 @@
     }
    },
    "sens": 0,
-   "q": "ballot box election"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "ballot box election"
   },
   {
    "id": "olympiakos-aek-ntermpi",
@@ -5412,7 +5439,9 @@
     }
    },
    "sens": 0,
-   "q": "Karaiskakis stadium Piraeus"
+   "q": "Γήπεδο Καραϊσκάκη",
+   "q2": "Karaiskakis Stadium",
+   "q3": "football stadium night"
   },
   {
    "id": "servia-ekrixeis",
@@ -5667,7 +5696,9 @@
     "Ρωσία",
     "Μερτς"
    ],
-   "q": "Belgrade city skyline"
+   "q": "Belgrade",
+   "q2": "Belgrade city",
+   "q3": "Serbia flag"
   },
   {
    "id": "mitsotakis-skaki",
@@ -6150,7 +6181,9 @@
    "t": "23/12, 14:47",
    "h": 97,
    "p": 1,
-   "q": "seismic survey vessel sea"
+   "q": "Ιόνιο πέλαγος",
+   "q2": "Ionian Sea",
+   "q3": "seismic survey ship"
   },
   {
    "id": "stromata-anakyklosi",
@@ -6349,7 +6382,9 @@
    },
    "h": 97,
    "p": 1,
-   "q": "mattress recycling"
+   "q": "ανακύκλωση Αθήνα",
+   "q2": "mattress",
+   "q3": "recycling center"
   },
   {
    "id": "papathanasis-markogiannaki",
@@ -6553,7 +6588,9 @@
    "t": "23/12, 14:48",
    "h": 97,
    "p": 1,
-   "q": "Hellenic Parliament building Athens"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   },
   {
    "id": "yperpanselinos",
@@ -6775,7 +6812,9 @@
    },
    "h": 96,
    "p": 1,
-   "q": "full moon night sky"
+   "q": "πανσέληνος Ακρόπολη",
+   "q2": "supermoon",
+   "q3": "full moon night"
   },
   {
    "id": "kouva-gymnasia",
@@ -7003,7 +7042,9 @@
      ]
     }
    },
-   "q": "Havana Cuba coastline"
+   "q": "Havana Malecon",
+   "q2": "Havana Cuba",
+   "q3": "navy warship sea"
   },
   {
    "id": "nai-panathinaikos-ntoumpai",
@@ -7223,7 +7264,9 @@
      ]
     }
    },
-   "q": "Dubai skyline night"
+   "q": "Coca-Cola Arena Dubai",
+   "q2": "Dubai skyline",
+   "q3": "basketball arena game"
   },
   {
    "id": "lazio-super-cup-mandas",
@@ -7456,7 +7499,9 @@
    },
    "fs": "23/12",
    "sens": 0,
-   "q": "football stadium Rome"
+   "q": "Stadio Olimpico Rome",
+   "q2": "Lazio football",
+   "q3": "football trophy cup"
   },
   {
    "id": "servia-prothypourgos",
@@ -7666,7 +7711,9 @@
    },
    "h": 95,
    "p": 1,
-   "q": "Belgrade National Assembly building"
+   "q": "National Assembly Belgrade",
+   "q2": "Belgrade parliament",
+   "q3": "student protest"
   },
   {
    "id": "gennisis-elstat",
@@ -7880,7 +7927,9 @@
    },
    "h": 95,
    "p": 1,
-   "q": "maternity ward newborn crib"
+   "q": "μαιευτήριο",
+   "q2": "maternity hospital",
+   "q3": "newborn baby feet"
   },
   {
    "id": "eurovision-ispania",
@@ -8076,7 +8125,9 @@
    "t": "23/12, 14:47",
    "h": 95,
    "p": 1,
-   "q": "concert stage lights"
+   "q": "Eurovision stage",
+   "q2": "Eurovision Song Contest",
+   "q3": "concert stage lights"
   },
   {
    "id": "eklogikos-nomos",
@@ -8292,7 +8343,9 @@
    },
    "fs": "22/12",
    "sens": 0,
-   "q": "ballot box election"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "ballot box election"
   },
   {
    "id": "mieza-psifidoto",
@@ -8508,7 +8561,9 @@
     }
    },
    "sens": 0,
-   "q": "ancient Greek mosaic floor"
+   "q": "Μίεζα",
+   "q2": "Mieza Macedonia",
+   "q3": "ancient Greek mosaic"
   },
   {
    "id": "anthropic-agents",
@@ -8727,7 +8782,9 @@
      ]
     }
    },
-   "q": "computer server room"
+   "q": "data center",
+   "q2": "server room",
+   "q3": "artificial intelligence computer"
   },
   {
    "id": "kriti-metanastes",
@@ -8956,7 +9013,8 @@
     }
    },
    "q": "Λιμάνι Ηρακλείου",
-   "q2": "Heraklion harbour Crete"
+   "q2": "Heraklion harbour",
+   "q3": "coast guard boat"
   },
   {
    "id": "ypoklopes-kommata",
@@ -9345,7 +9403,8 @@
    "h": 94,
    "p": 1,
    "q": "Βουλή των Ελλήνων",
-   "q2": "Hellenic Parliament Athens"
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   },
   {
    "id": "finlandia-drone",
@@ -9552,7 +9611,9 @@
    "t": "23/12, 14:26",
    "h": 94,
    "p": 1,
-   "q": "fighter jet sky"
+   "q": "Helsinki",
+   "q2": "Finnish Air Force F-18",
+   "q3": "fighter jet sky"
   },
   {
    "id": "perama-fotia",
@@ -9772,8 +9833,9 @@
    "t": "23/12, 14:34",
    "h": 93,
    "p": 1,
-   "q": "Ναυπηγεία Περάματος",
-   "q2": "Perama shipyard"
+   "q": "ναυπηγεία Περάματος",
+   "q2": "Perama Piraeus shipyard",
+   "q3": "shipyard ship"
   },
   {
    "id": "kypello-elladas",
@@ -9986,7 +10048,9 @@
      ]
     }
    },
-   "q": "Toumba stadium Thessaloniki"
+   "q": "Γήπεδο Τούμπας",
+   "q2": "Toumba Stadium",
+   "q3": "football stadium"
   },
   {
    "id": "livanos-diadiloseis",
@@ -10185,7 +10249,9 @@
      ]
     }
    },
-   "q": "Beirut city street"
+   "q": "Beirut downtown",
+   "q2": "Beirut",
+   "q3": "Lebanon flag"
   },
   {
    "id": "afganistan-pakistan",
@@ -10391,7 +10457,9 @@
    },
    "h": 92,
    "p": 1,
-   "q": "Khyber Pass mountains"
+   "q": "Khyber Pass",
+   "q2": "Afghanistan Pakistan border",
+   "q3": "mountains Afghanistan"
   },
   {
    "id": "tsipras-gynaikoktonies",
@@ -10591,7 +10659,9 @@
      ]
     }
    },
-   "q": "courthouse scales of justice"
+   "q": "Δικαστήρια Ευελπίδων",
+   "q2": "Athens courts",
+   "q3": "courtroom gavel"
   },
   {
    "id": "farmakeio-aytokinitou",
@@ -10773,7 +10843,9 @@
    },
    "h": 90,
    "p": 1,
-   "q": "car first aid kit"
+   "q": "φαρμακείο αυτοκινήτου",
+   "q2": "car first aid kit",
+   "q3": "first aid kit"
   },
   {
    "id": "petrelaio-brent",
@@ -10957,7 +11029,9 @@
      ]
     }
    },
-   "q": "oil refinery"
+   "q": "oil tanker",
+   "q2": "oil refinery",
+   "q3": "oil barrels"
   },
   {
    "id": "kampouri",
@@ -11139,7 +11213,9 @@
      ]
     }
    },
-   "q": "television studio"
+   "q": "τηλεοπτικό στούντιο",
+   "q2": "television studio",
+   "q3": "television studio camera"
   },
   {
    "id": "latinopoulou-market-pass",
@@ -11326,7 +11402,9 @@
    },
    "h": 89,
    "p": 1,
-   "q": "supermarket shelves"
+   "q": "σούπερ μάρκετ Ελλάδα",
+   "q2": "supermarket",
+   "q3": "supermarket shelves"
   },
   {
    "id": "xrimatistirio-2500",
@@ -11513,7 +11591,8 @@
    "h": 89,
    "p": 1,
    "q": "Χρηματιστήριο Αθηνών",
-   "q2": "Athens Stock Exchange"
+   "q2": "Athens Stock Exchange",
+   "q3": "stock market screen"
   },
   {
    "id": "quality-for-all",
@@ -11696,7 +11775,9 @@
    },
    "h": 89,
    "p": 1,
-   "q": "hospital building Greece"
+   "q": "νοσοκομείο Ελλάδα",
+   "q2": "Greek hospital",
+   "q3": "hospital building"
   },
   {
    "id": "oukrania-proypologismos",
@@ -11892,7 +11973,9 @@
    "t": "23/12, 13:53",
    "h": 89,
    "p": 1,
-   "q": "Kyiv parliament building"
+   "q": "Verkhovna Rada",
+   "q2": "Kyiv parliament",
+   "q3": "Ukraine flag"
   },
   {
    "id": "karampeti",
@@ -12059,7 +12142,9 @@
    },
    "fs": "22/12",
    "sens": 0,
-   "q": "ancient theatre stage"
+   "q": "αρχαίο θέατρο Επιδαύρου",
+   "q2": "Epidaurus theatre",
+   "q3": "theatre stage"
   },
   {
    "id": "pasok-dyspistia",
@@ -12235,7 +12320,9 @@
    },
    "h": 88,
    "p": 1,
-   "q": "Hellenic Parliament plenary hall"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   },
   {
    "id": "entoka-examina",
@@ -12434,7 +12521,9 @@
      ]
     }
    },
-   "q": "euro banknotes"
+   "q": "Τράπεζα της Ελλάδος",
+   "q2": "Bank of Greece",
+   "q3": "euro banknotes"
   },
   {
    "id": "s400-erdogan",
@@ -12622,7 +12711,9 @@
    "t": "23/12, 14:45",
    "h": 86,
    "p": 1,
-   "q": "missile defense system"
+   "q": "S-400 missile system",
+   "q2": "S-400",
+   "q3": "missile launcher"
   },
   {
    "id": "tameio-anakampsis-11dis",
@@ -12797,7 +12888,9 @@
      ]
     }
    },
-   "q": "European Commission Brussels building"
+   "q": "Berlaymont",
+   "q2": "European Commission Brussels",
+   "q3": "European Union flag"
   },
   {
    "id": "agrotes-rythmiseis",
@@ -12977,7 +13070,9 @@
    "t": "23/12, 14:41",
    "h": 78,
    "p": 1,
-   "q": "Greek farm field tractor"
+   "q": "τρακτέρ χωράφι Ελλάδα",
+   "q2": "Greek farm",
+   "q3": "tractor field"
   },
   {
    "id": "eortastiko-orario",
@@ -13144,7 +13239,9 @@
    },
    "h": 76,
    "p": 1,
-   "q": "Christmas shopping street Athens"
+   "q": "Ερμού Αθήνα Χριστούγεννα",
+   "q2": "Ermou Street Athens",
+   "q3": "Christmas shopping street"
   },
   {
    "id": "tourkia-saoudiki-amyna",
@@ -13315,7 +13412,9 @@
      ]
     }
    },
-   "q": "military drone"
+   "q": "Bayraktar TB2",
+   "q2": "Turkish drone",
+   "q3": "military drone"
   },
   {
    "id": "vouli-georgiadis-predator",
@@ -13583,7 +13682,8 @@
     }
    },
    "q": "Βουλή των Ελλήνων",
-   "q2": "Hellenic Parliament Athens"
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   },
   {
    "id": "rosia-dimosiografos-13",
@@ -13750,7 +13850,9 @@
      ]
     }
    },
-   "q": "Moscow courthouse"
+   "q": "Kremlin",
+   "q2": "Moscow",
+   "q3": "courtroom"
   },
   {
    "id": "martakis",
@@ -13912,7 +14014,9 @@
    },
    "h": 70,
    "p": 0,
-   "q": "concert microphone stage"
+   "q": "συναυλία σκηνή",
+   "q2": "concert stage",
+   "q3": "microphone stage"
   },
   {
    "id": "ee-israil",
@@ -14067,7 +14171,9 @@
    "t": "23/12, 14:39",
    "h": 60,
    "p": 0,
-   "q": "European Union flags Brussels"
+   "q": "European Parliament",
+   "q2": "European Union flags",
+   "q3": "Brussels"
   },
   {
    "id": "panionios",
@@ -14210,7 +14316,9 @@
     "Super League 2",
     "Νέα Σμύρνη"
    ],
-   "q": "basketball court"
+   "q": "Νέα Σμύρνη",
+   "q2": "Panionios basketball",
+   "q3": "basketball court"
   },
   {
    "id": "velopoulos-proypologismos-2027",
@@ -14374,7 +14482,9 @@
      ]
     }
    },
-   "q": "Hellenic Parliament building Athens"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   },
   {
    "id": "natsios-proypologismos-2027",
@@ -14534,7 +14644,9 @@
      ]
     }
    },
-   "q": "Hellenic Parliament plenary hall"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   },
   {
    "id": "dimitrokallis-symmachia-vouli",
@@ -14685,7 +14797,9 @@
      ]
     }
    },
-   "q": "Hellenic Parliament building Athens"
+   "q": "Βουλή των Ελλήνων",
+   "q2": "Hellenic Parliament Athens",
+   "q3": "parliament plenary"
   }
  ]
 }

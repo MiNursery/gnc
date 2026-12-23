@@ -48,23 +48,24 @@ def search_one(q):
             break
     return out
 
-def search(q, q2=""):
-    """Πρώτα η ακριβής περιγραφή (συχνά ελληνικά για ελληνικούς τόπους), μετά η εναλλακτική q2,
-    και μόνο τελευταία λύση μια συντομότερη εκδοχή (χωρίς να πέφτει κάτω από 2 λέξεις)."""
-    tries = [q] + ([q2] if q2 and q2 != q else [])
-    w = q.split()
-    if len(w) >= 4:
-        tries.append(" ".join(w[:-1]))
+def search(q, q2="", q3=""):
+    """q = συγκεκριμένος τόπος (συχνά στα ελληνικά), q2 = ίδιος τόπος στα αγγλικά,
+    q3 = γενική σκηνή που ταιριάζει (π.χ. "rain umbrella street", "radiator heating").
+    Έως 2 από το q, έως 2 από το q2 και τα υπόλοιπα από το q3, σύνολο 4."""
     seen, out = set(), []
-    for t in tries:
+    for t, cap in ((q, 2), (q2, 2), (q3, 4)):
+        if not t or len(out) >= 4:
+            continue
         try:
+            n = 0
             for c in search_one(t):
-                if c["u"] not in seen:
-                    seen.add(c["u"]); out.append(c)
+                if c["u"] in seen:
+                    continue
+                seen.add(c["u"]); out.append(c); n += 1
+                if n >= cap or len(out) >= 4:
+                    break
         except Exception as e:
             print("Commons:", t, e)
-        if len(out) >= 3:
-            break
         time.sleep(0.3)
     return out[:4]
 
@@ -79,10 +80,12 @@ def main():
     for it in items:
         q = (it.get("q") or "").strip()
         q2 = (it.get("q2") or "").strip()
+        q3 = (it.get("q3") or "").strip()
+        key = "|".join([q, q2, q3])
         if not q or it.get("sens"):
             continue
         old = cache.get(it["id"])
-        if old and old.get("q") == q and old.get("c"):
+        if old and old.get("q") == key and old.get("c"):
             keep[it["id"]] = old
             continue
         if done >= MAX_NEW:
@@ -90,9 +93,9 @@ def main():
                 keep[it["id"]] = old
             continue
         try:
-            c = search(q, q2)
+            c = search(q, q2, q3)
             done += 1
-            keep[it["id"]] = {"q": q, "c": c}
+            keep[it["id"]] = {"q": key, "c": c}
             time.sleep(0.5)
         except Exception as e:
             print("Commons:", it["id"], e)
