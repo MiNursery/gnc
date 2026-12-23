@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://gnc.gr/"
 TZ = ZoneInfo("Europe/Athens")
-FONTS = "/usr/share/fonts/truetype/noto/"
+FONTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts") + "/"
 E = lambda x: html.escape(str(x or ""), quote=True)
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
 
