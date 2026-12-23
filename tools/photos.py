@@ -23,7 +23,7 @@ def search_one(q):
     req = urllib.request.Request(COMMONS + "?" + urllib.parse.urlencode(params),
                                  headers={"User-Agent": "GNC-gnc.gr/1.0 (https://gnc.gr; info@gnc.gr)"})
     for attempt in range(3):
-        with urllib.request.urlopen(req, timeout=20) as r:
+        with urllib.request.urlopen(req, timeout=8) as r:
             data = json.load(r)
         if "error" not in data:
             break
@@ -82,6 +82,7 @@ def main():
         cache = {}
     items = sorted(news.get("items", []), key=lambda i: -(i.get("h") or 0))
     keep, done = {}, 0
+    t0 = time.time()
     for it in items:
         q = (it.get("q") or "").strip()
         q2 = (it.get("q2") or "").strip()
@@ -93,7 +94,7 @@ def main():
         if old and old.get("q") == key and old.get("c"):
             keep[it["id"]] = old
             continue
-        if done >= MAX_NEW:
+        if done >= MAX_NEW or time.time() - t0 > 150:
             if old:
                 keep[it["id"]] = old
             continue
