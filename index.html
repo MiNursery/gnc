@@ -49,7 +49,7 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
 img{max-width:100%}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.upd:empty{display:none}.fd360{color:var(--red);font-weight:700}.upd{white-space:pre-line;line-height:1.45;padding:0 12px}
+.upd:empty{display:none}.xsrc{color:var(--mute);font-size:14px;margin:6px 0}.xt{margin:4px 0 12px;line-height:1.25}.xours{font-weight:700;font-size:17px}.xgo{color:#fff!important;padding:0 20px;display:inline-flex;align-items:center;min-height:44px;margin:8px 0 4px;text-decoration:none}.xrh{margin:26px 0 8px;font-size:16px}.xrel{margin:0;padding-left:18px;display:grid;gap:8px}.fd360{color:var(--red);font-weight:700}.upd{white-space:pre-line;line-height:1.45;padding:0 12px}
 </style>
 </head>
 <body>
@@ -649,7 +649,7 @@ function srcHtml(s){
   const l=[...m].sort(byName),few=l.length<=4,k=few?"":l.map(x=>x[1]).sort()[0],o=srcOpen.has(k);
   let h=0;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;
   const st=Math.max(1,Math.floor(l.length/3)),on=few?null:new Set([0,1,2].map(q=>(h+q*st)%l.length));
-  return `<div class="src"><span>${esc(T("src"))}</span>`+l.map(([n,u],q)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${few||on.has(q)?"":` data-x${o?"":" hidden"}`}>${esc(n)}</a>`).join("")+(few?"":`<button type="button" data-src="${esc(k)}" data-n="${l.length-3}" aria-expanded="${o}">${o?esc(T("srcL")):"+"+(l.length-3)+" "+esc(T("srcM"))}</button>`)+"</div>";
+  return `<div class="src"><span>${esc(T("src"))}</span>`+l.map(([n,u],q)=>`<a href="#t-${xkey(u)}"${few||on.has(q)?"":` data-x${o?"":" hidden"}`}>${esc(n)}</a>`).join("")+(few?"":`<button type="button" data-src="${esc(k)}" data-n="${l.length-3}" aria-expanded="${o}">${o?esc(T("srcL")):"+"+(l.length-3)+" "+esc(T("srcM"))}</button>`)+"</div>";
 }
 function tagHtml(n){
   const tg=n.V.tg&&n.V.tg.length===(n.tags||[]).length?n.V.tg:n.tags||[];
@@ -828,8 +828,30 @@ function feedList(){
   const esr=t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
   const TG=visible().filter(n=>!n.sens).map(n=>({n,r:(n.tags||[]).map(t=>plain(t)).filter(t=>t.length>=3&&!/^(super league|euroleague|κυβερνηση|βουλη|ηπα|τραμπ|ελλαδα|αθηνα|εε|ευρωπαικη ενωση|ρωσια|ουκρανια|κινα|ισραηλ|γερμανια|γαλλια|τουρκια)$/.test(t)).map(k=>new RegExp("(^|[^a-z0-9α-ω])"+esr(k.length>5?k.slice(0,-2):k)))}));
   const topic=t=>{const pt=plain(t);let best=null,bs=1;for(const o of TG){const c=o.r.reduce((a,r)=>a+(r.test(pt)?1:0),0);if(c>bs||(c===bs&&c>1&&best&&o.n.h>best.h)){bs=c;best=o.n}}return bs>=2&&best?best.id:null};
-  $("fdl").innerHTML=l.length?l.slice(0,fn).map(x=>{const id=own.get(nu(x.url))||topic(x.title);return id?`<li><a href="#s-${esc(id)}"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)} · <span class="fd360">GNC 360°</span></small></span></a></li>`:`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)} ↗</small></span></a></li>`}).join(""):`<li><p class="empty">${esc(feed?T("fE"):"…")}</p></li>`;
+  $("fdl").innerHTML=l.length?l.slice(0,fn).map(x=>{const id=own.get(nu(x.url))||topic(x.title);return id?`<li><a href="#s-${esc(id)}"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)} · <span class="fd360">GNC 360°</span></small></span></a></li>`:`<li><a href="#t-${xkey(x.url)}"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)}</small></span></a></li>`}).join(""):`<li><p class="empty">${esc(feed?T("fE"):"…")}</p></li>`;
   $("fdm").hidden=l.length<=fn;$("fdc").textContent=feedCol?T("fC")+" "+feedCol:"";
+}
+/* Κανένας σύνδεσμος δεν βγάζει τον αναγνώστη από το GNC χωρίς να περάσει από δική μας σελίδα */
+const xkey=u=>{let h=0;for(const c of String(u||""))h=(h*31+c.charCodeAt(0))>>>0;return h.toString(36)};
+const XT={el:{back:"← Επιστροφή",src:"Πηγή",no:"Το GNC δεν έχει ακόμη δικό του άρθρο για αυτή την είδηση. Μπορείτε να τη διαβάσετε στην πηγή της.",part:"Το δημοσίευμα αυτό είναι μία από τις πηγές του θέματος στο GNC:",read:"Διαβάστε το στο",rel:"Σχετικά στο GNC",ours:"Το θέμα στο GNC με όλες τις οπτικές →",load:"Φόρτωση…",nf:"Η είδηση δεν βρέθηκε. Μπορεί να έχει αποσυρθεί από τη ροή."},
+en:{back:"← Back",src:"Source",no:"GNC does not have its own article on this story yet. You can read it at its source.",part:"This report is one of the sources of the GNC story:",read:"Read it on",rel:"Related on GNC",ours:"The story on GNC with every perspective →",load:"Loading…",nf:"This item was not found. It may have left the feed."},
+fr:{back:"← Retour",src:"Source",no:"GNC n’a pas encore son propre article sur ce sujet. Vous pouvez le lire à sa source.",part:"Cet article est l’une des sources du sujet sur GNC :",read:"Lire sur",rel:"À lire aussi sur GNC",ours:"Le sujet sur GNC, sous tous les angles →",load:"Chargement…",nf:"Élément introuvable. Il a peut-être quitté le fil."},
+es:{back:"← Volver",src:"Fuente",no:"GNC aún no tiene su propio artículo sobre esta noticia. Puede leerla en su fuente.",part:"Esta publicación es una de las fuentes de la noticia en GNC:",read:"Leer en",rel:"Relacionado en GNC",ours:"La noticia en GNC con todas las perspectivas →",load:"Cargando…",nf:"No se encontró. Puede que haya salido del flujo."}};
+const XTT=k=>(XT[S.lang]||XT.el)[k];
+function findExt(k){for(const n of data)for(const x of n.s||[])if(xkey(x.u)===k)return{src:x.n,url:x.u,story:n};for(const x of feed||[])if(xkey(x.url)===k)return{title:x.title,src:x.src,url:x.url,time:x.time};return null}
+function renderExt(k){
+  const a=$("page"),e=findExt(k);
+  if(!e){a.innerHTML=`<p><a href="#roi">${esc(XTT("back"))}</a></p><p>${esc(feed?XTT("nf"):XTT("load"))}</p>`;if(!feed)loadFeed().then(()=>{if(location.hash==="#t-"+k)renderExt(k)});return}
+  const st=e.story?visible().find(n=>n.id===e.story.id)||null:null,V=st?(st.L?.[S.lang]||st.L?.el||{}):null;
+  const title=e.title||V?.title||"";document.title=(title||e.src)+" – GNC";
+  const pt=plain(title);const rel=visible().filter(n=>!n.sens&&n!==st).map(n=>({n,c:(n.tags||[]).filter(t=>plain(t).length>=3&&pt.includes(plain(t).length>5?plain(t).slice(0,-2):plain(t))).length})).filter(o=>o.c>0).sort((x,y)=>y.c-x.c||y.n.h-x.n.h).slice(0,3).map(o=>o.n);
+  const more=rel.length?rel:visible().filter(n=>!n.sens&&n!==st).sort((x,y)=>y.h-x.h).slice(0,3);
+  const tl=n=>esc((n.L?.[S.lang]||n.L?.el||{}).title||"");
+  a.innerHTML=`<p><a href="${st?"#s-"+esc(st.id):"#roi"}" data-xback>${esc(XTT("back"))}</a></p><p class="xsrc">${esc(XTT("src"))}: <b>${esc(e.src)}</b>${e.time?" · "+esc(e.time):""}</p>${e.title?`<h2 class="xt">${esc(e.title)}</h2>`:""}`+
+   (st?`<p>${esc(XTT("part"))}</p><p><a class="xours" href="#s-${esc(st.id)}">${esc(V.title||"")}</a></p>`:`<p class="note">${esc(XTT("no"))}</p>`)+
+   (okUrl(e.url)?`<p><a class="b p xgo" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(XTT("read"))} ${esc(e.src)} ↗</a></p>`:"")+
+   `<h3 class="xrh">${esc(XTT("rel"))}</h3><ul class="xrel">${more.map(n=>`<li><a href="#s-${esc(n.id)}">${tl(n)}</a></li>`).join("")}</ul>`;
+  scrollTo(0,0);
 }
 const renderFeedKeep=()=>{document.title=T("fT")+" – GNC";const had=feedAt;loadFeed().then(()=>{if(feedAt!==had&&$("fdl"))feedList()});if(feed)feedList()};
 function renderFeed(){
@@ -943,11 +965,11 @@ document.addEventListener("click",e=>{
   const b=e.target.closest(".rdm");if(b){rdOpen=b.dataset.id;b.parentNode.querySelectorAll("a[hidden]").forEach(a=>a.hidden=false);b.remove()}
 });
 function render(){
-  renderChrome();setTools();document.body.classList.toggle("in",/^#(s-|p-|roi)/.test(location.hash));
+  renderChrome();setTools();document.body.classList.toggle("in",/^#(s-|p-|t-|roi)/.test(location.hash));
   renderDay(visible());
   if(!location.hash.startsWith("#s-"))document.title="GNC – Greek News Center";
-  $("page").hidden=!location.hash.startsWith("#p-")&&location.hash!=="#roi";
-  if(!$("page").hidden){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=true;if(location.hash==="#roi"){if(!$("fdl")||$("page").dataset.l!==S.lang){$("page").dataset.l=S.lang;renderFeed()}else{renderFeedKeep()}return}(location.hash==="#p-psifofories"?renderPolls():renderPage(location.hash.slice(3)));return}
+  $("page").hidden=!location.hash.startsWith("#p-")&&!location.hash.startsWith("#t-")&&location.hash!=="#roi";
+  if(!$("page").hidden){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=true;if(location.hash==="#roi"){if(!$("fdl")||$("page").dataset.l!==S.lang){$("page").dataset.l=S.lang;renderFeed()}else{renderFeedKeep()}return}(location.hash.startsWith("#t-")?renderExt(location.hash.slice(3)):location.hash==="#p-psifofories"?renderPolls():renderPage(location.hash.slice(3)));return}
   if(location.hash==="#admin"){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=false;renderAdmin();return}
   if(location.hash.startsWith("#s-")){$("site").hidden=true;$("adm").hidden=true;$("story").hidden=false;renderStory(location.hash.slice(3));return}
   $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
@@ -991,7 +1013,7 @@ function renderStory(id){
   const sh=x=>(x.tags||[]).filter(t=>(n.tags||[]).includes(t)).length;const rel=vis.filter(x=>x.id!==n.id&&(sh(x)>0||x.c===n.c)).sort((a,b)=>sh(b)-sh(a)||b.h-a.h).slice(0,5);
   const ec=(edits[n.id]||{}).img&&(edits[n.id]||{}).cr;st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a>${pic(n,1)}${ec?`<p class="pcap">${esc({el:"Φωτ.",en:"Photo",fr:"Photo",es:"Foto"}[S.lang]||"Φωτογραφία")}: <a href="${esc(okUrl(ec.src)?ec.src:"#")}" target="_blank" rel="noopener">${esc([ec.by,ec.lic].filter(Boolean).join(" · ")||"Wikimedia Commons")}</a></p>`:""}<h1>${esc(n.V.title)}</h1>${n.showSum?`<p class="lede">${esc(n.V.sum)}</p>`:""}${n.showSum&&Array.isArray(n.V.txt)&&n.V.txt.length?`<div class="body">${n.V.txt.map(t=>`<p>${esc(t)}</p>`).join("")}</div>`:""}${meta(n)}${tagHtml(n)}${x360(n,1)}
   ${(()=>{if(n.sens)return "";const a=adFor("story");return a?`<div class="ad">${a}</div>`:""})()}
-  <div class="rd"><h3>${esc(T("read"))}</h3><p>${esc(T("readT"))}</p>${[...m].sort(byName).map(([nm,u],q)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${m.size>7&&q>5&&rdOpen!==id?" hidden":""}>${esc(nm)}<small>${esc(dom(u))} ↗</small></a>`).join("")}${m.size>7&&rdOpen!==id?`<button type="button" class="rdm" data-id="${esc(id)}">${esc(T("allS"))} (${m.size})</button>`:""}</div>
+  <div class="rd"><h3>${esc(T("read"))}</h3><p>${esc(T("readT"))}</p>${[...m].sort(byName).map(([nm,u],q)=>`<a href="#t-${xkey(u)}"${m.size>7&&q>5&&rdOpen!==id?" hidden":""}>${esc(nm)}<small>${esc(dom(u))} ↗</small></a>`).join("")}${m.size>7&&rdOpen!==id?`<button type="button" class="rdm" data-id="${esc(id)}">${esc(T("allS"))} (${m.size})</button>`:""}</div>
   ${gfav()}
   ${rel.length?`<div class="rel"><h3>${esc(T("rel"))}</h3>${rel.map(x=>`<a href="#s-${esc(x.id)}">${esc(x.V.title)}</a>`).join("")}</div>`:""}`;
   document.title=n.V.title+" – GNC";
