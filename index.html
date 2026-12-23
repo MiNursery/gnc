@@ -1112,17 +1112,21 @@ start({});
 .dwd span{font-weight:400;color:#c9d3e6}
 .dww{display:inline-flex;align-items:center;gap:6px;min-height:26px;padding:2px 10px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:12.5px;white-space:nowrap;transition:opacity .8s}
 .dww.f{opacity:0}.dww svg{width:18px;height:18px;flex:none}.dww b{font-size:13px}.dww small{color:#c9d3e6}
-@media(max-width:700px){.dw{width:100%;justify-content:center;margin:2px 0 0;gap:8px}.dwd{font-size:12px}.dww{font-size:12px;min-height:24px}.otd{aspect-ratio:auto;min-height:250px}}
+@media(max-width:700px){.dw{width:100%;justify-content:center;margin:2px 0 0;gap:8px}.dwd{font-size:12px}.dww{font-size:12px;min-height:24px}}
 #top.compact .dw{display:none}
-.otd{margin-top:22px;width:100%;box-sizing:border-box;border-radius:14px;overflow:hidden;background:linear-gradient(150deg,#0b2a5b 0%,#163f80 60%,#0b2a5b 100%);color:#fff;aspect-ratio:1/1;display:flex;flex-direction:column;padding:18px 18px 14px;position:relative;box-shadow:0 6px 18px rgba(11,42,91,.18)}
-.otd h4{margin:0;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c9d3e6;display:flex;justify-content:space-between}
-.otd .ob{flex:1;display:flex;flex-direction:column;justify-content:center;transition:opacity .5s}.otd .ob.f{opacity:0}
-.otd .oy{font:800 54px/1 'Noto Serif',Georgia,serif;color:#fff;margin:0 0 6px}
-.otd .os{display:inline-block;align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:#c8102e;margin-bottom:10px}
+.otd{margin:4px 0 26px;width:100%;box-sizing:border-box;border-radius:14px;overflow:hidden;background:linear-gradient(110deg,#0b2a5b 0%,#163f80 55%,#0b2a5b 100%);color:#fff;min-height:200px;display:grid;grid-template-columns:190px 150px 1fr;align-items:center;gap:0 26px;padding:22px 28px;position:relative;box-shadow:0 6px 18px rgba(11,42,91,.16)}
+.otd h4{margin:0;font:700 12px/1.5 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c9d3e6;display:flex;flex-direction:column;gap:6px;align-self:stretch;justify-content:center;border-right:1px solid rgba(255,255,255,.18);padding-right:22px}
+.otd h4 b{font:700 20px/1.2 'Noto Serif',Georgia,serif;letter-spacing:0;text-transform:none;color:#fff}
+.otd .ob{display:contents}
+.otd .oy{font:800 58px/1 'Noto Serif',Georgia,serif;color:#fff;transition:opacity .8s}
+.otd .ot{transition:opacity .8s}
+.otd .f{opacity:0}
+.otd .os{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:#c8102e;margin-bottom:8px}
 .otd .os.w{background:rgba(255,255,255,.18)}
-.otd p{margin:0;font-size:15.5px;line-height:1.5}
-.otd .od{display:flex;gap:6px;justify-content:center}.otd .od i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.otd .od i.on{background:#fff}
+.otd p{margin:0;font-size:17px;line-height:1.5;max-width:62ch}
+.otd .od{position:absolute;right:22px;bottom:12px;display:flex;gap:6px}.otd .od i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.otd .od i.on{background:#fff}
 .otd button{position:absolute;inset:0;background:none;border:0;cursor:pointer}
+@media(max-width:860px){.otd{grid-template-columns:1fr;gap:8px;padding:18px 18px 30px;min-height:0}.otd h4{border:0;padding:0;flex-direction:row;justify-content:space-between;align-items:center}.otd h4 b{font-size:15px}.otd .oy{font-size:44px}.otd p{font-size:15.5px}}
 </style>
 <div id="ck" class="gx" role="dialog" aria-live="polite" aria-label="Cookies" hidden></div>
 <div id="inst" class="gx" role="dialog" aria-label="Εγκατάσταση εφαρμογής" hidden></div>
@@ -1302,17 +1306,18 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  const lg=()=>{const l=(document.documentElement.lang||"el").slice(0,2);return H[l]?l:"el"};
  const today=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit"}).formatToParts(new Date());return p.find(x=>x.type==="month").value+"-"+p.find(x=>x.type==="day").value};
  fetch("/onthisday.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(j&&j.date===today()&&j.items&&j.items.length){D=j.items.filter(x=>x.L&&x.L.el);for(let a=D.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[D[a],D[b]]=[D[b],D[a]]}place()}}).catch(()=>{});
- const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const ob=box.querySelector(".ob");ob.classList.add("f");
-  setTimeout(()=>{ob.innerHTML=`<div class="oy">${it.y}</div><span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;ob.querySelector("p").textContent=(it.L[l]||it.L.el);ob.classList.remove("f");
-   box.querySelectorAll(".od i").forEach((d,n)=>d.classList.toggle("on",n===k%D.length))},300)};
- function place(){if(!D)return;const side=document.querySelector("aside.pop");if(!side||side.querySelector(".otd"))return;
+ const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const y=box.querySelector(".oy"),t=box.querySelector(".ot");y.classList.add("f");t.classList.add("f");
+  setTimeout(()=>{y.textContent=it.y;t.innerHTML=`<span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;t.querySelector("p").textContent=(it.L[l]||it.L.el);y.classList.remove("f");t.classList.remove("f");
+   box.querySelectorAll(".od i").forEach((d,n)=>d.classList.toggle("on",n===k%D.length))},800)};
+ function place(){if(!D)return;const lead=document.querySelector(".lead");if(lead&&(lead.hidden||!lead.offsetParent||!lead.children.length)){const o=document.querySelector(".otd");if(o)o.remove();return}if(!lead||(lead.nextElementSibling&&lead.nextElementSibling.classList.contains("otd")))return;
+  const old=document.querySelector(".otd");if(old)old.remove();
   const l=lg(),dt=new Date().toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[l],{day:"numeric",month:"long",timeZone:"Europe/Athens"});
   const box=document.createElement("section");box.className="otd";box.setAttribute("aria-label",H[l][0]);
-  box.innerHTML=`<h4><span>📜 ${H[l][0]}</span><span>${dt}</span></h4><div class="ob"></div><div class="od">${D.map(()=>"<i></i>").join("")}</div><button type="button" aria-label="›"></button>`;
-  const ol=side.querySelector("ol");if(ol)ol.after(box);else side.appendChild(box);
+  box.innerHTML=`<h4><span>📜 ${H[l][0]}</span><b>${dt}</b></h4><div class="oy"></div><div class="ot"></div><div class="od">${D.map(()=>"<i></i>").join("")}</div><button type="button" aria-label="›"></button>`;
+  lead.after(box);
   box.addEventListener("mouseenter",()=>paused=true);box.addEventListener("mouseleave",()=>paused=false);
   box.querySelector("button").addEventListener("click",()=>{k++;draw(box)});
-  draw(box);clearInterval(tm);tm=setInterval(()=>{const b=document.querySelector(".otd");if(b&&!paused&&!document.hidden){k++;draw(b)}},7000)}
+  draw(box);clearInterval(tm);tm=setInterval(()=>{const b=document.querySelector(".otd");if(b&&!paused&&!document.hidden){k++;draw(b)}},10000)}
  let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(place,120)}).observe(document.body,{childList:true,subtree:true});
  new MutationObserver(()=>{const b=document.querySelector(".otd");if(b){b.remove();place()}}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 })();
