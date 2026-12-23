@@ -24,7 +24,7 @@ jobs:
       - run: pip install -q pillow
       - run: python tools/pages.py
       - name: Προτάσεις φωτογραφιών
-        run: python tools/photos.py || echo "photos: παράλειψη"
+        run: python tools/photos.py || echo 'photos - παράλειψη'
       - name: Αποθήκευση
         run: |
           git config user.name "GNC"
