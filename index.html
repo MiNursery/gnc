@@ -49,7 +49,7 @@ button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
 img{max-width:100%}
 [hidden]{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-.upd:empty{display:none}.upd{white-space:pre-line;line-height:1.45;padding:0 12px}
+.upd:empty{display:none}.fd360{color:var(--red);font-weight:700}.upd{white-space:pre-line;line-height:1.45;padding:0 12px}
 </style>
 </head>
 <body>
@@ -821,7 +821,14 @@ async function loadFeed(){
 }
 function feedList(){
   const q=plain(fq.trim()),l=(feed||[]).filter(x=>rightOf(x.src)!=="off"&&(fg===""?!FI.has(x.grp):fg==="Αθλητικά"?x.grp.startsWith("Αθλητικά"):x.grp===fg)&&(!q||plain(x.title+" "+x.src).includes(q)));
-  $("fdl").innerHTML=l.length?l.slice(0,fn).map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)} ↗</small></span></a></li>`).join(""):`<li><p class="empty">${esc(feed?T("fE"):"…")}</p></li>`;
+  /* αν ο τίτλος ανήκει σε θέμα του GNC, ανοίγει το δικό μας άρθρο (GNC 360°)· αλλιώς την πηγή */
+  const nu=u=>String(u||"").replace(/^https?:\/\/(www\.)?/,"").replace(/[?#].*$/,"").replace(/\/$/,"");
+  const own=new Map();for(const n of visible())for(const x of n.s||[])own.set(nu(x.u),n.id);
+  /* και θεματικά: ο τίτλος ταιριάζει σε θέμα αν περιέχει 2+ από τα tags του */
+  const esr=t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+  const TG=visible().filter(n=>!n.sens).map(n=>({n,r:(n.tags||[]).map(t=>plain(t)).filter(t=>t.length>=3&&!/^(super league|euroleague|κυβερνηση|βουλη|ηπα|τραμπ|ελλαδα|αθηνα|εε|ευρωπαικη ενωση|ρωσια|ουκρανια|κινα|ισραηλ|γερμανια|γαλλια|τουρκια)$/.test(t)).map(k=>new RegExp("(^|[^a-z0-9α-ω])"+esr(k.length>5?k.slice(0,-2):k)))}));
+  const topic=t=>{const pt=plain(t);let best=null,bs=1;for(const o of TG){const c=o.r.reduce((a,r)=>a+(r.test(pt)?1:0),0);if(c>bs||(c===bs&&c>1&&best&&o.n.h>best.h)){bs=c;best=o.n}}return bs>=2&&best?best.id:null};
+  $("fdl").innerHTML=l.length?l.slice(0,fn).map(x=>{const id=own.get(nu(x.url))||topic(x.title);return id?`<li><a href="#s-${esc(id)}"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)} · <span class="fd360">GNC 360°</span></small></span></a></li>`:`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><time>${esc(x.time.slice(6))}</time><span><b>${esc(x.title)}</b><small>${esc(x.src)} ↗</small></span></a></li>`}).join(""):`<li><p class="empty">${esc(feed?T("fE"):"…")}</p></li>`;
   $("fdm").hidden=l.length<=fn;$("fdc").textContent=feedCol?T("fC")+" "+feedCol:"";
 }
 const renderFeedKeep=()=>{document.title=T("fT")+" – GNC";const had=feedAt;loadFeed().then(()=>{if(feedAt!==had&&$("fdl"))feedList()});if(feed)feedList()};
