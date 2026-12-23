@@ -96,8 +96,8 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 .parties button{flex:none;min-height:38px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:none;font-size:14px;cursor:pointer}
 .parties button small{color:var(--mute);margin-inline-start:5px}
 .parties button[disabled]{opacity:.4;cursor:default}
-.parties button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
-.parties button[aria-pressed=true] small{color:#fff}
+.parties button .pd{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--pc);margin-inline-end:6px;vertical-align:1px}.parties button[aria-pressed=true]{background:var(--pc,var(--navy));border-color:var(--pc,var(--navy));color:var(--pt,#fff)}.parties button[aria-pressed=true] .pd{box-shadow:0 0 0 2px #fff}
+.parties button[aria-pressed=true] small{color:inherit;opacity:.85}
 .bar{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 14px}
 .bar input{flex:1 1 240px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
 .bar select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:4px;background:var(--bg)}
@@ -746,6 +746,9 @@ requestAnimationFrame(tickLoop);
 document.addEventListener("pointerover",e=>{if(e.pointerType==="mouse"&&e.target.closest("#day .tick-v"))tickHover=true});
 document.addEventListener("pointerout",e=>{if(e.pointerType==="mouse"&&e.target.closest("#day .tick-v")&&!e.relatedTarget?.closest?.("#day .tick-v"))tickHover=false});
 
+/* ---------- χρώματα κομμάτων (από το infobox της Wikipedia, 23/12/2026) ---------- */
+const PCOL={"ΕΛΑΣ":"#a40044","Ελληνική Λύση":"#6bb6e6","Ελπίδα για τη Δημοκρατία":"#e0b959","ΚΚΕ":"#e20002","ΜέΡΑ25":"#ef3f24","Νέα Αριστερά":"#e11b22","ΝΔ":"#1b5cc7","Νίκη":"#910048","ΠΑΣΟΚ":"#179045","Πλεύση Ελευθερίας":"#9f1897","ΣΥΡΙΖΑ":"#ee808f","Συμμαχία Ελλήνων":"#1c2971","Φωνή της Λογικής":"#020c6a"};
+const pTxt=h=>{const n=parseInt(h.slice(1),16),r=n>>16&255,g=n>>8&255,b=n&255;return (r*299+g*587+b*114)/1000>150?"#14171c":"#fff"};
 /* ---------- ads ---------- */
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 function adFor(slot){
@@ -915,7 +918,7 @@ function render(){
   $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
   const vis=visible();
   $("cats").innerHTML=roiIn(["",...CATS.filter(c=>c===S.cat||vis.some(n=>n.c===c))].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c?catName(c):T("all"))}</button>`)).join("");
-  $("parties").innerHTML=`<span class="lbl">${esc(T("parties"))}</span>`+PARTIES.map(p=>{const k=vis.filter(n=>has(n,p)).length;return `<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.party}" ${k?"":"disabled"}>${esc(p)}<small>${k}</small></button>`}).join("");
+  $("parties").innerHTML=`<span class="lbl">${esc(T("parties"))}</span>`+PARTIES.map(p=>{const k=vis.filter(n=>has(n,p)).length;const pc=PCOL[p]||"#9aa0a6";return `<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.party}" ${k?"":"disabled"} style="--pc:${pc};--pt:${pTxt(pc)}"><i class="pd" aria-hidden="true"></i>${esc(p)}<small>${k}</small></button>`}).join("");
   if($("q").value!==S.q)$("q").value=S.q;
   const raw=S.q.trim(),isTag=raw.startsWith("#"),q=isTag?norm(raw):raw.toLowerCase();
   let list=vis.filter(n=>(!S.cat||n.c===S.cat)&&(!S.party||has(n,S.party))&&(!q||(isTag?[...(n.tags||[]),...(n.V.tg||[]),n.c,catName(n.c)].some(t=>norm(t).startsWith(q)):(n.V.title+" "+n.V.sum+" "+(n.tags||[]).join(" ")+" "+(n.V.tg||[]).join(" ")).toLowerCase().includes(q))));
