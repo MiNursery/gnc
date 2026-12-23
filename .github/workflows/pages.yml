@@ -5,6 +5,7 @@ on:
     paths:
       - "news.json"
       - "tools/pages.py"
+      - "tools/photos.py"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 permissions:
