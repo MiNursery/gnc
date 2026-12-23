@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS = os.path.join(ROOT, "news.json")
 OUT = os.path.join(ROOT, "tools", "photos.json")
 API = "https://api.openverse.org/v1/images/"
-MAX_NEW = 65  # νέες αναζητήσεις ανά εκτέλεση
+MAX_NEW = 40  # νέες αναζητήσεις ανά εκτέλεση
 
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 import re, html as _html
@@ -22,8 +22,13 @@ def search_one(q):
               "iiprop": "url|extmetadata|size", "iiurlwidth": "960"}
     req = urllib.request.Request(COMMONS + "?" + urllib.parse.urlencode(params),
                                  headers={"User-Agent": "GNC-gnc.gr/1.0 (https://gnc.gr; info@gnc.gr)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        data = json.load(r)
+    for attempt in range(3):
+        with urllib.request.urlopen(req, timeout=20) as r:
+            data = json.load(r)
+        if "error" not in data:
+            break
+        print("Commons error:", q, data["error"].get("code"))
+        time.sleep(5 * (attempt + 1))
     pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
     for p in pages:
@@ -66,7 +71,7 @@ def search(q, q2="", q3=""):
                     break
         except Exception as e:
             print("Commons:", t, e)
-        time.sleep(0.3)
+        time.sleep(1.0)
     return out[:4]
 
 def main():
@@ -95,7 +100,9 @@ def main():
         try:
             c = search(q, q2, q3)
             done += 1
-            keep[it["id"]] = {"q": key, "c": c}
+            if not c and old and old.get("c"):
+                c = old["c"]
+            keep[it["id"]] = {"q": key if c else "", "c": c}
             time.sleep(0.5)
         except Exception as e:
             print("Commons:", it["id"], e)
