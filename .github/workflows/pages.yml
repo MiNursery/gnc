@@ -30,10 +30,10 @@ jobs:
         run: |
           git config user.name "GNC"
           git config user.email "alamanosalex1@gmail.com"
-          git add -A n sitemap.xml news-sitemap.xml tools/archive.json tools/photos.json
+          git add -A n sitemap.xml news-sitemap.xml tools/archive.json tools/photos.json $(ls -d en fr es 2>/dev/null)
           git diff --cached --quiet && exit 0
           git commit -q -m "Σελίδες θεμάτων $(TZ=Europe/Athens date +'%d/%m %H:%M')"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 6; done
       - name: Viber
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         env:
@@ -45,7 +45,7 @@ jobs:
           git add tools/viber-sent.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Viber $(TZ=Europe/Athens date +'%d/%m %H:%M')"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 6; done
       - name: IndexNow (Bing)
         if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         run: |
