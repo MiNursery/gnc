@@ -1225,16 +1225,17 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  let arch=null,busy=null;
  const TL={el:["Η ιστορία μέχρι τώρα","Παλαιότερα δημοσιεύματα του GNC για το ίδιο θέμα"],en:["The story so far","Earlier GNC coverage of the same topic"],fr:["L'histoire jusqu'ici","Les précédents articles de GNC sur le sujet"],es:["La historia hasta ahora","Coberturas anteriores de GNC sobre el tema"]};
  const load=()=>busy||(busy=fetch("/tools/archive.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>arch=j).catch(()=>arch={}));
- const orig=window.renderStory;if(typeof orig!=="function")return;
- window.renderStory=function(id){orig.apply(this,arguments);add(id)};
- const first=()=>{const m=/^#s-(.+)$/.exec(location.hash);if(!m)return;if(typeof data==="undefined"||!data.length){setTimeout(first,700);return}add(decodeURIComponent(m[1]))};first();
+ const cur=()=>{const m=/^#s-(.+)$/.exec(location.hash);return m?decodeURIComponent(m[1]):null};
+ let tmr=0;const kick=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{const id=cur();if(id&&typeof data!=="undefined"&&data.length&&!document.getElementById("tl-"+id))add(id)},150)};
+ const stEl=document.getElementById("story");if(stEl)new MutationObserver(kick).observe(stEl,{childList:true});
+ addEventListener("hashchange",kick);kick();setTimeout(kick,1500);setTimeout(kick,4000);
  async function add(id){await load();const st=document.getElementById("story");if(!st||!arch)return;
   const lg=(document.documentElement.lang||"el").slice(0,2);const cur=(typeof data!=="undefined"?data:[]).find(x=>x.id===id);if(!cur)return;
   const tags=(cur.tags||[]).filter(t=>!["ΝΔ","ΠΑΣΟΚ","ΣΥΡΙΖΑ","ΚΚΕ","Ελλάδα","Αθήνα","Κόσμος"].includes(t));if(!tags.length)return;
   const live=new Set((data||[]).map(x=>x.id));
   const past=Object.entries(arch).filter(([k,a])=>k!==id&&!live.has(k)&&(a.tags||[]).filter(t=>tags.includes(t)).length>=Math.min(2,tags.length))
    .sort((a,b)=>(b[1].pub||"").localeCompare(a[1].pub||"")).slice(0,8);
-  if(!past.length||document.getElementById("tl-"+id))return;
+  if(!past.length||document.getElementById("tl-"+id)||cur()!==id)return;
   const fmt=d=>{try{return new Date(d).toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[lg]||"el-GR",{day:"numeric",month:"short"})}catch(e){return ""}};
   const box=document.createElement("div");box.className="rel tl";box.id="tl-"+id;
   box.innerHTML=`<h3>${(TL[lg]||TL.el)[0]}</h3><p style="margin:0 0 8px;color:var(--mute);font-size:14px">${(TL[lg]||TL.el)[1]}</p>`;
