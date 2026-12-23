@@ -271,7 +271,7 @@ def main():
         if a.get("k") != key or not os.path.exists(os.path.join(d, "og.png")):
             og_image(n, os.path.join(d, "og.png"))
         mod = when(n["t"], upd)
-        arch[n["id"]] = {"k": key, "title": n["L"]["el"]["title"], "c": n["c"], "langs": langs,
+        arch[n["id"]] = {"k": key, "title": n["L"]["el"]["title"], "c": n["c"], "langs": langs, "tags": n.get("tags", []),
                          "titles": {lg: n["L"][lg]["title"] for lg in langs},
                          "pub": a.get("pub") or mod.isoformat(), "mod": mod.isoformat()}
     # οι εικόνες προεπισκόπησης κρατιούνται 14 ημέρες (οι σελίδες μένουν)

@@ -125,7 +125,7 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 <span id="today"></span>
 <div class="r">
 <div class="lang" id="langs" role="group" aria-label="Language"></div>
-<button class="tbtn" id="theme" type="button"></button>
+<button class="tbtn" id="theme" type="button"></button><button class="tbtn" id="bell" type="button" hidden aria-label="Ειδοποιήσεις">🔔</button>
 </div>
 </div></div>
 <div class="wrap"><div id="day" class="tick" hidden></div></div>
@@ -918,7 +918,7 @@ function render(){
   {const FH={el:["Κατηγορίες","Κόμματα","Γλώσσα","Το GNC","Νομικά"],en:["Sections","Parties","Language","About GNC","Legal"],fr:["Rubriques","Partis","Langue","À propos","Mentions légales"],es:["Secciones","Partidos","Idioma","Sobre GNC","Legal"]}[S.lang]||[];
   const li=a=>`<ul class="fl">${a.join("")}</ul>`,LN={el:"Ελληνικά",en:"English",fr:"Français",es:"Español"};
   const PG=[["about","Ποιοι είμαστε"],["method","Πώς διαλέγουμε τις ειδήσεις · GNC 360°"],["contact","Επικοινωνία"],["advertise","Διαφημιστείτε στο GNC"]],LG=[["terms","Όροι χρήσης"],["privacy","Πολιτική απορρήτου"]];
-  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>${gfav()}</div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" onclick="window.gncInstall&&gncInstall()">📲 Το GNC ως εφαρμογή</button></li>`,`<li><a href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Το GNC στο Viber</a></li>`,`<li><a href="https://www.instagram.com/gnc.gr/" target="_blank" rel="noopener">📷 Το GNC στο Instagram</a></li>`]))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
+  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>${gfav()}</div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" onclick="window.gncInstall&&gncInstall()">📲 Το GNC ως εφαρμογή</button></li>`,`<li><a href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Το GNC στο Viber</a></li>`,`<li><button type="button" onclick="window.gncPush&&gncPush()">🔔 Ειδοποιήσεις έκτακτων</button></li>`,`<li><a href="https://www.instagram.com/gnc.gr/" target="_blank" rel="noopener">📷 Το GNC στο Instagram</a></li>`]))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
 }
 
 function renderStory(id){
@@ -926,7 +926,7 @@ function renderStory(id){
   if(!n){st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a><p class="empty">${esc(data.length?T("nf"):"…")}</p>`;return}
   const dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}};
   const m=new Map();n.s.forEach(x=>{if(!m.has(x.n))m.set(x.n,x.u)});
-  const rel=vis.filter(x=>x.id!==n.id&&(x.c===n.c||(x.tags||[]).some(t=>has(n,t)))).sort((a,b)=>b.h-a.h).slice(0,4);
+  const sh=x=>(x.tags||[]).filter(t=>(n.tags||[]).includes(t)).length;const rel=vis.filter(x=>x.id!==n.id&&(sh(x)>0||x.c===n.c)).sort((a,b)=>sh(b)-sh(a)||b.h-a.h).slice(0,5);
   st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a>${pic(n,1)}<h1>${esc(n.V.title)}</h1>${n.showSum?`<p class="lede">${esc(n.V.sum)}</p>`:""}${n.showSum&&Array.isArray(n.V.txt)&&n.V.txt.length?`<div class="body">${n.V.txt.map(t=>`<p>${esc(t)}</p>`).join("")}</div>`:""}${meta(n)}${tagHtml(n)}${x360(n,1)}
   <div class="rd"><h3>${esc(T("read"))}</h3><p>${esc(T("readT"))}</p>${[...m].sort(byName).map(([nm,u],q)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${m.size>7&&q>5&&rdOpen!==id?" hidden":""}>${esc(nm)}<small>${esc(dom(u))} ↗</small></a>`).join("")}${m.size>7&&rdOpen!==id?`<button type="button" class="rdm" data-id="${esc(id)}">${esc(T("allS"))} (${m.size})</button>`:""}</div>
   ${gfav()}
@@ -1155,6 +1155,92 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"});
  const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-T8CW6XFG";document.head.appendChild(s)};
  go(window.gncConsent);addEventListener("gnc-consent",e=>go(e.detail))})();
+</script>
+<script>
+/* ---------- ειδοποιήσεις στο κινητό (web push) ---------- */
+(()=>{
+ const VAPID="BAkUIx6-bgzaQsenmlUopmbr1fIVbcy60VHQ6jYZj5DN5DQUt4jbQIBc_vfM7VhEhB2QgmXesL94LGzdSr7YSDg";
+ const RPC="https://cplqjrkonrtxvqvcpkpn.supabase.co/rest/v1/rpc/",KEY="sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl";
+ const ok="serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window;
+ const bell=document.getElementById("bell");if(!ok||!bell)return;
+ const LS={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
+ const lang=()=>(document.documentElement.lang||"el").slice(0,2);
+ const TX={el:{on:"Οι ειδοποιήσεις είναι ενεργές. Θα σας στέλνουμε μόνο τα έκτακτα και το θέμα της ημέρας (έως 3 την ημέρα).",off:"Οι ειδοποιήσεις απενεργοποιήθηκαν.",blk:"Οι ειδοποιήσεις είναι μπλοκαρισμένες στον browser. Ενεργοποιήστε τις από τις ρυθμίσεις του site (λουκέτο δίπλα στη διεύθυνση).",ask:"Θέλετε να ενημερώνεστε για τα έκτακτα;",askT:"Μόνο τα πολύ σημαντικά: έκτακτα και το θέμα της ημέρας, έως 3 την ημέρα. Τίποτα τη νύχτα.",yes:"Ναι, ενημερώστε με",no:"Όχι τώρα",t:"Ειδοποιήσεις έκτακτων ειδήσεων",stop:"Να σταματήσουν οι ειδοποιήσεις;"},
+  en:{on:"Notifications are on. We'll only send breaking news and the story of the day (up to 3 a day).",off:"Notifications turned off.",blk:"Notifications are blocked in your browser. Please allow them in the site settings (padlock next to the address).",ask:"Get breaking news alerts?",askT:"Only what matters: breaking news and the story of the day, up to 3 a day. Nothing at night.",yes:"Yes, notify me",no:"Not now",t:"Breaking news alerts",stop:"Turn notifications off?"},
+  fr:{on:"Notifications activées. Nous n'enverrons que l'urgent et l'info du jour (3 par jour au maximum).",off:"Notifications désactivées.",blk:"Les notifications sont bloquées dans votre navigateur. Autorisez-les dans les paramètres du site (cadenas à côté de l'adresse).",ask:"Recevoir les alertes info ?",askT:"Seulement l'essentiel : l'urgent et l'info du jour, 3 par jour au maximum. Rien la nuit.",yes:"Oui, m'alerter",no:"Pas maintenant",t:"Alertes info",stop:"Désactiver les notifications ?"},
+  es:{on:"Notificaciones activadas. Solo enviaremos la última hora y la noticia del día (hasta 3 al día).",off:"Notificaciones desactivadas.",blk:"Las notificaciones están bloqueadas en su navegador. Actívelas en la configuración del sitio (candado junto a la dirección).",ask:"¿Quiere recibir alertas de última hora?",askT:"Solo lo importante: última hora y la noticia del día, hasta 3 al día. Nada de noche.",yes:"Sí, avísenme",no:"Ahora no",t:"Alertas de última hora",stop:"¿Desactivar las notificaciones?"}};
+ const tx=k=>(TX[lang()]||TX.el)[k];
+ const toast=m=>{const t=document.getElementById("toast");if(t){t.textContent=m;t.hidden=false;t.classList.add("on");setTimeout(()=>{t.classList.remove("on");t.hidden=true},4500)}else alert(m)};
+ const b64=s=>{const p="=".repeat((4-s.length%4)%4),r=atob((s+p).replace(/-/g,"+").replace(/_/g,"/"));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))};
+ const rpc=(f,body)=>fetch(RPC+f,{method:"POST",headers:{apikey:KEY,"Content-Type":"application/json"},body:JSON.stringify(body)});
+ const sub=async()=>{const reg=await navigator.serviceWorker.ready;return reg.pushManager.getSubscription()};
+ const paint=async()=>{const s=await sub().catch(()=>null);bell.hidden=false;bell.textContent=s?"🔔":"🔕";bell.title=tx("t");bell.setAttribute("aria-pressed",!!s)};
+ async function on(){
+  if(Notification.permission==="denied"){toast(tx("blk"));return}
+  const p=await Notification.requestPermission();if(p!=="granted"){if(p==="denied")toast(tx("blk"));return}
+  const reg=await navigator.serviceWorker.ready;
+  const s=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(VAPID)});
+  const j=s.toJSON();await rpc("push_subscribe",{p_endpoint:j.endpoint,p_p256dh:j.keys.p256dh,p_auth:j.keys.auth,p_lang:lang()});
+  LS.set("gnc-push","on");toast(tx("on"));paint()}
+ async function off(){const s=await sub();if(s){await rpc("push_unsubscribe",{p_endpoint:s.endpoint}).catch(()=>{});await s.unsubscribe()}LS.set("gnc-push","off");toast(tx("off"));paint()}
+ bell.addEventListener("click",async()=>{try{(await sub())?(confirm(tx("stop"))&&await off()):await on()}catch(e){toast(tx("blk"))}});
+ window.gncPush=()=>on().catch(()=>toast(tx("blk")));
+ /* κρατάμε τη γλώσσα της συνδρομής ενημερωμένη */
+ new MutationObserver(async()=>{const s=await sub().catch(()=>null);if(s){const j=s.toJSON();rpc("push_subscribe",{p_endpoint:j.endpoint,p_p256dh:j.keys.p256dh,p_auth:j.keys.auth,p_lang:lang()}).catch(()=>{})}}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+ navigator.serviceWorker.ready.then(paint);
+ /* ήπια πρόσκληση: μετά από 2η επίσκεψη ή ανάγνωση θέματος, μία φορά, όχι αν υπάρχει άλλο παράθυρο ανοιχτό */
+ const ask=async()=>{if(Notification.permission!=="default"||LS.get("gnc-push")||(await sub().catch(()=>null)))return;
+  if(!window.gncConsent||!document.getElementById("ck").hidden||!document.getElementById("inst").hidden)return;
+  const d=document.createElement("div");d.className="gx";d.id="pushAsk";d.setAttribute("role","dialog");
+  d.innerHTML=`<button class="x" aria-label="×">×</button><div class="ins"><img src="/icon-192.png" alt=""><div><h3>${tx("ask")}</h3><p style="margin:0">${tx("askT")}</p></div></div><div class="row2" style="margin-top:12px"><button class="b p" data-p="y">${tx("yes")}</button><button class="b" data-p="n">${tx("no")}</button></div>`;
+  document.body.appendChild(d);
+  d.addEventListener("click",async e=>{const a=e.target.closest("[data-p],.x");if(!a)return;d.remove();if(a.dataset.p==="y")await window.gncPush();else LS.set("gnc-push","later:"+Date.now())})};
+ const v=(+LS.get("gnc-visits")||0)+1;LS.set("gnc-visits",v);
+ const later=(LS.get("gnc-push")||"").startsWith("later:")&&Date.now()-(+LS.get("gnc-push").slice(6))>5*864e5;
+ if(later)LS.set("gnc-push","");
+ if(v>=2)setTimeout(ask,25000);
+ addEventListener("hashchange",()=>{if(location.hash.startsWith("#s-"))setTimeout(ask,20000)},{once:true});
+})();
+</script>
+<script>
+/* ---------- μπάρα ΕΚΤΑΚΤΟ (πεδίο brk στο news.json, για 3 ώρες) ---------- */
+(()=>{
+ const LBL={el:"ΕΚΤΑΚΤΟ",en:"BREAKING",fr:"URGENT",es:"ÚLTIMA HORA"};
+ const bar=document.createElement("a");bar.id="brk";bar.hidden=true;
+ const st=document.createElement("style");st.textContent="#brk{display:flex;gap:10px;align-items:center;background:#c8102e;color:#fff;text-decoration:none;padding:9px 14px;font:600 15px/1.3 Inter,system-ui,sans-serif}#brk[hidden]{display:none}#brk b{background:#fff;color:#c8102e;padding:2px 8px;border-radius:3px;font-size:12px;letter-spacing:.06em;animation:brkp 1.6s infinite}#brk span{flex:1}@keyframes brkp{50%{opacity:.55}}";
+ document.head.appendChild(st);
+ const top=document.getElementById("top");(top?top.parentNode:document.body).insertBefore(bar,top?top.nextSibling:document.body.firstChild);
+ const ath=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());const g=k=>+p.find(x=>x.type===k).value;return [g("day"),g("month"),g("hour"),g("minute")]};
+ const age=t=>{const m=/(\d\d)\/(\d\d),?\s*(\d\d):(\d\d)/.exec(t||"");if(!m)return 1e9;const [d,mo,h,mi]=ath();const a=new Date(2000,mo-1,d,h,mi),b=new Date(2000,+m[2]-1,+m[1],+m[3],+m[4]);let x=(a-b)/6e4;if(x<-60*24*30)x+=525600;return x};
+ const draw=()=>{try{if(typeof data==="undefined"||!Array.isArray(data))return;const lg=(document.documentElement.lang||"el").slice(0,2);
+  const n=data.find(x=>x.brk&&!x.sens&&age(x.t)<=180);if(!n){bar.hidden=true;return}
+  const L=(n.L&&(n.L[lg]||n.L.el))||{};bar.href="#s-"+n.id;bar.innerHTML=`<b>${LBL[lg]||LBL.el}</b><span></span>`;bar.querySelector("span").textContent=L.title||"";bar.hidden=false}catch(e){}};
+ draw();setInterval(draw,20000);addEventListener("hashchange",draw);
+ new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+})();
+</script>
+<script>
+/* ---------- «Η ιστορία μέχρι τώρα»: παλαιότερα θέματα με κοινά tags από το αρχείο ---------- */
+(()=>{
+ let arch=null,busy=null;
+ const TL={el:["Η ιστορία μέχρι τώρα","Παλαιότερα δημοσιεύματα του GNC για το ίδιο θέμα"],en:["The story so far","Earlier GNC coverage of the same topic"],fr:["L'histoire jusqu'ici","Les précédents articles de GNC sur le sujet"],es:["La historia hasta ahora","Coberturas anteriores de GNC sobre el tema"]};
+ const load=()=>busy||(busy=fetch("/tools/archive.json?d="+new Date().toISOString().slice(0,13)).then(r=>r.json()).then(j=>arch=j).catch(()=>arch={}));
+ const orig=window.renderStory;if(typeof orig!=="function")return;
+ window.renderStory=function(id){orig.apply(this,arguments);add(id)};
+ async function add(id){await load();const st=document.getElementById("story");if(!st||!arch)return;
+  const lg=(document.documentElement.lang||"el").slice(0,2);const cur=(typeof data!=="undefined"?data:[]).find(x=>x.id===id);if(!cur)return;
+  const tags=(cur.tags||[]).filter(t=>!["ΝΔ","ΠΑΣΟΚ","ΣΥΡΙΖΑ","ΚΚΕ","Ελλάδα","Αθήνα","Κόσμος"].includes(t));if(!tags.length)return;
+  const live=new Set((data||[]).map(x=>x.id));
+  const past=Object.entries(arch).filter(([k,a])=>k!==id&&!live.has(k)&&(a.tags||[]).filter(t=>tags.includes(t)).length>=Math.min(2,tags.length))
+   .sort((a,b)=>(b[1].pub||"").localeCompare(a[1].pub||"")).slice(0,8);
+  if(!past.length||document.getElementById("tl-"+id))return;
+  const fmt=d=>{try{return new Date(d).toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[lg]||"el-GR",{day:"numeric",month:"short"})}catch(e){return ""}};
+  const box=document.createElement("div");box.className="rel tl";box.id="tl-"+id;
+  box.innerHTML=`<h3>${(TL[lg]||TL.el)[0]}</h3><p style="margin:0 0 8px;color:var(--mute);font-size:14px">${(TL[lg]||TL.el)[1]}</p>`;
+  for(const [k,a] of past){const t=(a.titles&&(a.titles[lg]||a.titles.el))||a.title;const pre=lg!=="el"&&a.titles&&a.titles[lg]?lg+"/":"";
+   const el=document.createElement("a");el.href="/"+pre+"n/"+k+"/";const sm=document.createElement("small");sm.textContent=fmt(a.pub)+" · ";el.append(sm,document.createTextNode(t));box.appendChild(el)}
+  st.appendChild(box)}
+})();
 </script>
 </body>
 </html>
