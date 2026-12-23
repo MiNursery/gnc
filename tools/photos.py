@@ -15,7 +15,7 @@ import re, html as _html
 def _txt(v):
     return _html.unescape(re.sub(r"<[^>]+>", "", v or "")).strip()
 
-def search(q):
+def search_one(q):
     """Wikimedia Commons: μόνο CC0 / Public domain / CC BY / CC BY-SA (επιτρέπουν εμπορική χρήση)."""
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
               "gsrsearch": q + " filetype:bitmap", "gsrlimit": "12", "prop": "imageinfo",
@@ -36,7 +36,7 @@ def search(q):
         if "nc" in L.split("-") or "nd" in L.split("-"):
             continue
         w, h = ii.get("width") or 0, ii.get("height") or 0
-        if not w or not h or w < 800 or w / h < 1.2:
+        if not w or not h or w < 640 or w / h < 1.1:
             continue
         u, th = ii.get("url") or "", ii.get("thumburl") or ""
         if not u.startswith("https://") or not th.startswith("https://"):
@@ -47,6 +47,21 @@ def search(q):
         if len(out) >= 4:
             break
     return out
+
+def search(q):
+    words = q.split()
+    seen, out = set(), []
+    for n in range(len(words), 1, -1):
+        try:
+            for c in search_one(" ".join(words[:n])):
+                if c["u"] not in seen:
+                    seen.add(c["u"]); out.append(c)
+        except Exception as e:
+            print("Commons:", q, e)
+        if len(out) >= 3:
+            break
+        time.sleep(0.3)
+    return out[:4]
 
 def main():
     news = json.load(open(NEWS, encoding="utf-8"))
@@ -61,7 +76,7 @@ def main():
         if not q or it.get("sens"):
             continue
         old = cache.get(it["id"])
-        if old and old.get("q") == q:
+        if old and old.get("q") == q and old.get("c"):
             keep[it["id"]] = old
             continue
         if done >= MAX_NEW:
