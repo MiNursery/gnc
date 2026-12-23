@@ -102,7 +102,9 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 .ad a{display:block}
 .ad img{max-width:100%;height:auto;display:block;margin:0 auto;border-radius:4px}
 .slot{margin:0 auto;width:100%}
-.s-top{max-width:970px}.s-mid{max-width:728px}.s-side{max-width:300px}
+.s-top{max-width:970px}.s-mid{max-width:728px}.s-side{max-width:300px}.s-story{max-width:728px}
+.spn .pic{display:block;aspect-ratio:2/1;overflow:hidden;border-radius:4px;background:var(--line)}.spn .pic img{width:100%;height:100%;object-fit:cover;display:block}.spl{display:inline-block;margin-top:10px;font:700 11px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);border-radius:3px;padding:2px 6px}.spn h3 a{text-decoration:none}
+@media(min-width:861px){.pop{display:flex;flex-direction:column}.pop .ad{position:sticky;top:calc(var(--toph,110px) + 12px)}}
 .house{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--navy);color:#fff;border-radius:4px;padding:12px 16px;text-align:center;overflow:hidden}
 .s-top .house{aspect-ratio:970/90;flex-direction:row;gap:18px}.s-mid .house{aspect-ratio:728/90;flex-direction:row;gap:18px}.s-side .house{aspect-ratio:300/250}
 .house .hl{font:800 clamp(20px,3vw,30px)/1.1 Inter,sans-serif;letter-spacing:-.01em}
@@ -756,6 +758,14 @@ function adFor(slot){
   const img=`<picture>${a.imgM?`<source media="(max-width:700px)" srcset="${esc(a.imgM)}">`:""}<img src="${esc(a.img||a.imgM)}" alt="${alt}"></picture>`;
   return `<div class="slot s-${slot}"><small>${esc(T("ad"))}</small>`+(okUrl(a.link)?`<a href="${esc(a.link)}" target="_blank" rel="noopener sponsored" data-ad="${esc(id)}">${img}</a>`:img)+"</div>";
 }window.gncAdFor=adFor;
+function nativeFor(){
+  const t=today();
+  const list=Object.entries(ads).filter(([,a])=>a.on&&a.slot==="native"&&(a.img||a.imgM)&&okUrl(a.link)&&(!a.from||a.from<=t)&&(!a.to||a.to>=t));
+  if(!list.length)return "";
+  const [id,a]=list[Math.floor(Math.random()*list.length)];
+  const L=esc(a.link),sp=esc({el:"Χορηγούμενο",en:"Sponsored",fr:"Sponsorisé",es:"Patrocinado"}[S.lang]||"Χορηγούμενο");
+  return `<article class="card spn"><a class="pic" href="${L}" target="_blank" rel="noopener sponsored" data-ad="${esc(id)}"><picture>${a.imgM?`<source media="(max-width:700px)" srcset="${esc(a.imgM)}">`:""}<img src="${esc(a.img||a.imgM)}" alt="" loading="lazy"></picture></a><span class="spl">${sp}</span><h3><a href="${L}" target="_blank" rel="noopener sponsored" data-ad="${esc(id)}">${esc(a.title||"")}</a></h3></article>`;
+}
 
 function placeAd(el,slot){const h=adFor(slot);el.innerHTML=h;el.hidden=!h}
 
@@ -906,7 +916,8 @@ function render(){
   const raw=S.q.trim(),isTag=raw.startsWith("#"),q=isTag?norm(raw):raw.toLowerCase();
   let list=vis.filter(n=>(!S.cat||n.c===S.cat)&&(!S.party||has(n,S.party))&&(!q||(isTag?[...(n.tags||[]),...(n.V.tg||[]),n.c,catName(n.c)].some(t=>norm(t).startsWith(q)):(n.V.title+" "+n.V.sum+" "+(n.tags||[]).join(" ")+" "+(n.V.tg||[]).join(" ")).toLowerCase().includes(q))));
   list.sort(S.sort==="az"?(a,b)=>coll.compare(a.V.title,b.V.title):S.sort==="new"?(a,b)=>tkey(b)-tkey(a):(a,b)=>hotScore(b)-hotScore(a));
-  placeAd($("ad-top"),"top");
+  const mob=matchMedia("(max-width:700px)").matches,topAd=adFor("top");
+  if(mob){$("ad-top").hidden=true;$("ad-top").innerHTML=""}else placeAd($("ad-top"),"top");
   if(!data.length){$("lead").innerHTML="";$("grid").innerHTML="";return}
   if(!list.length){$("lead").innerHTML="";$("grid").innerHTML=`<p class="empty">${esc(T("empty"))}</p>`;return}
   let isDay=false;
@@ -920,7 +931,8 @@ function render(){
   <aside class="pop"><h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${(l=>l.length>3?l.length+" "+esc(T("srcM")):esc(l.join(" · ")))([...new Set(n.s.map(x=>x.n))].sort(coll.compare))}</small></div></li>`).join("")}</ol>${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
   const mid=adFor("mid");
   const fk=[S.cat,S.party,S.q,S.sort].join("|");if(fk!==gridK){gridK=fk;gridN=20}
-  $("grid").innerHTML=rest.slice(0,gridN).map((n,i)=>(i===6&&mid?`<div class="ad">${mid}</div>`:"")+`<article class="card">${pic(n)}<h3><a class="tl" href="#s-${esc(n.id)}">${newDot(n)}${esc(n.V.title)}</a></h3>${n.showSum?`<p>${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${srcHtml(n.s)}${x360(n)}</article>`).join("")+(rest.length>gridN?`<button type="button" class="fd-m" style="grid-column:1/-1;margin-bottom:0" id="gridM">${esc(T("moreN"))}</button>`:"")+`<a class="fd-m" style="grid-column:1/-1" href="#roi">${esc(T("fT"))} →</a>`;
+  const slotAt=i=>{if(!i||i%8)return "";if((i/8)%2){const c=nativeFor();return c}return mid?`<div class="ad">${mid}</div>`:""};
+  $("grid").innerHTML=(mob&&topAd?`<div class="ad">${topAd}</div>`:"")+rest.slice(0,gridN).map((n,i)=>slotAt(i)+`<article class="card">${pic(n)}<h3><a class="tl" href="#s-${esc(n.id)}">${newDot(n)}${esc(n.V.title)}</a></h3>${n.showSum?`<p>${esc(n.V.sum)}</p>`:""}${meta(n)}${tagHtml(n)}${srcHtml(n.s)}${x360(n)}</article>`).join("")+(rest.length>gridN?`<button type="button" class="fd-m" style="grid-column:1/-1;margin-bottom:0" id="gridM">${esc(T("moreN"))}</button>`:"")+`<a class="fd-m" style="grid-column:1/-1" href="#roi">${esc(T("fT"))} →</a>`;
   {const FH={el:["Κατηγορίες","Κόμματα","Γλώσσα","Το GNC","Νομικά"],en:["Sections","Parties","Language","About GNC","Legal"],fr:["Rubriques","Partis","Langue","À propos","Mentions légales"],es:["Secciones","Partidos","Idioma","Sobre GNC","Legal"]}[S.lang]||[];
   const li=a=>`<ul class="fl">${a.join("")}</ul>`,LN={el:"Ελληνικά",en:"English",fr:"Français",es:"Español"};
   const PG=[["about","Ποιοι είμαστε"],["method","Πώς διαλέγουμε τις ειδήσεις · GNC 360°"],["contact","Επικοινωνία"],["advertise","Διαφημιστείτε στο GNC"]],LG=[["terms","Όροι χρήσης"],["privacy","Πολιτική απορρήτου"]];
@@ -934,6 +946,7 @@ function renderStory(id){
   const m=new Map();n.s.forEach(x=>{if(!m.has(x.n))m.set(x.n,x.u)});
   const sh=x=>(x.tags||[]).filter(t=>(n.tags||[]).includes(t)).length;const rel=vis.filter(x=>x.id!==n.id&&(sh(x)>0||x.c===n.c)).sort((a,b)=>sh(b)-sh(a)||b.h-a.h).slice(0,5);
   st.innerHTML=`<a class="bk" href="#">${esc(T("back"))}</a>${pic(n,1)}<h1>${esc(n.V.title)}</h1>${n.showSum?`<p class="lede">${esc(n.V.sum)}</p>`:""}${n.showSum&&Array.isArray(n.V.txt)&&n.V.txt.length?`<div class="body">${n.V.txt.map(t=>`<p>${esc(t)}</p>`).join("")}</div>`:""}${meta(n)}${tagHtml(n)}${x360(n,1)}
+  ${(()=>{if(n.sens)return "";const a=adFor("story");return a?`<div class="ad">${a}</div>`:""})()}
   <div class="rd"><h3>${esc(T("read"))}</h3><p>${esc(T("readT"))}</p>${[...m].sort(byName).map(([nm,u],q)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${m.size>7&&q>5&&rdOpen!==id?" hidden":""}>${esc(nm)}<small>${esc(dom(u))} ↗</small></a>`).join("")}${m.size>7&&rdOpen!==id?`<button type="button" class="rdm" data-id="${esc(id)}">${esc(T("allS"))} (${m.size})</button>`:""}</div>
   ${gfav()}
   ${rel.length?`<div class="rel"><h3>${esc(T("rel"))}</h3>${rel.map(x=>`<a href="#s-${esc(x.id)}">${esc(x.V.title)}</a>`).join("")}</div>`:""}`;
@@ -962,7 +975,7 @@ function renderAdmin(){
 }
 const PANES={
 "Ειδήσεις":()=>[...data].sort((x,y)=>coll.compare(el(x).title||"",el(y).title||"")).map(n=>{const e=edits[n.id]||{};const ed=S.editId===n.id;return `<div class="row">${e.img?`<img class="thumb" src="${esc(e.img)}" alt="">`:""}<div class="t">${esc((e.L?.el?.title)||el(n).title)}<small>${esc(n.c)} · ${esc(n.t)}${e.hidden?" · Κρυφή":""}${n.sens&&!e.ok?" · Αναμένει έγκριση":""}</small></div><button class="b" data-act="toggleHide" data-id="${esc(n.id)}">${e.hidden?"Εμφάνιση":"Απόκρυψη"}</button><button class="b" data-act="edit" data-id="${esc(n.id)}">${ed?"Κλείσιμο":"Επεξεργασία"}</button></div>${ed?`<div class="f"><label>Τίτλος<input id="eTitle" value="${esc((e.L?.el?.title)||el(n).title)}"></label><label>Περίληψη<textarea id="eSum">${esc((e.L?.el?.sum)||el(n).sum)}</textarea></label><label>Φωτογραφία (δική σας ή με άδεια χρήσης)<input id="eImg" type="file" accept="image/*"></label><div><button class="b p" data-act="saveEdit" data-id="${esc(n.id)}">Αποθήκευση</button> ${e.img?`<button class="b d" data-act="rmImg" data-id="${esc(n.id)}">Αφαίρεση φωτογραφίας</button>`:""}</div></div>`:""}`}).join("")||'<p class="note">Δεν υπάρχουν ειδήσεις ακόμη.</p>',
-"Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"Πάνω από τις ειδήσεις",mid:"Ανάμεσα στις ειδήσεις",side:"Πλάι, κάτω από τα πιο διαβασμένα"};const SZ={top:["970×90","320×100"],mid:["728×90","300×250"],side:["300×250","300×250"]};const h=cfg.ads||{};
+"Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"1 · Μεγάλο banner κάτω από το μενού (στο κινητό μετά το κύριο θέμα)",side:"2 · Δεξιά στήλη, ακολουθεί το scroll",native:"3 · Χορηγούμενη κάρτα μέσα στις ειδήσεις (το «Όνομα» φαίνεται ως τίτλος)",mid:"3β · Banner ανάμεσα στις ειδήσεις",story:"4 · Μέσα στη σελίδα της είδησης"};const SZ={top:["970×250","300×250"],side:["300×600 ή 300×250","300×250"],native:["1200×600","1200×600"],mid:["728×90","300×250"],story:["728×90","300×250"]};const h=cfg.ads||{};
   return `<h3>Μεγέθη banner</h3><div class="bars" style="margin-bottom:14px">${Object.entries(slots).map(([k,v])=>`<div style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(v)}</span><span><b>PC</b> ${SZ[k][0]} · <b>Κινητό</b> ${SZ[k][1]}</span></div>`).join("")}</div>
   <div class="f"><b>Έτοιμα banner GNC</b><label style="display:flex;gap:8px;align-items:center"><input id="hOn" type="checkbox" ${h.house!==false?"checked":""} style="min-height:auto"> Δείξε «Διαφημιστείτε στο GNC» όπου δεν υπάρχει διαφήμιση</label><label>Email επικοινωνίας για διαφημιστές (προαιρετικό)<input id="hEmail" type="email" value="${esc(h.email||"")}"></label><div><button class="b p" data-act="saveHouse">Αποθήκευση</button></div></div>
   <p class="note">Αν απενεργοποιήσετε τα έτοιμα banner, οι κενές θέσεις μένουν κρυφές. Δεν υπάρχουν αναδυόμενες διαφημίσεις.</p>
@@ -1322,6 +1335,9 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(place,120)}).observe(document.body,{childList:true,subtree:true});
  new MutationObserver(()=>{const b=document.querySelector(".otd");if(b){b.remove();place()}}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 })();
+</script>
+<script>
+(()=>{const t=document.getElementById("top");if(!t)return;let r=0;const f=()=>{r=0;document.documentElement.style.setProperty("--toph",t.offsetHeight+"px")};const q=()=>{if(!r)r=requestAnimationFrame(f)};addEventListener("scroll",q,{passive:true});addEventListener("resize",q);f()})();
 </script>
 </body>
 </html>
