@@ -44,6 +44,10 @@ def main():
     if not pick:
         print("Viber: κανένα θέμα δεν πέρασε το όριο"); return
     info = call("get_account_info", {})
+    if info.get("status") == 0 and not info.get("webhook"):
+        w = call("set_webhook", {"url": "https://cplqjrkonrtxvqvcpkpn.supabase.co/functions/v1/viber-webhook"})
+        print("Viber: set_webhook", w.get("status"), w.get("status_message"))
+        info = call("get_account_info", {})
     if info.get("status") != 0:
         print("Viber: σφάλμα get_account_info", info.get("status"), info.get("status_message")); sys.exit(1)
     admins = [m for m in info.get("members", []) if m.get("role") == "superadmin"] or info.get("members", [])
