@@ -32,7 +32,7 @@ jobs:
           git commit -q -m "Σελίδες θεμάτων $(TZ=Europe/Athens date +'%d/%m %H:%M')"
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
       - name: Viber
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
         env:
           VIBER_TOKEN: ${{ secrets.VIBER_TOKEN }}
         run: |
