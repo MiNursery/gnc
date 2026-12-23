@@ -1416,7 +1416,7 @@ inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.d
  let D=null,k=0,tm=0,paused=false;
  const lg=()=>{const l=(document.documentElement.lang||"el").slice(0,2);return H[l]?l:"el"};
  const today=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit"}).formatToParts(new Date());return p.find(x=>x.type==="month").value+"-"+p.find(x=>x.type==="day").value};
- fetch("/onthisday.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(j&&j.date===today()&&j.items&&j.items.length){D=j.items.filter(x=>x.L&&x.L.el);for(let a=D.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[D[a],D[b]]=[D[b],D[a]]}place()}}).catch(()=>{});
+ fetch("/onthisday.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{const td=today();if(j&&j.date!==td&&j.next&&j.next.date===td)j=j.next;if(j&&j.date===td&&j.items&&j.items.length){D=j.items.filter(x=>x.L&&x.L.el);for(let a=D.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[D[a],D[b]]=[D[b],D[a]]}place()}}).catch(()=>{});
  const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const y=box.querySelector(".oy"),t=box.querySelector(".ot");y.classList.add("ofd");t.classList.add("ofd");
   setTimeout(()=>{y.textContent=it.y;t.innerHTML=`<span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;t.querySelector("p").textContent=(it.L[l]||it.L.el);y.classList.remove("ofd");t.classList.remove("ofd");
    box.querySelectorAll(".od i").forEach((d,n)=>d.classList.toggle("on",n===k%D.length))},800)};
