@@ -147,6 +147,7 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 <div class="wrap">
 <div class="ad" id="ad-top" hidden></div>
 <nav class="cats scroll" id="cats"></nav>
+<div id="poll" hidden></div>
 <button type="button" class="ftg" id="ftg" aria-expanded="false" aria-controls="tools"></button>
 <div id="tools">
 <div class="pw"><button type="button" class="pa pl" aria-label="Προηγούμενα" hidden>‹</button><div class="parties scroll" id="parties"></div><button type="button" class="pa pr" aria-label="Επόμενα" hidden>›</button></div>
@@ -158,6 +159,26 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 </div>
 
 <style>
+#poll{margin:10px 0 2px;border:1px solid var(--line);border-radius:12px;background:var(--bg);overflow:hidden}
+#poll .plh{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:8px 14px;border:0;background:none;color:var(--ink);font:600 15px/1.3 Inter,system-ui,sans-serif;text-align:start;cursor:pointer}
+#poll .plh::before{content:"";flex:none;width:18px;height:18px;background:var(--red);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21h18M5 21V11h14v10M9 11V4h6v7M10.5 7.5l1 1 2-2'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 21h18M5 21V11h14v10M9 11V4h6v7M10.5 7.5l1 1 2-2'/%3E%3C/svg%3E") center/contain no-repeat}
+#poll .plq{flex:1}
+#poll .plc{flex:none;color:var(--lnk);font-weight:700;font-size:14px;white-space:nowrap}
+#poll .plx{padding:2px 14px 12px;border-top:1px solid var(--line)}
+.plos{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px}
+.plo{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:500 14px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.plo:hover{border-color:var(--pc)}.plo:disabled{opacity:.5;cursor:wait}
+.plo .pd{width:9px;height:9px;border-radius:50%;background:var(--pc);flex:none}
+.plr{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
+.plr li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.6em;align-items:center;gap:10px;font-size:14px}
+.plr .plnm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.plr .me .plnm{font-weight:700}
+.plbar{height:8px;border-radius:4px;background:var(--card);overflow:hidden}.plbar i{display:block;height:100%;border-radius:4px}
+.plp{text-align:end;font-variant-numeric:tabular-nums;color:var(--mute)}
+@media(min-width:861px){#poll .plr{grid-template-columns:1fr 1fr;column-gap:36px}}
+.pltot{margin:8px 0 0;font-size:13px;color:var(--mute)}
+.pln{margin:10px 0 0;font-size:12.5px;line-height:1.45;color:var(--mute)}.pln a{color:var(--lnk);white-space:nowrap}
+.pla{border-top:1px solid var(--line);padding:16px 0}.pla h3{margin:0 0 4px}.pld{margin:0;color:var(--mute);font-size:13px}
+@media(max-width:600px){#poll .plh{font-size:14px;padding:8px 12px}.plr li{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.4em;font-size:13px}.plo{font-size:13px;min-height:38px;padding:0 11px}}
 .srt{display:flex;gap:6px;flex-wrap:nowrap}.srt button{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink);font:600 14px/1 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .srt button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}[data-theme=dark] .srt button[aria-pressed=true]{background:#2b5cb8;border-color:#2b5cb8}
 @media(max-width:600px){.srt button{padding:0 11px;font-size:13px}}
@@ -915,10 +936,11 @@ function render(){
   renderDay(visible());
   if(!location.hash.startsWith("#s-"))document.title="GNC – Greek News Center";
   $("page").hidden=!location.hash.startsWith("#p-")&&location.hash!=="#roi";
-  if(!$("page").hidden){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=true;if(location.hash==="#roi"){if(!$("fdl")||$("page").dataset.l!==S.lang){$("page").dataset.l=S.lang;renderFeed()}else{renderFeedKeep()}return}renderPage(location.hash.slice(3));return}
+  if(!$("page").hidden){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=true;if(location.hash==="#roi"){if(!$("fdl")||$("page").dataset.l!==S.lang){$("page").dataset.l=S.lang;renderFeed()}else{renderFeedKeep()}return}(location.hash==="#p-psifofories"?renderPolls():renderPage(location.hash.slice(3)));return}
   if(location.hash==="#admin"){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=false;renderAdmin();return}
   if(location.hash.startsWith("#s-")){$("site").hidden=true;$("adm").hidden=true;$("story").hidden=false;renderStory(location.hash.slice(3));return}
   $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
+  renderPoll();
   const vis=visible();
   $("cats").innerHTML=roiIn(["",...CATS.filter(c=>c===S.cat||vis.some(n=>n.c===c))].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c?catName(c):T("all"))}</button>`)).join("");
   $("parties").innerHTML=`<span class="lbl">${esc(T("parties"))}</span>`+PARTIES.map(p=>{const k=vis.filter(n=>has(n,p)).length;const pc=PCOL[p]||"#9aa0a6";return `<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.party}" ${k?"":"disabled"} style="--pc:${pc};--pt:${pTxt(pc)}"><i class="pd" aria-hidden="true"></i>${esc(p)}<small>${k}</small></button>`}).join("");
@@ -936,6 +958,7 @@ function render(){
   const pop=vis.filter(n=>n.p&&n!==f).sort((a,b)=>b.h-a.h).slice(0,5);
   /* στην αρχική κάθε θέμα εμφανίζεται μία φορά */
   if(S.sort==="hot"&&!S.cat&&!S.party&&!S.q.trim())rest=rest.filter(n=>!pop.includes(n));
+  if(S.sort==="hot"&&!S.cat&&!S.party&&!S.q.trim()){const pn=rest.find(n=>n.pin===today());if(pn)rest=[pn,...rest.filter(x=>x!==pn)]}
   const sideAd=adFor("side");
   $("lead").innerHTML=`<article class="hero">${pic(f,1)}${isDay?`<span class="dtag">${esc(T("dtag"))}</span>`:""}<h2><a class="tl" href="#s-${esc(f.id)}">${newDot(f)}${esc(f.V.title)}</a></h2>${f.showSum?`<p>${esc(f.V.sum)}</p>`:""}${meta(f)}${tagHtml(f)}${srcHtml(f.s)}${x360(f)}</article>
   <aside class="pop"><h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${(l=>l.length>3?l.length+" "+esc(T("srcM")):esc(l.join(" · ")))([...new Set(n.s.map(x=>x.n))].sort(coll.compare))}</small></div></li>`).join("")}</ol>${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
@@ -946,7 +969,7 @@ function render(){
   {const FH={el:["Κατηγορίες","Κόμματα","Γλώσσα","Το GNC","Νομικά"],en:["Sections","Parties","Language","About GNC","Legal"],fr:["Rubriques","Partis","Langue","À propos","Mentions légales"],es:["Secciones","Partidos","Idioma","Sobre GNC","Legal"]}[S.lang]||[];
   const li=a=>`<ul class="fl">${a.join("")}</ul>`,LN={el:"Ελληνικά",en:"English",fr:"Français",es:"Español"};
   const PG=[["about","Ποιοι είμαστε"],["method","Πώς διαλέγουμε τις ειδήσεις · GNC 360°"],["contact","Επικοινωνία"],["advertise","Διαφημιστείτε στο GNC"]],LG=[["terms","Όροι χρήσης"],["privacy","Πολιτική απορρήτου"]];
-  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>${gfav()}</div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" onclick="window.gncInstall&&gncInstall()">📲 Το GNC ως εφαρμογή</button></li>`,`<li><a href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Το GNC στο Viber</a></li>`,`<li><a href="https://open-meteo.com/" target="_blank" rel="noopener">☀️ Καιρός: Open-Meteo</a></li>`,`<li><button type="button" onclick="window.gncPush&&gncPush()">🔔 Ειδοποιήσεις έκτακτων</button></li>`,`<li><a href="https://www.instagram.com/gnc.gr/" target="_blank" rel="noopener">📷 Το GNC στο Instagram</a></li>`]))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
+  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>${gfav()}</div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" onclick="window.gncInstall&&gncInstall()">📲 Το GNC ως εφαρμογή</button></li>`,`<li><a href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Το GNC στο Viber</a></li>`,`<li><a href="https://open-meteo.com/" target="_blank" rel="noopener">☀️ Καιρός: Open-Meteo</a></li>`,`<li><button type="button" onclick="window.gncPush&&gncPush()">🔔 Ειδοποιήσεις έκτακτων</button></li>`,`<li><a href="#p-psifofories">🗳️ Ψηφοφορίες GNC</a></li>`,`<li><a href="https://www.instagram.com/gnc.gr/" target="_blank" rel="noopener">📷 Το GNC στο Instagram</a></li>`]))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
 }
 
 function renderStory(id){
@@ -1091,6 +1114,43 @@ document.addEventListener("change",async e=>{
   else if(t.dataset.right){const r=Object.assign({},cfg.rights,{[t.dataset.right]:t.value});await saveCfg("rights",r)}
 });
 $("sort").addEventListener("click",e=>{const b=e.target.closest("[data-sort]");if(!b)return;S.sort=b.dataset.sort;render()});
+/* Ψηφοφορίες GNC: μία ψήφος ανά συσκευή, αποτελέσματα μετά την ψήφο */
+const PLT={el:{go:"Ψηφίστε →",see:"Αποτελέσματα →",voted:"Ψηφίσατε",res:"Αποτελέσματα",votes:"ψήφοι",note:"Ψηφοφορία αναγνωστών GNC, όχι δημοσκόπηση. Μία ψήφος ανά συσκευή.",ends:"Λήγει",ended:"Έληξε",all:"Όλες οι ψηφοφορίες →",polls:"Δείτε τι δείχνουν οι δημοσκοπήσεις →",arch:"Ψηφοφορίες GNC",archS:"Κάθε 15 ημέρες ρωτάμε τους αναγνώστες μας. Όταν μια ψηφοφορία κλείνει, μένει εδώ μαζί με το άρθρο μας για τα αποτελέσματα.",open:"Σε εξέλιξη",art:"Διαβάστε το άρθρο για τα αποτελέσματα →",err:"Η ψήφος δεν καταχωρίστηκε. Παρακαλούμε δοκιμάστε ξανά.",lim:"Από αυτό το δίκτυο έχουν ήδη ψηφίσει πολλές συσκευές σήμερα.",hid:"Τα αποτελέσματα εμφανίζονται αφού ψηφίσετε.",none:"Δεν υπάρχουν ακόμη ψηφοφορίες.",back:"← Επιστροφή στις ειδήσεις"},
+en:{go:"Vote →",see:"Results →",voted:"You voted",res:"Results",votes:"votes",note:"GNC reader vote, not an opinion poll. One vote per device.",ends:"Closes",ended:"Closed",all:"All votes →",polls:"",arch:"GNC reader votes",archS:"Every 15 days we ask our readers. When a vote closes, it stays here with our article on the results.",open:"Open",art:"Read our article on the results →",err:"Your vote was not recorded. Please try again.",lim:"Many devices on this network have already voted today.",hid:"Results appear after you vote.",none:"No votes yet.",back:"← Back to the news"},
+fr:{go:"Votez →",see:"Résultats →",voted:"Vous avez voté",res:"Résultats",votes:"votes",note:"Vote des lecteurs GNC, pas un sondage. Un vote par appareil.",ends:"Clôture",ended:"Clos",all:"Tous les votes →",polls:"",arch:"Votes des lecteurs GNC",archS:"Tous les 15 jours, nous interrogeons nos lecteurs. Une fois clos, chaque vote reste ici avec notre article sur les résultats.",open:"En cours",art:"Lire notre article sur les résultats →",err:"Votre vote n’a pas été enregistré. Veuillez réessayer.",lim:"De nombreux appareils de ce réseau ont déjà voté aujourd’hui.",hid:"Les résultats s’affichent après votre vote.",none:"Aucun vote pour l’instant.",back:"← Retour aux infos"},
+es:{go:"Vote →",see:"Resultados →",voted:"Ha votado",res:"Resultados",votes:"votos",note:"Votación de lectores de GNC, no es una encuesta. Un voto por dispositivo.",ends:"Cierra",ended:"Cerrada",all:"Todas las votaciones →",polls:"",arch:"Votaciones de lectores GNC",archS:"Cada 15 días preguntamos a nuestros lectores. Al cerrar, cada votación queda aquí con nuestro artículo sobre los resultados.",open:"Abierta",art:"Lea nuestro artículo sobre los resultados →",err:"Su voto no se registró. Inténtelo de nuevo.",lim:"Muchos dispositivos de esta red ya han votado hoy.",hid:"Los resultados aparecen después de votar.",none:"Aún no hay votaciones.",back:"← Volver a las noticias"}};
+const PLOC={el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"};
+const PT=k=>(PLT[S.lang]||PLT.el)[k]||PLT.el[k];
+let POLLS=[],PRES={},plOpen=false,plBusy=false;
+const plDev=()=>{let d=store.get("gnc-dev");if(!d||d.length<16){d=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2));store.set("gnc-dev",d)}return d};
+const plL=o=>o?.[S.lang]||o?.el||"";
+const plDate=t=>{try{return new Date(t).toLocaleDateString(PLOC[S.lang]||"el-GR",{day:"numeric",month:"long",timeZone:"Europe/Athens"})}catch(e){return ""}};
+const plCur=()=>{const now=Date.now();return POLLS.find(p=>p.status==="open"&&new Date(p.starts)<=now&&now<new Date(p.ends))||POLLS.find(p=>p.status!=="open"||now>=new Date(p.ends))};
+const plIsOpen=p=>p&&p.status==="open"&&Date.now()<new Date(p.ends);
+async function loadPolls(){if(!SB)return;try{const {data:d}=await SB.from("polls").select("*").order("starts",{ascending:false});POLLS=d||[];const c=plCur();if(c)await plRes(c.id);renderPoll();if(location.hash==="#p-psifofories")renderPolls()}catch(e){}}
+async function plRes(id){try{const {data:r}=await SB.rpc("poll_results",{p:id,d:plDev()});if(r)PRES[id]=r}catch(e){}return PRES[id]}
+function plBars(p,r){const c=r?.counts||{},tot=Object.values(c).reduce((a,b)=>a+b,0);
+  const rows=p.opts.map(o=>({o,n:c[o.k]||0})).sort((a,b)=>b.n-a.n||coll.compare(plL(a.o),plL(b.o)));
+  return `<ol class="plr">${rows.map(({o,n})=>{const pc=tot?Math.round(n*1000/tot)/10:0;return `<li class="${r?.mine===o.k?"me":""}"><span class="plnm">${esc(plL(o))}${r?.mine===o.k?' <b aria-label="η ψήφος σας">✓</b>':""}</span><span class="plbar"><i style="width:${pc}%;background:${esc(o.c||"#9aa0a6")}"></i></span><span class="plp">${String(pc).replace(".",S.lang==="en"?".":",")}%</span></li>`}).join("")}</ol><p class="pltot">${tot.toLocaleString(PLOC[S.lang]||"el-GR")} ${esc(PT("votes"))}</p>`}
+function plBody(p,r){const open=plIsOpen(p),show=r&&(r.voted||r.closed||!open);
+  return (show?plBars(p,r):`<div class="plos">${p.opts.map(o=>`<button type="button" class="plo" data-pv="${esc(o.k)}" style="--pc:${esc(o.c||"#9aa0a6")}"${plBusy?" disabled":""}><i class="pd" aria-hidden="true"></i>${esc(plL(o))}</button>`).join("")}</div>`)+
+  `<p class="pln">${esc(PT("note"))} ${esc(open?PT("ends"):PT("ended"))} ${esc(plDate(open?new Date(new Date(p.ends)-1):p.ends))}.${p.article&&!open?` <a href="#s-${esc(p.article)}">${esc(PT("art"))}</a>`:""} <a href="#p-psifofories">${esc(PT("all"))}</a></p>`}
+function renderPoll(){const el=$("poll");if(!el)return;const p=plCur();if(!p||location.hash){el.hidden=true;return}
+  const r=PRES[p.id],done=r&&(r.voted||r.closed);el.hidden=false;
+  el.innerHTML=`<button type="button" class="plh" data-pl="t" aria-expanded="${plOpen}" aria-controls="plx"><span class="plq">${esc(plL(p.q))}</span><span class="plc">${esc(done?(r.voted?PT("voted")+" · "+PT("see"):PT("see")):PT("go"))}</span></button><div class="plx" id="plx"${plOpen?"":" hidden"}>${plBody(p,r)}</div>`}
+function renderPolls(){const a=$("page");document.title=PT("arch")+" – GNC";
+  a.innerHTML=`<p><a href="#">${esc(PT("back"))}</a></p><h2>${esc(PT("arch"))}</h2><p>${esc(PT("archS"))}</p>`+(POLLS.length?POLLS.map(p=>{const r=PRES[p.id],open=plIsOpen(p);return `<section class="pla"><h3>${esc(plL(p.q))}</h3><p class="pld">${esc(plDate(p.starts))} – ${esc(plDate(new Date(new Date(p.ends)-1)))} · ${esc(open?PT("open"):PT("ended"))}</p>${r?(r.voted||r.closed?plBars(p,r):`<p class="pln">${esc(PT("hid"))} <a href="#" data-plgo="1">${esc(PT("go"))}</a></p>`):"<p class=\"pln\">…</p>"}${p.article?`<p><a href="#s-${esc(p.article)}">${esc(PT("art"))}</a></p>`:""}</section>`}).join(""):`<p>${esc(PT("none"))}</p>`);
+  POLLS.filter(p=>!PRES[p.id]).forEach(p=>plRes(p.id).then(()=>{if(location.hash==="#p-psifofories")renderPolls()}))}
+document.addEventListener("click",async e=>{
+  if(e.target.closest("[data-plgo]")){e.preventDefault();plOpen=true;history.pushState(null,"",location.pathname+location.search);render();scrollTo({top:0,behavior:"smooth"});return}
+  if(e.target.closest("[data-pl]")){plOpen=!plOpen;const p=plCur();if(plOpen&&p&&!PRES[p.id])await plRes(p.id);renderPoll();return}
+  const b=e.target.closest("[data-pv]");if(!b||plBusy)return;const p=plCur();if(!p||!SB)return;
+  plBusy=true;renderPoll();
+  try{const {data:r,error}=await SB.rpc("poll_vote",{p:p.id,d:plDev(),o:b.dataset.pv});if(error)throw error;
+    if(r?.err==="limit")toast(PT("lim"));else if(r?.err)throw new Error(r.err);else PRES[p.id]=r}
+  catch(err){toast(PT("err"))}
+  plBusy=false;renderPoll();
+});
 $("q").addEventListener("input",()=>{S.q=$("q").value;render()});
 $("theme").addEventListener("click",()=>{const d=document.documentElement.dataset.theme==="dark"?"light":"dark";document.documentElement.dataset.theme=d;store.set("gnc-theme",d);render()});
 {let c=false,busy=false;const top=$("top"),sp=document.createElement("div");sp.setAttribute("aria-hidden","true");top.after(sp);const set=on=>{const h0=top.offsetHeight;top.classList.toggle("compact",on);sp.style.height=on?Math.max(0,h0-top.offsetHeight)+"px":"0px"};const onS=()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{busy=false;const y=scrollY;if(!c&&y>160){c=true;set(true)}else if(c&&y<20){c=false;set(false)}})};addEventListener("scroll",onS,{passive:true});addEventListener("resize",()=>{if(c){top.classList.remove("compact");const h=top.offsetHeight;top.classList.add("compact");sp.style.height=Math.max(0,h-top.offsetHeight)+"px"}})}
@@ -1120,7 +1180,7 @@ async function load(){
 async function loadDb(){
   if(!SB)return;
   try{
-    const [a,e,c]=await Promise.all([SB.from("ads").select("*"),SB.from("edits").select("*"),SB.from("config").select("*")]);
+    const [a,e,c]=await Promise.all([SB.from("ads").select("*"),SB.from("edits").select("*"),SB.from("config").select("*")]);loadPolls();
     if(!a.error){ads={};clicks={};a.data.forEach(r=>{ads[r.id]={title:r.title||"",slot:r.slot,link:r.link||"",from:r.date_from||"",to:r.date_to||"",on:r.active,img:okUrl(r.img)?r.img:"",imgM:okUrl(r.img_m)?r.img_m:""};clicks[r.id]=r.clicks||0})}
     if(!e.error){edits={};e.data.forEach(r=>{const d=Object.assign({},r.data);if(d.img&&!okUrl(d.img))delete d.img;edits[r.id]=d})}
     if(!c.error){const m={};c.data.forEach(r=>m[r.key]=r.data||{});cfg=Object.assign({},cfg,{look:m.look||{},rights:m.rights||{},ai:m.ai||{},ads:m.ads||{}});applyLook()}
