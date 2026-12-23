@@ -386,7 +386,7 @@ const autoLang=()=>{try{for(const l of (navigator.languages||[navigator.language
 let S={lang:store.get("gnc-lang")||autoLang(),cat:"",party:"",q:"",sort:"hot",sec:"Ειδήσεις",tlang:"en",editId:"",adEdit:""};
 let data=[],updated="",ver="";
 let ads={},edits={},cfg={look:{},rights:{},ai:{},ads:{}},clicks={};
-const SB=window.supabase?window.supabase.createClient("https://cplqjrkonrtxvqvcpkpn.supabase.co","sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl"):null;const ADMIN="alamanosalex1@gmail.com";
+const SB=window.supabase?window.supabase.createClient("https://cplqjrkonrtxvqvcpkpn.supabase.co","sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl"):null;window.gncSB=SB;const ADMIN="alamanosalex1@gmail.com";
 let isAdmin=false,me="";const db=SB;
 const T=k=>(UI[S.lang]||UI.el)[k]??UI.el[k];
 const catName=c=>S.lang==="el"?c:(CATT[S.lang]||{})[c]||c;
@@ -635,7 +635,7 @@ function meta(n){const k=new Set(n.s.map(x=>x.n)).size;return `<div class="mrow"
 
 /* ---------- share ---------- */
 const SITE_URL="https://gnc.gr/";
-const storyUrl=n=>SITE_URL+"#s-"+encodeURIComponent(n.id);
+const storyUrl=n=>SITE_URL+"n/"+encodeURIComponent(n.id)+"/";
 const shareText=n=>"GNC – Greek News Center\n"+n.V.title;
 const SHARE_ICON=`<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>`;
 const shareBtn=n=>`<button type="button" class="shb" data-share="${esc(n.id)}" aria-label="${esc(T("share"))}" title="${esc(T("share"))}">${SHARE_ICON}</button>`;
@@ -942,7 +942,8 @@ const SECS={
 "Εμφάνιση":"Χρώματα και θέμα",
 "Μεταφράσεις":"Έλεγχος και διορθώσεις",
 "Ρυθμίσεις AI και κόστος":"Γλώσσες, GNC 360°, κατανάλωση",
-"Στατιστικά":"Θέματα, πηγές, hashtags"};
+"Στατιστικά":"Θέματα, πηγές, hashtags",
+"Επισκεψιμότητα":"Επισκέψεις, αναγνώστες, από πού έρχονται"};
 const SECORDER=Object.keys(SECS).sort(coll.compare);
 const RUNS=[0,6,8,10,12,14,16,18,20,22];const nextRun=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date());const h=+p.find(x=>x.type==="hour").value,m=+p.find(x=>x.type==="minute").value,now=h*60+m;const nx=RUNS.find(r=>r*60+37>now);return String(nx??0).padStart(2,"0")+":37"};
 const el=n=>(n.L&&n.L.el)||{};
@@ -953,6 +954,7 @@ function renderAdmin(){
   a.innerHTML=`<p style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><a href="#">← Επιστροφή στις ειδήσεις</a><span style="font-size:14px;color:var(--mute)">${esc(me)} <button class="b" data-act="logout">Αποσύνδεση</button></span></p><details class="f" style="max-width:none"><summary style="cursor:pointer;font-weight:700">Κωδικός πρόσβασης (Master login)</summary><div class="two" style="margin-top:10px"><label>Νέος κωδικός<input id="npw1" type="password" autocomplete="new-password"></label><label>Ξανά ο νέος κωδικός<input id="npw2" type="password" autocomplete="new-password"></label></div><div style="margin-top:10px"><button class="b p" data-act="setpw">Αποθήκευση κωδικού</button></div></details><div class="adm"><div class="side">${SECORDER.map(s=>`<button type="button" data-sec="${esc(s)}" aria-pressed="${s===S.sec}">${esc(s)}${s==="Έλεγχος περιεχομένου"&&pend?` (${pend})`:""}</button>`).join("")}</div><div class="pane"><h2>${esc(S.sec)}</h2><p class="lead2">${esc(SECS[S.sec])}</p>${(PANES[S.sec]||(()=>""))()}</div></div>`;
 }
 const PANES={
+"Επισκεψιμότητα":()=>{setTimeout(()=>window.gncTraffic&&window.gncTraffic(S.trfDays||30),0);return `<div class="trfd">${[1,7,30,90].map(d=>`<button type="button" class="chip" data-trf="${d}" aria-pressed="${(S.trfDays||30)===d}">${d===1?"Σήμερα":d+" ημέρες"}</button>`).join("")}</div><div id="trf"><p>Φόρτωση…</p></div>`},
 "Ειδήσεις":()=>[...data].sort((x,y)=>coll.compare(el(x).title||"",el(y).title||"")).map(n=>{const e=edits[n.id]||{};const ed=S.editId===n.id;return `<div class="row">${e.img?`<img class="thumb" src="${esc(e.img)}" alt="">`:""}<div class="t">${esc((e.L?.el?.title)||el(n).title)}<small>${esc(n.c)} · ${esc(n.t)}${e.hidden?" · Κρυφή":""}${n.sens&&!e.ok?" · Αναμένει έγκριση":""}</small></div><button class="b" data-act="toggleHide" data-id="${esc(n.id)}">${e.hidden?"Εμφάνιση":"Απόκρυψη"}</button><button class="b" data-act="edit" data-id="${esc(n.id)}">${ed?"Κλείσιμο":"Επεξεργασία"}</button></div>${ed?`<div class="f"><label>Τίτλος<input id="eTitle" value="${esc((e.L?.el?.title)||el(n).title)}"></label><label>Περίληψη<textarea id="eSum">${esc((e.L?.el?.sum)||el(n).sum)}</textarea></label><label>Φωτογραφία (δική σας ή με άδεια χρήσης)<input id="eImg" type="file" accept="image/*"></label><div><button class="b p" data-act="saveEdit" data-id="${esc(n.id)}">Αποθήκευση</button> ${e.img?`<button class="b d" data-act="rmImg" data-id="${esc(n.id)}">Αφαίρεση φωτογραφίας</button>`:""}</div></div>`:""}`}).join("")||'<p class="note">Δεν υπάρχουν ειδήσεις ακόμη.</p>',
 "Διαφημίσεις":()=>{const a=ads[S.adEdit]||{};const slots={top:"Πάνω από τις ειδήσεις",mid:"Ανάμεσα στις ειδήσεις",side:"Πλάι, κάτω από τα πιο διαβασμένα"};const SZ={top:["970×90","320×100"],mid:["728×90","300×250"],side:["300×250","300×250"]};const h=cfg.ads||{};
   return `<h3>Μεγέθη banner</h3><div class="bars" style="margin-bottom:14px">${Object.entries(slots).map(([k,v])=>`<div style="grid-template-columns:minmax(0,1fr) auto"><span>${esc(v)}</span><span><b>PC</b> ${SZ[k][0]} · <b>Κινητό</b> ${SZ[k][1]}</span></div>`).join("")}</div>
@@ -1144,5 +1146,42 @@ inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.d
 if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,5000);
 })();
 </script>
+<script>
+/* ---------- μέτρηση επισκεψιμότητας (χωρίς cookies· μοναδικοί αναγνώστες μόνο με συναίνεση «Στατιστικά») ---------- */
+(()=>{
+ const SB=window.gncSB||(window.supabase&&window.supabase.createClient("https://cplqjrkonrtxvqvcpkpn.supabase.co","sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl"));
+ if(!SB||navigator.webdriver||/bot|crawl|spider|lighthouse|headless/i.test(navigator.userAgent))return;
+ const ss={get:k=>{try{return sessionStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{sessionStorage.setItem(k,v)}catch(e){}}};
+ const vid=()=>{const c=window.gncConsent;if(!c||!c.stats)return null;try{let v=localStorage.getItem("gnc-vid");if(!v){v=Array.from(crypto.getRandomValues(new Uint8Array(10)),b=>(b%36).toString(36)).join("");localStorage.setItem("gnc-vid",v)}return v}catch(e){return null}};
+ const dev=matchMedia("(display-mode: standalone)").matches?"app":/Mobi|Android|iPhone/i.test(navigator.userAgent)?"mobile":"desktop";
+ const lang=()=>(document.documentElement.lang||"el").slice(0,2);
+ const hit=(kind,story,src,ref)=>{try{SB.rpc("gnc_hit",{p_kind:kind,p_story:story||null,p_ref:ref||null,p_dev:dev,p_lang:lang(),p_vid:vid(),p_src:src||null}).then(()=>{},()=>{})}catch(e){}};
+ let ref="";const q=new URLSearchParams(location.search);
+ if(q.get("utm_source"))ref=q.get("utm_source");else{try{const h=new URL(document.referrer).hostname.replace(/^www\./,"");if(h&&h!=="gnc.gr")ref=h}catch(e){}}
+ if(!ss.get("gnc-v")){ss.set("gnc-v","1");hit("view",null,null,ref)}
+ const story=()=>{const m=location.hash.match(/^#s-(.+)$/);if(!m)return;const id=decodeURIComponent(m[1]);if(ss.get("gnc-s-"+id))return;ss.set("gnc-s-"+id,"1");hit("story",id)};
+ story();addEventListener("hashchange",story);
+ document.addEventListener("click",e=>{const a=e.target.closest&&e.target.closest(".src a[href^='http']");if(a){const c=a.closest("[data-id],article");hit("out",(location.hash.match(/^#s-(.+)$/)||[])[1]||null,a.textContent.trim())}
+  const sh=e.target.closest&&e.target.closest("[data-share]");if(sh)hit("share",sh.dataset.share)},true);
+ addEventListener("appinstalled",()=>hit("install"));
+ /* πίνακας στο admin */
+ const fmt=n=>Number(n||0).toLocaleString("el-GR");
+ const bars=l=>{const mx=Math.max(1,...l.map(x=>x[1]));return `<div class="bars">${l.map(([k,v])=>`<div><span>${String(k).replace(/[<&]/g,c=>c==="<"?"&lt;":"&amp;")}</span><i style="width:${v/mx*100}%"></i><span>${fmt(v)}</span></div>`).join("")}</div>`};
+ window.gncTraffic=async days=>{const box=document.getElementById("trf");if(!box)return;
+  const {data,error}=await SB.rpc("gnc_stats",{p_days:days});
+  if(error){box.innerHTML="<p>Δεν ήταν δυνατή η φόρτωση: "+String(error.message).replace(/</g,"&lt;")+"</p>";return}
+  const t=data.totals||{},d=data.daily||[],dl=d.length||1;
+  const ttl=id=>{try{const n=(typeof data!=="undefined"?data:[]).find(x=>x.id===id);return n?(n.L&&n.L.el&&n.L.el.title)||id:id}catch(e){return id}};
+  box.innerHTML=`<div class="trfk">${[["Επισκέψεις",t.views],["Αναγνώσεις θεμάτων",t.stories],["Κλικ σε μέσα",t.out],["Μοιράσματα",t.share],["Μοναδικοί αναγνώστες*",t.users],["Μ.Ο. επισκέψεων/ημέρα",Math.round((t.views||0)/dl)]].map(([k,v])=>`<div><b>${fmt(v)}</b><span>${k}</span></div>`).join("")}</div>
+  <h4>Ανά ημέρα</h4>${bars(d.slice(-31).map(x=>[x.day.slice(8,10)+"/"+x.day.slice(5,7),x.views]))}
+  <h4>Πιο διαβασμένα θέματα</h4>${bars((data.top||[]).map(([k,v])=>[ttl(k),v]))}
+  <h4>Από πού έρχονται</h4>${bars(data.ref||[])}
+  <h4>Συσκευή</h4>${bars((data.dev||[]).map(([k,v])=>[{mobile:"Κινητό",desktop:"Υπολογιστής",app:"Εφαρμογή (εικονίδιο)"}[k]||k,v]))}
+  <h4>Μέσα που άνοιξαν οι αναγνώστες</h4>${bars(data.outsrc||[])}
+  <p class="ai">* Μοναδικοί μετρώνται μόνο όσοι αποδέχτηκαν τα «Στατιστικά» στα cookies· οι επισκέψεις μετρώνται ανώνυμα για όλους, χωρίς cookies.</p>`};
+ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-trf]");if(!b)return;const d=+b.dataset.trf;document.querySelectorAll("[data-trf]").forEach(x=>x.setAttribute("aria-pressed",x===b));window.gncTraffic(d)});
+})();
+</script>
+<style>.trfd{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}.trfk{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin:0 0 14px}.trfk div{border:1px solid rgba(127,127,127,.3);border-radius:10px;padding:10px}.trfk b{display:block;font-size:22px}.trfk span{font-size:12px;opacity:.75}</style>
 </body>
 </html>

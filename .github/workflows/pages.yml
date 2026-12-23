@@ -1,0 +1,33 @@
+name: GNC – σελίδες θεμάτων
+on:
+  push:
+    branches: [main]
+    paths:
+      - "news.json"
+      - "tools/pages.py"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pages-gen
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get install -y -q fonts-noto-core >/dev/null && pip install -q pillow
+      - run: python tools/pages.py
+      - name: Αποθήκευση
+        run: |
+          git config user.name "GNC"
+          git config user.email "alamanosalex1@gmail.com"
+          git add -A n sitemap.xml news-sitemap.xml tools/archive.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Σελίδες θεμάτων $(TZ=Europe/Athens date +'%d/%m %H:%M')"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 6; done
