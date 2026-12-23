@@ -84,7 +84,7 @@ h1{font:800 clamp(26px,5vw,38px)/1.2 'Noto Serif',Georgia,serif;margin:8px 0 10p
 h2{font:700 19px/1.3 'Noto Serif',Georgia,serif;margin:26px 0 8px}.v{background:var(--card);border-radius:10px;padding:12px 14px;margin:10px 0}.v b{display:block}.v small{color:var(--mute)}
 .src a{display:inline-block;margin:4px 6px 4px 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;color:var(--navy);text-decoration:none;font-size:14px}
 .cta{display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;margin:28px 0}
-.vb{display:block;text-align:center;background:#7360f2;color:#fff;text-decoration:none;font-weight:600;padding:12px;border-radius:12px;margin:-14px 0 28px}.more a{color:var(--navy);text-decoration:none;font-weight:600}.more li{margin:8px 0}.ai{color:var(--mute);font-size:13px}footer{text-align:center;color:var(--mute);font-size:13px;padding:20px;border-top:1px solid var(--line)}"""
+.vb{display:block;text-align:center;background:#7360f2;color:#fff;text-decoration:none;font-weight:600;padding:12px;border-radius:12px;margin:-14px 0 28px}.lb{font-size:14px;margin:0 0 14px;color:var(--mute)}.lb a{color:var(--navy)}.more a{color:var(--navy);text-decoration:none;font-weight:600}.more li{margin:8px 0}.ai{color:var(--mute);font-size:13px}footer{text-align:center;color:var(--mute);font-size:13px;padding:20px;border-top:1px solid var(--line)}"""
 
 HIT = """<script>(()=>{if(navigator.webdriver||/bot|crawl|spider|headless|preview/i.test(navigator.userAgent)||!/(^|\\.)gnc\\.gr$/.test(location.hostname))return;
 const K="sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl",U="https://cplqjrkonrtxvqvcpkpn.supabase.co/rest/v1/rpc/hit";
@@ -96,20 +96,84 @@ let c=null;try{c=JSON.parse(localStorage.getItem("gnc-consent")||"null")}catch(e
 if(c&&c.stats){const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-T8CW6XFG";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"})}})()</script>"""
 
 
-def page(n, upd, more):
-    L = n["L"]["el"]
-    url = f"{SITE}n/{n['id']}/"
-    pub = when(n.get("fs_full") or n["t"], upd)
+VIBER = "https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj"
+LANGS = ["el", "en", "fr", "es"]
+LOC = {"el": "el_GR", "en": "en_US", "fr": "fr_FR", "es": "es_ES"}
+CATS = {
+ "en": {"Ελλάδα": "Greece", "Πολιτική": "Politics", "Οικονομία": "Economy", "Κόσμος": "World", "Αθλητικά": "Sports", "Πολιτισμός": "Culture", "Υγεία": "Health", "Τεχνολογία & Επιστήμη": "Tech & Science", "Καιρός": "Weather", "Lifestyle": "Lifestyle"},
+ "fr": {"Ελλάδα": "Grèce", "Πολιτική": "Politique", "Οικονομία": "Économie", "Κόσμος": "Monde", "Αθλητικά": "Sport", "Πολιτισμός": "Culture", "Υγεία": "Santé", "Τεχνολογία & Επιστήμη": "Tech & Sciences", "Καιρός": "Météo", "Lifestyle": "Lifestyle"},
+ "es": {"Ελλάδα": "Grecia", "Πολιτική": "Política", "Οικονομία": "Economía", "Κόσμος": "Mundo", "Αθλητικά": "Deportes", "Πολιτισμός": "Cultura", "Υγεία": "Salud", "Τεχνολογία & Επιστήμη": "Tecnología y Ciencia", "Καιρός": "Tiempo", "Lifestyle": "Lifestyle"},
+}
+UI = {
+ "el": dict(slogan="Μία είδηση. Όλες οι οπτικές.", upd="Ενημέρωση", srcs="από {k} μέσα", facts="Τι συμφωνούν όλες οι πηγές", views="Οι διαφορετικές οπτικές", read="Διαβάστε το στα μέσα",
+            cta="Δείτε το στο GNC με όλες τις οπτικές →", vb="💬 Ακολουθήστε το GNC στο Viber — τα κύρια θέματα στο κινητό σας", more="Περισσότερες ειδήσεις",
+            note="Η περίληψη είναι του GNC και βασίζεται στα δημοσιεύματα των μέσων που αναφέρονται. Για το πλήρες κείμενο, ανοίξτε το άρθρο στο μέσο της επιλογής σας.",
+            home_t="GNC – Ελληνικές ειδήσεις από όλα τα μέσα", home_h="Οι ειδήσεις της Ελλάδας από όλα τα μέσα", home_d="Οι σημαντικότερες ειδήσεις της Ελλάδας από όλα τα ελληνικά μέσα, με όσα συμφωνούν όλες οι πηγές και τις διαφορετικές οπτικές. Ενημέρωση κάθε 2 ώρες."),
+ "en": dict(slogan="One story. Every angle.", upd="Updated", srcs="from {k} outlets", facts="What all sources agree on", views="The different perspectives", read="Read it in the original outlets",
+            cta="See it on GNC with every angle →", vb="💬 Follow GNC on Viber — the top stories on your phone", more="More news from Greece",
+            note="This summary is written by GNC, based on the reports of the outlets listed. For the full text, open the article in the outlet of your choice (most are in Greek).",
+            home_t="Greece news in English – all Greek media in one place | GNC", home_h="News from Greece, in English", home_d="The top news stories from Greece, gathered from every Greek news outlet and summarised in English: what all sources agree on and how each side sees it. Updated every 2 hours."),
+ "fr": dict(slogan="Une info. Tous les angles.", upd="Mis à jour", srcs="selon {k} médias", facts="Ce sur quoi toutes les sources s'accordent", views="Les différents points de vue", read="Lire dans les médias d'origine",
+            cta="Voir sur GNC avec tous les points de vue →", vb="💬 Suivez GNC sur Viber — l'essentiel de l'actualité sur votre téléphone", more="Plus d'actualités de Grèce",
+            note="Ce résumé est rédigé par GNC à partir des articles des médias cités. Pour le texte complet, ouvrez l'article dans le média de votre choix (la plupart en grec).",
+            home_t="Actualités de Grèce en français – tous les médias grecs | GNC", home_h="L'actualité de la Grèce, en français", home_d="Les principales informations de Grèce, rassemblées à partir de tous les médias grecs et résumées en français : ce sur quoi toutes les sources s'accordent et les différents points de vue. Mise à jour toutes les 2 heures."),
+ "es": dict(slogan="Una noticia. Todos los ángulos.", upd="Actualizado", srcs="según {k} medios", facts="En qué coinciden todas las fuentes", views="Los distintos puntos de vista", read="Léalo en los medios originales",
+            cta="Véalo en GNC con todos los puntos de vista →", vb="💬 Siga a GNC en Viber — las principales noticias en su móvil", more="Más noticias de Grecia",
+            note="Este resumen lo redacta GNC a partir de las informaciones de los medios citados. Para el texto completo, abra el artículo en el medio que prefiera (la mayoría en griego).",
+            home_t="Noticias de Grecia en español – todos los medios griegos | GNC", home_h="Las noticias de Grecia, en español", home_d="Las principales noticias de Grecia, reunidas de todos los medios griegos y resumidas en español: en qué coinciden todas las fuentes y los distintos puntos de vista. Actualización cada 2 horas."),
+}
+
+
+def pre(lang):
+    return "" if lang == "el" else lang + "/"
+
+
+def cat(c, lang):
+    return CATS.get(lang, {}).get(c, c)
+
+
+def has(n, lang):
+    return bool(n.get("L", {}).get(lang, {}).get("title"))
+
+
+def head(lang, title, desc, url, alts, extra=""):
+    alt = "".join(f'<link rel="alternate" hreflang="{l}" href="{u}">' for l, u in alts)
+    if alts:
+        alt += f'<link rel="alternate" hreflang="x-default" href="{dict(alts).get("el", url)}">'
+    return f"""<!DOCTYPE html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{E(desc)}">
+<link rel="canonical" href="{url}">{alt}<meta name="robots" content="max-image-preview:large">
+<meta property="og:site_name" content="GNC – Greek News Center"><meta property="og:locale" content="{LOC[lang]}">
+<meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">{extra}
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b2a5b">
+<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Serif:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">"""
+
+
+def langbar(lang, alts):
+    names = {"el": "Ελληνικά", "en": "English", "fr": "Français", "es": "Español"}
+    return '<nav class="lb">' + " · ".join(
+        (f"<b>{names[l]}</b>" if l == lang else f'<a href="{u}" hreflang="{l}">{names[l]}</a>') for l, u in alts) + "</nav>"
+
+
+def page(n, upd, more, lang="el"):
+    U = UI[lang]
+    L = n["L"][lang]
+    url = f"{SITE}{pre(lang)}n/{n['id']}/"
+    img = f"{SITE}n/{n['id']}/og.png"
+    pub = when(n["t"], upd)
     mod = when(n["t"], upd)
     srcs, seen = [], set()
     for s in n.get("s", []):
         if s["n"] not in seen and s.get("u", "").startswith("http"):
             seen.add(s["n"]); srcs.append(s)
     srcs.sort(key=lambda s: strip_acc(s["n"]).lower())
+    tags = L.get("tg") if len(L.get("tg") or []) == len(n.get("tags", [])) else n.get("tags", [])
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": L["title"][:110],
           "description": L.get("sum", ""), "datePublished": pub.isoformat(), "dateModified": mod.isoformat(),
-          "inLanguage": "el", "articleSection": n["c"], "keywords": ", ".join(n.get("tags", [])),
-          "image": [url + "og.png"], "mainEntityOfPage": url,
+          "inLanguage": lang, "articleSection": cat(n["c"], lang), "keywords": ", ".join(tags or []),
+          "image": [img], "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "GNC – Greek News Center", "url": SITE},
           "publisher": {"@type": "Organization", "name": "GNC – Greek News Center",
                         "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png"}},
@@ -117,43 +181,59 @@ def page(n, upd, more):
     facts = L.get("facts") or []
     views = L.get("views") or []
     desc = L.get("sum", "")
-    body = [f'<p class="c">{E(n["c"])}</p><h1>{E(L["title"])}</h1>',
-            f'<p class="m">Ενημέρωση {E(n["t"])}' + (f' · από {len(srcs)} μέσα' if len(srcs) > 1 else '') + '</p>',
+    alts = [(l, f"{SITE}{pre(l)}n/{n['id']}/") for l in LANGS if has(n, l)]
+    body = [langbar(lang, alts) if len(alts) > 1 else "",
+            f'<p class="c">{E(cat(n["c"], lang))}</p><h1>{E(L["title"])}</h1>',
+            f'<p class="m">{U["upd"]} {E(n["t"])}' + (f' · {U["srcs"].format(k=len(srcs))}' if len(srcs) > 1 else '') + '</p>',
             f'<p>{E(desc)}</p>']
     if facts:
-        body.append('<h2>Τι συμφωνούν όλες οι πηγές</h2><ul>' + "".join(f"<li>{E(x)}</li>" for x in facts) + '</ul>')
+        body.append(f'<h2>{U["facts"]}</h2><ul>' + "".join(f"<li>{E(x)}</li>" for x in facts) + '</ul>')
     if views:
-        body.append('<h2>Οι διαφορετικές οπτικές</h2>' + "".join(
+        body.append(f'<h2>{U["views"]}</h2>' + "".join(
             f'<div class="v"><b>{E(w.get("who"))}</b>{E(w.get("sum"))}<br><small>{E(" · ".join(sorted(w.get("src") or [])))}</small></div>' for w in views))
     if srcs:
-        body.append('<h2>Διαβάστε το στα μέσα</h2><div class="src">' + "".join(
+        body.append(f'<h2>{U["read"]}</h2><div class="src">' + "".join(
             f'<a href="{E(s["u"])}" target="_blank" rel="noopener">{E(s["n"])}</a>' for s in srcs) + '</div>')
-    body.append(f'<a class="cta" href="/#s-{E(n["id"])}">Δείτε το στο GNC με όλες τις οπτικές →</a>')
-    body.append('<a class="vb" href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Ακολουθήστε το GNC στο Viber — τα κύρια θέματα στο κινητό σας</a>')
+    q = "" if lang == "el" else f"?l={lang}"
+    body.append(f'<a class="cta" href="/{q}#s-{E(n["id"])}">{U["cta"]}</a>')
+    body.append(f'<a class="vb" href="{VIBER}" target="_blank" rel="noopener">{U["vb"]}</a>')
+    more = [m for m in more if has(m, lang)]
     if more:
-        body.append('<h2>Περισσότερες ειδήσεις</h2><ul class="more">' + "".join(
-            f'<li><a href="/n/{E(m["id"])}/">{E(m["L"]["el"]["title"])}</a></li>' for m in more) + '</ul>')
-    body.append('<p class="ai">Η περίληψη είναι του GNC και βασίζεται στα δημοσιεύματα των μέσων που αναφέρονται. Για το πλήρες κείμενο, ανοίξτε το άρθρο στο μέσο της επιλογής σας.</p>')
-    title = E(L["title"]) + " – GNC"
-    return f"""<!DOCTYPE html>
-<html lang="el"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{title}</title><meta name="description" content="{E(desc)}">
-<link rel="canonical" href="{url}"><meta name="robots" content="max-image-preview:large">
-<meta property="og:type" content="article"><meta property="og:site_name" content="GNC – Greek News Center"><meta property="og:locale" content="el_GR">
-<meta property="og:title" content="{E(L['title'])}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{url}">
-<meta property="og:image" content="{url}og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="article:published_time" content="{pub.isoformat()}"><meta property="article:modified_time" content="{mod.isoformat()}"><meta property="article:section" content="{E(n['c'])}">
-<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0b2a5b">
-<link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Serif:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
-<style>{CSS}</style></head><body>
-<header><a href="/">GNC</a><span>Μία είδηση. Όλες οι οπτικές.</span></header>
-<main>{''.join(body)}</main>
-<footer>© GNC – Greek News Center · <a href="/">gnc.gr</a></footer>
-{HIT % json.dumps(n['id'])}
-</body></html>
-"""
+        body.append(f'<h2>{U["more"]}</h2><ul class="more">' + "".join(
+            f'<li><a href="/{pre(lang)}n/{E(m["id"])}/">{E(m["L"][lang]["title"])}</a></li>' for m in more) + '</ul>')
+    body.append(f'<p class="ai">{U["note"]}</p>')
+    extra = (f'<meta property="og:type" content="article"><meta property="og:title" content="{E(L["title"])}">'
+             f'<meta property="og:image" content="{img}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+             f'<meta property="article:published_time" content="{pub.isoformat()}"><meta property="article:modified_time" content="{mod.isoformat()}">'
+             f'<meta property="article:section" content="{E(cat(n["c"], lang))}">')
+    home = "/" if lang == "el" else f"/{lang}/"
+    return (head(lang, E(L["title"]) + " – GNC", desc, url, alts, extra)
+            + f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>'
+            + f'\n<style>{CSS}</style></head><body>\n<header><a href="{home}">GNC</a><span>{U["slogan"]}</span></header>\n'
+            + f'<main>{"".join(body)}</main>\n<footer>© GNC – Greek News Center · <a href="{home}">gnc.gr</a></footer>\n'
+            + (HIT % json.dumps(n["id"])) + "\n</body></html>\n")
+
+
+def home_page(lang, items, upd):
+    U = UI[lang]
+    url = f"{SITE}{lang}/"
+    alts = [(l, f"{SITE}{pre(l)}") for l in LANGS]
+    rows = []
+    for n in items:
+        L = n["L"][lang]
+        rows.append(f'<article class="hi"><p class="c">{E(cat(n["c"], lang))} · {E(n["t"])}</p>'
+                    f'<h2><a href="/{lang}/n/{E(n["id"])}/">{E(L["title"])}</a></h2><p>{E(L.get("sum", ""))}</p></article>')
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": U["home_h"], "inLanguage": lang, "url": url,
+          "publisher": {"@type": "Organization", "name": "GNC – Greek News Center", "url": SITE}}
+    extra = (f'<meta property="og:type" content="website"><meta property="og:title" content="{E(U["home_h"])} – GNC">'
+             f'<meta property="og:image" content="{SITE}share.png">')
+    return (head(lang, E(U["home_t"]), U["home_d"], url, alts, extra)
+            + f'\n<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+            + f'\n<style>{CSS}.hi{{border-bottom:1px solid var(--line);padding:14px 0}}.hi h2{{margin:4px 0 6px;font-size:20px}}.hi h2 a{{color:var(--ink);text-decoration:none}}.hi p{{margin:0}}</style></head><body>\n'
+            + f'<header><a href="/{lang}/">GNC</a><span>{U["slogan"]}</span></header>\n<main>{langbar(lang, alts)}<h1>{U["home_h"]}</h1><p>{U["home_d"]}</p>'
+            + f'<a class="vb" style="margin:14px 0" href="{VIBER}" target="_blank" rel="noopener">{U["vb"]}</a>{"".join(rows)}'
+            + f'<a class="cta" href="/?l={lang}">{U["cta"]}</a></main>\n<footer>© GNC – Greek News Center · <a href="/?l={lang}">gnc.gr</a></footer>\n'
+            + (HIT % json.dumps("home-" + lang)) + "\n</body></html>\n")
 
 
 def main():
@@ -175,12 +255,24 @@ def main():
         if old != html_s:
             open(p, "w", encoding="utf-8").write(html_s); made += 1
             changed.append(f"{SITE}n/{n['id']}/")
+        langs = ["el"]
+        for lg in ("en", "fr", "es"):
+            if not has(n, lg):
+                continue
+            langs.append(lg)
+            dl = os.path.join(ROOT, lg, "n", n["id"]); os.makedirs(dl, exist_ok=True)
+            hs = page(n, upd, more, lg)
+            pl = os.path.join(dl, "index.html")
+            if (open(pl, encoding="utf-8").read() if os.path.exists(pl) else None) != hs:
+                open(pl, "w", encoding="utf-8").write(hs)
+                changed.append(f"{SITE}{lg}/n/{n['id']}/")
         a = arch.get(n["id"], {})
         key = n["L"]["el"]["title"] + "|" + str(len(n.get("s", [])))
         if a.get("k") != key or not os.path.exists(os.path.join(d, "og.png")):
             og_image(n, os.path.join(d, "og.png"))
         mod = when(n["t"], upd)
-        arch[n["id"]] = {"k": key, "title": n["L"]["el"]["title"], "c": n["c"],
+        arch[n["id"]] = {"k": key, "title": n["L"]["el"]["title"], "c": n["c"], "langs": langs,
+                         "titles": {lg: n["L"][lg]["title"] for lg in langs},
                          "pub": a.get("pub") or mod.isoformat(), "mod": mod.isoformat()}
     # οι εικόνες προεπισκόπησης κρατιούνται 14 ημέρες (οι σελίδες μένουν)
     old = upd - dt.timedelta(days=14)
@@ -188,27 +280,43 @@ def main():
         og = os.path.join(ROOT, "n", i, "og.png")
         if dt.datetime.fromisoformat(a["mod"]) < old and os.path.exists(og):
             os.remove(og)
-            hp = os.path.join(ROOT, "n", i, "index.html")
-            if os.path.exists(hp):
-                t = open(hp, encoding="utf-8").read().replace(f"{SITE}n/{i}/og.png", SITE + "share.png")
-                open(hp, "w", encoding="utf-8").write(t)
+            for lg in LANGS:
+                hp = os.path.join(ROOT, pre(lg), "n", i, "index.html")
+                if os.path.exists(hp):
+                    t = open(hp, encoding="utf-8").read().replace(f"{SITE}n/{i}/og.png", SITE + "share.png")
+                    open(hp, "w", encoding="utf-8").write(t)
+    for lg in ("en", "fr", "es"):
+        hl = [n for n in sorted(items, key=lambda n: (n["c"] == "Καιρός", -n.get("h", 0))) if has(n, lg)]
+        os.makedirs(os.path.join(ROOT, lg), exist_ok=True)
+        hs = home_page(lg, hl, upd)
+        hp = os.path.join(ROOT, lg, "index.html")
+        if (open(hp, encoding="utf-8").read() if os.path.exists(hp) else None) != hs:
+            open(hp, "w", encoding="utf-8").write(hs); changed.append(f"{SITE}{lg}/")
     json.dump(arch, open(arch_p, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     # sitemaps
     rows = sorted(arch.items(), key=lambda kv: kv[1]["mod"], reverse=True)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
           f' <url><loc>{SITE}</loc><lastmod>{upd.isoformat()}</lastmod><changefreq>hourly</changefreq></url>']
-    sm += [f' <url><loc>{SITE}n/{i}/</loc><lastmod>{a["mod"]}</lastmod></url>'
-           for i, a in rows if os.path.exists(os.path.join(ROOT, "n", i, "index.html"))]
+    sm += [f' <url><loc>{SITE}{lg}/</loc><lastmod>{upd.isoformat()}</lastmod><changefreq>hourly</changefreq></url>' for lg in ("en", "fr", "es")]
+    sm += [f' <url><loc>{SITE}{pre(lg)}n/{i}/</loc><lastmod>{a["mod"]}</lastmod></url>'
+           for i, a in rows for lg in LANGS if os.path.exists(os.path.join(ROOT, pre(lg), "n", i, "index.html"))]
     sm.append('</urlset>')
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm) + "\n")
     cut = upd - dt.timedelta(hours=48)
     ns = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">']
     for i, a in rows:
-        if dt.datetime.fromisoformat(a["pub"]) >= cut and os.path.exists(os.path.join(ROOT, "n", i, "index.html")):
-            ns.append(f' <url><loc>{SITE}n/{i}/</loc><news:news><news:publication><news:name>GNC – Greek News Center</news:name>'
-                      f'<news:language>el</news:language></news:publication><news:publication_date>{a["pub"]}</news:publication_date>'
-                      f'<news:title>{E(a["title"])}</news:title></news:news></url>')
+        if dt.datetime.fromisoformat(a["pub"]) < cut:
+            continue
+        for lg in LANGS:
+            if not os.path.exists(os.path.join(ROOT, pre(lg), "n", i, "index.html")):
+                continue
+            t = (a.get("titles") or {}).get(lg) or (a["title"] if lg == "el" else None)
+            if not t:
+                continue
+            ns.append(f' <url><loc>{SITE}{pre(lg)}n/{i}/</loc><news:news><news:publication><news:name>GNC – Greek News Center</news:name>'
+                      f'<news:language>{lg}</news:language></news:publication><news:publication_date>{a["pub"]}</news:publication_date>'
+                      f'<news:title>{E(t)}</news:title></news:news></url>')
     ns.append('</urlset>')
     open(os.path.join(ROOT, "news-sitemap.xml"), "w", encoding="utf-8").write("\n".join(ns) + "\n")
     open(os.path.join(ROOT, "tools", "changed.txt"), "w").write("\n".join(changed))
