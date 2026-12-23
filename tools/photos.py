@@ -1,4 +1,4 @@
-"""Προτάσεις φωτογραφιών ελεύθερης άδειας (Openverse, εμπορική χρήση) για κάθε θέμα.
+"""Προτάσεις φωτογραφιών ελεύθερης άδειας (Wikimedia Commons, εμπορική χρήση) για κάθε θέμα.
 Διαβάζει το news.json (πεδίο "q": αγγλική περιγραφή σκηνής/τόπου, ΧΩΡΙΣ ονόματα προσώπων)
 και γράφει το tools/photos.json: {id: {"q":..., "c":[{u,th,by,lic,lu,src,ttl}]}}."""
 import json, os, time, urllib.parse, urllib.request
@@ -9,23 +9,41 @@ OUT = os.path.join(ROOT, "tools", "photos.json")
 API = "https://api.openverse.org/v1/images/"
 MAX_NEW = 65  # νέες αναζητήσεις ανά εκτέλεση
 
+COMMONS = "https://commons.wikimedia.org/w/api.php"
+import re, html as _html
+
+def _txt(v):
+    return _html.unescape(re.sub(r"<[^>]+>", "", v or "")).strip()
+
 def search(q):
-    params = {"q": q, "license_type": "commercial", "mature": "false", "page_size": "8",
-              "extension": "jpg,png", "aspect_ratio": "wide"}
-    req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params),
-                                 headers={"User-Agent": "GNC-gnc.gr/1.0 (info@gnc.gr)"})
+    """Wikimedia Commons: μόνο CC0 / Public domain / CC BY / CC BY-SA (επιτρέπουν εμπορική χρήση)."""
+    params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
+              "gsrsearch": q + " filetype:bitmap", "gsrlimit": "12", "prop": "imageinfo",
+              "iiprop": "url|extmetadata|size", "iiurlwidth": "960"}
+    req = urllib.request.Request(COMMONS + "?" + urllib.parse.urlencode(params),
+                                 headers={"User-Agent": "GNC-gnc.gr/1.0 (https://gnc.gr; info@gnc.gr)"})
     with urllib.request.urlopen(req, timeout=20) as r:
         data = json.load(r)
+    pages = sorted((data.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
     out = []
-    for x in data.get("results", []):
-        u = x.get("url") or ""
-        if not u.startswith("https://"):
+    for p in pages:
+        ii = (p.get("imageinfo") or [{}])[0]
+        m = ii.get("extmetadata") or {}
+        lic = _txt((m.get("LicenseShortName") or {}).get("value"))
+        L = lic.lower()
+        if not (L.startswith("cc0") or "public domain" in L or L.startswith("pd") or re.match(r"cc[ -]by(-sa)?[ -]?\d", L)):
             continue
-        lic = (x.get("license") or "").upper()
-        lic = "CC0" if lic == "CC0" else ("Public domain" if lic == "PDM" else f"CC {lic} {x.get('license_version') or ''}".strip())
-        out.append({"u": u, "th": x.get("thumbnail") or u, "by": (x.get("creator") or "").strip()[:80],
-                    "lic": lic, "lu": x.get("license_url") or "", "src": x.get("foreign_landing_url") or u,
-                    "ttl": (x.get("title") or "").strip()[:120]})
+        if "nc" in L.split("-") or "nd" in L.split("-"):
+            continue
+        w, h = ii.get("width") or 0, ii.get("height") or 0
+        if not w or not h or w < 800 or w / h < 1.2:
+            continue
+        u, th = ii.get("url") or "", ii.get("thumburl") or ""
+        if not u.startswith("https://") or not th.startswith("https://"):
+            continue
+        out.append({"u": th, "th": th, "by": _txt((m.get("Artist") or {}).get("value"))[:80],
+                    "lic": lic, "lu": (m.get("LicenseUrl") or {}).get("value") or "",
+                    "src": ii.get("descriptionurl") or u, "ttl": _txt((m.get("ObjectName") or {}).get("value"))[:120]})
         if len(out) >= 4:
             break
     return out
@@ -54,9 +72,9 @@ def main():
             c = search(q)
             done += 1
             keep[it["id"]] = {"q": q, "c": c}
-            time.sleep(1.2)
+            time.sleep(0.5)
         except Exception as e:
-            print("Openverse:", it["id"], e)
+            print("Commons:", it["id"], e)
             if old:
                 keep[it["id"]] = old
     json.dump(keep, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
