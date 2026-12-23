@@ -134,6 +134,7 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 <p class="sub">GREEK NEWS CENTER</p>
 <p class="slogan" id="slogan">Μία είδηση. Όλες οι οπτικές.</p>
 <p class="upd" id="upd"></p>
+<div class="dw" id="dw"><div class="dwd" id="dwd"></div><div class="dww" id="dww" aria-live="polite"></div></div>
 </div>
 <div class="wrap"><nav class="cats mini scroll" id="tcats" aria-label="Κατηγορίες"></nav></div>
 </header>
@@ -313,7 +314,7 @@ footer .fbrand p{margin:0}
 .fd-m{display:block;width:100%;min-height:48px;margin:18px 0;border:2px solid var(--lnk);border-radius:6px;background:none;color:var(--lnk);font-weight:700;text-align:center;text-decoration:none;cursor:pointer}a.fd-m{display:flex;align-items:center;justify-content:center}
 .ftg{display:none}.mc{display:none}
 @media(max-width:700px){#ck{padding:12px 14px}#ck h3{font-size:15px;margin:0 0 4px}#ck p{font-size:13.5px;line-height:1.4;margin:0 0 10px}#ck button{font-size:13.5px;min-height:42px;padding:0 8px;line-height:1.2}}.x summary .o{white-space:nowrap}.rd .rdm{display:block;width:100%;min-height:48px;margin-top:10px;border:2px solid var(--lnk);border-radius:4px;background:none;color:var(--lnk);font-weight:700;cursor:pointer}
-body.in #top .sub,body.in #top .slogan,body.in #top .upd{display:none}
+body.in #top .sub,body.in #top .slogan,body.in #top .upd,body.in #top .dw{display:none}
 @media(max-width:700px){
 #today{display:none}.strip .wrap{min-height:0;padding-top:5px;padding-bottom:5px}.strip .r{width:100%;justify-content:space-between}
 .tick{margin-top:6px}.mast{padding:10px 0 8px}.brand{font-size:38px}.sub{margin-top:9px;padding-top:5px;font-size:10px}.slogan{margin-top:3px;font-size:16px}.upd{margin-top:3px;font-size:12px}
@@ -923,7 +924,7 @@ function render(){
   {const FH={el:["Κατηγορίες","Κόμματα","Γλώσσα","Το GNC","Νομικά"],en:["Sections","Parties","Language","About GNC","Legal"],fr:["Rubriques","Partis","Langue","À propos","Mentions légales"],es:["Secciones","Partidos","Idioma","Sobre GNC","Legal"]}[S.lang]||[];
   const li=a=>`<ul class="fl">${a.join("")}</ul>`,LN={el:"Ελληνικά",en:"English",fr:"Français",es:"Español"};
   const PG=[["about","Ποιοι είμαστε"],["method","Πώς διαλέγουμε τις ειδήσεις · GNC 360°"],["contact","Επικοινωνία"],["advertise","Διαφημιστείτε στο GNC"]],LG=[["terms","Όροι χρήσης"],["privacy","Πολιτική απορρήτου"]];
-  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>${gfav()}</div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" onclick="window.gncInstall&&gncInstall()">📲 Το GNC ως εφαρμογή</button></li>`,`<li><a href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Το GNC στο Viber</a></li>`,`<li><button type="button" onclick="window.gncPush&&gncPush()">🔔 Ειδοποιήσεις έκτακτων</button></li>`,`<li><a href="https://www.instagram.com/gnc.gr/" target="_blank" rel="noopener">📷 Το GNC στο Instagram</a></li>`]))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
+  $("fcols").innerHTML=`<div class="fbrand"><div><a class="flogo" href="#" data-home aria-label="GNC – Greek News Center"><span class="lt" data-t="GNC">GNC</span><svg class="sig fs" viewBox="0 10 40 40" aria-hidden="true"><circle class="dt" cx="8" cy="26" r="6.5"/><path class="w1" d="M19 15a14 14 0 0 1 0 22"/><path class="w2" d="M27 7a25 25 0 0 1 0 38"/></svg></a><p>${esc(T("slogan"))}</p></div>${gfav()}</div><div><h3>${FH[0]}</h3>${li(["",...CATS].map(c=>`<li><button type="button" data-c="${esc(c)}">${esc(c?catName(c):T("all"))}</button></li>`))}</div><div><h3>${FH[1]}</h3>${li([...PARTIES].sort((x,y)=>x.localeCompare(y,"el")).map(p=>`<li><button type="button" data-p="${esc(p)}">${esc(p)}</button></li>`))}</div><div><h3>${FH[2]}</h3>${li(langsOn().map(l=>`<li><button type="button" data-l="${l}">${LN[l]}</button></li>`))}</div><div><h3>${FH[3]}</h3>${li(PG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" onclick="window.gncInstall&&gncInstall()">📲 Το GNC ως εφαρμογή</button></li>`,`<li><a href="https://invite.viber.com/?g2=AQA3CkNU5Gm2kVeoeTsXH0pQ%2FaS5R74oIdm9UOtW9%2BGQksO%2BhjMj7vKkKrIIRchj" target="_blank" rel="noopener">💬 Το GNC στο Viber</a></li>`,`<li><a href="https://open-meteo.com/" target="_blank" rel="noopener">☀️ Καιρός: Open-Meteo</a></li>`,`<li><button type="button" onclick="window.gncPush&&gncPush()">🔔 Ειδοποιήσεις έκτακτων</button></li>`,`<li><a href="https://www.instagram.com/gnc.gr/" target="_blank" rel="noopener">📷 Το GNC στο Instagram</a></li>`]))}</div><div><h3>${FH[4]}</h3>${li(LG.map(([k,v])=>`<li><a href="#p-${k}">${v}</a></li>`).concat([`<li><button type="button" id="ckOpen">Ρυθμίσεις cookies</button></li>`]))}</div>`;}
 }
 
 function renderStory(id){
@@ -1105,6 +1106,25 @@ start({});
 .gx .ins{display:flex;gap:12px;align-items:center}.gx .ins img{width:52px;height:52px;border-radius:12px;flex:none}
 .gx label.opt{display:flex;gap:10px;align-items:flex-start;margin:8px 0;font-size:14px}.gx label.opt input{margin-top:3px;width:18px;height:18px}
 </style>
+<style>
+#today{display:none!important}
+.dw{margin:10px auto 0;text-align:center}
+.dwd{font:700 19px/1.3 'Noto Serif',Georgia,serif;color:var(--navy);letter-spacing:.2px}
+.dwd span{font-weight:400;color:var(--mute)}
+.dww{display:inline-flex;align-items:center;gap:8px;margin-top:6px;min-height:30px;padding:3px 14px;border:1px solid var(--line);border-radius:999px;font-size:14px;transition:opacity .45s}
+.dww.f{opacity:0}.dww svg{width:24px;height:24px;flex:none}.dww b{font-size:16px}.dww small{color:var(--mute)}
+:root[data-theme=dark] .dwd{color:#dfe7f5}
+@media(max-width:700px){.dwd{font-size:16px}.dww{font-size:13px}}
+.otd{margin-top:22px;border-radius:14px;overflow:hidden;background:linear-gradient(150deg,#0b2a5b 0%,#163f80 60%,#0b2a5b 100%);color:#fff;aspect-ratio:1/1;max-height:360px;display:flex;flex-direction:column;padding:18px 18px 14px;position:relative;box-shadow:0 6px 18px rgba(11,42,91,.18)}
+.otd h4{margin:0;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c9d3e6;display:flex;justify-content:space-between}
+.otd .ob{flex:1;display:flex;flex-direction:column;justify-content:center;transition:opacity .5s}.otd .ob.f{opacity:0}
+.otd .oy{font:800 54px/1 'Noto Serif',Georgia,serif;color:#fff;margin:0 0 6px}
+.otd .os{display:inline-block;align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:#c8102e;margin-bottom:10px}
+.otd .os.w{background:rgba(255,255,255,.18)}
+.otd p{margin:0;font-size:15.5px;line-height:1.5}
+.otd .od{display:flex;gap:6px;justify-content:center}.otd .od i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.otd .od i.on{background:#fff}
+.otd button{position:absolute;inset:0;background:none;border:0;cursor:pointer}
+</style>
 <div id="ck" class="gx" role="dialog" aria-live="polite" aria-label="Cookies" hidden></div>
 <div id="inst" class="gx" role="dialog" aria-label="Εγκατάσταση εφαρμογής" hidden></div>
 <script>
@@ -1247,6 +1267,55 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
   for(const [k,a] of past){const t=(a.titles&&(a.titles[lg]||a.titles.el))||a.title;const pre=lg!=="el"&&a.titles&&a.titles[lg]?lg+"/":"";
    const el=document.createElement("a");el.href="/"+pre+"n/"+k+"/";const sm=document.createElement("small");sm.textContent=fmt(a.pub)+" · ";el.append(sm,document.createTextNode(t));box.appendChild(el)}
   st.appendChild(box)}
+})();
+</script>
+<script>
+/* ---------- ημερομηνία & καιρός 5 πόλεων (Open-Meteo) ---------- */
+(()=>{
+ const C=[["Αθήνα","Athens","Athènes","Atenas",37.98,23.73],["Θεσσαλονίκη","Thessaloniki","Thessalonique","Tesalónica",40.64,22.94],["Πάτρα","Patras","Patras","Patras",38.25,21.73],["Ηράκλειο","Heraklion","Héraklion","Heraclión",35.34,25.13],["Λάρισα","Larissa","Larissa","Larisa",39.64,22.42]];
+ const LI={el:0,en:1,fr:2,es:3},LOC={el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"};
+ const lg=()=>{const l=(document.documentElement.lang||"el").slice(0,2);return LI[l]!=null?l:"el"};
+ const sun='<circle cx="12" cy="12" r="4.6" fill="#f5b301"/><g stroke="#f5b301" stroke-width="2" stroke-linecap="round"><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></g>';
+ const cloud=(c="#a7b2c2")=>`<path d="M7 18.5h10.2a4 4 0 0 0 .4-8 5.6 5.6 0 0 0-10.8 1.3A3.4 3.4 0 0 0 7 18.5z" fill="${c}"/>`;
+ const I={clear:sun,partly:'<g transform="translate(-3 -3) scale(.8)">'+sun+'</g><g transform="translate(2 3) scale(.85)">'+cloud("#b8c2d0")+'</g>',cloud:cloud(),
+  fog:cloud("#c4ccd8")+'<g stroke="#9aa5b4" stroke-width="1.6" stroke-linecap="round"><path d="M5 21h14M7 23h10"/></g>',
+  rain:'<g transform="translate(0 -3)">'+cloud("#8f9bad")+'</g><g stroke="#2f7de1" stroke-width="1.8" stroke-linecap="round"><path d="M8.5 18.5l-1 3M12.5 18.5l-1 3M16.5 18.5l-1 3"/></g>',
+  snow:'<g transform="translate(0 -3)">'+cloud("#9aa5b4")+'</g><g fill="#6fb3ff"><circle cx="8" cy="20" r="1.3"/><circle cx="12" cy="22" r="1.3"/><circle cx="16" cy="20" r="1.3"/></g>',
+  storm:'<g transform="translate(0 -3)">'+cloud("#7d889a")+'</g><path d="M12.6 16.5l-2.6 4h2.2l-1.2 3.5 3.6-5h-2.3l1.4-2.5z" fill="#f5b301"/>'};
+ const kind=c=>c===0?"clear":c<=2?"partly":c===3?"cloud":c===45||c===48?"fog":(c>=71&&c<=77)||c===85||c===86?"snow":c>=95?"storm":c>=51?"rain":"cloud";
+ const dwd=document.getElementById("dwd"),dww=document.getElementById("dww");if(!dwd||!dww)return;
+ const date=()=>{const l=lg(),d=new Date();const wd=d.toLocaleDateString(LOC[l],{weekday:"long",timeZone:"Europe/Athens"}),rest=d.toLocaleDateString(LOC[l],{day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Athens"});
+  dwd.innerHTML="";const b=document.createTextNode(wd.charAt(0).toUpperCase()+wd.slice(1)+", ");const sp=document.createElement("span");sp.textContent=rest;dwd.append(b,sp)};
+ let W=null,i=0;
+ const load=async()=>{try{const c=JSON.parse(sessionStorage.getItem("gnc-wx")||"null");if(c&&Date.now()-c.t<30*6e4){W=c.d;return}}catch(e){}
+  const u="https://api.open-meteo.com/v1/forecast?latitude="+C.map(x=>x[4]).join(",")+"&longitude="+C.map(x=>x[5]).join(",")+"&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Europe%2FAthens&forecast_days=1";
+  try{const r=await fetch(u);const j=await r.json();const a=Array.isArray(j)?j:[j];W=a.map(x=>({t:Math.round(x.current.temperature_2m),c:x.current.weather_code,dc:x.daily.weather_code[0],hi:Math.round(x.daily.temperature_2m_max[0]),lo:Math.round(x.daily.temperature_2m_min[0])}));try{sessionStorage.setItem("gnc-wx",JSON.stringify({t:Date.now(),d:W}))}catch(e){}}catch(e){W=null}};
+ const show=()=>{if(!W||!W.length){dww.hidden=true;return}dww.hidden=false;const w=W[i%W.length],c=C[i%W.length];
+  dww.classList.add("f");setTimeout(()=>{dww.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true">${I[kind(w.dc)]}</svg><b>${w.t}°</b><span></span><small>↑${w.hi}° ↓${w.lo}°</small>`;dww.querySelector("span").textContent=c[LI[lg()]];dww.classList.remove("f")},250);i++};
+ date();load().then(()=>{show();setInterval(show,4000)});
+ new MutationObserver(()=>{date();i=Math.max(0,i-1);show()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+ setInterval(date,60000);
+})();
+/* ---------- «Σαν σήμερα» ---------- */
+(()=>{
+ const H={el:["Σαν σήμερα","Ελλάδα","Κόσμος"],en:["On this day","Greece","World"],fr:["Ce jour-là","Grèce","Monde"],es:["Tal día como hoy","Grecia","Mundo"]};
+ let D=null,k=0,tm=0,paused=false;
+ const lg=()=>{const l=(document.documentElement.lang||"el").slice(0,2);return H[l]?l:"el"};
+ const today=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit"}).formatToParts(new Date());return p.find(x=>x.type==="month").value+"-"+p.find(x=>x.type==="day").value};
+ fetch("/onthisday.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(j&&j.date===today()&&j.items&&j.items.length){D=j.items.filter(x=>x.L&&x.L.el);for(let a=D.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[D[a],D[b]]=[D[b],D[a]]}place()}}).catch(()=>{});
+ const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const ob=box.querySelector(".ob");ob.classList.add("f");
+  setTimeout(()=>{ob.innerHTML=`<div class="oy">${it.y}</div><span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;ob.querySelector("p").textContent=(it.L[l]||it.L.el);ob.classList.remove("f");
+   box.querySelectorAll(".od i").forEach((d,n)=>d.classList.toggle("on",n===k%D.length))},300)};
+ function place(){if(!D)return;const side=document.querySelector("aside.pop");if(!side||side.querySelector(".otd"))return;
+  const l=lg(),dt=new Date().toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[l],{day:"numeric",month:"long",timeZone:"Europe/Athens"});
+  const box=document.createElement("section");box.className="otd";box.setAttribute("aria-label",H[l][0]);
+  box.innerHTML=`<h4><span>📜 ${H[l][0]}</span><span>${dt}</span></h4><div class="ob"></div><div class="od">${D.map(()=>"<i></i>").join("")}</div><button type="button" aria-label="›"></button>`;
+  const ol=side.querySelector("ol");if(ol)ol.after(box);else side.appendChild(box);
+  box.addEventListener("mouseenter",()=>paused=true);box.addEventListener("mouseleave",()=>paused=false);
+  box.querySelector("button").addEventListener("click",()=>{k++;draw(box)});
+  draw(box);clearInterval(tm);tm=setInterval(()=>{const b=document.querySelector(".otd");if(b&&!paused&&!document.hidden){k++;draw(b)}},7000)}
+ let t=0;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(place,120)}).observe(document.body,{childList:true,subtree:true});
+ new MutationObserver(()=>{const b=document.querySelector(".otd");if(b){b.remove();place()}}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
 })();
 </script>
 </body>
