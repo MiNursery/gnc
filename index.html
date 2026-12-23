@@ -1224,7 +1224,7 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
 (()=>{
  let arch=null,busy=null;
  const TL={el:["Η ιστορία μέχρι τώρα","Παλαιότερα δημοσιεύματα του GNC για το ίδιο θέμα"],en:["The story so far","Earlier GNC coverage of the same topic"],fr:["L'histoire jusqu'ici","Les précédents articles de GNC sur le sujet"],es:["La historia hasta ahora","Coberturas anteriores de GNC sobre el tema"]};
- const load=()=>busy||(busy=fetch("/tools/archive.json?d="+new Date().toISOString().slice(0,13)).then(r=>r.json()).then(j=>arch=j).catch(()=>arch={}));
+ const load=()=>busy||(busy=fetch("/tools/archive.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>arch=j).catch(()=>arch={}));
  const orig=window.renderStory;if(typeof orig!=="function")return;
  window.renderStory=function(id){orig.apply(this,arguments);add(id)};
  const first=()=>{const m=/^#s-(.+)$/.exec(location.hash);if(!m)return;if(typeof data==="undefined"||!data.length){setTimeout(first,700);return}add(decodeURIComponent(m[1]))};first();
