@@ -86,13 +86,14 @@ h2{font:700 19px/1.3 'Noto Serif',Georgia,serif;margin:26px 0 8px}.v{background:
 .cta{display:block;text-align:center;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;margin:28px 0}
 .more a{color:var(--navy);text-decoration:none;font-weight:600}.more li{margin:8px 0}.ai{color:var(--mute);font-size:13px}footer{text-align:center;color:var(--mute);font-size:13px;padding:20px;border-top:1px solid var(--line)}"""
 
-HIT = """<script>(()=>{if(navigator.webdriver||/bot|crawl|spider|headless/i.test(navigator.userAgent))return;
-const K="sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl",U="https://cplqjrkonrtxvqvcpkpn.supabase.co/rest/v1/rpc/gnc_hit";
-let r="";try{const q=new URLSearchParams(location.search);r=q.get("utm_source")||new URL(document.referrer).hostname.replace(/^www\\./,"");if(r==="gnc.gr")r=""}catch(e){}
-let v=null;try{const c=JSON.parse(localStorage.getItem("gnc-consent")||"null");if(c&&c.stats)v=localStorage.getItem("gnc-vid")}catch(e){}
-const dv=/Mobi|Android|iPhone/i.test(navigator.userAgent)?"mobile":"desktop";
-const h=(k,s)=>fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify({p_kind:k,p_story:%s,p_ref:r||null,p_dev:dv,p_lang:"el",p_vid:v,p_src:s||null})}).catch(()=>{});
-h("view");h("story");document.addEventListener("click",e=>{const a=e.target.closest(".src a");if(a)h("out",a.textContent.trim())},true)})()</script>"""
+HIT = """<script>(()=>{if(navigator.webdriver||/bot|crawl|spider|headless|preview/i.test(navigator.userAgent)||!/(^|\\.)gnc\\.gr$/.test(location.hostname))return;
+const K="sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl",U="https://cplqjrkonrtxvqvcpkpn.supabase.co/rest/v1/rpc/hit";
+const h=(k,key)=>fetch(U,{method:"POST",keepalive:true,headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify({p_kind:k,p_key:String(key||"").slice(0,80)})}).catch(()=>{});
+h("visit");h("story",%s);
+try{const r=new URL(document.referrer).hostname.replace(/^www\\./,"");if(r&&r!=="gnc.gr")h("ref",r)}catch(e){}
+document.addEventListener("click",e=>{const a=e.target.closest(".src a");if(a)try{h("source",new URL(a.href).hostname.replace(/^www\\./,""))}catch(x){}},true);
+let c=null;try{c=JSON.parse(localStorage.getItem("gnc-consent")||"null")}catch(e){}
+if(c&&c.stats){const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-T8CW6XFG";document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"})}})()</script>"""
 
 
 def page(n, upd, more):
