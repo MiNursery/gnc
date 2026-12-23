@@ -1138,7 +1138,7 @@ start({});
 .otd .ob{display:contents}
 .otd .oy{font:800 58px/1 'Noto Serif',Georgia,serif;color:#fff;transition:opacity .8s}
 .otd .ot{transition:opacity .8s}
-.otd .f{opacity:0}
+.otd .ofd{opacity:0}
 .otd .os{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:3px;background:#c8102e;margin-bottom:8px}
 .otd .os.w{background:rgba(255,255,255,.18)}
 .otd p{margin:0;font-size:17px;line-height:1.5;max-width:62ch}
@@ -1330,8 +1330,8 @@ inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.d
  const lg=()=>{const l=(document.documentElement.lang||"el").slice(0,2);return H[l]?l:"el"};
  const today=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit"}).formatToParts(new Date());return p.find(x=>x.type==="month").value+"-"+p.find(x=>x.type==="day").value};
  fetch("/onthisday.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{if(j&&j.date===today()&&j.items&&j.items.length){D=j.items.filter(x=>x.L&&x.L.el);for(let a=D.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[D[a],D[b]]=[D[b],D[a]]}place()}}).catch(()=>{});
- const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const y=box.querySelector(".oy"),t=box.querySelector(".ot");y.classList.add("f");t.classList.add("f");
-  setTimeout(()=>{y.textContent=it.y;t.innerHTML=`<span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;t.querySelector("p").textContent=(it.L[l]||it.L.el);y.classList.remove("f");t.classList.remove("f");
+ const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const y=box.querySelector(".oy"),t=box.querySelector(".ot");y.classList.add("ofd");t.classList.add("ofd");
+  setTimeout(()=>{y.textContent=it.y;t.innerHTML=`<span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;t.querySelector("p").textContent=(it.L[l]||it.L.el);y.classList.remove("ofd");t.classList.remove("ofd");
    box.querySelectorAll(".od i").forEach((d,n)=>d.classList.toggle("on",n===k%D.length))},800)};
  function place(){if(!D)return;const lead=document.querySelector(".lead");if(lead&&(lead.hidden||!lead.offsetParent||!lead.children.length)){const o=document.querySelector(".otd");if(o)o.remove();return}if(!lead||(lead.nextElementSibling&&lead.nextElementSibling.classList.contains("otd")))return;
   const old=document.querySelector(".otd");if(old)old.remove();
