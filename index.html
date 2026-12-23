@@ -1227,6 +1227,7 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  const load=()=>busy||(busy=fetch("/tools/archive.json?d="+new Date().toISOString().slice(0,13)).then(r=>r.json()).then(j=>arch=j).catch(()=>arch={}));
  const orig=window.renderStory;if(typeof orig!=="function")return;
  window.renderStory=function(id){orig.apply(this,arguments);add(id)};
+ const first=()=>{const m=/^#s-(.+)$/.exec(location.hash);if(!m)return;if(typeof data==="undefined"||!data.length){setTimeout(first,700);return}add(decodeURIComponent(m[1]))};first();
  async function add(id){await load();const st=document.getElementById("story");if(!st||!arch)return;
   const lg=(document.documentElement.lang||"el").slice(0,2);const cur=(typeof data!=="undefined"?data:[]).find(x=>x.id===id);if(!cur)return;
   const tags=(cur.tags||[]).filter(t=>!["ΝΔ","ΠΑΣΟΚ","ΣΥΡΙΖΑ","ΚΚΕ","Ελλάδα","Αθήνα","Κόσμος"].includes(t));if(!tags.length)return;
