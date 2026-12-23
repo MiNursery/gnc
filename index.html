@@ -385,7 +385,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 
 const autoLang=()=>{try{for(const l of (navigator.languages||[navigator.language||""])){const k=String(l).slice(0,2).toLowerCase();if(["el","en","fr","es"].includes(k))return k}}catch(e){}return "el"};
 let S={lang:(()=>{try{const q=new URLSearchParams(location.search).get("l");if(["el","en","fr","es"].includes(q)){store.set("gnc-lang",q);return q}}catch(e){}return store.get("gnc-lang")||autoLang()})(),cat:"",party:"",q:"",sort:"hot",sec:"Ειδήσεις",tlang:"en",editId:"",adEdit:""};
-let data=[],updated="",ver="";
+let data=[],updated="",ver="";Object.defineProperty(window,"gncData",{get:()=>data,configurable:true});
 let ads={},edits={},cfg={look:{},rights:{},ai:{},ads:{}},clicks={};
 const SB=window.supabase?window.supabase.createClient("https://cplqjrkonrtxvqvcpkpn.supabase.co","sb_publishable_2aU4yCX82vlRNahGQPIs8Q_l7cabSTl"):null;const ADMIN="alamanosalex1@gmail.com";
 let isAdmin=false,me="";const db=SB;
@@ -1212,8 +1212,8 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  const top=document.getElementById("top");(top?top.parentNode:document.body).insertBefore(bar,top?top.nextSibling:document.body.firstChild);
  const ath=()=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(new Date());const g=k=>+p.find(x=>x.type===k).value;return [g("day"),g("month"),g("hour"),g("minute")]};
  const age=t=>{const m=/(\d\d)\/(\d\d),?\s*(\d\d):(\d\d)/.exec(t||"");if(!m)return 1e9;const [d,mo,h,mi]=ath();const a=new Date(2000,mo-1,d,h,mi),b=new Date(2000,+m[2]-1,+m[1],+m[3],+m[4]);let x=(a-b)/6e4;if(x<-60*24*30)x+=525600;return x};
- const draw=()=>{try{if(typeof data==="undefined"||!Array.isArray(data))return;const lg=(document.documentElement.lang||"el").slice(0,2);
-  const n=data.find(x=>x.brk&&!x.sens&&age(x.t)<=180);if(!n){bar.hidden=true;return}
+ const draw=()=>{try{if(!Array.isArray(window.gncData))return;const lg=(document.documentElement.lang||"el").slice(0,2);
+  const n=window.gncData.find(x=>x.brk&&!x.sens&&age(x.t)<=180);if(!n){bar.hidden=true;return}
   const L=(n.L&&(n.L[lg]||n.L.el))||{};bar.href="#s-"+n.id;bar.innerHTML=`<b>${LBL[lg]||LBL.el}</b><span></span>`;bar.querySelector("span").textContent=L.title||"";bar.hidden=false}catch(e){}};
  draw();setInterval(draw,20000);addEventListener("hashchange",draw);
  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
@@ -1226,13 +1226,13 @@ if(!consent)setTimeout(()=>showCk(false),800);else setTimeout(maybeInstall,3000)
  const TL={el:["Η ιστορία μέχρι τώρα","Παλαιότερα δημοσιεύματα του GNC για το ίδιο θέμα"],en:["The story so far","Earlier GNC coverage of the same topic"],fr:["L'histoire jusqu'ici","Les précédents articles de GNC sur le sujet"],es:["La historia hasta ahora","Coberturas anteriores de GNC sobre el tema"]};
  const load=()=>busy||(busy=fetch("/tools/archive.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>arch=j).catch(()=>arch={}));
  const cur=()=>{const m=/^#s-(.+)$/.exec(location.hash);return m?decodeURIComponent(m[1]):null};
- let tmr=0;const kick=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{const id=cur();if(id&&typeof data!=="undefined"&&data.length&&!document.getElementById("tl-"+id))add(id)},150)};
+ let tmr=0;const kick=()=>{clearTimeout(tmr);tmr=setTimeout(()=>{const id=cur();if(id&&(window.gncData||[]).length&&!document.getElementById("tl-"+id))add(id)},150)};
  const stEl=document.getElementById("story");if(stEl)new MutationObserver(kick).observe(stEl,{childList:true});
  addEventListener("hashchange",kick);kick();setTimeout(kick,1500);setTimeout(kick,4000);
  async function add(id){await load();const st=document.getElementById("story");if(!st||!arch)return;
-  const lg=(document.documentElement.lang||"el").slice(0,2);const cur=(typeof data!=="undefined"?data:[]).find(x=>x.id===id);if(!cur)return;
+  const lg=(document.documentElement.lang||"el").slice(0,2);const cur=(window.gncData||[]).find(x=>x.id===id);if(!cur)return;
   const tags=(cur.tags||[]).filter(t=>!["ΝΔ","ΠΑΣΟΚ","ΣΥΡΙΖΑ","ΚΚΕ","Ελλάδα","Αθήνα","Κόσμος"].includes(t));if(!tags.length)return;
-  const live=new Set((data||[]).map(x=>x.id));
+  const live=new Set((window.gncData||[]).map(x=>x.id));
   const past=Object.entries(arch).filter(([k,a])=>k!==id&&!live.has(k)&&(a.tags||[]).filter(t=>tags.includes(t)).length>=Math.min(2,tags.length))
    .sort((a,b)=>(b[1].pub||"").localeCompare(a[1].pub||"")).slice(0,8);
   if(!past.length||document.getElementById("tl-"+id)||cur()!==id)return;
