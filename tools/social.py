@@ -1,0 +1,280 @@
+"""GNC – αυτόματες αναρτήσεις Instagram (feed + story).
+
+python tools/social.py render [id ...]   → φτιάχνει τις εικόνες στο social/ (χωρίς ανάρτηση)
+python tools/social.py post              → διαλέγει το επόμενο θέμα, φτιάχνει εικόνες και, αν
+                                           υπάρχει IG_TOKEN, ανεβάζει ανάρτηση και story
+Οι εικόνες σερβίρονται από το https://gnc.gr/social/ ώστε να τις κατεβάσει το Instagram.
+Κείμενα προς τους αναγνώστες: πάντα ευγενικός πληθυντικός.
+"""
+import io, json, os, re, sys, textwrap, time, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "social")
+STATE = os.path.join(ROOT, "tools", "social.json")
+F = os.path.join(ROOT, "tools", "fonts")
+NAVY, RED, WHITE, MUTED = (11, 42, 91), (232, 66, 90), (255, 255, 255), (201, 211, 230)
+UA = {"User-Agent": "GNC-gnc.gr/1.0 (https://gnc.gr; info@gnc.gr)"}
+ATH = timezone(timedelta(hours=2))
+CAT_TAG = {"Ελλάδα": "ελλάδα", "Πολιτική": "πολιτική", "Οικονομία": "οικονομία", "Κόσμος": "κόσμος",
+           "Αθλητικά": "αθλητικά", "Πολιτισμός": "πολιτισμός", "Υγεία": "υγεία",
+           "Τεχνολογία & Επιστήμη": "τεχνολογία", "Καιρός": "καιρός", "Lifestyle": "lifestyle"}
+
+
+def upper(t):
+    """Κεφαλαία χωρίς τόνους (σωστή ελληνική γραφή)."""
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t.upper()) if unicodedata.category(c) != "Mn")
+
+
+def font(name, size):
+    return ImageFont.truetype(os.path.join(F, name), size)
+
+
+def wrap(draw, text, fnt, width):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if draw.textlength(t, font=fnt) <= width:
+            cur = t
+        else:
+            if cur:
+                lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def fit(draw, text, name, sizes, width, max_lines):
+    for s in sizes:
+        f = font(name, s)
+        ln = wrap(draw, text, f, width)
+        if len(ln) <= max_lines:
+            return f, ln
+    f = font(name, sizes[-1])
+    ln = wrap(draw, text, f, width)[:max_lines]
+    ln[-1] = ln[-1].rstrip(" ,.;") + "…"
+    return f, ln
+
+
+def get_img(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=20) as r:
+            return Image.open(io.BytesIO(r.read())).convert("RGB")
+    except Exception as e:
+        print("photo:", e)
+        return None
+
+
+def cover(im, w, h):
+    s = max(w / im.width, h / im.height)
+    im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+    l, t = (im.width - w) // 2, (im.height - h) // 2
+    return im.crop((l, t, l + w, t + h))
+
+
+def logo_gnc(h):
+    """Το σήμα GNC από το share.png (κόκκινο πλαίσιο με GNC)."""
+    sh = Image.open(os.path.join(ROOT, "share.png")).convert("RGB").crop((315, 95, 887, 297))
+    return sh.resize((int(sh.width * h / sh.height), h), Image.LANCZOS)
+
+
+def logo_ka(h):
+    ka = Image.open(os.path.join(ROOT, "ka-group.png")).convert("RGBA")
+    return ka.resize((int(ka.width * h / ka.height), h), Image.LANCZOS)
+
+
+def edits():
+    """Εγκεκριμένες φωτογραφίες (ίδιες με του site)."""
+    try:
+        html = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+        url = re.search(r"https://[a-z0-9]+\.supabase\.co", html).group(0)
+        key = re.search(r"sb_publishable_[A-Za-z0-9_-]+", html).group(0)
+        req = urllib.request.Request(url + "/rest/v1/edits?select=id,data", headers={"apikey": key, "Authorization": "Bearer " + key})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return {x["id"]: x["data"] or {} for x in json.load(r)}
+    except Exception as e:
+        print("edits:", e)
+        return {}
+
+
+def card(it, ed, W, H, story=False):
+    """Εικόνα: πάνω φωτογραφία (αν υπάρχει εγκεκριμένη), κάτω τίτλος/περίληψη σε μπλε."""
+    el = it["L"]["el"]
+    im = Image.new("RGB", (W, H), NAVY)
+    d = ImageDraw.Draw(im)
+    e = ed.get(it["id"]) or {}
+    ph = get_img(e["img"]) if e.get("img") else None
+    ph_h = int(H * (0.46 if story else 0.5)) if ph else 0
+    if ph:
+        im.paste(cover(ph, W, ph_h), (0, 0))
+        g = Image.new("L", (1, 160))
+        for y in range(160):
+            g.putpixel((0, y), int(255 * y / 159))
+        im.paste(Image.new("RGB", (W, 160), NAVY), (0, ph_h - 160), g.resize((W, 160)))
+        cr = e.get("cr") or {}
+        credit = "Φωτ.: " + ", ".join(x for x in (cr.get("by"), cr.get("lic"), "Wikimedia Commons") if x)
+        cf = font("NotoSans-Regular.ttf", 20)
+        tw = d.textlength(credit[:90], font=cf)
+        d.rectangle((W - tw - 24, ph_h - 200, W, ph_h - 168), fill=(0, 0, 0))
+        d.text((W - tw - 12, ph_h - 198), credit[:90], font=cf, fill=(220, 220, 220))
+    pad = 70
+    tf, tl = fit(d, el["title"], "NotoSerif-Bold.ttf", [72, 66, 60, 54, 48] if story else [64, 58, 52, 46, 42], W - 2 * pad, 5 if story else 4)
+    s = el.get("sum") or ""
+    s = re.split(r"(?<=[.!;])\s", s)[0] if len(s) > 220 else s
+    sf, sl = fit(d, s, "NotoSans-Regular.ttf", [36, 33, 30] if story else [32, 30, 28], W - 2 * pad, 5 if story else 4)
+    block = 84 + len(tl) * int(tf.size * 1.22) + 20 + len(sl) * int(sf.size * 1.35)
+    bottom = H - (230 if story else 150)
+    if ph:
+        y = max(ph_h - 40, 90)
+    else:  # χωρίς φωτογραφία: σήμα πάνω και το κείμενο στο κέντρο του χώρου που μένει
+        lg = logo_gnc(150 if story else 120)
+        top = 200 if story else 110
+        im.paste(lg, ((W - lg.width) // 2, top))
+        free0 = top + lg.height + 60
+        y = free0 + max(0, (bottom - 60 - free0 - block) // 2)
+    cf = font("NotoSans-Bold.ttf", 30)
+    cat = upper(it["c"])
+    cw = d.textlength(cat, font=cf)
+    d.rounded_rectangle((pad, y, pad + cw + 40, y + 54), 27, fill=RED)
+    d.text((pad + 20, y + 7), cat, font=cf, fill=WHITE)
+    y += 84
+    for ln in tl:
+        d.text((pad, y), ln, font=tf, fill=WHITE)
+        y += int(tf.size * 1.22)
+    y += 20
+    for ln in sl:
+        d.text((pad, y), ln, font=sf, fill=MUTED)
+        y += int(sf.size * 1.35)
+    # κάτω μέρος
+    by = H - (230 if story else 150)
+    d.line((pad, by, W - pad, by), fill=(60, 86, 130), width=2)
+    nf = font("NotoSans-Bold.ttf", 34 if story else 30)
+    n = len({x["n"] for x in it.get("s", [])})
+    msg = f"GNC 360° · {n} μέσα · Όλες οι οπτικές στο gnc.gr" if n > 1 else "Όλες οι οπτικές στο gnc.gr"
+    d.text((pad, by + 28), msg, font=nf, fill=WHITE)
+    if story:
+        d.text((pad, by + 84), "Ο σύνδεσμος είναι στο προφίλ μας", font=font("NotoSans-Regular.ttf", 30), fill=MUTED)
+    ka = logo_ka(46 if story else 40)
+    im.paste(ka, (W - pad - ka.width, H - ka.height - (50 if story else 34)), ka)
+    if ph:
+        gl = logo_gnc(44 if story else 38)
+        im.paste(gl, (pad, H - gl.height - (50 if story else 34)))
+    return im
+
+
+def caption(it):
+    el = it["L"]["el"]
+    tags = ["#GNC", "#ειδήσεις", "#" + CAT_TAG.get(it["c"], "ειδήσεις")]
+    for t in [x for x in (it.get("tags") or []) if " " not in x.strip()][:2]:  # όχι ονόματα προσώπων
+        t = re.sub(r"[^\wά-ώΆ-Ώ]", "", t.replace(" ", ""))
+        if 2 < len(t) < 25:
+            tags.append("#" + t)
+    facts = "\n".join("• " + f for f in (el.get("facts") or [])[:3])
+    return (f"{el['title']}\n\n{el.get('sum','')}\n\n{facts}\n\n"
+            "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.\n\n"
+            + " ".join(dict.fromkeys(tags)))[:2150]
+
+
+def render(it, ed):
+    os.makedirs(OUT, exist_ok=True)
+    ts = datetime.now(ATH).strftime("%m%d%H%M")
+    paths = {}
+    for kind, (w, h, st) in {"feed": (1080, 1350, False), "story": (1080, 1920, True)}.items():
+        p = f"{it['id']}-{kind}-{ts}.jpg"
+        card(it, ed, w, h, st).save(os.path.join(OUT, p), quality=90)
+        paths[kind] = p
+    return paths
+
+
+def ig(path, params):
+    tok = os.environ["IG_TOKEN"]
+    data = urllib.parse.urlencode({**params, "access_token": tok}).encode()
+    req = urllib.request.Request("https://graph.instagram.com/v21.0/" + path, data=data)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(e.read().decode()[:300])
+
+
+def publish(image_url, cap=None, story=False):
+    p = {"image_url": image_url}
+    if story:
+        p["media_type"] = "STORIES"
+    else:
+        p["caption"] = cap
+    c = ig("me/media", p)["id"]
+    for _ in range(12):  # περιμένει να ετοιμαστεί το αρχείο
+        time.sleep(5)
+        try:
+            return ig("me/media_publish", {"creation_id": c})
+        except RuntimeError as e:
+            if "not ready" not in str(e).lower() and "9007" not in str(e):
+                raise
+    raise RuntimeError("media not ready")
+
+
+def pick(items, state):
+    today = datetime.now(ATH).strftime("%d/%m")
+    done = set(state.get("posted", []))
+    ok = [i for i in items if not i.get("brief") and not i.get("sens") and i["c"] != "Καιρός"
+          and i["id"] not in done and i.get("fs") == today]
+    if not ok:  # αλλιώς ό,τι ανανεώθηκε σήμερα
+        ok = [i for i in items if not i.get("brief") and not i.get("sens") and i["id"] not in done
+              and (i.get("t") or "").startswith(today)]
+    return max(ok, key=lambda i: (i.get("h") or 0, len(i.get("s", []))), default=None)
+
+
+def main():
+    news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))["items"]
+    byid = {i["id"]: i for i in news}
+    ed = edits()
+    if sys.argv[1:2] == ["render"]:
+        ids = sys.argv[2:] or [pick(news, {})["id"]]
+        for i in ids:
+            print(render(byid[i], ed))
+        return
+    state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"posted": []}
+    it = pick(news, state)
+    if not it:
+        print("social: τίποτα νέο")
+        return
+    paths = render(it, ed)
+    json.dump({**state, "pending": {"id": it["id"], **paths, "caption": caption(it)}}, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("social: έτοιμο", it["id"], paths)
+
+
+def post_pending():
+    """Μετά την ανάρτηση των εικόνων στο gnc.gr: ανεβάζει στο Instagram."""
+    state = json.load(open(STATE, encoding="utf-8"))
+    p = state.pop("pending", None)
+    if not p:
+        return
+    if not os.environ.get("IG_TOKEN"):
+        print("social: δεν υπάρχει IG_TOKEN — μόνο εικόνες")
+    else:
+        base = "https://gnc.gr/social/"
+        r1 = publish(base + p["feed"], p["caption"])
+        print("feed:", r1)
+        try:
+            print("story:", publish(base + p["story"], story=True))
+        except Exception as e:
+            print("story σφάλμα:", e)
+        state["posted"] = (state.get("posted", []) + [p["id"]])[-300:]
+        state["last"] = datetime.now(ATH).isoformat(timespec="minutes")
+    json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # κρατά μόνο τις εικόνες των τελευταίων 3 ημερών
+    lim = time.time() - 3 * 86400
+    for f in os.listdir(OUT):
+        if os.path.getmtime(os.path.join(OUT, f)) < lim:
+            os.remove(os.path.join(OUT, f))
+
+
+if __name__ == "__main__":
+    if sys.argv[1:2] == ["publish"]:
+        post_pending()
+    else:
+        main()

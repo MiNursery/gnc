@@ -1,0 +1,47 @@
+name: GNC – Instagram (αναρτήσεις και stories)
+on:
+  schedule:
+    - cron: "20 7,12,18 * * *"   # 09:20, 14:20, 20:20 ώρα Ελλάδας (χειμώνας)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: social
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Υπάρχει σύνδεση Instagram;
+        id: tok
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          if [ -z "$IG_TOKEN" ]; then echo "Δεν υπάρχει ακόμα IG_TOKEN — καμία ανάρτηση."; echo "ok=0" >> "$GITHUB_OUTPUT"; else echo "ok=1" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.tok.outputs.ok == '1'
+      - name: Εικόνες για το επόμενο θέμα
+        if: steps.tok.outputs.ok == '1'
+        run: |
+          pip install -q pillow
+          python tools/social.py
+          git add -A social tools/social.json
+          if git diff --cached --quiet; then echo "none=1" >> "$GITHUB_ENV"; exit 0; fi
+          git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Instagram: εικόνες"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Αναμονή να ανέβουν στο gnc.gr
+        if: steps.tok.outputs.ok == '1' && env.none != '1'
+        run: |
+          f=$(python -c "import json;print(json.load(open('tools/social.json'))['pending']['feed'])")
+          for i in $(seq 1 30); do c=$(curl -s -o /dev/null -w '%{http_code}' "https://gnc.gr/social/$f"); [ "$c" = 200 ] && exit 0; sleep 10; done
+          echo "Η εικόνα δεν εμφανίστηκε στο gnc.gr"; exit 1
+      - name: Ανάρτηση στο Instagram
+        if: steps.tok.outputs.ok == '1' && env.none != '1'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: |
+          python tools/social.py publish
+          git add -A social tools/social.json
+          git diff --cached --quiet || git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Instagram: αναρτήθηκε"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
