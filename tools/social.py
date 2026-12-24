@@ -192,7 +192,9 @@ def render(it, ed):
 def ig(path, params):
     tok = os.environ["IG_TOKEN"]
     data = urllib.parse.urlencode({**params, "access_token": tok}).encode()
-    req = urllib.request.Request("https://graph.instagram.com/v21.0/" + path, data=data)
+    # Μέσω της Σελίδας Facebook: graph.facebook.com/{IG_USER_ID}/... με το token της Σελίδας
+    path = path.replace("me/", os.environ.get("IG_USER_ID", "me") + "/")
+    req = urllib.request.Request("https://graph.facebook.com/v21.0/" + path, data=data)
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)

@@ -40,6 +40,7 @@ jobs:
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841414855786246"   # gnc_greece (συνδεδεμένο με τη Σελίδα GNC)
         run: |
           python tools/social.py publish
           git add -A social tools/social.json
