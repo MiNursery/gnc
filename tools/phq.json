@@ -29,20 +29,10 @@
   "q2": "Hellenic Parliament plenary session",
   "q3": "Syntagma Square Athens"
  },
- "seismikes-a2": {
-  "q": "Ιόνιο Πέλαγος",
-  "q2": "seismic survey vessel",
-  "q3": "offshore research vessel at sea"
- },
  "starlink-drones-oukrania": {
   "q": "Starlink satellite dish Ukraine",
   "q2": "Starlink user terminal",
   "q3": "military drone Ukraine"
- },
- "isap-vlavi": {
-  "q": "Σταθμός Μοναστηράκι ΗΣΑΠ",
-  "q2": "Athens Metro Line 1 station",
-  "q3": "Athens Piraeus electric railway train"
  },
  "euroleague-skai": {
   "q": "ΟΑΚΑ κλειστό γήπεδο μπάσκετ",
@@ -55,9 +45,9 @@
   "q3": "NBA basketball arena interior"
  },
  "dimitrokallis-symmachia-vouli": {
-  "q": "Βουλή των Ελλήνων Ολομέλεια",
-  "q2": "Hellenic Parliament building Athens",
-  "q3": "parliament chamber seats"
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Hellenic Parliament Syntagma Square"
  },
  "tourkia-s400": {
   "q": "S-400 Triumf",
@@ -75,9 +65,9 @@
   "q3": "fire engine Hellenic Fire Service"
  },
  "pakistan-kideia-epithesi": {
-  "q": "Khyber Pakhtunkhwa",
-  "q2": "Peshawar city street",
-  "q3": "Pakistan police checkpoint"
+  "q": "Peshawar",
+  "q2": "Khyber Pakhtunkhwa mosque",
+  "q3": "Pakistan cemetery graves"
  },
  "handelsblatt-forologiko": {
   "q": "Υπουργείο Οικονομικών Αθήνα",
@@ -85,8 +75,13 @@
   "q3": "euro banknotes and coins"
  },
  "efka-dypa-pliromes-telos-2026": {
-  "q": "e-ΕΦΚΑ υποκατάστημα",
-  "q2": "ATM Greece bank",
-  "q3": "euro banknotes"
+  "q": "ΕΦΚΑ Αθήνα κτίριο",
+  "q2": "ATM machine euro",
+  "q3": "euro banknotes wallet"
+ },
+ "paratasi-forologikon-plimmyres": {
+  "q": "Υπουργείο Οικονομικών Αθήνα",
+  "q2": "Ministry of Finance Greece building",
+  "q3": "tax documents calculator"
  }
 }
