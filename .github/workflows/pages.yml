@@ -8,6 +8,7 @@ on:
       - "tools/photos.py"
       - "tools/sheets.py"
       - "tools/phq.json"
+      - "tools/viber.py"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 permissions:
