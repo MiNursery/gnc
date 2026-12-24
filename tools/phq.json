@@ -45,9 +45,9 @@
   "q3": "Athens Piraeus electric railway train"
  },
  "euroleague-skai": {
-  "q": "Euroleague basketball game Athens",
-  "q2": "Euroleague basketball game",
-  "q3": "basketball game television camera courtside"
+  "q": "Euroleague basketball arena",
+  "q2": "basketball arena interior crowd",
+  "q3": "television broadcast camera basketball court"
  },
  "kina-ekrixi-ximika": {
   "q": "Yuncheng Shanxi industrial",
@@ -65,13 +65,18 @@
   "q3": "NBA basketball arena interior"
  },
  "dimitrokallis-symmachia-vouli": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
   "q2": "Hellenic Parliament plenary hall",
-  "q3": "Hellenic Parliament building Syntagma"
+  "q3": "parliament chamber empty seats"
  },
  "tourkia-s400": {
   "q": "S-400 Triumf",
   "q2": "S-400 missile system launcher",
   "q3": "air defense missile system parade"
+ },
+ "gennimatas-maf": {
+  "q": "Νοσοκομείο Γεννηματάς Αθήνα",
+  "q2": "G. Gennimatas General Hospital Athens",
+  "q3": "hospital intensive care unit beds"
  }
 }
