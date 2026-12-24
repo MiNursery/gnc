@@ -18,7 +18,7 @@ def _txt(v):
 def search_one(q):
     """Wikimedia Commons: μόνο CC0 / Public domain / CC BY / CC BY-SA (επιτρέπουν εμπορική χρήση)."""
     params = {"action": "query", "format": "json", "generator": "search", "gsrnamespace": "6",
-              "gsrsearch": q + " filetype:bitmap", "gsrlimit": "12", "prop": "imageinfo",
+              "gsrsearch": q + " filetype:bitmap", "gsrlimit": "20", "prop": "imageinfo",
               "iiprop": "url|extmetadata|size", "iiurlwidth": "960"}
     req = urllib.request.Request(COMMONS + "?" + urllib.parse.urlencode(params),
                                  headers={"User-Agent": "GNC-gnc.gr/1.0 (https://gnc.gr; info@gnc.gr)"})
@@ -49,17 +49,17 @@ def search_one(q):
         out.append({"u": th, "th": th, "by": _txt((m.get("Artist") or {}).get("value"))[:80],
                     "lic": lic, "lu": (m.get("LicenseUrl") or {}).get("value") or "",
                     "src": ii.get("descriptionurl") or u, "ttl": _txt((m.get("ObjectName") or {}).get("value"))[:120]})
-        if len(out) >= 4:
+        if len(out) >= 6:
             break
     return out
 
 def search(q, q2="", q3=""):
     """q = συγκεκριμένος τόπος (συχνά στα ελληνικά), q2 = ίδιος τόπος στα αγγλικά,
     q3 = γενική σκηνή που ταιριάζει (π.χ. "rain umbrella street", "radiator heating").
-    Έως 2 από το q, έως 2 από το q2 και τα υπόλοιπα από το q3, σύνολο 4."""
+    Έως 3 από το q, έως 3 από το q2 και τα υπόλοιπα από το q3, σύνολο 8."""
     seen, out = set(), []
-    for t, cap in ((q, 2), (q2, 2), (q3, 4)):
-        if not t or len(out) >= 4:
+    for t, cap in ((q, 3), (q2, 3), (q3, 5)):
+        if not t or len(out) >= 8:
             continue
         try:
             n = 0
@@ -67,12 +67,12 @@ def search(q, q2="", q3=""):
                 if c["u"] in seen:
                     continue
                 seen.add(c["u"]); out.append(c); n += 1
-                if n >= cap or len(out) >= 4:
+                if n >= cap or len(out) >= 8:
                     break
         except Exception as e:
             print("Commons:", t, e)
         time.sleep(1.0)
-    return out[:4]
+    return out[:8]
 
 def main():
     news = json.load(open(NEWS, encoding="utf-8"))
@@ -80,13 +80,18 @@ def main():
         cache = json.load(open(OUT, encoding="utf-8"))
     except Exception:
         cache = {}
+    try:  # καλύτερες λέξεις αναζήτησης από τον βοηθό φωτογραφιών: {id: {q, q2, q3}}
+        ovr = json.load(open(os.path.join(ROOT, "tools", "phq.json"), encoding="utf-8"))
+    except Exception:
+        ovr = {}
     items = sorted(news.get("items", []), key=lambda i: -(i.get("h") or 0))
     keep, done = {}, 0
     t0 = time.time()
     for it in items:
-        q = (it.get("q") or "").strip()
-        q2 = (it.get("q2") or "").strip()
-        q3 = (it.get("q3") or "").strip()
+        o = ovr.get(it["id"]) or {}
+        q = (o.get("q") or it.get("q") or "").strip()
+        q2 = (o.get("q2") or it.get("q2") or "").strip()
+        q3 = (o.get("q3") or it.get("q3") or "").strip()
         key = "|".join([q, q2, q3])
         if not q or it.get("sens"):
             continue

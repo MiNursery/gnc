@@ -6,6 +6,8 @@ on:
       - "news.json"
       - "tools/pages.py"
       - "tools/photos.py"
+      - "tools/sheets.py"
+      - "tools/phq.json"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 permissions:
@@ -28,6 +30,18 @@ jobs:
         timeout-minutes: 4
         continue-on-error: true
         run: python tools/photos.py || echo 'photos - παράλειψη'
+      - name: Φύλλα φωτογραφιών για τον βοηθό (κλάδος thumbs)
+        timeout-minutes: 5
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rm -rf /tmp/th && mkdir -p /tmp/th
+          if git fetch -q origin thumbs 2>/dev/null; then git archive FETCH_HEAD | tar -x -C /tmp/th; fi
+          python tools/sheets.py /tmp/th
+          cd /tmp/th && rm -rf .git && git init -q && git checkout -q -b thumbs && git add -A
+          git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Φύλλα $(TZ=Europe/Athens date +'%d/%m %H:%M')"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}.git" thumbs
       - name: Αποθήκευση
         run: |
           git config user.name "GNC"
