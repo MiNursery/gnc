@@ -39,11 +39,6 @@
 "q2": "basketball arena Greece crowd",
 "q3": "television camera basketball game"
 },
-"nba-2412": {
-"q": "Kaseya Center Miami",
-"q2": "American Airlines Arena Miami",
-"q3": "NBA basketball arena interior"
-},
 "dimitrokallis-symmachia-vouli": {
 "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
 "q2": "Hellenic Parliament plenary hall",
@@ -65,9 +60,9 @@
 "q3": "fire engine Hellenic Fire Service"
 },
 "pakistan-kideia-epithesi": {
-"q": "Peshawar",
-"q2": "Khyber Pakhtunkhwa mosque",
-"q3": "Pakistan cemetery graves"
+"q": "Khyber Pakhtunkhwa mosque",
+"q2": "Pakistan funeral prayer crowd",
+"q3": "Pakistan police checkpoint"
 },
 "handelsblatt-forologiko": {
 "q": "Υπουργείο Οικονομικών Αθήνα",
@@ -93,5 +88,15 @@
 "q": "Panionios",
 "q2": "Γήπεδο Νέας Σμύρνης",
 "q3": "Nea Smyrni stadium"
+},
+"livyi-xaftar-saddam": {
+"q": "Benghazi city",
+"q2": "Benghazi Libya street",
+"q3": "Libya military parade"
+},
+"pleusi-kalesma-psifodeltia": {
+"q": "Βουλή των Ελλήνων",
+"q2": "Hellenic Parliament Athens",
+"q3": "Greek election ballot papers"
 }
 }
