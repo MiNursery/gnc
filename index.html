@@ -244,7 +244,10 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 .card .pic{aspect-ratio:16/8}
 .grid .ad{grid-column:1/-1}
 .empty{padding:40px 0;color:var(--mute)}
-.thermo{border-top:1px solid var(--line);padding:18px 0 6px}
+.pop .thermo{border-top:3px solid var(--red);padding:10px 0 4px}
+.pop .thh{display:block;margin-bottom:4px}.pop .thh h3{font-size:17px;border:0;padding:0;margin:0 0 2px;font-family:"Noto Serif",Georgia,serif}.pop .thh small{display:block;font-size:12px}
+.pop .thermo .tt{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;font-size:14.5px}
+.pop .thermo li{gap:10px;padding:9px 0}.pop .thermo em{min-width:44px;font-size:17px}
 .thh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}
 .thh h3{margin:0;font:700 19px/1.25 'Noto Serif',Georgia,serif;color:var(--ink)}
 .thh small{color:var(--mute);font-size:13px}
@@ -1046,16 +1049,16 @@ function render(){
   if(S.sort==="hot"&&!S.cat&&!S.party&&!S.q.trim()){const pn=rest.find(n=>n.pin===today());if(pn)rest=[pn,...rest.filter(x=>x!==pn)]}
   let fresh=[];if(false){const lt=Math.max(0,...vis.map(tkeyMin));fresh=rest.filter(n=>lt-tkeyMin(n)<=150&&!n.pin).sort((a,b)=>b.h-a.h||tkeyMin(b)-tkeyMin(a)).slice(0,4);if(fresh.length>=2)rest=[...fresh,...rest.filter(n=>!fresh.includes(n))];else fresh=[]}
   const sideAd=adFor("side");
-  $("lead").innerHTML=`<article class="hero">${pic(f,1)}${isDay?`<span class="dtag">${esc(T("dtag"))}</span>`:""}<h2><a class="tl" href="#s-${esc(f.id)}">${newDot(f)}${esc(f.V.title)}</a></h2>${f.showSum?`<p>${esc(f.V.sum)}</p>`:""}${meta(f)}${tagHtml(f)}${srcHtml(f.s)}${x360(f)}</article>
-  <aside class="pop"><h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${(l=>l.length>3?l.length+" "+esc(T("srcM")):esc(l.join(" · ")))([...new Set(n.s.map(x=>x.n))].sort(coll.compare))}</small></div></li>`).join("")}</ol>${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
   const home=!S.cat&&!S.party&&!S.q.trim(),nOut=new Set(vis.flatMap(n=>n.s.map(x=>x.n))).size,cnt=n=>new Set(n.s.map(x=>x.n)).size,lt=Math.max(0,...vis.map(tkeyMin));
-  {const th=$("thermo"),top=vis.filter(n=>!n.brief&&!n.pin&&lt-tkeyMin(n)<=24*60).sort((a,b)=>cnt(b)-cnt(a)||b.h-a.h).slice(0,5);
+  let thHtml="";{const top=vis.filter(n=>!n.brief&&!n.pin&&lt-tkeyMin(n)<=24*60).sort((a,b)=>cnt(b)-cnt(a)||b.h-a.h).slice(0,5);
    let prev={};try{prev=JSON.parse(localStorage.getItem("gnc-th")||"{}")}catch(e){}
-   if(home&&top.length>=3){const mx=cnt(top[0]);th.hidden=false;
-    th.innerHTML=`<div class="thh"><h3>🌡️ ${esc(T("thT"))}</h3><small>${esc(T("thS").replace("{n}",nOut))}</small></div><ol>${top.map((n,i)=>{const c=cnt(n),pv=prev[n.id],ar=pv==null?"":c>pv?`<i class="up" title="+${c-pv}">▲</i>`:c<pv?`<i class="dn">▼</i>`:"";
-     return `<li><b>${i+1}</b><a href="#s-${esc(n.id)}"><span class="tt">${esc(n.V.title)}</span><span class="bar"><span style="width:${Math.max(8,Math.round(c/mx*100))}%"></span></span></a><em>${c}${ar}<small>${esc(T("thM"))}</small></em></li>`}).join("")}</ol>`;
+   if(home&&top.length>=3){const mx=cnt(top[0]);
+    thHtml=`<div class="thermo"><div class="thh"><h3>🌡️ ${esc(T("thT"))}</h3><small>${esc(T("thS").replace("{n}",nOut))}</small></div><ol>${top.map((n,i)=>{const c=cnt(n),pv=prev[n.id],ar=pv==null?"":c>pv?`<i class="up" title="+${c-pv}">▲</i>`:c<pv?`<i class="dn">▼</i>`:"";
+     return `<li><b>${i+1}</b><a href="#s-${esc(n.id)}"><span class="tt">${esc(n.V.title)}</span><span class="bar"><span style="width:${Math.max(8,Math.round(c/mx*100))}%"></span></span></a><em>${c}${ar}<small>${esc(T("thM"))}</small></em></li>`}).join("")}</ol></div>`;
     try{const o={};top.forEach(n=>o[n.id]=cnt(n));if(!sessionStorage.getItem("gnc-th-s")){sessionStorage.setItem("gnc-th-s","1");setTimeout(()=>{try{localStorage.setItem("gnc-th",JSON.stringify(o))}catch(e){}},4000)}}catch(e){}
-   }else th.hidden=true}
+   }}
+  $("lead").innerHTML=`<article class="hero">${pic(f,1)}${isDay?`<span class="dtag">${esc(T("dtag"))}</span>`:""}<h2><a class="tl" href="#s-${esc(f.id)}">${newDot(f)}${esc(f.V.title)}</a></h2>${f.showSum?`<p>${esc(f.V.sum)}</p>`:""}${meta(f)}${tagHtml(f)}${srcHtml(f.s)}${x360(f)}</article>
+  <aside class="pop">${thHtml||`<h3>${esc(T("most"))}</h3><ol>${pop.map((n,i)=>`<li><b>${i+1}</b><div><a href="#s-${esc(n.id)}">${esc(n.V.title)}</a><small>${(l=>l.length>3?l.length+" "+esc(T("srcM")):esc(l.join(" · ")))([...new Set(n.s.map(x=>x.n))].sort(coll.compare))}</small></div></li>`).join("")}</ol>`}${sideAd?`<div class="ad">${sideAd}</div>`:""}</aside>`;
   const blind=(()=>{if(!home||S.sort!=="hot")return "";const B=vis.filter(n=>!n.pin&&!["Καιρός","Lifestyle"].includes(n.c)&&lt-tkeyMin(n)<=24*60&&cnt(n)>=1&&cnt(n)<=3&&(n.h||0)>=20).sort((a,b)=>(!!a.brief-!!b.brief)||b.h-a.h);const n=B[0];if(!n)return "";
    return `<article class="card blind"><div class="blh">👁 ${esc(T("blT"))}</div><p class="bls">${esc(T("blS").replace("{k}",cnt(n)).replace("{n}",nOut))}</p><h3><a class="tl" href="#s-${esc(n.id)}">${esc(n.V.title)}</a></h3>${n.showSum&&n.V.sum?`<p>${esc(n.V.sum)}</p>`:""}${srcHtml(n.s)}<a class="blr" href="#s-${esc(n.id)}">${esc(T("blR"))} →</a></article>`})();
   const mid=adFor("mid");
