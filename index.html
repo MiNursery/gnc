@@ -1188,7 +1188,7 @@ const plL=o=>o?.[S.lang]||o?.el||"";
 const plDate=t=>{try{return new Date(t).toLocaleDateString(PLOC[S.lang]||"el-GR",{day:"numeric",month:"long",timeZone:"Europe/Athens"})}catch(e){return ""}};
 const plCur=()=>{const now=Date.now();return POLLS.find(p=>p.status==="open"&&new Date(p.starts)<=now&&now<new Date(p.ends))||POLLS.find(p=>p.status!=="open"||now>=new Date(p.ends))};
 const plIsOpen=p=>p&&p.status==="open"&&Date.now()<new Date(p.ends);
-async function loadPolls(){if(!SB)return;try{const {data:d}=await SB.from("polls").select("*").order("starts",{ascending:false});POLLS=d||[];const c=plCur();if(c)await plRes(c.id);renderPoll();if(location.hash==="#p-psifofories")renderPolls()}catch(e){}}
+async function loadPolls(){if(!SB)return;try{const {data:d}=await SB.from("polls").select("*").order("starts",{ascending:false});POLLS=(Array.isArray(d)?d:[]).filter(p=>p&&p.id);const c=plCur();if(c)await plRes(c.id);renderPoll();if(location.hash==="#p-psifofories")renderPolls()}catch(e){}}
 async function plRes(id){try{const {data:r}=await SB.rpc("poll_results",{p:id,d:plDev()});if(r)PRES[id]=r}catch(e){}return PRES[id]}
 function plBars(p,r){const c=r?.counts||{},tot=Object.values(c).reduce((a,b)=>a+b,0);
   const rows=p.opts.map(o=>({o,n:c[o.k]||0})).sort((a,b)=>b.n-a.n||coll.compare(plL(a.o),plL(b.o)));
