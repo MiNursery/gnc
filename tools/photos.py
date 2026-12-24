@@ -7,7 +7,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NEWS = os.path.join(ROOT, "news.json")
 OUT = os.path.join(ROOT, "tools", "photos.json")
 API = "https://api.openverse.org/v1/images/"
-MAX_NEW = 40  # νέες αναζητήσεις ανά εκτέλεση
+MAX_NEW = 90  # νέες αναζητήσεις ανά εκτέλεση (και για τα σύντομα θέματα)
 
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 import re, html as _html
@@ -99,7 +99,7 @@ def main():
         if old and old.get("q") == key and old.get("c"):
             keep[it["id"]] = old
             continue
-        if done >= MAX_NEW or time.time() - t0 > 150:
+        if done >= MAX_NEW or time.time() - t0 > 280:
             if old:
                 keep[it["id"]] = old
             continue

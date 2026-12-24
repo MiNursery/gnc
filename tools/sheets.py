@@ -7,7 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = sys.argv[1]
-TOP = 60
+TOP = 110
 TW, TH = 320, 210
 UA = {"User-Agent": "GNC-gnc.gr/1.0 (https://gnc.gr; info@gnc.gr)"}
 os.makedirs(OUT, exist_ok=True)
@@ -40,7 +40,7 @@ for sid in ids:
     kf, jf = os.path.join(OUT, sid + ".key"), os.path.join(OUT, sid + ".jpg")
     if os.path.exists(jf) and os.path.exists(kf) and open(kf).read() == key:
         continue
-    if time.time() - t0 > 200:
+    if time.time() - t0 > 330:
         idx.pop(sid); continue
     cols = 4; rows = (len(c) + cols - 1) // cols
     sheet = Image.new("RGB", (cols * TW + (cols + 1) * 6, rows * TH + (rows + 1) * 6), (20, 24, 32))
