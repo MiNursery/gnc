@@ -642,7 +642,7 @@ const phStale=e=>!!(e&&e.img&&(e.d||e._at||"0")<today());
 const PAN_PH={basket:"basket",volley:"volley"};
 function panPhoto(n){if(!(n.tags||[]).includes("Πανιώνιος"))return null;const e=edits[n.id]||{};if(e.img&&e.by!=="auto")return null;
  return{img:"https://gnc.gr/img/panionios/"+(PAN_PH[pick(n).k]||"football")+".jpg",cr:{by:"GNC",src:"https://gnc.gr/"}}}
-function phEff(n){const pp=panPhoto(n);if(pp)return pp;const e=edits[n.id]||{};if(!phStale(e)||!PJ)return e;const used=new Set([e.img,...(e.used||[])]);for(const k in edits){const x=edits[k];if(x&&x.img&&k!==n.id)used.add(x.img)}
+function phEff(n){const pp=panPhoto(n);if(pp)return pp;const e=edits[n.id]||{};if(!phStale(e)||!PJ||1)return e;const used=new Set([e.img,...(e.used||[])]);for(const k in edits){const x=edits[k];if(x&&x.img&&k!==n.id)used.add(x.img)}
  const c=((PJ[n.id]||{}).c||[]).find(x=>okUrl(x.u)&&!used.has(x.u));return c?{img:c.u,cr:{by:c.by||"",lic:c.lic||"",lu:c.lu||"",src:okUrl(c.src)?c.src:c.u},auto:1}:e}
 const pic=(n,big)=>{const e=phEff(n);return e.img?`<div class="pic"><img src="${esc(e.img)}" alt="" loading="lazy"><span class="cl">${esc(catName(n.c))}</span>${e.cr?`<a class="pcr" href="${esc(okUrl(e.cr.src)?e.cr.src:"#")}" target="_blank" rel="noopener">${esc([e.cr.by,e.cr.lic].filter(Boolean).join(" · "))}</a>`:""}</div>`:`<div class="pic"><svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${artFor(n)}</svg><span class="cl">${esc(catName(n.c))}</span></div>`};
 
@@ -1243,7 +1243,7 @@ async function loadDb(){
   try{
     const [a,e,c]=await Promise.all([SB.from("ads").select("*"),SB.from("edits").select("*"),SB.from("config").select("*")]);loadPolls();
     if(!a.error){ads={};clicks={};a.data.forEach(r=>{ads[r.id]={title:r.title||"",slot:r.slot,link:r.link||"",from:r.date_from||"",to:r.date_to||"",on:r.active,img:okUrl(r.img)?r.img:"",imgM:okUrl(r.img_m)?r.img_m:""};clicks[r.id]=r.clicks||0})}
-    if(!e.error){edits={};e.data.forEach(r=>{const d=Object.assign({},r.data);if(d.img&&!okUrl(d.img))delete d.img;if(!d.d&&r.updated_at){const u=new Date(r.updated_at);d._at=u.getFullYear()+"-"+String(u.getMonth()+1).padStart(2,"0")+"-"+String(u.getDate()).padStart(2,"0")}edits[r.id]=d});if(Object.values(edits).some(phStale))loadPJ()}
+    if(!e.error){edits={};e.data.forEach(r=>{const d=Object.assign({},r.data);if(d.img&&!okUrl(d.img))delete d.img;if(!d.d&&r.updated_at){const u=new Date(r.updated_at);d._at=u.getFullYear()+"-"+String(u.getMonth()+1).padStart(2,"0")+"-"+String(u.getDate()).padStart(2,"0")}edits[r.id]=d});}
     if(!c.error){const m={};c.data.forEach(r=>m[r.key]=r.data||{});cfg=Object.assign({},cfg,{look:m.look||{},rights:m.rights||{},ai:m.ai||{},ads:m.ads||{}});applyLook()}
   }catch(err){}
   render();
