@@ -189,8 +189,31 @@ def render(it, ed):
     return paths
 
 
+_TOK = None
+
+
+def page_token():
+    """Το IG_TOKEN μπορεί να είναι token χρήστη (μεγάλης διάρκειας) ή token της Σελίδας.
+    Με token χρήστη παίρνουμε από αυτό το token της Σελίδας GNC."""
+    global _TOK
+    if _TOK:
+        return _TOK
+    t = os.environ["IG_TOKEN"].strip()
+    try:
+        u = "https://graph.facebook.com/v21.0/me/accounts?fields=id,access_token&access_token=" + urllib.parse.quote(t)
+        with urllib.request.urlopen(u, timeout=30) as r:
+            for p in json.load(r).get("data", []):
+                if p.get("id") == os.environ.get("FB_PAGE_ID", "1564674086724045") and p.get("access_token"):
+                    _TOK = p["access_token"]
+                    return _TOK
+    except Exception:
+        pass  # ήδη token Σελίδας
+    _TOK = t
+    return _TOK
+
+
 def ig(path, params):
-    tok = os.environ["IG_TOKEN"]
+    tok = page_token()
     data = urllib.parse.urlencode({**params, "access_token": tok}).encode()
     # Μέσω της Σελίδας Facebook: graph.facebook.com/{IG_USER_ID}/... με το token της Σελίδας
     path = path.replace("me/", os.environ.get("IG_USER_ID", "me") + "/")
