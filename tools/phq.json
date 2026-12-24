@@ -45,19 +45,9 @@
   "q3": "Athens Piraeus electric railway train"
  },
  "euroleague-skai": {
-  "q": "Euroleague basketball arena",
-  "q2": "basketball arena interior crowd",
-  "q3": "television broadcast camera basketball court"
- },
- "kina-ekrixi-ximika": {
-  "q": "Yuncheng Shanxi industrial",
-  "q2": "chemical plant China",
-  "q3": "chemical factory China"
- },
- "yahoo-mail-vlavi": {
-  "q": "email inbox laptop",
-  "q2": "laptop screen email",
-  "q3": "person using laptop"
+  "q": "ΟΑΚΑ κλειστό γήπεδο μπάσκετ",
+  "q2": "basketball arena Greece crowd",
+  "q3": "television camera basketball game"
  },
  "nba-2412": {
   "q": "Kaseya Center Miami",
@@ -65,9 +55,9 @@
   "q3": "NBA basketball arena interior"
  },
  "dimitrokallis-symmachia-vouli": {
-  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "parliament chamber empty seats"
+  "q": "Βουλή των Ελλήνων Ολομέλεια",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber seats"
  },
  "tourkia-s400": {
   "q": "S-400 Triumf",
@@ -78,5 +68,25 @@
   "q": "Νοσοκομείο Γεννηματάς Αθήνα",
   "q2": "G. Gennimatas General Hospital Athens",
   "q3": "hospital intensive care unit beds"
+ },
+ "aspropyrgos-fotia-logistics": {
+  "q": "Ασπρόπυργος βιομηχανική ζώνη",
+  "q2": "Aspropyrgos industrial area warehouses",
+  "q3": "fire engine Hellenic Fire Service"
+ },
+ "pakistan-kideia-epithesi": {
+  "q": "Khyber Pakhtunkhwa",
+  "q2": "Peshawar city street",
+  "q3": "Pakistan police checkpoint"
+ },
+ "handelsblatt-forologiko": {
+  "q": "Υπουργείο Οικονομικών Αθήνα",
+  "q2": "Greek tax office Athens",
+  "q3": "euro banknotes and coins"
+ },
+ "efka-dypa-pliromes-telos-2026": {
+  "q": "e-ΕΦΚΑ υποκατάστημα",
+  "q2": "ATM Greece bank",
+  "q3": "euro banknotes"
  }
 }
