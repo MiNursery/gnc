@@ -15,9 +15,9 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Άρειος Πάγος Αθήνα",
-  "q2": "Areios Pagos courthouse Athens Greece",
-  "q3": "Hellenic Parliament Athens"
+  "q": "Δικαστικό Μέγαρο Αρείου Πάγου",
+  "q2": "Supreme Civil and Criminal Court of Greece building",
+  "q3": "courtroom"
  },
  "ypoklopes-kommata": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -55,14 +55,14 @@
   "q3": "fire engine Hellenic Fire Service"
  },
  "pakistan-kideia-epithesi": {
-  "q": "Khyber Pakhtunkhwa street",
-  "q2": "Peshawar city",
-  "q3": "Pakistan police checkpoint"
+  "q": "Peshawar",
+  "q2": "Khyber Pakhtunkhwa town street",
+  "q3": "Peshawar street"
  },
  "handelsblatt-forologiko": {
   "q": "Υπουργείο Οικονομικών Αθήνα",
   "q2": "Greek tax office Athens",
-  "q3": "euro banknotes and coins"
+  "q3": "accounting documents calculator"
  },
  "efka-dypa-pliromes-telos-2026": {
   "q": "ΕΦΚΑ Αθήνα κτίριο",
@@ -76,7 +76,7 @@
  },
  "olympiakos-aek-ntermpi": {
   "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
-  "q2": "Karaiskakis Stadium",
+  "q2": "Karaiskakis Stadium Piraeus",
   "q3": "football stadium night"
  },
  "panionios": {
@@ -130,43 +130,63 @@
   "q3": "basketball arena game"
  },
  "georgiadis-ypoklopes": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "parliament chamber"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Syntagma Square Athens"
  },
  "servia-ergostasio-pyromachika": {
   "q": "Barič Serbia",
-  "q2": "Belgrade outskirts industrial",
-  "q3": "factory explosion aftermath smoke"
+  "q2": "Barič industrial zone Belgrade",
+  "q3": "Belgrade skyline"
  },
  "belgio-f16-oukrania": {
-  "q": "Belgian Air Component F-16",
-  "q2": "F-16 Fighting Falcon",
-  "q3": "fighter jet runway"
+  "q": "Kleine-Brogel Air Base",
+  "q2": "Florennes Air Base Belgium",
+  "q3": "military airfield runway"
  },
  "irak-drone-kataib": {
-  "q": "Baghdad street",
-  "q2": "Iraq highway",
-  "q3": "military drone"
+  "q": "Baghdad",
+  "q2": "Baghdad city 2020s",
+  "q3": "Baghdad Tigris river"
  },
  "velopoulos-kriti-siopi": {
   "q": "Βουλή των Ελλήνων Ολομέλεια",
-  "q2": "Hellenic Parliament interior",
-  "q3": "parliament chamber"
- },
- "natsios-paraitisi": {
-  "q": "Μέγαρο Μαξίμου",
-  "q2": "Hellenic Parliament building",
-  "q3": "parliament building"
+  "q2": "Hellenic Parliament chamber Athens",
+  "q3": "Hellenic Parliament building Syntagma"
  },
  "mera25-varoufakis-diki": {
-  "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens court complex",
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Evelpidon courts Athens",
   "q3": "courtroom"
  },
  "tourkia-kaan-ptisi": {
-  "q": "TAI KAAN",
-  "q2": "Turkish Aerospace Industries Ankara",
-  "q3": "fighter jet flight"
+  "q": "Turkish Aerospace Industries Ankara",
+  "q2": "Ankara Kahramankazan",
+  "q3": "military airfield runway"
+ },
+ "olympiakos-aek-entasi-diloseis": {
+  "q": "Στάδιο Καραϊσκάκη Πειραιάς",
+  "q2": "Karaiskakis Stadium exterior",
+  "q3": "football stadium stands"
+ },
+ "perou-katolisthisi": {
+  "q": "Puno Peru",
+  "q2": "Puno region Andes village",
+  "q3": "mudslide damage road"
+ },
+ "makron-pezeskian": {
+  "q": "Palais de l'Élysée",
+  "q2": "Élysée Palace courtyard Paris",
+  "q3": "server room"
+ },
+ "seferlis-synentefxi": {
+  "q": "θέατρο Αθήνα σκηνή",
+  "q2": "Athens theatre stage",
+  "q3": "theatre stage curtain"
+ },
+ "gallia-ekloges-2027": {
+  "q": "Palais de l'Élysée",
+  "q2": "Élysée Palace Paris facade",
+  "q3": "French polling station"
  }
 }
