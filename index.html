@@ -1222,6 +1222,7 @@ es:{go:"Vote →",see:"Resultados →",voted:"Ha votado",res:"Resultados",votes:
 const PLOC={el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"};
 const PT=k=>(PLT[S.lang]||PLT.el)[k]||PLT.el[k];
 let POLLS=[],PRES={},plOpen=false,plBusy=false;
+if(/^#(vote|psifise|poll)$/i.test(location.hash)){plOpen=true;history.replaceState(null,"",location.pathname+location.search);let n=0;const go=()=>{const el=document.getElementById("poll");if(el&&!el.hidden&&el.offsetHeight){const p=plCur();if(p&&!PRES[p.id])plRes(p.id).then(()=>{renderPoll();el.scrollIntoView({block:"center"})});el.scrollIntoView({block:"center",behavior:"smooth"})}else if(n++<40)setTimeout(go,250)};setTimeout(go,400)}
 const plDev=()=>{let d=store.get("gnc-dev");if(!d||d.length<16){d=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2));store.set("gnc-dev",d)}return d};
 const plL=o=>o?.[S.lang]||o?.el||"";
 const plDate=t=>{try{return new Date(t).toLocaleDateString(PLOC[S.lang]||"el-GR",{day:"numeric",month:"long",timeZone:"Europe/Athens"})}catch(e){return ""}};
