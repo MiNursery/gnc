@@ -49,14 +49,14 @@
 },
 "aade-elegxoi-nyxta": {
 "c": "Οικονομία",
-"k": "ΑΑΔΕ: εντατικοί έλεγχοι σε νυχτερινά κέντρα, μπαρ και εστιατόρια|12",
+"k": "ΑΑΔΕ: εντατικοί έλεγχοι σε νυχτερινά κέντρα, μπαρ και εστιατόρια|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:36:00+02:00",
+"mod": "2026-12-25T22:57:00+02:00",
 "pub": "2026-12-25T19:13:00+02:00",
 "tags": [
 "ΑΑΔΕ",
@@ -526,6 +526,30 @@
 "fr": "L’Australie suspend des services publics en ligne par précaution"
 }
 },
+"agia-petroupoli-pyravlos": {
+"c": "Κόσμος",
+"k": "Αγία Πετρούπολη: αναφορά για κατάρριψη ουκρανικού βαλλιστικού πυραύλου|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:17:00+02:00",
+"pub": "2026-12-25T22:17:00+02:00",
+"tags": [
+"Ρωσία",
+"Αγία Πετρούπολη",
+"Ουκρανία"
+],
+"title": "Αγία Πετρούπολη: αναφορά για κατάρριψη ουκρανικού βαλλιστικού πυραύλου",
+"titles": {
+"el": "Αγία Πετρούπολη: αναφορά για κατάρριψη ουκρανικού βαλλιστικού πυραύλου",
+"en": "St Petersburg: Ukrainian ballistic missile reported shot down",
+"es": "San Petersburgo: informan del derribo de un misil balístico ucraniano",
+"fr": "Saint-Pétersbourg : un missile balistique ukrainien aurait été abattu"
+}
+},
 "agios-vasilis-radar": {
 "c": "Lifestyle",
 "k": "Άγιος Βασίλης: ξεκίνησε το ταξίδι του, το έλκηθρο φαίνεται στο Flightradar24|26",
@@ -792,14 +816,14 @@
 },
 "aigyptos-katarrefsi": {
 "c": "Κόσμος",
-"k": "Αίγυπτος: δύο νεκροί και έξι τραυματίες από κατάρρευση κτιρίου|4",
+"k": "Αίγυπτος: δύο νεκροί και έξι τραυματίες από κατάρρευση κτιρίου|6",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:17:00+02:00",
+"mod": "2026-12-25T22:45:00+02:00",
 "pub": "2026-12-25T19:11:00+02:00",
 "tags": [
 "Αίγυπτος",
@@ -1057,14 +1081,14 @@
 },
 "algeria-zarntim": {
 "c": "Αθλητικά",
-"k": "Αλγερία: κοντά στην εθνική ο Λεονάρντο Ζαρντίμ|2",
+"k": "Αλγερία: κοντά στην εθνική ο Λεονάρντο Ζαρντίμ|5",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:10:00+02:00",
+"mod": "2026-12-25T23:29:00+02:00",
 "pub": "2026-12-25T21:10:00+02:00",
 "tags": [
 "Αλγερία",
@@ -1104,14 +1128,14 @@
 },
 "alkotest-eorton": {
 "c": "Ελλάδα",
-"k": "Τροχαία: αλκοτέστ όλο το 24ωρο έως τις 10 Ιανουαρίου|11",
+"k": "Τροχαία: αλκοτέστ όλο το 24ωρο έως τις 10 Ιανουαρίου|12",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:50:00+02:00",
+"mod": "2026-12-25T23:20:00+02:00",
 "pub": "2026-12-25T09:17:00+02:00",
 "tags": [
 "Τροχαία",
@@ -1223,6 +1247,30 @@
 "en": "Altman asks White House to step in on AI",
 "es": "Altman pide a la Casa Blanca que intervenga en la IA",
 "fr": "IA : Altman demande l’intervention de la Maison-Blanche"
+}
+},
+"amazon-ai-shopping": {
+"c": "Τεχνολογία & Επιστήμη",
+"k": "Amazon: δέχεται βοηθούς αγορών με τεχνητή νοημοσύνη|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:27:00+02:00",
+"pub": "2026-12-25T21:27:00+02:00",
+"tags": [
+"Amazon",
+"Τεχνητή νοημοσύνη",
+"Ηλεκτρονικό εμπόριο"
+],
+"title": "Amazon: δέχεται βοηθούς αγορών με τεχνητή νοημοσύνη",
+"titles": {
+"el": "Amazon: δέχεται βοηθούς αγορών με τεχνητή νοημοσύνη",
+"en": "Amazon opens up to AI shopping assistants",
+"es": "Amazon se abre a los asistentes de compra con IA",
+"fr": "Amazon s'ouvre aux assistants d'achat par IA"
 }
 },
 "amazonios-limnes-xirasia": {
@@ -1602,6 +1650,30 @@
 "en": "NASA: Apollo 8 crew unknowingly photographed a nuclear test",
 "es": "NASA: la tripulación del Apolo 8 fotografió sin saberlo una prueba nuclear",
 "fr": "NASA : l'équipage d'Apollo 8 avait photographié un essai nucléaire sans le savoir"
+}
+},
+"aposelemis-yperxeilisi": {
+"c": "Ελλάδα",
+"k": "Κρήτη: το φράγμα Αποσελέμη από σχεδόν άδειο έφτασε στην υπερχείλιση|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:51:00+02:00",
+"pub": "2026-12-25T22:51:00+02:00",
+"tags": [
+"Κρήτη",
+"Αποσελέμης",
+"Νερό"
+],
+"title": "Κρήτη: το φράγμα Αποσελέμη από σχεδόν άδειο έφτασε στην υπερχείλιση",
+"titles": {
+"el": "Κρήτη: το φράγμα Αποσελέμη από σχεδόν άδειο έφτασε στην υπερχείλιση",
+"en": "Crete: Aposelemis dam goes from almost empty to overflowing",
+"es": "Creta: la presa de Aposelemis pasa de casi vacía a desbordarse",
+"fr": "Crète : le barrage d'Aposélémis, presque vide, déborde désormais"
 }
 },
 "araghchi": {
@@ -2306,6 +2378,30 @@
 "fr": "Burnham et Eisenkot veulent améliorer les relations entre Londres et Israël"
 }
 },
+"bitcoin-2026": {
+"c": "Οικονομία",
+"k": "Bitcoin: το 2026 δοκίμασε τη φήμη του ως ασφαλούς επένδυσης|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:06:00+02:00",
+"pub": "2026-12-25T21:06:00+02:00",
+"tags": [
+"Bitcoin",
+"Κρυπτονομίσματα",
+"Αγορές"
+],
+"title": "Bitcoin: το 2026 δοκίμασε τη φήμη του ως ασφαλούς επένδυσης",
+"titles": {
+"el": "Bitcoin: το 2026 δοκίμασε τη φήμη του ως ασφαλούς επένδυσης",
+"en": "Bitcoin: 2026 tested its safe-haven reputation",
+"es": "Bitcoin: 2026 puso a prueba su fama de refugio",
+"fr": "Bitcoin : 2026 a mis à l'épreuve son image de valeur refuge"
+}
+},
 "bolmaro-travmatismos": {
 "c": "Αθλητικά",
 "k": "Μπολμάρο: παίρνει εξιτήριο από το νοσοκομείο μετά την πτώση του|21",
@@ -2333,14 +2429,14 @@
 },
 "bonoutsi-letse": {
 "c": "Αθλητικά",
-"k": "Μπονούτσι: απέρριψε πρόταση της Λέτσε|2",
+"k": "Μπονούτσι: απέρριψε πρόταση της Λέτσε|5",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:27:00+02:00",
+"mod": "2026-12-25T23:34:00+02:00",
 "pub": "2026-12-25T20:27:00+02:00",
 "tags": [
 "Μπονούτσι",
@@ -2824,14 +2920,14 @@
 },
 "dendias-minyma-xristougenna": {
 "c": "Πολιτική",
-"k": "Δένδιας από την Κω: «τείνουμε χείρα φιλίας» προς την Τουρκία|29",
+"k": "Δένδιας από την Κω: «τείνουμε χείρα φιλίας» προς την Τουρκία|30",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T18:47:00+02:00",
+"mod": "2026-12-25T21:44:00+02:00",
 "pub": "2026-12-25T09:33:00+02:00",
 "tags": [
 "Νίκος Δένδιας",
@@ -3407,6 +3503,29 @@
 "fr": "Attique : des routes toujours fermées le jour de Noël"
 }
 },
+"dytiki-oxthi-epoikos": {
+"c": "Κόσμος",
+"k": "Δυτική Όχθη: σύλληψη εποίκου ως υπόπτου για σχέδιο κατά πολιτικού|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T23:20:00+02:00",
+"pub": "2026-12-25T23:20:00+02:00",
+"tags": [
+"Ισραήλ",
+"Δυτική Όχθη"
+],
+"title": "Δυτική Όχθη: σύλληψη εποίκου ως υπόπτου για σχέδιο κατά πολιτικού",
+"titles": {
+"el": "Δυτική Όχθη: σύλληψη εποίκου ως υπόπτου για σχέδιο κατά πολιτικού",
+"en": "West Bank: settler held over alleged plot against politician",
+"es": "Cisjordania: detenido un colono por un presunto plan contra un político",
+"fr": "Cisjordanie : un colon arrêté, soupçonné de viser un responsable politique"
+}
+},
 "ecdc-emvolia-gripis": {
 "c": "Υγεία",
 "k": "ECDC: μέτρια η προστασία των εμβολίων γρίπης στην Ευρώπη|1",
@@ -3625,14 +3744,14 @@
 },
 "eisenkot-netanyahou-synantisi": {
 "c": "Κόσμος",
-"k": "Ισραήλ: 90 λεπτά συζήτησης Άιζενκοτ – Νετανιάχου για τη βοήθεια των ΗΠΑ|17",
+"k": "Ισραήλ: 90 λεπτά συζήτησης Άιζενκοτ – Νετανιάχου για τη βοήθεια των ΗΠΑ|20",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:39:00+02:00",
+"mod": "2026-12-25T21:57:00+02:00",
 "pub": "2026-12-25T17:25:00+02:00",
 "tags": [
 "Άιζενκοτ",
@@ -4343,26 +4462,26 @@
 },
 "erik-soler": {
 "c": "Αθλητικά",
-"k": "Πέθανε στα 66 του ο Νορβηγός παλαίμαχος Ερίκ Σολέρ|3",
+"k": "Νορβηγία: πέθανε στα 66 του ο Ερίκ Σολέρ|1",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T17:16:00+02:00",
+"mod": "2026-12-25T21:53:00+02:00",
 "pub": "2026-12-25T17:16:00+02:00",
 "tags": [
 "Ερίκ Σολέρ",
 "Νορβηγία",
 "Ποδόσφαιρο"
 ],
-"title": "Πέθανε στα 66 του ο Νορβηγός παλαίμαχος Ερίκ Σολέρ",
+"title": "Νορβηγία: πέθανε στα 66 του ο Ερίκ Σολέρ",
 "titles": {
-"el": "Πέθανε στα 66 του ο Νορβηγός παλαίμαχος Ερίκ Σολέρ",
-"en": "Norwegian former footballer Erik Solér dies at 66",
-"es": "Muere a los 66 años el exfutbolista noruego Erik Solér",
-"fr": "Mort à 66 ans de l’ancien footballeur norvégien Erik Solér"
+"el": "Νορβηγία: πέθανε στα 66 του ο Ερίκ Σολέρ",
+"en": "Norway: Erik Soler dies aged 66",
+"es": "Noruega: muere Erik Soler a los 66 años",
+"fr": "Norvège : décès d'Erik Soler à 66 ans"
 }
 },
 "erntogan-gios-poutin": {
@@ -4485,14 +4604,14 @@
 },
 "eurojackpot-25-12": {
 "c": "Οικονομία",
-"k": "Eurojackpot: η κλήρωση για τα 68 εκατ. ευρώ και οι οκτώ επιτυχίες στην Ελλάδα|6",
+"k": "Eurojackpot: η κλήρωση για τα 68 εκατ. ευρώ και οι οκτώ επιτυχίες στην Ελλάδα|9",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:29:00+02:00",
+"mod": "2026-12-25T22:03:00+02:00",
 "pub": "2026-12-25T21:29:00+02:00",
 "tags": [
 "Eurojackpot",
@@ -4606,6 +4725,29 @@
 "fr": "Eurovision 2027 : la Slovénie absente pour la deuxième année de suite"
 }
 },
+"evoia-agriogourouna": {
+"c": "Ελλάδα",
+"k": "Εύβοια: δεκάδες αγριογούρουνα σε δρόμο μέσα στη νύχτα|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:44:00+02:00",
+"pub": "2026-12-25T21:44:00+02:00",
+"tags": [
+"Εύβοια",
+"Αγριογούρουνα"
+],
+"title": "Εύβοια: δεκάδες αγριογούρουνα σε δρόμο μέσα στη νύχτα",
+"titles": {
+"el": "Εύβοια: δεκάδες αγριογούρουνα σε δρόμο μέσα στη νύχτα",
+"en": "Evia: dozens of wild boar on a road at night",
+"es": "Eubea: decenas de jabalíes en una carretera de noche",
+"fr": "Eubée : des dizaines de sangliers sur une route la nuit"
+}
+},
 "evroagores-paramoni": {
 "c": "Οικονομία",
 "k": "Ευρωαγορές: ήπια άνοδος σε σύντομη εορταστική συνεδρίαση|6",
@@ -4700,6 +4842,31 @@
 "en": "WSJ: fears of a major blackout in Europe",
 "es": "WSJ: temor a un gran apagón en Europa",
 "fr": "WSJ : craintes d’une grande panne d’électricité en Europe"
+}
+},
+"evropi-rosiko-aerio": {
+"c": "Οικονομία",
+"k": "Φυσικό αέριο: η Ευρώπη απομακρύνεται από τη Ρωσία|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:12:00+02:00",
+"pub": "2026-12-25T21:12:00+02:00",
+"tags": [
+"ΕΕ",
+"Φυσικό αέριο",
+"Ρωσία",
+"Ενέργεια"
+],
+"title": "Φυσικό αέριο: η Ευρώπη απομακρύνεται από τη Ρωσία",
+"titles": {
+"el": "Φυσικό αέριο: η Ευρώπη απομακρύνεται από τη Ρωσία",
+"en": "Gas: Europe moves away from Russia",
+"es": "Gas: Europa se aleja de Rusia",
+"fr": "Gaz : l'Europe s'éloigne de la Russie"
 }
 },
 "evros-antiplimmyrika": {
@@ -5048,14 +5215,14 @@
 },
 "finlandia-katarripsi": {
 "c": "Κόσμος",
-"k": "Φινλανδία: ζητά εξηγήσεις από τη Μόσχα για τον ρωσικό πύραυλο κρουζ|44",
+"k": "Φινλανδία: υποψία για νέα παραβίαση του εναέριου χώρου από ρωσικό αεροσκάφος|44",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:37:00+02:00",
+"mod": "2026-12-25T23:34:00+02:00",
 "pub": "2026-12-25T13:33:00+02:00",
 "tags": [
 "Φινλανδία",
@@ -5063,12 +5230,12 @@
 "Αλεξάντερ Στουμπ",
 "Άμυνα"
 ],
-"title": "Φινλανδία: ζητά εξηγήσεις από τη Μόσχα για τον ρωσικό πύραυλο κρουζ",
+"title": "Φινλανδία: υποψία για νέα παραβίαση του εναέριου χώρου από ρωσικό αεροσκάφος",
 "titles": {
-"el": "Φινλανδία: ζητά εξηγήσεις από τη Μόσχα για τον ρωσικό πύραυλο κρουζ",
-"en": "Finland seeks explanations from Moscow over Russian cruise missile",
-"es": "Finlandia pide explicaciones a Moscú por el misil de crucero ruso",
-"fr": "La Finlande demande des explications à Moscou sur le missile de croisière russe"
+"el": "Φινλανδία: υποψία για νέα παραβίαση του εναέριου χώρου από ρωσικό αεροσκάφος",
+"en": "Finland suspects a new airspace violation by a Russian aircraft",
+"es": "Finlandia sospecha de una nueva violación de su espacio aéreo por un avión ruso",
+"fr": "Finlande : nouvelle violation présumée de l'espace aérien par un avion russe"
 }
 },
 "flavio-mpolsonarou": {
@@ -5574,26 +5741,26 @@
 },
 "gefyra-krimaias": {
 "c": "Κόσμος",
-"k": "Κριμαία: άνοιξε ξανά για οχήματα η γέφυρα|7",
+"k": "Γέφυρα της Κριμαίας: ξανάρχισε η οδική κυκλοφορία|2",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T11:49:00+02:00",
+"mod": "2026-12-25T21:44:00+02:00",
 "pub": "2026-12-25T11:03:00+02:00",
 "tags": [
-"Κριμαία",
 "Ρωσία",
-"Ουκρανία"
+"Κριμαία",
+"Γέφυρα Κριμαίας"
 ],
-"title": "Κριμαία: άνοιξε ξανά για οχήματα η γέφυρα",
+"title": "Γέφυρα της Κριμαίας: ξανάρχισε η οδική κυκλοφορία",
 "titles": {
-"el": "Κριμαία: άνοιξε ξανά για οχήματα η γέφυρα",
-"en": "Crimea bridge reopens to vehicles",
-"es": "Reabre a los vehículos el puente de Crimea",
-"fr": "Le pont de Crimée rouvre aux véhicules"
+"el": "Γέφυρα της Κριμαίας: ξανάρχισε η οδική κυκλοφορία",
+"en": "Crimean Bridge reopens to road traffic",
+"es": "Puente de Crimea: se reanuda el tráfico rodado",
+"fr": "Pont de Crimée : la circulation routière a repris"
 }
 },
 "gennimatas-maf": {
@@ -5921,14 +6088,14 @@
 },
 "gioul-souti-olympiakos": {
 "c": "Αθλητικά",
-"k": "Γιουλ για το σουτ στον τελικό με τον Ολυμπιακό: «δεν είδα καν τον Φαλ»|3",
+"k": "Γιουλ για το σουτ στον τελικό με τον Ολυμπιακό: «δεν είδα καν τον Φαλ»|5",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:50:00+02:00",
+"mod": "2026-12-25T22:49:00+02:00",
 "pub": "2026-12-25T20:50:00+02:00",
 "tags": [
 "Σέρχιο Γιουλ",
@@ -6147,7 +6314,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:14:00+02:00",
+"mod": "2026-12-25T21:37:00+02:00",
 "pub": "2026-12-22T23:18:00+02:00",
 "tags": [
 "Γρίπη",
@@ -6326,6 +6493,30 @@
 "en": "HELLENiQ ENERGY takes 100% of the “Southwest of Crete” block",
 "es": "HELLENiQ ENERGY controla el 100% del bloque «Suroeste de Creta»",
 "fr": "HELLENiQ ENERGY détient 100 % du bloc « Sud-ouest de la Crète »"
+}
+},
+"iaponia-amyntikes-dapanes": {
+"c": "Κόσμος",
+"k": "Ιαπωνία: αμυντικές δαπάνες 78,5 δισ. δολαρίων για το 2027|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T23:00:00+02:00",
+"pub": "2026-12-25T23:00:00+02:00",
+"tags": [
+"Ιαπωνία",
+"Άμυνα",
+"Προϋπολογισμός"
+],
+"title": "Ιαπωνία: αμυντικές δαπάνες 78,5 δισ. δολαρίων για το 2027",
+"titles": {
+"el": "Ιαπωνία: αμυντικές δαπάνες 78,5 δισ. δολαρίων για το 2027",
+"en": "Japan plans $78.5bn in defence spending for 2027",
+"es": "Japón: 78.500 millones de dólares para defensa en 2027",
+"fr": "Japon : 78,5 milliards de dollars pour la défense en 2027"
 }
 },
 "iaponia-amyntikos": {
@@ -6716,6 +6907,30 @@
 "fr": "Sampdoria : Insigne prolonge jusqu’en 2028"
 }
 },
+"intzagki-napoli": {
+"c": "Αθλητικά",
+"k": "Νάπολι: ο Σιμόνε Ιντζάγκι προβάλλεται ως επόμενος προπονητής|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:10:00+02:00",
+"pub": "2026-12-25T21:10:00+02:00",
+"tags": [
+"Σιμόνε Ιντζάγκι",
+"Νάπολι",
+"Serie A"
+],
+"title": "Νάπολι: ο Σιμόνε Ιντζάγκι προβάλλεται ως επόμενος προπονητής",
+"titles": {
+"el": "Νάπολι: ο Σιμόνε Ιντζάγκι προβάλλεται ως επόμενος προπονητής",
+"en": "Napoli: Simone Inzaghi tipped as next coach",
+"es": "Nápoles: Simone Inzaghi suena como próximo entrenador",
+"fr": "Naples : Simone Inzaghi pressenti comme prochain entraîneur"
+}
+},
 "ioannidis-sporting": {
 "c": "Αθλητικά",
 "k": "Φώτης Ιωαννίδης: θέλει να μείνει στη Σπόρτινγκ παρά το ιταλικό ενδιαφέρον|4",
@@ -6799,7 +7014,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:00:00+02:00",
+"mod": "2026-12-25T23:24:00+02:00",
 "pub": "2026-12-23T19:54:00+02:00",
 "tags": [
 "ΗΠΑ",
@@ -6954,14 +7169,14 @@
 },
 "ippokrateio-fotia-aftokinito": {
 "c": "Ελλάδα",
-"k": "Θεσσαλονίκη: φωτιά σε αυτοκίνητο στο πάρκινγκ του Ιπποκρατείου|1",
+"k": "Θεσσαλονίκη: φωτιά σε αυτοκίνητο στο πάρκινγκ του Ιπποκρατείου|7",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:17:00+02:00",
+"mod": "2026-12-25T22:43:00+02:00",
 "pub": "2026-12-25T21:17:00+02:00",
 "tags": [
 "Θεσσαλονίκη",
@@ -7167,14 +7382,14 @@
 },
 "iran-afstralia-naftiko": {
 "c": "Κόσμος",
-"k": "Το Ιράν χαρακτηρίζει «τρομοκρατικό» το Πολεμικό Ναυτικό της Αυστραλίας|14",
+"k": "Το Ιράν χαρακτηρίζει «τρομοκρατικό» το Πολεμικό Ναυτικό της Αυστραλίας|16",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T19:46:00+02:00",
+"mod": "2026-12-25T23:32:00+02:00",
 "pub": "2026-12-25T14:18:00+02:00",
 "tags": [
 "Ιράν",
@@ -7191,26 +7406,26 @@
 },
 "iran-apeiles-ypodomes": {
 "c": "Κόσμος",
-"k": "Ιράν: απειλές για πλήγματα σε αμερικανικές υποδομές ΤΝ και αεροπλανοφόρα|6",
+"k": "Ιράν: απειλές των Φρουρών της Επανάστασης για αμερικανικές υποδομές|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:15:00+02:00",
+"mod": "2026-12-25T23:31:00+02:00",
 "pub": "2026-12-25T19:33:00+02:00",
 "tags": [
 "Ιράν",
 "ΗΠΑ",
 "Τεχεράνη"
 ],
-"title": "Ιράν: απειλές για πλήγματα σε αμερικανικές υποδομές ΤΝ και αεροπλανοφόρα",
+"title": "Ιράν: απειλές των Φρουρών της Επανάστασης για αμερικανικές υποδομές",
 "titles": {
-"el": "Ιράν: απειλές για πλήγματα σε αμερικανικές υποδομές ΤΝ και αεροπλανοφόρα",
-"en": "Iran threatens US AI infrastructure and aircraft carriers",
-"es": "Irán amenaza infraestructuras de IA y portaaviones de EE. UU.",
-"fr": "L’Iran menace des infrastructures d’IA et des porte-avions américains"
+"el": "Ιράν: απειλές των Φρουρών της Επανάστασης για αμερικανικές υποδομές",
+"en": "Iran's Revolutionary Guards threaten US infrastructure",
+"es": "Irán: la Guardia Revolucionaria amenaza infraestructuras de EE. UU.",
+"fr": "Iran : les Gardiens de la révolution menacent des infrastructures américaines"
 }
 },
 "iran-drones-paragogi": {
@@ -7435,14 +7650,14 @@
 },
 "israil-zesti-rekor": {
 "c": "Καιρός",
-"k": "Ισραήλ: ρεκόρ ζέστης την εβδομάδα των Χριστουγέννων|11",
+"k": "Ισραήλ: ρεκόρ ζέστης την εβδομάδα των Χριστουγέννων|12",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:48:00+02:00",
+"mod": "2026-12-25T21:52:00+02:00",
 "pub": "2026-12-25T17:05:00+02:00",
 "tags": [
 "Ισραήλ",
@@ -7483,14 +7698,14 @@
 },
 "iss-diastimikos-peripatos": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "Διαστημικός Σταθμός: δύο αστροναύτες βγήκαν στο διάστημα για επισκευή|2",
+"k": "Διαστημικός Σταθμός: δύο αστροναύτες βγήκαν στο διάστημα για επισκευή|3",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:59:00+02:00",
+"mod": "2026-12-25T22:06:00+02:00",
 "pub": "2026-12-25T20:59:00+02:00",
 "tags": [
 "Διεθνής Διαστημικός Σταθμός",
@@ -7728,7 +7943,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:29:00+02:00",
+"mod": "2026-12-25T23:00:00+02:00",
 "pub": "2026-12-23T06:31:00+02:00",
 "tags": [
 "Καιρός",
@@ -7937,14 +8152,14 @@
 },
 "karolos-minyma-ai": {
 "c": "Κόσμος",
-"k": "Βασιλιάς Κάρολος: «να μη σκιάσει η τεχνολογία την ανθρωπιά»|22",
+"k": "Βασιλιάς Κάρολος: «να μη σκιάσει η τεχνολογία την ανθρωπιά»|23",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:50:00+02:00",
+"mod": "2026-12-25T22:20:00+02:00",
 "pub": "2026-12-25T17:29:00+02:00",
 "tags": [
 "Βασιλιάς Κάρολος",
@@ -8186,7 +8401,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T14:54:00+02:00",
+"mod": "2026-12-25T21:58:00+02:00",
 "pub": "2026-12-25T09:07:00+02:00",
 "tags": [
 "Τροχαίο",
@@ -8540,14 +8755,14 @@
 },
 "klarens-mounyai": {
 "c": "Αθλητικά",
-"k": "Στίβος: πέθανε στα 28 του ο Νοτιοαφρικανός σπρίντερ Κλάρενς Μουνιάι|8",
+"k": "Στίβος: πέθανε στα 28 του ο Νοτιοαφρικανός σπρίντερ Κλάρενς Μουνιάι|11",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:33:00+02:00",
+"mod": "2026-12-25T23:34:00+02:00",
 "pub": "2026-12-25T16:40:00+02:00",
 "tags": [
 "Κλάρενς Μουνιάι",
@@ -8699,6 +8914,29 @@
 "en": "DR Congo: medics and patients flee fighting in South Kivu",
 "es": "RD Congo: sanitarios y pacientes huyen de los combates en Kivu del Sur",
 "fr": "RDC : soignants et patients fuient les combats au Sud-Kivu"
+}
+},
+"kongo-empola-dora": {
+"c": "Υγεία",
+"k": "ΛΔ Κονγκό: χριστουγεννιάτικα δώρα σε παιδιά με Έμπολα|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:51:00+02:00",
+"pub": "2026-12-25T22:51:00+02:00",
+"tags": [
+"Κονγκό",
+"Έμπολα"
+],
+"title": "ΛΔ Κονγκό: χριστουγεννιάτικα δώρα σε παιδιά με Έμπολα",
+"titles": {
+"el": "ΛΔ Κονγκό: χριστουγεννιάτικα δώρα σε παιδιά με Έμπολα",
+"en": "DR Congo: Christmas gifts for children with Ebola",
+"es": "RD Congo: regalos de Navidad para niños con ébola",
+"fr": "RD Congo : des cadeaux de Noël pour des enfants atteints d'Ebola"
 }
 },
 "konstantelias-epistrofi": {
@@ -8856,7 +9094,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:58:00+02:00",
+"mod": "2026-12-25T21:56:00+02:00",
 "pub": "2026-12-23T21:51:00+02:00",
 "tags": [
 "Κούβα",
@@ -8924,14 +9162,14 @@
 },
 "kouveit-drones-irak": {
 "c": "Κόσμος",
-"k": "Κουβέιτ: από το Ιράκ εκτοξεύτηκαν τα drones της Πέμπτης, λέει το υπουργείο Εξωτερικών|7",
+"k": "Κουβέιτ: η Καταέμπ Χεζμπολάχ του Ιράκ ανέλαβε την ευθύνη για τα drones|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:10:00+02:00",
+"mod": "2026-12-25T23:07:00+02:00",
 "pub": "2026-12-25T21:10:00+02:00",
 "tags": [
 "Κουβέιτ",
@@ -8939,12 +9177,12 @@
 "Drones",
 "Μέση Ανατολή"
 ],
-"title": "Κουβέιτ: από το Ιράκ εκτοξεύτηκαν τα drones της Πέμπτης, λέει το υπουργείο Εξωτερικών",
+"title": "Κουβέιτ: η Καταέμπ Χεζμπολάχ του Ιράκ ανέλαβε την ευθύνη για τα drones",
 "titles": {
-"el": "Κουβέιτ: από το Ιράκ εκτοξεύτηκαν τα drones της Πέμπτης, λέει το υπουργείο Εξωτερικών",
-"en": "Kuwait says Thursday's drones were launched from Iraq",
-"es": "Kuwait afirma que los drones del jueves salieron de Irak",
-"fr": "Koweït : les drones de jeudi ont été lancés depuis l’Irak, selon le ministère"
+"el": "Κουβέιτ: η Καταέμπ Χεζμπολάχ του Ιράκ ανέλαβε την ευθύνη για τα drones",
+"en": "Iraq's Kataib Hezbollah claims drone attack in Kuwait",
+"es": "Kuwait: Kataib Hezbolá de Irak reivindica el ataque con drones",
+"fr": "Koweït : le Kataëb Hezbollah irakien revendique l'attaque de drones"
 }
 },
 "kriti-metanastes": {
@@ -9480,6 +9718,31 @@
 "en": "White Christmases are becoming rarer in Greece, Meteo says",
 "es": "Las Navidades blancas son cada vez más raras en Grecia",
 "fr": "Grèce : les Noëls blancs se raréfient, selon Meteo"
+}
+},
+"leuka-xristougenna-elladas": {
+"c": "Καιρός",
+"k": "Χιονισμένα Χριστούγεννα σε Μέτσοβο, Νυμφαίο και Γρεβενά|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:56:00+02:00",
+"pub": "2026-12-25T22:56:00+02:00",
+"tags": [
+"Μέτσοβο",
+"Νυμφαίο",
+"Γρεβενά",
+"Χιόνι"
+],
+"title": "Χιονισμένα Χριστούγεννα σε Μέτσοβο, Νυμφαίο και Γρεβενά",
+"titles": {
+"el": "Χιονισμένα Χριστούγεννα σε Μέτσοβο, Νυμφαίο και Γρεβενά",
+"en": "White Christmas in Metsovo, Nymfaio and Grevena",
+"es": "Navidad blanca en Métsovo, Nymfeo y Grevená",
+"fr": "Noël blanc à Metsovo, Nymfaio et Grevena"
 }
 },
 "leyko-panta-kina": {
@@ -10576,14 +10839,14 @@
 },
 "mikrotsip-ipa-kina": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "Τσιπ: το Πεκίνο απειλεί με αντίποινα αν ο Τραμπ υπογράψει τον νόμο|42",
+"k": "Τσιπ: το Πεκίνο απειλεί με αντίποινα αν ο Τραμπ υπογράψει τον νόμο|43",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:29:00+02:00",
+"mod": "2026-12-25T22:37:00+02:00",
 "pub": "2026-12-23T06:30:00+02:00",
 "tags": [
 "Μικροτσίπ",
@@ -11111,14 +11374,14 @@
 },
 "nafplio-xalazi": {
 "c": "Καιρός",
-"k": "Ναύπλιο: ισχυρή χαλαζόπτωση ανήμερα των Χριστουγέννων|15",
+"k": "Ναύπλιο: ισχυρή χαλαζόπτωση ανήμερα των Χριστουγέννων|16",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:19:00+02:00",
+"mod": "2026-12-25T22:35:00+02:00",
 "pub": "2026-12-25T19:33:00+02:00",
 "tags": [
 "Ναύπλιο",
@@ -11643,6 +11906,30 @@
 "fr": "PAOK : nouvelle étape pour le stade de Toumba"
 }
 },
+"nea-yorki-datacenters": {
+"c": "Τεχνολογία & Επιστήμη",
+"k": "Νέα Υόρκη: παρατείνεται το πάγωμα νέων κέντρων δεδομένων έως το τέλος του 2027|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:12:00+02:00",
+"pub": "2026-12-25T22:12:00+02:00",
+"tags": [
+"Νέα Υόρκη",
+"Κέντρα δεδομένων",
+"ΗΠΑ"
+],
+"title": "Νέα Υόρκη: παρατείνεται το πάγωμα νέων κέντρων δεδομένων έως το τέλος του 2027",
+"titles": {
+"el": "Νέα Υόρκη: παρατείνεται το πάγωμα νέων κέντρων δεδομένων έως το τέλος του 2027",
+"en": "New York extends data centre moratorium to end of 2027",
+"es": "Nueva York prorroga la moratoria de centros de datos hasta finales de 2027",
+"fr": "New York prolonge le moratoire sur les centres de données jusqu'à fin 2027"
+}
+},
 "negreira-mpartselona": {
 "c": "Αθλητικά",
 "k": "Υπόθεση Νεγκρέιρα: ολοκληρώνεται η έρευνα για την Μπαρτσελόνα|1",
@@ -11811,14 +12098,14 @@
 },
 "nigiria-synostismos": {
 "c": "Κόσμος",
-"k": "Νιγηρία: τουλάχιστον 19 νεκροί από συνωστισμό σε αναμονή για τρόφιμα|11",
+"k": "Νιγηρία: τουλάχιστον 19 νεκροί από συνωστισμό σε αναμονή για τρόφιμα|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:38:00+02:00",
+"mod": "2026-12-25T22:24:00+02:00",
 "pub": "2026-12-25T17:07:00+02:00",
 "tags": [
 "Νιγηρία",
@@ -12524,7 +12811,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:52:00+02:00",
+"mod": "2026-12-25T22:42:00+02:00",
 "pub": "2026-12-24T19:16:00+02:00",
 "tags": [
 "Ολυμπιακός",
@@ -12785,14 +13072,14 @@
 },
 "oukrania-drones-kievo": {
 "c": "Κόσμος",
-"k": "Ουκρανία: λήγει απόψε η εκεχειρία, η Μόσχα απορρίπτει παράταση|60",
+"k": "Ουκρανία: έληξε η χριστουγεννιάτικη εκεχειρία, φόβοι για νέες επιθέσεις|60",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:16:00+02:00",
+"mod": "2026-12-25T23:31:00+02:00",
 "pub": "2026-12-23T04:04:00+02:00",
 "tags": [
 "Ουκρανία",
@@ -12801,12 +13088,12 @@
 "Ζαπορίζια",
 "Drones"
 ],
-"title": "Ουκρανία: λήγει απόψε η εκεχειρία, η Μόσχα απορρίπτει παράταση",
+"title": "Ουκρανία: έληξε η χριστουγεννιάτικη εκεχειρία, φόβοι για νέες επιθέσεις",
 "titles": {
-"el": "Ουκρανία: λήγει απόψε η εκεχειρία, η Μόσχα απορρίπτει παράταση",
-"en": "Ukraine: truce ends tonight as Moscow rejects an extension",
-"es": "Ucrania: la tregua acaba esta noche y Moscú rechaza prorrogarla",
-"fr": "Ukraine : la trêve s’achève ce soir, Moscou refuse de la prolonger"
+"el": "Ουκρανία: έληξε η χριστουγεννιάτικη εκεχειρία, φόβοι για νέες επιθέσεις",
+"en": "Ukraine: Christmas truce ends amid fears of renewed attacks",
+"es": "Ucrania: termina la tregua navideña y crece el temor a nuevos ataques",
+"fr": "Ukraine : la trêve de Noël a pris fin, craintes de nouvelles attaques"
 }
 },
 "oukrania-energeia-diafthora": {
@@ -12908,14 +13195,14 @@
 },
 "pakistan-al-jazeera": {
 "c": "Κόσμος",
-"k": "Πακιστάν: ανακλήθηκε η άδεια του Al Jazeera|5",
+"k": "Πακιστάν: ανακλήθηκε η άδεια του Al Jazeera|10",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:27:00+02:00",
+"mod": "2026-12-25T23:25:00+02:00",
 "pub": "2026-12-25T19:19:00+02:00",
 "tags": [
 "Πακιστάν",
@@ -13002,6 +13289,30 @@
 "fr": "Panathinaïkos : repas de Noël et vœux d’Obradovic"
 }
 },
+"panathinaikos-nanasi": {
+"c": "Αθλητικά",
+"k": "Παναθηναϊκός: στη λίστα των ονομάτων και ο Νάνασι|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:52:00+02:00",
+"pub": "2026-12-25T21:52:00+02:00",
+"tags": [
+"Παναθηναϊκός",
+"Νάνασι",
+"Μεταγραφές"
+],
+"title": "Παναθηναϊκός: στη λίστα των ονομάτων και ο Νάνασι",
+"titles": {
+"el": "Παναθηναϊκός: στη λίστα των ονομάτων και ο Νάνασι",
+"en": "Panathinaikos linked with Nanasi",
+"es": "El Panathinaikos, interesado en Nanasi",
+"fr": "Le Panathinaïkos s'intéresserait à Nanasi"
+}
+},
 "panathinaikos-neo-gipedo": {
 "c": "Αθλητικά",
 "k": "Παναθηναϊκός: εκδήλωση για το νέο γήπεδο στις 26 Ιανουαρίου|9",
@@ -13078,14 +13389,14 @@
 },
 "panathinaikos-secret-santa": {
 "c": "Αθλητικά",
-"k": "Παναθηναϊκός: παίκτες και προπονητές αντάλλαξαν δώρα για τα Χριστούγεννα|8",
+"k": "Παναθηναϊκός: παίκτες και προπονητές αντάλλαξαν δώρα για τα Χριστούγεννα|9",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:20:00+02:00",
+"mod": "2026-12-25T22:59:00+02:00",
 "pub": "2026-12-25T21:20:00+02:00",
 "tags": [
 "Παναθηναϊκός",
@@ -13195,16 +13506,41 @@
 "fr": "Pantelidis et Xylouris : la vie de deux chanteurs grecs au cinéma"
 }
 },
-"paok-entiage": {
+"paok-andreou": {
 "c": "Αθλητικά",
-"k": "ΠΑΟΚ: σκέψεις για άμεση αγορά του Σερίφ Εντιαγέ από τη Σαμσουνσπόρ|4",
+"k": "Ανδρέου: δημοσιεύματα για ενδιαφέρον από ΠΑΟΚ και Ολυμπιακό|2",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T20:31:00+02:00",
+"mod": "2026-12-25T22:53:00+02:00",
+"pub": "2026-12-25T22:53:00+02:00",
+"tags": [
+"ΠΑΟΚ",
+"Ολυμπιακός",
+"Παναγιώτης Ανδρέου",
+"Μεταγραφές"
+],
+"title": "Ανδρέου: δημοσιεύματα για ενδιαφέρον από ΠΑΟΚ και Ολυμπιακό",
+"titles": {
+"el": "Ανδρέου: δημοσιεύματα για ενδιαφέρον από ΠΑΟΚ και Ολυμπιακό",
+"en": "Andreou linked with PAOK and Olympiacos",
+"es": "Andreou, vinculado al PAOK y al Olympiacos",
+"fr": "Andreou associé au PAOK et à l'Olympiakos"
+}
+},
+"paok-entiage": {
+"c": "Αθλητικά",
+"k": "ΠΑΟΚ: σκέψεις για άμεση αγορά του Σερίφ Εντιαγέ από τη Σαμσουνσπόρ|5",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:08:00+02:00",
 "pub": "2026-12-25T20:31:00+02:00",
 "tags": [
 "ΠΑΟΚ",
@@ -13346,14 +13682,14 @@
 },
 "papas-xristougenna": {
 "c": "Κόσμος",
-"k": "Πάπας Λέων: έκκληση για αφύπνιση συνειδήσεων, αναφορές σε Ουκρανία, Γάζα και Σουδάν|37",
+"k": "Πάπας Λέων: έκκληση για αφύπνιση συνειδήσεων, αναφορές σε Ουκρανία, Γάζα και Σουδάν|38",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T18:10:00+02:00",
+"mod": "2026-12-25T21:55:00+02:00",
 "pub": "2026-12-25T03:34:00+02:00",
 "tags": [
 "Πάπας Λέων",
@@ -13444,14 +13780,14 @@
 },
 "paragouai-potami": {
 "c": "Κόσμος",
-"k": "Παραγουάη: τουλάχιστον 28 νεκροί από τις πλημμύρες, ρεκόρ για τον ποταμό|14",
+"k": "Παραγουάη: τουλάχιστον 28 νεκροί από τις πλημμύρες, ρεκόρ για τον ποταμό|16",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:19:00+02:00",
+"mod": "2026-12-25T22:15:00+02:00",
 "pub": "2026-12-25T19:20:00+02:00",
 "tags": [
 "Παραγουάη",
@@ -13950,14 +14286,14 @@
 },
 "perou-katolisthisi": {
 "c": "Κόσμος",
-"k": "Περού: στους 73 οι νεκροί από την κατολίσθηση λάσπης|23",
+"k": "Περού: στους 73 οι νεκροί από την κατολίσθηση λάσπης|25",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:10:00+02:00",
+"mod": "2026-12-25T23:24:00+02:00",
 "pub": "2026-12-23T15:51:00+02:00",
 "tags": [
 "Περού",
@@ -15549,14 +15885,14 @@
 },
 "segas-diakriseis-2026": {
 "c": "Αθλητικά",
-"k": "Στίβος: οι διεθνείς διακρίσεις των Ελλήνων το 2026|2",
+"k": "Στίβος: οι διεθνείς διακρίσεις των Ελλήνων το 2026|3",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:20:00+02:00",
+"mod": "2026-12-25T22:14:00+02:00",
 "pub": "2026-12-25T21:20:00+02:00",
 "tags": [
 "ΣΕΓΑΣ",
@@ -15671,14 +16007,14 @@
 },
 "servia-ergostasio-pyromachika": {
 "c": "Κόσμος",
-"k": "Σερβία: οι New York Times βλέπουν μήνυμα της Μόσχας πίσω από τις εκρήξεις|20",
+"k": "Σερβία: οι New York Times βλέπουν μήνυμα της Μόσχας πίσω από τις εκρήξεις|21",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:32:00+02:00",
+"mod": "2026-12-25T23:28:00+02:00",
 "pub": "2026-12-25T05:15:00+02:00",
 "tags": [
 "Σερβία",
@@ -16155,6 +16491,32 @@
 "en": "“My Home III”: applications open in January for loans of up to €230,000",
 "es": "«Mi casa III»: solicitudes en enero para préstamos de hasta 230.000 euros",
 "fr": "« Ma maison III » : demandes en janvier pour des prêts jusqu’à 230 000 euros"
+}
+},
+"spurs-knicks-gouempaniama": {
+"c": "Αθλητικά",
+"k": "NBA: νίκη των Σπερς στη Νέα Υόρκη με 41 πόντους του Γουεμπανιάμα|14",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T23:33:00+02:00",
+"pub": "2026-12-25T23:33:00+02:00",
+"tags": [
+"NBA",
+"Σαν Αντόνιο Σπερς",
+"Νιου Γιορκ Νικς",
+"Βίκτορ Γουεμπανιάμα",
+"Μπάσκετ"
+],
+"title": "NBA: νίκη των Σπερς στη Νέα Υόρκη με 41 πόντους του Γουεμπανιάμα",
+"titles": {
+"el": "NBA: νίκη των Σπερς στη Νέα Υόρκη με 41 πόντους του Γουεμπανιάμα",
+"en": "NBA: Wembanyama scores 41 as Spurs edge Knicks",
+"es": "NBA: Wembanyama anota 41 y los Spurs superan a los Knicks",
+"fr": "NBA : 41 points de Wembanyama, les Spurs battent les Knicks"
 }
 },
 "starlink-drones-oukrania": {
@@ -16743,14 +17105,14 @@
 },
 "tanker-jubail": {
 "c": "Κόσμος",
-"k": "Σαουδική Αραβία: βλήμα έπληξε δεξαμενόπλοιο ανοικτά του Αλ Τζουμπάιλ|7",
+"k": "Σαουδική Αραβία: βλήμα έπληξε δεξαμενόπλοιο ανοικτά του Αλ Τζουμπάιλ|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:25:00+02:00",
+"mod": "2026-12-25T22:36:00+02:00",
 "pub": "2026-12-25T19:27:00+02:00",
 "tags": [
 "Σαουδική Αραβία",
@@ -16818,14 +17180,14 @@
 },
 "teli-kykloforias-2027": {
 "c": "Οικονομία",
-"k": "Τέλη κυκλοφορίας 2027: πληρωμή χωρίς πρόστιμο έως τις 31/12|21",
+"k": "Τέλη κυκλοφορίας 2027: πληρωμή χωρίς πρόστιμο έως τις 31/12|23",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T15:42:00+02:00",
+"mod": "2026-12-25T23:00:00+02:00",
 "pub": "2026-12-25T04:00:00+02:00",
 "tags": [
 "Τέλη κυκλοφορίας",
@@ -17006,6 +17368,30 @@
 "en": "Thermi: woman, 52, arrested for driving the wrong way",
 "es": "Thermi: detenida una mujer de 52 años por conducir en sentido contrario",
 "fr": "Thermi : une femme de 52 ans arrêtée à contresens"
+}
+},
+"thesprotia-karta-prostimo": {
+"c": "Οικονομία",
+"k": "Θεσπρωτία: πρόστιμο 1.000 ευρώ για χρέωση 10 λεπτών σε πληρωμή με κάρτα|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:16:00+02:00",
+"pub": "2026-12-25T22:16:00+02:00",
+"tags": [
+"Θεσπρωτία",
+"Πληρωμές με κάρτα",
+"Πρόστιμα"
+],
+"title": "Θεσπρωτία: πρόστιμο 1.000 ευρώ για χρέωση 10 λεπτών σε πληρωμή με κάρτα",
+"titles": {
+"el": "Θεσπρωτία: πρόστιμο 1.000 ευρώ για χρέωση 10 λεπτών σε πληρωμή με κάρτα",
+"en": "Greece: €1,000 fine over a 10-cent card surcharge",
+"es": "Grecia: multa de 1.000 euros por cobrar 10 céntimos extra con tarjeta",
+"fr": "Grèce : 1 000 € d'amende pour 10 centimes facturés sur un paiement par carte"
 }
 },
 "thessaloniki-12-syllipseis": {
@@ -17549,7 +17935,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:31:00+02:00",
+"mod": "2026-12-25T22:44:00+02:00",
 "pub": "2026-12-24T11:26:00+02:00",
 "tags": [
 "Τουρκία",
@@ -17886,14 +18272,14 @@
 },
 "trikala-mylos-xotikon": {
 "c": "Ελλάδα",
-"k": "Τρίκαλα: πόλος έλξης ο Μύλος των Ξωτικών|2",
+"k": "Τρίκαλα: πόλος έλξης ο Μύλος των Ξωτικών|3",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:15:00+02:00",
+"mod": "2026-12-25T22:43:00+02:00",
 "pub": "2026-12-25T21:15:00+02:00",
 "tags": [
 "Τρίκαλα",
@@ -18048,14 +18434,14 @@
 },
 "trump-efxes-xristougenna": {
 "c": "Κόσμος",
-"k": "Τραμπ: ευχές για τα Χριστούγεννα με αιχμές για μετανάστευση και Δημοκρατικούς|5",
+"k": "Τραμπ: ευχές για τα Χριστούγεννα με αιχμές για μετανάστευση και Δημοκρατικούς|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:12:00+02:00",
+"mod": "2026-12-25T22:45:00+02:00",
 "pub": "2026-12-25T21:12:00+02:00",
 "tags": [
 "Τραμπ",
@@ -18069,6 +18455,30 @@
 "en": "Trump mixes Christmas wishes with attacks on immigration and Democrats",
 "es": "Trump mezcla felicitaciones navideñas y críticas a la inmigración y los demócratas",
 "fr": "Trump mêle vœux de Noël et critiques sur l’immigration et les démocrates"
+}
+},
+"tsant-mpoko-xaram": {
+"c": "Κόσμος",
+"k": "Τσαντ: νεκροί στρατιώτες σε μάχες με την Μπόκο Χαράμ|5",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T23:11:00+02:00",
+"pub": "2026-12-25T23:11:00+02:00",
+"tags": [
+"Τσαντ",
+"Μπόκο Χαράμ",
+"Νίγηρας"
+],
+"title": "Τσαντ: νεκροί στρατιώτες σε μάχες με την Μπόκο Χαράμ",
+"titles": {
+"el": "Τσαντ: νεκροί στρατιώτες σε μάχες με την Μπόκο Χαράμ",
+"en": "Chad: soldiers killed in clashes with Boko Haram",
+"es": "Chad: soldados muertos en combates con Boko Haram",
+"fr": "Tchad : des soldats tués dans des combats contre Boko Haram"
 }
 },
 "tsernikof-aionioi": {
@@ -18366,6 +18776,30 @@
 "fr": "Loterie grecque Joker : pas de gagnant du jackpot le 24 décembre"
 }
 },
+"tzounto-xionostivada": {
+"c": "Κόσμος",
+"k": "Γαλλία: πρωταθλητής του τζούντο έσωσε δύο σκιέρ από χιονοστιβάδα|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T23:12:00+02:00",
+"pub": "2026-12-25T23:12:00+02:00",
+"tags": [
+"Γαλλία",
+"Χιονοστιβάδα",
+"Τζούντο"
+],
+"title": "Γαλλία: πρωταθλητής του τζούντο έσωσε δύο σκιέρ από χιονοστιβάδα",
+"titles": {
+"el": "Γαλλία: πρωταθλητής του τζούντο έσωσε δύο σκιέρ από χιονοστιβάδα",
+"en": "France: judo champion rescues two skiers from avalanche",
+"es": "Francia: un campeón de judo salva a dos esquiadores de una avalancha",
+"fr": "France : un champion de judo sauve deux skieurs d'une avalanche"
+}
+},
 "uefa-telikoi-2027": {
 "c": "Αθλητικά",
 "k": "UEFA: το πρόγραμμα των τελικών του 2027|2",
@@ -18560,6 +18994,30 @@
 "fr": "La famille Vassilakis investit 78 millions d’euros à Rhodes"
 }
 },
+"vasilopoulos-parko-tritsi": {
+"c": "Πολιτισμός",
+"k": "Πάρκο Τρίτση: μετατίθεται για τις 5 Ιανουαρίου η συναυλία του Θ. Βασιλόπουλου|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T22:39:00+02:00",
+"pub": "2026-12-25T22:39:00+02:00",
+"tags": [
+"Θανάσης Βασιλόπουλος",
+"Πάρκο Τρίτση",
+"Συναυλία"
+],
+"title": "Πάρκο Τρίτση: μετατίθεται για τις 5 Ιανουαρίου η συναυλία του Θ. Βασιλόπουλου",
+"titles": {
+"el": "Πάρκο Τρίτση: μετατίθεται για τις 5 Ιανουαρίου η συναυλία του Θ. Βασιλόπουλου",
+"en": "Athens: Thanasis Vasilopoulos concert moved to 5 January",
+"es": "Atenas: el concierto de Thanasis Vasilopoulos pasa al 5 de enero",
+"fr": "Athènes : le concert de Thanasis Vasilopoulos reporté au 5 janvier"
+}
+},
 "velakia-van-gerwen": {
 "c": "Αθλητικά",
 "k": "Παγκόσμιο βελάκια: πέρασε ο φαν Γκέρβεν, έκπληξη με τέσσερα φαβορί|2",
@@ -18730,6 +19188,29 @@
 "en": "Venezuela: study estimates 34,800 deaths in June earthquakes",
 "es": "Venezuela: un estudio calcula 34.800 muertos en los terremotos de junio",
 "fr": "Venezuela : une étude estime à 34 800 les morts des séismes de juin"
+}
+},
+"venezouela-seismos-exi-mines": {
+"c": "Κόσμος",
+"k": "Βενεζουέλα: έξι μήνες μετά τον διπλό σεισμό, οι αναζητήσεις συνεχίζονται|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T21:09:00+02:00",
+"pub": "2026-12-25T21:09:00+02:00",
+"tags": [
+"Βενεζουέλα",
+"Σεισμός"
+],
+"title": "Βενεζουέλα: έξι μήνες μετά τον διπλό σεισμό, οι αναζητήσεις συνεχίζονται",
+"titles": {
+"el": "Βενεζουέλα: έξι μήνες μετά τον διπλό σεισμό, οι αναζητήσεις συνεχίζονται",
+"en": "Venezuela: searches go on six months after twin quakes",
+"es": "Venezuela: sigue la búsqueda seis meses después del doble terremoto",
+"fr": "Venezuela : les recherches continuent six mois après le double séisme"
 }
 },
 "venzini-eortes": {
@@ -19066,14 +19547,14 @@
 },
 "vrazilia-kafsonas": {
 "c": "Κόσμος",
-"k": "Βραζιλία: Χριστούγεννα με καύσωνα, πάνω από 4.000 άνθρωποι στα νοσοκομεία|3",
+"k": "Βραζιλία: Χριστούγεννα με καύσωνα, πάνω από 4.000 άνθρωποι στα νοσοκομεία|7",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:18:00+02:00",
+"mod": "2026-12-25T22:45:00+02:00",
 "pub": "2026-12-25T21:18:00+02:00",
 "tags": [
 "Βραζιλία",
@@ -19417,6 +19898,30 @@
 "en": "Attica governor Hardalias: holiday message on everyday giving",
 "es": "Hardaliás: mensaje navideño del gobernador del Ática",
 "fr": "Hardalias : message de fêtes du gouverneur de l’Attique"
+}
+},
+"xari-poter-seira": {
+"c": "Πολιτισμός",
+"k": "Χάρι Πότερ: διχασμένοι οι κριτικοί για τη νέα τηλεοπτική σειρά|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-25T23:20:00+02:00",
+"pub": "2026-12-25T23:20:00+02:00",
+"tags": [
+"Χάρι Πότερ",
+"Τηλεόραση",
+"Σειρές"
+],
+"title": "Χάρι Πότερ: διχασμένοι οι κριτικοί για τη νέα τηλεοπτική σειρά",
+"titles": {
+"el": "Χάρι Πότερ: διχασμένοι οι κριτικοί για τη νέα τηλεοπτική σειρά",
+"en": "Harry Potter: new TV series divides critics",
+"es": "Harry Potter: la nueva serie divide a la crítica",
+"fr": "Harry Potter : la nouvelle série divise la critique"
 }
 },
 "xasina-mpagklantes": {
@@ -19873,7 +20378,7 @@
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:17:00+02:00",
+"mod": "2026-12-25T23:00:00+02:00",
 "pub": "2026-12-23T06:27:00+02:00",
 "tags": [
 "Υποκλοπές",
