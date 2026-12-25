@@ -15,8 +15,8 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Άρειος Πάγος Αθήνα",
-  "q2": "Supreme Court of Greece Athens",
+  "q": "Άρειος Πάγος δικαστήριο",
+  "q2": "Supreme Civil and Criminal Court of Greece Athens",
   "q3": "courtroom"
  },
  "ypoklopes-kommata": {
@@ -28,11 +28,6 @@
   "q": "Starlink satellite dish Ukraine",
   "q2": "Starlink user terminal",
   "q3": "military drone Ukraine"
- },
- "euroleague-skai": {
-  "q": "Κλειστό ΟΑΚΑ αγώνας μπάσκετ",
-  "q2": "basketball arena Athens",
-  "q3": "television broadcast camera sports"
  },
  "dimitrokallis-symmachia-vouli": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -54,11 +49,6 @@
   "q2": "Aspropyrgos industrial area warehouses",
   "q3": "fire engine Hellenic Fire Service"
  },
- "pakistan-kideia-epithesi": {
-  "q": "Peshawar city street",
-  "q2": "Khyber Pakhtunkhwa city",
-  "q3": "Pakistan city street"
- },
  "handelsblatt-forologiko": {
   "q": "Υπουργείο Οικονομικών Αθήνα",
   "q2": "Ministry of Finance Greece Athens building",
@@ -77,7 +67,7 @@
  "olympiakos-aek-ntermpi": {
   "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
   "q2": "Karaiskakis Stadium Piraeus",
-  "q3": "football stadium night"
+  "q3": "football stadium night match"
  },
  "panionios": {
   "q": "Panionios",
@@ -124,25 +114,10 @@
   "q2": "snow covered highway United States",
   "q3": "snow storm street"
  },
- "nai-panathinaikos-ntoumpai": {
-  "q": "Coca-Cola Arena Dubai interior",
-  "q2": "Dubai indoor arena",
-  "q3": "basketball arena game"
- },
- "georgiadis-ypoklopes": {
-  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
- },
  "servia-ergostasio-pyromachika": {
   "q": "Barič Serbia",
   "q2": "Barič industrial zone Belgrade",
   "q3": "Belgrade skyline"
- },
- "belgio-f16-oukrania": {
-  "q": "Florennes Air Base",
-  "q2": "Belgian Air Component F-16",
-  "q3": "fighter jet runway"
  },
  "velopoulos-kriti-siopi": {
   "q": "Βουλή των Ελλήνων Ολομέλεια",
@@ -180,13 +155,18 @@
   "q3": "ballot box"
  },
  "teli-kykloforias-2027": {
-  "q": "κυκλοφορία αυτοκινήτων Αθήνα",
-  "q2": "Athens traffic cars",
-  "q3": "traffic jam cars city"
+  "q": "Κυκλοφορία αυτοκινήτων Αθήνα",
+  "q2": "Athens traffic cars street",
+  "q3": "cars traffic jam city"
  },
  "afstralia-leuka-xristougenna": {
-  "q": "Blue Mountains snow",
-  "q2": "snow New South Wales",
+  "q": "Sydney rain storm",
+  "q2": "snow Snowy Mountains Australia",
   "q3": "snow covered road winter"
+ },
+ "finlandia-katarripsi": {
+  "q": "Finnish Air Force air defence",
+  "q2": "Finland military air defence missile system",
+  "q3": "air defense radar"
  }
 }
