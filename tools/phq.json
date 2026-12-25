@@ -39,11 +39,6 @@
   "q2": "Aspropyrgos industrial area warehouses",
   "q3": "fire engine Hellenic Fire Service"
  },
- "handelsblatt-forologiko": {
-  "q": "Υπουργείο Οικονομικών Αθήνα",
-  "q2": "Ministry of Finance Greece Athens building",
-  "q3": "tax office documents"
- },
  "efka-dypa-pliromes-telos-2026": {
   "q": "ΕΦΚΑ Αθήνα κτίριο",
   "q2": "ATM machine euro",
@@ -150,14 +145,14 @@
   "q3": "navy frigate at sea"
  },
  "prokatavoli-forou-2027": {
-  "q": "Υπουργείο Οικονομικών Αθήνα",
-  "q2": "Ministry of Finance Athens Greece",
-  "q3": "tax documents calculator"
+  "q": "Εφορία Αθήνα ΔΟΥ",
+  "q2": "Greek tax office Athens",
+  "q3": "tax forms calculator"
  },
  "alkotest-eorton": {
-  "q": "Τροχαία Ελληνική Αστυνομία",
-  "q2": "Hellenic Police traffic patrol car",
-  "q3": "breathalyzer test"
+  "q": "Τροχαία Ελλάδα έλεγχος",
+  "q2": "Hellenic Police traffic checkpoint",
+  "q3": "police traffic checkpoint night"
  },
  "israil-diadiloseis": {
   "q": "Knesset building Jerusalem",
@@ -167,7 +162,7 @@
  "pasok-protasi-dyspistias": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
   "q2": "Hellenic Parliament plenary chamber",
-  "q3": "parliament chamber"
+  "q3": "Hellenic Parliament building Athens"
  },
  "nigiria-synostismos": {
   "q": "Calabar",
@@ -178,5 +173,25 @@
   "q": "data center San Francisco",
   "q2": "data center servers racks",
   "q3": "computer chip circuit board"
+ },
+ "pouerta-epistrofi": {
+  "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
+  "q2": "Karaiskakis Stadium Piraeus",
+  "q3": "football training pitch"
+ },
+ "olympiakos-metagrafika": {
+  "q": "Γήπεδο Καραϊσκάκη Πειραιάς",
+  "q2": "Karaiskakis Stadium exterior",
+  "q3": "football stadium night"
+ },
+ "strasvourgo-pyrkagia": {
+  "q": "Strasbourg Neudorf immeubles",
+  "q2": "Strasbourg apartment buildings",
+  "q3": "firefighters fire engine France"
+ },
+ "tsant-mpoko-xaram": {
+  "q": "Lac Tchad rive",
+  "q2": "Lake Chad shore village",
+  "q3": "Sahel desert landscape"
  }
 }
