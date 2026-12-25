@@ -1,107 +1,172 @@
 {
-"oukrania-drones-kievo": {
-"q": "Kyiv Independence Square",
-"q2": "Kyiv city winter",
-"q3": "Ukraine flag"
-},
-"spiti-mou-3": {
-"q": "πολυκατοικίες Αθήνα",
-"q2": "Athens apartment buildings",
-"q3": "residential apartment buildings Greece"
-},
-"dendias-metra": {
-"q": "Πεντάγωνο Χολαργού",
-"q2": "Hellenic Navy frigate Greece",
-"q3": "military barracks"
-},
-"eortastiko-orario": {
-"q": "Οδός Ερμού Αθήνα",
-"q2": "Ermou Street Athens shops",
-"q3": "shopping street Athens Greece"
-},
-"syriza-minytiria": {
-"q": "Άρειος Πάγος Αθήνα",
-"q2": "Areios Pagos courthouse Athens Greece",
-"q3": "Hellenic Parliament Athens"
-},
-"ypoklopes-kommata": {
-"q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-"q2": "Hellenic Parliament plenary session",
-"q3": "Syntagma Square Athens"
-},
-"starlink-drones-oukrania": {
-"q": "Starlink satellite dish Ukraine",
-"q2": "Starlink user terminal",
-"q3": "military drone Ukraine"
-},
-"euroleague-skai": {
-"q": "ΟΑΚΑ κλειστό γήπεδο μπάσκετ",
-"q2": "basketball arena Greece crowd",
-"q3": "television camera basketball game"
-},
-"dimitrokallis-symmachia-vouli": {
-"q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-"q2": "Hellenic Parliament plenary hall",
-"q3": "Hellenic Parliament Syntagma Square"
-},
-"tourkia-s400": {
-"q": "S-400 Triumf",
-"q2": "S-400 missile system launcher",
-"q3": "air defense missile system parade"
-},
-"gennimatas-maf": {
-"q": "Νοσοκομείο Γεννηματάς Αθήνα",
-"q2": "G. Gennimatas General Hospital Athens",
-"q3": "hospital intensive care unit beds"
-},
-"aspropyrgos-fotia-logistics": {
-"q": "Ασπρόπυργος βιομηχανική ζώνη",
-"q2": "Aspropyrgos industrial area warehouses",
-"q3": "fire engine Hellenic Fire Service"
-},
-"pakistan-kideia-epithesi": {
-"q": "Khyber Pakhtunkhwa mosque",
-"q2": "Pakistan funeral prayer crowd",
-"q3": "Pakistan police checkpoint"
-},
-"handelsblatt-forologiko": {
-"q": "Υπουργείο Οικονομικών Αθήνα",
-"q2": "Greek tax office Athens",
-"q3": "euro banknotes and coins"
-},
-"efka-dypa-pliromes-telos-2026": {
-"q": "ΕΦΚΑ Αθήνα κτίριο",
-"q2": "ATM machine euro",
-"q3": "euro banknotes wallet"
-},
-"paratasi-forologikon-plimmyres": {
-"q": "Υπουργείο Οικονομικών Αθήνα",
-"q2": "Ministry of Finance Greece building",
-"q3": "tax documents calculator"
-},
-"olympiakos-aek-ntermpi": {
-"q": "Γήπεδο Καραϊσκάκη",
-"q2": "Karaiskakis Stadium",
-"q3": "football stadium night"
-},
-"panionios": {
-"q": "Panionios",
-"q2": "Γήπεδο Νέας Σμύρνης",
-"q3": "Nea Smyrni stadium"
-},
-"livyi-xaftar-saddam": {
-"q": "Benghazi city",
-"q2": "Benghazi Libya street",
-"q3": "Libya military parade"
-},
-"pleusi-kalesma-psifodeltia": {
-"q": "Βουλή των Ελλήνων",
-"q2": "Hellenic Parliament Athens",
-"q3": "Greek election ballot papers"
-},
-"ypoklopes-diki": {
-"q": "Evelpidon",
-"q2": "Δικαστήρια Ευελπίδων",
-"q3": "Athens courthouse"
-}
+ "oukrania-drones-kievo": {
+  "q": "Kyiv Independence Square",
+  "q2": "Kyiv city winter",
+  "q3": "Ukraine flag"
+ },
+ "spiti-mou-3": {
+  "q": "πολυκατοικίες Αθήνα",
+  "q2": "Athens apartment buildings",
+  "q3": "residential apartment buildings Greece"
+ },
+ "eortastiko-orario": {
+  "q": "Οδός Ερμού Αθήνα",
+  "q2": "Ermou Street Athens shops",
+  "q3": "shopping street Athens Greece"
+ },
+ "syriza-minytiria": {
+  "q": "Άρειος Πάγος Αθήνα",
+  "q2": "Areios Pagos courthouse Athens Greece",
+  "q3": "Hellenic Parliament Athens"
+ },
+ "ypoklopes-kommata": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary session",
+  "q3": "Syntagma Square Athens"
+ },
+ "starlink-drones-oukrania": {
+  "q": "Starlink satellite dish Ukraine",
+  "q2": "Starlink user terminal",
+  "q3": "military drone Ukraine"
+ },
+ "euroleague-skai": {
+  "q": "Κλειστό ΟΑΚΑ αγώνας μπάσκετ",
+  "q2": "basketball arena Athens",
+  "q3": "television broadcast camera sports"
+ },
+ "dimitrokallis-symmachia-vouli": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Hellenic Parliament Syntagma Square"
+ },
+ "tourkia-s400": {
+  "q": "S-400 Triumf",
+  "q2": "S-400 missile system launcher",
+  "q3": "air defense missile system parade"
+ },
+ "gennimatas-maf": {
+  "q": "Νοσοκομείο Γεννηματάς Αθήνα",
+  "q2": "G. Gennimatas General Hospital Athens",
+  "q3": "hospital intensive care unit beds"
+ },
+ "aspropyrgos-fotia-logistics": {
+  "q": "Ασπρόπυργος βιομηχανική ζώνη",
+  "q2": "Aspropyrgos industrial area warehouses",
+  "q3": "fire engine Hellenic Fire Service"
+ },
+ "pakistan-kideia-epithesi": {
+  "q": "Khyber Pakhtunkhwa street",
+  "q2": "Peshawar city",
+  "q3": "Pakistan police checkpoint"
+ },
+ "handelsblatt-forologiko": {
+  "q": "Υπουργείο Οικονομικών Αθήνα",
+  "q2": "Greek tax office Athens",
+  "q3": "euro banknotes and coins"
+ },
+ "efka-dypa-pliromes-telos-2026": {
+  "q": "ΕΦΚΑ Αθήνα κτίριο",
+  "q2": "ATM machine euro",
+  "q3": "euro banknotes wallet"
+ },
+ "paratasi-forologikon-plimmyres": {
+  "q": "Υπουργείο Οικονομικών Αθήνα",
+  "q2": "Ministry of Finance Greece building",
+  "q3": "tax documents calculator"
+ },
+ "olympiakos-aek-ntermpi": {
+  "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
+  "q2": "Karaiskakis Stadium",
+  "q3": "football stadium night"
+ },
+ "panionios": {
+  "q": "Panionios",
+  "q2": "Γήπεδο Νέας Σμύρνης",
+  "q3": "Nea Smyrni stadium"
+ },
+ "livyi-xaftar-saddam": {
+  "q": "Benghazi city",
+  "q2": "Benghazi Libya street",
+  "q3": "Libya military parade"
+ },
+ "pleusi-kalesma-psifodeltia": {
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament Athens",
+  "q3": "Greek election ballot papers"
+ },
+ "ypoklopes-diki": {
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Athens courthouse",
+  "q3": "courtroom"
+ },
+ "clint-eastwood": {
+  "q": "Carmel-by-the-Sea",
+  "q2": "Hollywood Walk of Fame",
+  "q3": "cinema theater auditorium"
+ },
+ "eisenkot-trump": {
+  "q": "Knesset Jerusalem",
+  "q2": "Jerusalem old city",
+  "q3": "Jerusalem skyline"
+ },
+ "tsipras-ekloges": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "ballot box"
+ },
+ "dytiki-attiki-plimmyres": {
+  "q": "Μάνδρα Αττικής πλημμύρα",
+  "q2": "flooded road Greece",
+  "q3": "flooded street rain"
+ },
+ "ipa-kakokairia-xristougenna": {
+  "q": "snowstorm airport United States",
+  "q2": "snow covered highway United States",
+  "q3": "snow storm street"
+ },
+ "nai-panathinaikos-ntoumpai": {
+  "q": "Coca-Cola Arena Dubai interior",
+  "q2": "Dubai indoor arena",
+  "q3": "basketball arena game"
+ },
+ "georgiadis-ypoklopes": {
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament Athens",
+  "q3": "parliament chamber"
+ },
+ "servia-ergostasio-pyromachika": {
+  "q": "Barič Serbia",
+  "q2": "Belgrade outskirts industrial",
+  "q3": "factory explosion aftermath smoke"
+ },
+ "belgio-f16-oukrania": {
+  "q": "Belgian Air Component F-16",
+  "q2": "F-16 Fighting Falcon",
+  "q3": "fighter jet runway"
+ },
+ "irak-drone-kataib": {
+  "q": "Baghdad street",
+  "q2": "Iraq highway",
+  "q3": "military drone"
+ },
+ "velopoulos-kriti-siopi": {
+  "q": "Βουλή των Ελλήνων Ολομέλεια",
+  "q2": "Hellenic Parliament interior",
+  "q3": "parliament chamber"
+ },
+ "natsios-paraitisi": {
+  "q": "Μέγαρο Μαξίμου",
+  "q2": "Hellenic Parliament building",
+  "q3": "parliament building"
+ },
+ "mera25-varoufakis-diki": {
+  "q": "Δικαστήρια Ευελπίδων Αθήνα",
+  "q2": "Athens court complex",
+  "q3": "courtroom"
+ },
+ "tourkia-kaan-ptisi": {
+  "q": "TAI KAAN",
+  "q2": "Turkish Aerospace Industries Ankara",
+  "q3": "fighter jet flight"
+ }
 }
