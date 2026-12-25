@@ -1327,6 +1327,7 @@ start({});
 .otd p{margin:0;font-size:17px;line-height:1.5;max-width:62ch}
 .otd .od{position:absolute;right:22px;bottom:12px;display:flex;gap:6px}.otd .od i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)}.otd .od i.on{background:#fff}
 .grid .otd{grid-column:1/-1;margin:0}
+.pop .otd{grid-template-columns:1fr;gap:8px;padding:16px 16px 28px;min-height:0;margin:14px 0 0}.pop .otd h4{border:0;padding:0;flex-direction:row;justify-content:space-between;align-items:center}.pop .otd h4 b{font-size:15px}.pop .otd .oy{font-size:40px}.pop .otd p{font-size:15px}
 .otd button,.otd button:hover,.otd button:active,.otd button:focus{position:absolute;inset:0;background:none!important;border:0;box-shadow:none;outline:0;cursor:pointer;-webkit-tap-highlight-color:transparent}.otd button:focus-visible{outline:2px solid #fff;outline-offset:-4px;border-radius:14px}
 @media(max-width:860px){.otd{grid-template-columns:1fr;gap:8px;padding:18px 18px 30px;min-height:0}.otd h4{border:0;padding:0;flex-direction:row;justify-content:space-between;align-items:center}.otd h4 b{font-size:15px}.otd .oy{font-size:44px}.otd p{font-size:15.5px}}
 </style>
@@ -1517,7 +1518,7 @@ inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.d
  const draw=box=>{const it=D[k%D.length],l=lg(),h=H[l];const y=box.querySelector(".oy"),t=box.querySelector(".ot");y.classList.add("ofd");t.classList.add("ofd");
   setTimeout(()=>{y.textContent=it.y;t.innerHTML=`<span class="os${it.s==="gr"?"":" w"}">${it.s==="gr"?h[1]:h[2]}</span><p></p>`;t.querySelector("p").textContent=(it.L[l]||it.L.el);y.classList.remove("ofd");t.classList.remove("ofd");
    box.querySelectorAll(".od i").forEach((d,n)=>d.classList.toggle("on",n===k%D.length))},800)};
- function place(){if(!D)return;const lead=document.querySelector(".lead"),cs=[...document.querySelectorAll("#grid > article.card:not(.blind)")],anc=cs[5];if(!lead||lead.hidden||!lead.offsetParent||!lead.children.length||!anc){const o=document.querySelector(".otd");if(o)o.remove();return}if(anc.nextElementSibling&&anc.nextElementSibling.classList.contains("otd"))return;
+ function place(){if(!D)return;const lead=document.querySelector(".lead"),cs=[...document.querySelectorAll("#grid > article.card:not(.blind)")],anc=document.querySelector(".lead .pop .blind")||document.querySelector(".lead .pop .thermo")||cs[5];if(!lead||lead.hidden||!lead.offsetParent||!lead.children.length||!anc){const o=document.querySelector(".otd");if(o)o.remove();return}if(anc.nextElementSibling&&anc.nextElementSibling.classList.contains("otd"))return;
   const old=document.querySelector(".otd");if(old)old.remove();
   const l=lg(),dt=new Date().toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[l],{day:"numeric",month:"long",timeZone:"Europe/Athens"});
   const box=document.createElement("section");box.className="otd";box.setAttribute("aria-label",H[l][0]);
