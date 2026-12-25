@@ -4,20 +4,15 @@
   "q2": "Kyiv city winter",
   "q3": "Ukraine flag"
  },
- "spiti-mou-3": {
-  "q": "πολυκατοικίες Αθήνα",
-  "q2": "Athens apartment buildings",
-  "q3": "residential apartment buildings Greece"
- },
  "eortastiko-orario": {
   "q": "Οδός Ερμού Αθήνα",
   "q2": "Ermou Street Athens shops",
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Άρειος Πάγος δικαστήριο",
-  "q2": "Supreme Civil and Criminal Court of Greece Athens",
-  "q3": "courtroom"
+  "q": "Μέγαρο Αρείου Πάγου",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "ypoklopes-kommata": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -39,11 +34,6 @@
   "q2": "S-400 missile system launcher",
   "q3": "air defense missile system parade"
  },
- "gennimatas-maf": {
-  "q": "Νοσοκομείο Γεννηματάς Αθήνα",
-  "q2": "G. Gennimatas General Hospital Athens",
-  "q3": "hospital intensive care unit beds"
- },
  "aspropyrgos-fotia-logistics": {
   "q": "Ασπρόπυργος βιομηχανική ζώνη",
   "q2": "Aspropyrgos industrial area warehouses",
@@ -58,16 +48,6 @@
   "q": "ΕΦΚΑ Αθήνα κτίριο",
   "q2": "ATM machine euro",
   "q3": "euro banknotes wallet"
- },
- "paratasi-forologikon-plimmyres": {
-  "q": "Υπουργείο Οικονομικών Αθήνα",
-  "q2": "Ministry of Finance Greece building",
-  "q3": "tax documents calculator"
- },
- "olympiakos-aek-ntermpi": {
-  "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
-  "q2": "Karaiskakis Stadium Piraeus",
-  "q3": "football stadium night match"
  },
  "panionios": {
   "q": "Panionios",
@@ -160,13 +140,28 @@
   "q3": "cars traffic jam city"
  },
  "afstralia-leuka-xristougenna": {
-  "q": "Sydney rain storm",
-  "q2": "snow Snowy Mountains Australia",
-  "q3": "snow covered road winter"
+  "q": "Snowy Mountains snow",
+  "q2": "Sydney winter storm",
+  "q3": "snow covered mountain road"
  },
  "finlandia-katarripsi": {
   "q": "Finnish Air Force air defence",
   "q2": "Finland military air defence missile system",
   "q3": "air defense radar"
+ },
+ "dendias-minyma-xristougenna": {
+  "q": "Λιμάνι Κω",
+  "q2": "Kos harbour Greece",
+  "q3": "navy frigate at sea"
+ },
+ "prokatavoli-forou-2027": {
+  "q": "Υπουργείο Οικονομικών Αθήνα",
+  "q2": "Ministry of Finance Athens building",
+  "q3": "euro banknotes"
+ },
+ "alkotest-eorton": {
+  "q": "Τροχαία Αθήνα",
+  "q2": "Greek police traffic control",
+  "q3": "police checkpoint night"
  }
 }
