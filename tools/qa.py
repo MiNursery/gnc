@@ -1,0 +1,129 @@
+#!/usr/bin/env python3
+"""GNC ελεγκτής ποιότητας: ελέγχει news.json, headlines.json και onthisday.json
+με τους ίδιους κανόνες που χρησιμοποιεί η σελίδα. Τυπώνει JSON με τα ευρήματα.
+Χρήση: python3 tools/qa.py [φάκελος repo]"""
+import json, re, sys, os, datetime, collections
+
+R = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+J = lambda p: json.load(open(os.path.join(R, p), encoding="utf-8"))
+PARTIES = ['ΕΛΑΣ', 'Ελληνική Λύση', 'Ελπίδα για τη Δημοκρατία', 'ΚΚΕ', 'Κόμμα Σαμαρά', 'ΜέΡΑ25', 'Νέα Αριστερά', 'ΝΔ',
+           'Νίκη', 'ΠΑΣΟΚ', 'Πλεύση Ελευθερίας', 'ΣΥΡΙΖΑ', 'Συμμαχία Ελλήνων', 'Φωνή της Λογικής']
+CATS = {'Ελλάδα', 'Πολιτική', 'Οικονομία', 'Κόσμος', 'Αθλητικά', 'Πολιτισμός', 'Υγεία', 'Τεχνολογία & Επιστήμη', 'Καιρός', 'Lifestyle'}
+BADTXT = re.compile(r'undefined|NaN|\bnull\b|\{[nk]\}|\b1 (μέσα|πηγές|ανεξάρτητες)\b|  |\s[,.;·]|<[a-z/]')
+TONE = re.compile(r'(?<![^\W\d_])(σκάνδαλο-μαμούθ|ιστορική μεταρρύθμιση|επιτυχία της κυβέρνησης|σοκ|απίστευτ\w*|ντροπή|ξεφτίλ\w*|θρίλερ|χαμός|πανικός)(?![^\W\d_])', re.I)
+BADFR = re.compile(r'undefined|NaN|\bnull\b|\{[nk]\}|  |\s[,.]|<[a-z/]')
+
+def main():
+    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2)))
+    d = J('news.json'); I = d['items']; issues = []
+    add = lambda kind, msg, id=None, sev="fix": issues.append({"kind": kind, "id": id, "msg": msg, "sev": sev})
+
+    def tmin(t, year=now.year):
+        m = re.match(r'(\d{1,2})/(\d{1,2})(?:,\s*(\d{1,2}):(\d{2}))?', t or '')
+        if not m: return None
+        dd, mm = int(m[1]), int(m[2]); y = year - 1 if (mm == 12 and now.month == 1) else year
+        try: return datetime.datetime(y, mm, dd, int(m[3] or 12), int(m[4] or 0)).timestamp() / 60
+        except ValueError: return None
+
+    try:
+        up = datetime.datetime.fromisoformat(d['updated'])
+        age = (now - up).total_seconds() / 3600
+        if age > 2.6: add("stale", f"Το news.json ενημερώθηκε πριν από {age:.1f} ώρες", sev="alert")
+    except Exception: add("stale", "Άκυρο πεδίο updated", sev="alert")
+
+    vis = [i for i in I if not i.get('sens')]
+    last = max((tmin(i.get('t')) or 0) for i in I)
+    srcn = lambda i: len({s.get('n') for s in i.get('s') or []})
+    # recent outlets (same rule as the page): headlines in the last 12h / 24h
+    R12, R24 = {}, {}
+    try:
+        h = J('headlines.json'); its = h.get('items') or []
+        ts = [(x, tmin((x.get('time') or '').replace(' ', ', ', 1))) for x in its]
+        hl = max((t for _, t in ts if t), default=0)
+        for x, t in ts:
+            if not t: continue
+            u = (x.get('url') or '').split('?')[0]
+            if hl - t <= 24 * 60: R24.setdefault(u, x.get('src'))
+            if hl - t <= 12 * 60: R12.setdefault(u, x.get('src'))
+        col = datetime.datetime.fromisoformat(h['collected'])
+        if (now - col).total_seconds() / 3600 > 3: add("headlines", f"Οι τίτλοι RSS είναι παλιοί ({h['collected']})", sev="alert")
+    except Exception as e: add("headlines", f"headlines.json: {e}", sev="alert")
+    rc = lambda i, Rm: len({Rm[(s.get('u') or '').split('?')[0]] for s in i.get('s') or [] if (s.get('u') or '').split('?')[0] in Rm})
+
+    # structure and text
+    ids = collections.Counter(i['id'] for i in I)
+    for k, v in ids.items():
+        if v > 1: add("dup", "Διπλό id", k)
+    norm = lambda s: set(re.findall(r'[α-ωa-z0-9]{4,}', s.lower().translate(str.maketrans('άέήίόύώϊϋΐΰ', 'αεηιουωιυιυ'))))
+    T = [(i['id'], norm(i['L']['el']['title'])) for i in vis]
+    for a in range(len(T)):
+        for b in range(a + 1, len(T)):
+            x, y = T[a][1], T[b][1]
+            if x and y and len(x & y) / len(x | y) >= 0.6: add("dup", f"Πιθανό διπλό θέμα με {T[b][0]}", T[a][0])
+    for i in I:
+        L = i.get('L', {}); el = L.get('el', {})
+        if i.get('c') not in CATS: add("cat", f"Άκυρη κατηγορία {i.get('c')}", i['id'])
+        if len(el.get('title', '')) > 90: add("text", "Τίτλος πάνω από 90 χαρακτήρες", i['id'])
+        for f in ('title', 'sum'):
+            for lg in ('el', 'en', 'fr', 'es'):
+                txt = (L.get(lg) or {}).get(f) or ''
+                m = (BADFR if lg == 'fr' else BADTXT).search(txt)
+                if m: add("text", f"{lg}.{f}: «{txt[max(0, m.start()-25):m.end()+25]}»", i['id'])
+        for f in ('title', 'sum'):
+            m = TONE.search(el.get(f, ''))
+            if m: add("tone", f"Πιθανός μη ουδέτερος τόνος: «{m.group(0)}» στο {f}", i['id'], "check")
+        if not i.get('sens'):
+            for lg in ('en', 'fr', 'es'):
+                if not (L.get(lg) or {}).get('title'): add("lang", f"Λείπει μετάφραση {lg}", i['id'])
+            if len(el.get('facts') or []) < 2 or len(el.get('views') or []) < 1: add("360", "Ελλιπές GNC 360°", i['id'])
+            if not all((i.get(k) or '').strip() for k in ('q', 'q2', 'q3')): add("q", "Λείπουν λέξεις φωτογραφίας", i['id'])
+        if i.get('brk') and (i.get('sens') or i.get('brief')): add("brk", "brk μαζί με sens/brief", i['id'])
+        if i.get('lead'): add("lead", "Χειροκίνητο θέμα της ημέρας (lead) — ισχύει μόνο τη μέρα του fs", i['id'], "info")
+        t = tmin(i.get('t'))
+        if t and t - last > 1: add("time", "Ώρα στο μέλλον", i['id'])
+        ptags = set(i.get('tags') or []) & set(PARTIES)
+        exempt = bool(ptags) or 'Πανιώνιος' in (i.get('tags') or []) or i['id'].startswith('psifoforia-')
+        if t and last - t > 30 * 60 and not exempt: add("old", f"Θέμα παλαιότερο των 30 ωρών ({i.get('t')})", i['id'])
+
+    # politics balance
+    k = {p: sum(p in (i.get('tags') or []) for i in vis) for p in PARTIES}
+    for p, n in k.items():
+        if n == 0: add("party", f"Το κόμμα «{p}» δεν έχει κανένα θέμα")
+    pt = [i for i in vis if set(i.get('tags') or []) & set(PARTIES)]
+    nd = sum(set(i['tags']) & set(PARTIES) == {'ΝΔ'} for i in pt)
+    if pt and nd / len(pt) > 0.4: add("party", f"«Μόνο ΝΔ» {nd}/{len(pt)} > 40%")
+    main_ = [i for i in vis if not i.get('brief')]
+    cc = collections.Counter(i['c'] for i in main_)
+    if cc['Lifestyle'] < 3: add("mix", f"Lifestyle: μόνο {cc['Lifestyle']} κύρια θέματα (στόχος 3–6)")
+    if cc['Καιρός'] < 1: add("mix", "Δεν υπάρχει θέμα Καιρού")
+    if len([i for i in I if not i.get('brief')]) > 70: add("mix", "Πάνω από 70 κύρια θέματα")
+    if not any('Πανιώνιος' in (i.get('tags') or []) for i in vis): add("mix", "Δεν υπάρχει θέμα Πανιωνίου")
+
+    # what the home page will show (same rules as index.html)
+    ok = lambda i: not i.get('sens') and i['c'] not in ('Καιρός', 'Lifestyle')
+    day = None
+    for win in (6 * 60, 12 * 60, 24 * 60):
+        c = [i for i in vis if ok(i) and (tmin(i.get('t')) or 0) >= last - win]
+        if c: day = max(c, key=lambda i: (rc(i, R12), i.get('h', 0))); break
+    th = sorted([i for i in vis if not i.get('brief') and not i.get('pin') and (tmin(i.get('t')) or 0) >= last - 24 * 60 and rc(i, R24) > 0],
+                key=lambda i: (-rc(i, R24), -i.get('h', 0)))[:5]
+    bl = [i for i in vis if not i.get('pin') and i['c'] not in ('Καιρός', 'Lifestyle') and (tmin(i.get('t')) or 0) >= last - 12 * 60 and 1 <= srcn(i) <= 3 and i.get('h', 0) >= 20]
+    bl.sort(key=lambda i: (bool(i.get('brief')), -i.get('h', 0)))
+    home = {"day": day and [day['id'], day['L']['el']['title'], rc(day, R12)],
+            "thermo": [[i['id'], rc(i, R24)] for i in th],
+            "blind": bl and [bl[0]['id'], bl[0]['L']['el']['title'], srcn(bl[0])]}
+    if day and rc(day, R12) == 0: add("home", "Το θέμα της ημέρας δεν έχει κανένα μέσο τις τελευταίες 12 ώρες", day['id'])
+    if len(th) < 3: add("home", "Το θερμόμετρο έχει λιγότερα από 3 θέματα")
+
+    # on this day
+    try:
+        o = J('onthisday.json'); today = now.strftime('%m-%d')
+        if o.get('date') != today and (o.get('next') or {}).get('date') != today:
+            add("otd", f"«Σαν σήμερα» για {o.get('date')} αντί για {today}", sev="alert")
+        if len(o.get('items') or []) < 5: add("otd", "«Σαν σήμερα» με λιγότερα από 5 γεγονότα")
+    except Exception as e: add("otd", f"onthisday.json: {e}", sev="alert")
+
+    print(json.dumps({"at": now.isoformat(timespec='minutes'), "items": len(I), "main": len(main_), "parties": k,
+                      "home": home, "issues": issues}, ensure_ascii=False, indent=1))
+
+main()
