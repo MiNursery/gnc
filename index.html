@@ -790,7 +790,7 @@ async function copyText(s){try{await navigator.clipboard.writeText(s);return tru
 
 /* ---------- the day in 1 minute: ticker ---------- */
 let tickPaused=false;
-const nSites=n=>indep(n.s);
+const nSites=n=>TH12&&TH12[n.id]!=null?TH12[n.id]:indep(n.s);
 const tmin=n=>{const m=String(n.t||"").match(/(\d{1,2})\/(\d{1,2})(?:,\s*(\d{1,2}):(\d{2}))?/);if(!m)return 0;const now=new Date();let y=now.getFullYear();if(+m[2]===12&&now.getMonth()===0)y--;return new Date(y,+m[2]-1,+m[1],m[3]?+m[3]:12,m[4]?+m[4]:0).getTime()/60000};
 const dayStory=vis=>{const last=Math.max(0,...vis.map(tmin));const _td=(()=>{const x=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Athens"}));return String(x.getDate()).padStart(2,"0")+"/"+String(x.getMonth()+1).padStart(2,"0")})();const forced=vis.find(n=>n.lead&&n.fs===_td&&!n.sens&&n.c!=="Καιρός"&&last-tmin(n)<=12*60);if(forced)return forced;
   const ok=n=>!n.sens&&n.c!=="Καιρός"&&n.c!=="Lifestyle";
@@ -802,7 +802,7 @@ function renderDay(vis){
   const last=Math.max(0,...vis.map(tmin)),now=new Date(),fsAge=n=>{const m=String(n.fs||"").match(/(\d{1,2})\/(\d{1,2})/);if(!m)return 0;let d=new Date(now.getFullYear(),+m[2]-1,+m[1]);if(d-now>40*864e5)d=new Date(now.getFullYear()-1,+m[2]-1,+m[1]);return Math.max(0,Math.floor((new Date(now.getFullYear(),now.getMonth(),now.getDate())-d)/864e5))};
   /* «Η μέρα σε 1 λεπτό»: προτεραιότητα στα σημερινά και πρόσφατα θέματα, όχι μόνο στα πιο «μεγάλα» */
   const tsc=n=>n.h+Math.min(indep(n.s),20)*3-fsAge(n)*30-Math.max(0,last-tmin(n))/60*3;
-  const ds=dayStory(vis);const top=[...(ds?[ds]:[]),...vis.filter(n=>!n.sens&&n!==ds).sort((a,b)=>tsc(b)-tsc(a))].slice(0,8);
+  setTimeout(loadTh24,0);const ds=dayStory(vis);const top=[...(ds?[ds]:[]),...vis.filter(n=>!n.sens&&n!==ds).sort((a,b)=>tsc(b)-tsc(a))].slice(0,8);
   const sep=`<span class="tsep" aria-hidden="true">GNC<i></i></span>`;
   const run=top.map(n=>`<a href="#s-${esc(n.id)}"><small>${esc(catName(n.c))}</small>${esc(n.V.title)}</a>`).join(sep)+sep;
   const chars=top.reduce((s,n)=>s+n.V.title.length+12,0);
@@ -863,14 +863,14 @@ const FX=/αυτοκτον|αυτοχειρ|ανηλικ|βιασ[μτε]|κακ
 const FI=new Set(["Διεθνή μέσα","Αθλητικά – διεθνή"]);
 const plain=t=>String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 let feed=null,feedAt=0,feedCol="",fg="",fq="",fn=50;
-let TH24=null,th24At=0,th24Busy=false;
+let TH24=null,TH12=null,th24At=0,th24Busy=false;
 async function loadTh24(){if(th24Busy||(TH24&&Date.now()-th24At<5*60e3))return;th24Busy=true;
   try{const j=await(await fetch("headlines.json?ts="+Math.floor(Date.now()/3e5))).json();const col=String(j.collected||""),cy=+col.slice(0,4),cm=+col.slice(5,7);
     const ms=t=>{const m=/^(\d\d)\/(\d\d) (\d\d):(\d\d)/.exec(t||"");if(!m)return null;const mo=+m[2];return Date.UTC(mo>cm?cy-1:cy,mo-1,+m[1],+m[3],+m[4])};
     const all=(j.items||[]).map(x=>({u:String(x.url||"").split("?")[0],s:x.src,t:ms(x.time)})).filter(x=>x.t);const last=Math.max(0,...all.map(x=>x.t)),R=new Map();
-    all.forEach(x=>{if(last-x.t<=24*3600e3&&!R.has(x.u))R.set(x.u,x.s)});
-    const m={};(window.gncData||[]).forEach(n=>{const o=new Set();(n.s||[]).forEach(x=>{const v=R.get(String(x.u||"").split("?")[0]);if(v)o.add(v)});m[n.id]=o.size});
-    TH24=m;th24At=Date.now();if(!location.hash||location.hash==="#")render()}catch(e){}finally{th24Busy=false}}
+    const R12=new Map();all.forEach(x=>{if(last-x.t<=24*3600e3&&!R.has(x.u))R.set(x.u,x.s);if(last-x.t<=12*3600e3&&!R12.has(x.u))R12.set(x.u,x.s)});
+    const m={},m12={};(window.gncData||[]).forEach(n=>{const o=new Set(),o12=new Set();(n.s||[]).forEach(x=>{const k=String(x.u||"").split("?")[0],v=R.get(k),v2=R12.get(k);if(v)o.add(v);if(v2)o12.add(v2)});m[n.id]=o.size;m12[n.id]=o12.size});
+    TH24=m;TH12=m12;th24At=Date.now();if(!location.hash||location.hash==="#")render()}catch(e){}finally{th24Busy=false}}
 async function loadFeed(){
   if(feed&&Date.now()-feedAt<5*60e3)return;
   try{const j=await(await fetch("headlines.json?ts="+Math.floor(Date.now()/3e5))).json();
