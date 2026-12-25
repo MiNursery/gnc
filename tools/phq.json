@@ -10,9 +10,9 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Μέγαρο Αρείου Πάγου",
-  "q2": "Hellenic Parliament building Athens",
-  "q3": "parliament chamber"
+  "q": "Άρειος Πάγος Αθήνα κτίριο",
+  "q2": "Supreme Civil and Criminal Court of Greece building",
+  "q3": "courtroom"
  },
  "ypoklopes-kommata": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -140,9 +140,9 @@
   "q3": "cars traffic jam city"
  },
  "afstralia-leuka-xristougenna": {
-  "q": "Snowy Mountains snow",
-  "q2": "Sydney winter storm",
-  "q3": "snow covered mountain road"
+  "q": "Blue Mountains snow New South Wales",
+  "q2": "Sydney storm rain street",
+  "q3": "snow covered eucalyptus trees"
  },
  "finlandia-katarripsi": {
   "q": "Finnish Air Force air defence",
@@ -155,13 +155,33 @@
   "q3": "navy frigate at sea"
  },
  "prokatavoli-forou-2027": {
-  "q": "Υπουργείο Οικονομικών Αθήνα",
-  "q2": "Ministry of Finance Athens building",
-  "q3": "euro banknotes"
+  "q": "Οδός Πανεπιστημίου Αθήνα",
+  "q2": "Athens city center office buildings",
+  "q3": "euro banknotes coins"
  },
  "alkotest-eorton": {
-  "q": "Τροχαία Αθήνα",
-  "q2": "Greek police traffic control",
-  "q3": "police checkpoint night"
+  "q": "Τροχαία Ελληνική Αστυνομία",
+  "q2": "Hellenic Police traffic patrol car",
+  "q3": "police traffic checkpoint road"
+ },
+ "israil-diadiloseis": {
+  "q": "Knesset building Jerusalem",
+  "q2": "Jerusalem street night",
+  "q3": "street protest crowd night"
+ },
+ "pasok-protasi-dyspistias": {
+  "q": "Βουλή των Ελλήνων Ολομέλεια",
+  "q2": "Hellenic Parliament Syntagma night",
+  "q3": "parliament chamber seats"
+ },
+ "nigiria-synostismos": {
+  "q": "Nigeria market crowd",
+  "q2": "Lagos street crowd",
+  "q3": "food distribution queue"
+ },
+ "openai-ai-agents-gamos": {
+  "q": "data center San Francisco",
+  "q2": "data center servers racks",
+  "q3": "computer chip circuit board"
  }
 }
