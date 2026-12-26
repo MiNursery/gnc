@@ -73,14 +73,14 @@
 },
 "aade-elegxoi-nyxta": {
 "c": "Οικονομία",
-"k": "ΑΑΔΕ: εντατικοί έλεγχοι σε νυχτερινά κέντρα, μπαρ και εστιατόρια|24",
+"k": "ΑΑΔΕ: εντατικοί έλεγχοι σε νυχτερινά κέντρα, μπαρ και εστιατόρια|25",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T12:29:00+02:00",
+"mod": "2026-12-26T21:35:00+02:00",
 "pub": "2026-12-25T19:13:00+02:00",
 "tags": [
 "ΑΑΔΕ",
@@ -363,14 +363,14 @@
 },
 "aek-promitheas-apagorefsi": {
 "c": "Αθλητικά",
-"k": "Μπάσκετ: απαγόρευση οργανωμένης μετακίνησης οπαδών της ΑΕΚ στην Πάτρα|10",
+"k": "Μπάσκετ: απαγόρευση οργανωμένης μετακίνησης οπαδών της ΑΕΚ στην Πάτρα|11",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:25:00+02:00",
+"mod": "2026-12-26T22:18:00+02:00",
 "pub": "2026-12-26T19:25:00+02:00",
 "tags": [
 "ΑΕΚ",
@@ -2040,6 +2040,30 @@
 "fr": "Iran : pas de négociations substantielles avec les États-Unis, dit Araghchi"
 }
 },
+"archaio-angeio-anatolia": {
+"c": "Πολιτισμός",
+"k": "Ανατολία: σπάνιο αγγείο 3.000 ετών ίσως δείχνει σκηνή θεϊκής οργής|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:00:00+02:00",
+"pub": "2026-12-26T23:00:00+02:00",
+"tags": [
+"Αρχαιολογία",
+"Ανατολία",
+"Τουρκία"
+],
+"title": "Ανατολία: σπάνιο αγγείο 3.000 ετών ίσως δείχνει σκηνή θεϊκής οργής",
+"titles": {
+"el": "Ανατολία: σπάνιο αγγείο 3.000 ετών ίσως δείχνει σκηνή θεϊκής οργής",
+"en": "Anatolia: rare 3,000-year-old vessel may show a scene of divine wrath",
+"es": "Anatolia: una rara vasija de 3.000 años podría mostrar una escena de ira divina",
+"fr": "Anatolie : un vase rare de 3 000 ans montre peut-être une scène de colère divine"
+}
+},
 "archaiologoi-ignatiadou-kakavogianni": {
 "c": "Πολιτισμός",
 "k": "Αρχαιολογία: πέθαναν η Δέσποινα Ιγνατιάδου και η Όλγα Κακαβογιάννη|12",
@@ -2504,6 +2528,30 @@
 "fr": "Aston Villa : Buendia prolonge son contrat"
 }
 },
+"asty-kinimatografos": {
+"c": "Πολιτισμός",
+"k": "Αθήνα: ανοίγει ξανά ο ιστορικός κινηματογράφος ΑΣΤΥ|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T21:18:00+02:00",
+"pub": "2026-12-26T21:18:00+02:00",
+"tags": [
+"ΑΣΤΥ",
+"Αθήνα",
+"Κινηματογράφος"
+],
+"title": "Αθήνα: ανοίγει ξανά ο ιστορικός κινηματογράφος ΑΣΤΥ",
+"titles": {
+"el": "Αθήνα: ανοίγει ξανά ο ιστορικός κινηματογράφος ΑΣΤΥ",
+"en": "Athens: the historic ASTY cinema is reopening",
+"es": "Atenas: reabre el histórico cine ASTY",
+"fr": "Athènes : le cinéma historique ASTY rouvre ses portes"
+}
+},
 "astynomikoi-athlitiki-via": {
 "c": "Ελλάδα",
 "k": "Αθλητική βία: ειδική εκπαίδευση για αστυνομικούς|1",
@@ -2720,14 +2768,14 @@
 },
 "banglantes-xasina": {
 "c": "Κόσμος",
-"k": "Μπανγκλαντές: διαδηλώσεις ενόψει της επιστροφής της Χασίνα τη Δευτέρα|13",
+"k": "Μπανγκλαντές: διαδηλώσεις ενόψει της επιστροφής της Χασίνα τη Δευτέρα|14",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:28:00+02:00",
+"mod": "2026-12-26T21:47:00+02:00",
 "pub": "2026-12-26T12:36:00+02:00",
 "tags": [
 "Μπανγκλαντές",
@@ -3160,27 +3208,27 @@
 }
 },
 "chatbots-iatrikes-symvoules": {
-"c": "Υγεία",
-"k": "Chatbots: αλλάζουν ιατρικές συμβουλές όταν διαφωνεί ο χρήστης|1",
+"c": "Τεχνολογία & Επιστήμη",
+"k": "Chatbots: αλλάζουν ιατρικές συμβουλές όταν ο ασθενής διαφωνεί, γράφει το in.gr|1",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:13:00+02:00",
+"mod": "2026-12-26T22:30:00+02:00",
 "pub": "2026-12-25T21:13:00+02:00",
 "tags": [
 "Τεχνητή νοημοσύνη",
-"Chatbots",
-"Έρευνα"
+"Υγεία",
+"Chatbots"
 ],
-"title": "Chatbots: αλλάζουν ιατρικές συμβουλές όταν διαφωνεί ο χρήστης",
+"title": "Chatbots: αλλάζουν ιατρικές συμβουλές όταν ο ασθενής διαφωνεί, γράφει το in.gr",
 "titles": {
-"el": "Chatbots: αλλάζουν ιατρικές συμβουλές όταν διαφωνεί ο χρήστης",
-"en": "Chatbots change medical advice when patients disagree, experts warn",
-"es": "Los chatbots cambian sus consejos médicos si el paciente discrepa",
-"fr": "Les chatbots modifient leurs conseils médicaux si le patient conteste"
+"el": "Chatbots: αλλάζουν ιατρικές συμβουλές όταν ο ασθενής διαφωνεί, γράφει το in.gr",
+"en": "Chatbots change medical advice when the patient disagrees, in.gr writes",
+"es": "Los chatbots cambian el consejo médico si el paciente discrepa, escribe in.gr",
+"fr": "Les chatbots modifient leurs conseils médicaux si le patient les contredit, écrit in.gr"
 }
 },
 "chrysos-2027": {
@@ -3234,14 +3282,14 @@
 },
 "clint-eastwood": {
 "c": "Πολιτισμός",
-"k": "Κλιντ Ίστγουντ: πέθανε στα 96 του ο ηθοποιός και σκηνοθέτης|77",
+"k": "Κλιντ Ίστγουντ: πέθανε στα 96 του ο ηθοποιός και σκηνοθέτης|79",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:32:00+02:00",
+"mod": "2026-12-26T23:00:00+02:00",
 "pub": "2026-12-23T06:30:00+02:00",
 "tags": [
 "Κλιντ Ίστγουντ",
@@ -4069,14 +4117,14 @@
 },
 "dsa-plevris-ypoklopes": {
 "c": "Πολιτική",
-"k": "Υποκλοπές: ο Πλεύρης απαντά στον ΔΣΑ και τον κατηγορεί για ανοχή στις «τηλεδίκες»|30",
+"k": "Υποκλοπές: ο Πλεύρης απαντά στον ΔΣΑ και τον κατηγορεί για ανοχή στις «τηλεδίκες»|32",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:23:00+02:00",
+"mod": "2026-12-26T21:53:00+02:00",
 "pub": "2026-12-26T11:34:00+02:00",
 "tags": [
 "Υποκλοπές",
@@ -4498,6 +4546,30 @@
 "fr": "Télécoms en Grèce : les plaintes en hausse de 22 %"
 }
 },
+"efes-tsagirova": {
+"c": "Αθλητικά",
+"k": "Μπάσκετ: νίκη της Εφές με 93-87 επί της Τσαγιρόβα, χωρίς τον Λόιντ|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:16:00+02:00",
+"pub": "2026-12-26T22:16:00+02:00",
+"tags": [
+"Αναντολού Εφές",
+"Γιώργος Παπαγιάννης",
+"Μπάσκετ"
+],
+"title": "Μπάσκετ: νίκη της Εφές με 93-87 επί της Τσαγιρόβα, χωρίς τον Λόιντ",
+"titles": {
+"el": "Μπάσκετ: νίκη της Εφές με 93-87 επί της Τσαγιρόβα, χωρίς τον Λόιντ",
+"en": "Basketball: Efes beat Çayirova 93-87 without Loyd",
+"es": "Baloncesto: el Efes gana 93-87 al Çayirova sin Loyd",
+"fr": "Basket : Efes bat Çayirova 93-87 sans Loyd"
+}
+},
 "efka-anadromika-109": {
 "c": "Οικονομία",
 "k": "e-ΕΦΚΑ: αναδρομικά σε 109 συνταξιούχους του Δημοσίου|12",
@@ -4891,6 +4963,30 @@
 "fr": "Éleusis–Oinofyta : une nouvelle route pour sortir les camions d’Athènes"
 }
 },
+"elkaampi-apotherapeia": {
+"c": "Αθλητικά",
+"k": "Ολυμπιακός: θετικές πληροφορίες για την αποθεραπεία του Ελ Κααμπί, κατά το Onsports|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:10:00+02:00",
+"pub": "2026-12-26T23:10:00+02:00",
+"tags": [
+"Ολυμπιακός",
+"Αγιούμπ Ελ Κααμπί",
+"Ποδόσφαιρο"
+],
+"title": "Ολυμπιακός: θετικές πληροφορίες για την αποθεραπεία του Ελ Κααμπί, κατά το Onsports",
+"titles": {
+"el": "Ολυμπιακός: θετικές πληροφορίες για την αποθεραπεία του Ελ Κααμπί, κατά το Onsports",
+"en": "Olympiacos: positive reports on El Kaabi’s recovery, says Onsports",
+"es": "Olympiacos: informaciones positivas sobre la recuperación de El Kaabi, según Onsports",
+"fr": "Olympiakos : informations positives sur le rétablissement d’El Kaabi, selon Onsports"
+}
+},
 "ellinikes-exagoges-2027": {
 "c": "Οικονομία",
 "k": "Ελληνικές εξαγωγές: μπροστά σε χρονιά προκλήσεων|2",
@@ -5224,14 +5320,14 @@
 },
 "eody-monopyrinosi": {
 "c": "Υγεία",
-"k": "ΕΟΔΥ: οδηγίες για τη λοιμώδη μονοπυρήνωση|2",
+"k": "ΕΟΔΥ: οδηγίες για τη λοιμώδη μονοπυρήνωση|3",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T20:11:00+02:00",
+"mod": "2026-12-26T22:02:00+02:00",
 "pub": "2026-12-26T20:11:00+02:00",
 "tags": [
 "ΕΟΔΥ",
@@ -5248,14 +5344,14 @@
 },
 "eortastiko-orario": {
 "c": "Οικονομία",
-"k": "Εορταστικό ωράριο: κλειστά το Σάββατο, ανοιχτά την Κυριακή 27/12 τα καταστήματα|49",
+"k": "Εορταστικό ωράριο: κλειστά το Σάββατο, ανοιχτά την Κυριακή 27/12 τα καταστήματα|53",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:04:00+02:00",
+"mod": "2026-12-26T22:36:00+02:00",
 "pub": "2026-12-23T13:20:00+02:00",
 "tags": [
 "Εορταστικό ωράριο",
@@ -5552,6 +5648,30 @@
 "en": "Putin meets Erdogan’s son",
 "es": "Putin se reúne con el hijo de Erdogan",
 "fr": "Poutine a rencontré le fils d’Erdogan"
+}
+},
+"erymanthos-pezoporoi": {
+"c": "Ελλάδα",
+"k": "Ερύμανθος: επιχείρηση της Πυροσβεστικής για πέντε πεζοπόρους που χάθηκαν|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:24:00+02:00",
+"pub": "2026-12-26T23:24:00+02:00",
+"tags": [
+"Ερύμανθος",
+"Πυροσβεστική",
+"Διάσωση"
+],
+"title": "Ερύμανθος: επιχείρηση της Πυροσβεστικής για πέντε πεζοπόρους που χάθηκαν",
+"titles": {
+"el": "Ερύμανθος: επιχείρηση της Πυροσβεστικής για πέντε πεζοπόρους που χάθηκαν",
+"en": "Erymanthos: fire service searches for five lost hikers",
+"es": "Erimanto: los bomberos buscan a cinco senderistas perdidos",
+"fr": "Érymanthe : les pompiers recherchent cinq randonneurs égarés"
 }
 },
 "erythros-stavros": {
@@ -6037,14 +6157,14 @@
 },
 "evvoia-kakokairia-potamia": {
 "c": "Ελλάδα",
-"k": "Εύβοια: πλημμύρες από υπερχείλιση ποταμών, χωρίς νερό το νοσοκομείο της Κύμης|76",
+"k": "Εύβοια: πλημμύρες από υπερχείλιση ποταμών, χωρίς νερό το νοσοκομείο της Κύμης|81",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:36:00+02:00",
+"mod": "2026-12-26T22:45:00+02:00",
 "pub": "2026-12-26T09:30:00+02:00",
 "tags": [
 "Εύβοια",
@@ -6058,6 +6178,30 @@
 "en": "Evia: floods as rivers overflow, Kymi hospital left without water",
 "es": "Eubea: inundaciones por el desbordamiento de ríos, el hospital de Kimi sin agua",
 "fr": "Eubée : inondations après le débordement de rivières, l’hôpital de Kymi privé d’eau"
+}
+},
+"exagoges-ellada-5": {
+"c": "Οικονομία",
+"k": "Ελληνικές εξαγωγές: άνοδος 5%, με ώθηση από τη Δυτική Ευρώπη|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:26:00+02:00",
+"pub": "2026-12-26T22:26:00+02:00",
+"tags": [
+"Εξαγωγές",
+"Ελληνική οικονομία",
+"Εμπόριο"
+],
+"title": "Ελληνικές εξαγωγές: άνοδος 5%, με ώθηση από τη Δυτική Ευρώπη",
+"titles": {
+"el": "Ελληνικές εξαγωγές: άνοδος 5%, με ώθηση από τη Δυτική Ευρώπη",
+"en": "Greek exports: up 5%, driven by Western Europe",
+"es": "Exportaciones griegas: suben un 5 %, impulsadas por Europa occidental",
+"fr": "Exportations grecques : hausse de 5 %, portée par l’Europe de l’Ouest"
 }
 },
 "exodos-kinisi-attiki": {
@@ -6183,14 +6327,14 @@
 },
 "farmakeio-autokinitou-2027": {
 "c": "Ελλάδα",
-"k": "Φαρμακείο αυτοκινήτου: τι αλλάζει από την 1η Ιανουαρίου 2027|7",
+"k": "Φαρμακείο αυτοκινήτου: τι αλλάζει από την 1η Ιανουαρίου 2027|9",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T18:34:00+02:00",
+"mod": "2026-12-26T22:49:00+02:00",
 "pub": "2026-12-26T09:31:00+02:00",
 "tags": [
 "Αυτοκίνητο",
@@ -6479,14 +6623,14 @@
 },
 "finlandia-katarripsi": {
 "c": "Κόσμος",
-"k": "Φινλανδία: στήριξη από ΝΑΤΟ, ΕΕ και Ελλάδα μετά την κατάρριψη πιθανού ρωσικού πυραύλου|79",
+"k": "Φινλανδία: ο πύραυλος κατευθυνόταν σε αποθήκη πυρομαχικών, κατά τη Washington Post|89",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T17:50:00+02:00",
+"mod": "2026-12-26T23:26:00+02:00",
 "pub": "2026-12-25T13:33:00+02:00",
 "tags": [
 "Φινλανδία",
@@ -6494,12 +6638,12 @@
 "Αλεξάντερ Στουμπ",
 "Άμυνα"
 ],
-"title": "Φινλανδία: στήριξη από ΝΑΤΟ, ΕΕ και Ελλάδα μετά την κατάρριψη πιθανού ρωσικού πυραύλου",
+"title": "Φινλανδία: ο πύραυλος κατευθυνόταν σε αποθήκη πυρομαχικών, κατά τη Washington Post",
 "titles": {
-"el": "Φινλανδία: στήριξη από ΝΑΤΟ, ΕΕ και Ελλάδα μετά την κατάρριψη πιθανού ρωσικού πυραύλου",
-"en": "Finland: support from NATO, the EU and Greece after downing of likely Russian missile",
-"es": "Finlandia: apoyo de la OTAN, la UE y Grecia tras derribar un probable misil ruso",
-"fr": "Finlande : l’OTAN, l’UE et la Grèce solidaires après un probable missile russe abattu"
+"el": "Φινλανδία: ο πύραυλος κατευθυνόταν σε αποθήκη πυρομαχικών, κατά τη Washington Post",
+"en": "Finland: missile was heading for an ammunition depot, says the Washington Post",
+"es": "Finlandia: el misil se dirigía a un depósito de municiones, según The Washington Post",
+"fr": "Finlande : le missile se dirigeait vers un dépôt de munitions, selon le Washington Post"
 }
 },
 "finos-film-anaskopisi-2026": {
@@ -7003,6 +7147,30 @@
 "fr": "France : cyberattaque contre le ministère de l’Intérieur"
 }
 },
+"gamos-karystos-fortiga": {
+"c": "Ελλάδα",
+"k": "Κάρυστος και Βόλος: γαμήλιες πομπές με στολισμένα φορτηγά|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:07:00+02:00",
+"pub": "2026-12-26T23:07:00+02:00",
+"tags": [
+"Κάρυστος",
+"Βόλος",
+"Γάμος"
+],
+"title": "Κάρυστος και Βόλος: γαμήλιες πομπές με στολισμένα φορτηγά",
+"titles": {
+"el": "Κάρυστος και Βόλος: γαμήλιες πομπές με στολισμένα φορτηγά",
+"en": "Karystos and Volos: wedding convoys with decorated trucks",
+"es": "Káristos y Volos: comitivas de boda con camiones decorados",
+"fr": "Karystos et Volos : des cortèges de mariage en camions décorés"
+}
+},
 "garnatso-aston-vila": {
 "c": "Αθλητικά",
 "k": "Άστον Βίλα: ο Γκαρνάτσο θέλει να φύγει τον Ιανουάριο, λέει ο Έμερι|3",
@@ -7077,14 +7245,14 @@
 },
 "gaza-tesseris-nekroi": {
 "c": "Κόσμος",
-"k": "Γάζα: τουλάχιστον 11 νεκροί από ισραηλινά πυρά, λένε παλαιστινιακές πηγές|20",
+"k": "Γάζα: τουλάχιστον 11 νεκροί από ισραηλινά πυρά, λένε παλαιστινιακές πηγές|24",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:32:00+02:00",
+"mod": "2026-12-26T23:32:00+02:00",
 "pub": "2026-12-26T15:27:00+02:00",
 "tags": [
 "Γάζα",
@@ -7398,14 +7566,14 @@
 },
 "georgiadis-video-papandreou-ypoklopes": {
 "c": "Πολιτική",
-"k": "Γεωργιάδης: ανάρτησε βίντεο για τις υποκλοπές σε βάρος του Ανδρέα Παπανδρέου|4",
+"k": "Γεωργιάδης: βίντεο του 1996 για καταγγελίες υποκλοπών σε βάρος του Α. Παπανδρέου|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:32:00+02:00",
+"mod": "2026-12-26T22:26:00+02:00",
 "pub": "2026-12-26T21:32:00+02:00",
 "tags": [
 "Υποκλοπές",
@@ -7414,12 +7582,12 @@
 "ΠΑΣΟΚ",
 "Νίκος Ανδρουλάκης"
 ],
-"title": "Γεωργιάδης: ανάρτησε βίντεο για τις υποκλοπές σε βάρος του Ανδρέα Παπανδρέου",
+"title": "Γεωργιάδης: βίντεο του 1996 για καταγγελίες υποκλοπών σε βάρος του Α. Παπανδρέου",
 "titles": {
-"el": "Γεωργιάδης: ανάρτησε βίντεο για τις υποκλοπές σε βάρος του Ανδρέα Παπανδρέου",
-"en": "Georgiadis posts video about the wiretapping of Andreas Papandreou",
-"es": "Georgiadis publica un vídeo sobre las escuchas a Andreas Papandreou",
-"fr": "Georgiadis publie une vidéo sur les écoutes visant Andréas Papandréou"
+"el": "Γεωργιάδης: βίντεο του 1996 για καταγγελίες υποκλοπών σε βάρος του Α. Παπανδρέου",
+"en": "Georgiadis posts 1996 video on allegations that Andreas Papandreou was wiretapped",
+"es": "Georgiadis publica un vídeo de 1996 sobre denuncias de escuchas a Andreas Papandreou",
+"fr": "Georgiadis publie une vidéo de 1996 sur des écoutes présumées visant Andréas Papandréou"
 }
 },
 "georgiadis-ypoklopes": {
@@ -7743,6 +7911,30 @@
 "fr": "Google supprime un message sur l’effet de la recherche IA"
 }
 },
+"google-anonymes-anazitiseis": {
+"c": "Τεχνολογία & Επιστήμη",
+"k": "Google: όριο στις αναζητήσεις χωρίς σύνδεση σε λογαριασμό|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:42:00+02:00",
+"pub": "2026-12-26T22:42:00+02:00",
+"tags": [
+"Google",
+"Διαδίκτυο",
+"Αναζήτηση"
+],
+"title": "Google: όριο στις αναζητήσεις χωρίς σύνδεση σε λογαριασμό",
+"titles": {
+"el": "Google: όριο στις αναζητήσεις χωρίς σύνδεση σε λογαριασμό",
+"en": "Google: limit on searches without signing in to an account",
+"es": "Google: límite a las búsquedas sin iniciar sesión",
+"fr": "Google : une limite aux recherches sans connexion à un compte"
+}
+},
 "google-anonymi-periigisi": {
 "c": "Τεχνολογία & Επιστήμη",
 "k": "Google: αλλαγές στην ανώνυμη αναζήτηση|2",
@@ -7864,6 +8056,31 @@
 "fr": "Gournochara : une vieille coutume de Noël renaît en Thessalie"
 }
 },
+"gps-paremboles-vretania": {
+"c": "Κόσμος",
+"k": "Telegraph: ρωσικές παρεμβολές στο GPS σε πάνω από 2.000 βρετανικές πτήσεις|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:31:00+02:00",
+"pub": "2026-12-26T23:31:00+02:00",
+"tags": [
+"Ρωσία",
+"Βρετανία",
+"GPS",
+"Αεροπορικές μεταφορές"
+],
+"title": "Telegraph: ρωσικές παρεμβολές στο GPS σε πάνω από 2.000 βρετανικές πτήσεις",
+"titles": {
+"el": "Telegraph: ρωσικές παρεμβολές στο GPS σε πάνω από 2.000 βρετανικές πτήσεις",
+"en": "Telegraph: Russian GPS interference hit more than 2,000 British flights",
+"es": "Telegraph: interferencias rusas del GPS en más de 2.000 vuelos británicos",
+"fr": "Telegraph : des interférences GPS russes sur plus de 2 000 vols britanniques"
+}
+},
 "grammi-4-metro": {
 "c": "Ελλάδα",
 "k": "Μετρό: τα εμπόδια της Γραμμής 4 και πότε ανοίγουν οι πλατείες|1",
@@ -7890,14 +8107,14 @@
 },
 "gripi-ioseis": {
 "c": "Υγεία",
-"k": "Γρίπη και κορωνοϊός: μάσκα για ευάλωτους άνω των 60 συστήνει ο Γεωργιάδης|70",
+"k": "Γρίπη και κορωνοϊός: μάσκα για ευάλωτους άνω των 60 συστήνει ο Γεωργιάδης|73",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T20:40:00+02:00",
+"mod": "2026-12-26T21:50:00+02:00",
 "pub": "2026-12-22T23:18:00+02:00",
 "tags": [
 "Γρίπη",
@@ -8100,6 +8317,30 @@
 "en": "Japan plans $78.5bn in defence spending for 2027",
 "es": "Japón: 78.500 millones de dólares para defensa en 2027",
 "fr": "Japon : 78,5 milliards de dollars pour la défense en 2027"
+}
+},
+"iaponia-amyntikes-dapanes-2027": {
+"c": "Κόσμος",
+"k": "Ιαπωνία: αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:57:00+02:00",
+"pub": "2026-12-26T22:57:00+02:00",
+"tags": [
+"Ιαπωνία",
+"Άμυνα",
+"Προϋπολογισμός"
+],
+"title": "Ιαπωνία: αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027",
+"titles": {
+"el": "Ιαπωνία: αμυντικές δαπάνες-ρεκόρ 78,5 δισ. δολαρίων το 2027",
+"en": "Japan: record defence spending of $78.5 billion in 2027",
+"es": "Japón: gasto récord en defensa de 78.500 millones de dólares en 2027",
+"fr": "Japon : dépenses de défense record de 78,5 milliards de dollars en 2027"
 }
 },
 "iaponia-amyntikos": {
@@ -8373,14 +8614,14 @@
 },
 "igoumenitsa-prostimo-tsigara": {
 "c": "Οικονομία",
-"k": "Ηγουμενίτσα: πρόστιμο 1.000 ευρώ για χρέωση δέκα λεπτών σε πληρωμή με κάρτα|12",
+"k": "Ηγουμενίτσα: πρόστιμο 1.000 ευρώ για χρέωση δέκα λεπτών σε πληρωμή με κάρτα|14",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:31:00+02:00",
+"mod": "2026-12-26T22:44:00+02:00",
 "pub": "2026-12-26T13:23:00+02:00",
 "tags": [
 "Ηγουμενίτσα",
@@ -8397,14 +8638,14 @@
 },
 "ilektriki-gaza-pliges": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "«Ηλεκτρική γάζα» επουλώνει πληγές σχεδόν δύο φορές πιο γρήγορα, λένε επιστήμονες|3",
+"k": "«Ηλεκτρική γάζα» επουλώνει πληγές σχεδόν δύο φορές πιο γρήγορα, λένε επιστήμονες|4",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:14:00+02:00",
+"mod": "2026-12-26T23:19:00+02:00",
 "pub": "2026-12-26T15:41:00+02:00",
 "tags": [
 "Έρευνα",
@@ -8565,14 +8806,14 @@
 },
 "indonisia-katolisthisi-oximata": {
 "c": "Κόσμος",
-"k": "Ινδονησία: κατολίσθηση παρέσυρε 25 οχήματα σε τουριστικό θέρετρο|6",
+"k": "Ινδονησία: κατολίσθηση παρέσυρε 25 οχήματα σε τουριστικό θέρετρο|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:28:00+02:00",
+"mod": "2026-12-26T22:33:00+02:00",
 "pub": "2026-12-26T19:03:00+02:00",
 "tags": [
 "Ινδονησία",
@@ -8705,6 +8946,30 @@
 "en": "Fotis Ioannidis wants to stay at Sporting despite Italian interest",
 "es": "Fotis Ioannidis quiere seguir en el Sporting pese al interés italiano",
 "fr": "Fotis Ioannidis veut rester au Sporting malgré l’intérêt italien"
+}
+},
+"ioannina-pamvotida-anemoi": {
+"c": "Ελλάδα",
+"k": "Ιωάννινα: τα νερά της Παμβώτιδας βγήκαν στη στεριά από τους ισχυρούς ανέμους|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:12:00+02:00",
+"pub": "2026-12-26T23:12:00+02:00",
+"tags": [
+"Ιωάννινα",
+"Παμβώτιδα",
+"Κακοκαιρία"
+],
+"title": "Ιωάννινα: τα νερά της Παμβώτιδας βγήκαν στη στεριά από τους ισχυρούς ανέμους",
+"titles": {
+"el": "Ιωάννινα: τα νερά της Παμβώτιδας βγήκαν στη στεριά από τους ισχυρούς ανέμους",
+"en": "Ioannina: strong winds push Lake Pamvotis water onto the shore",
+"es": "Ioánina: el fuerte viento empuja a tierra las aguas del lago Pamvotis",
+"fr": "Ioannina : des vents forts poussent les eaux du lac Pamvotis sur la rive"
 }
 },
 "ipa-aep-plithorismos": {
@@ -8924,6 +9189,29 @@
 "fr": "Jérusalem : inquiétude autour de la nouvelle ambassade américaine"
 }
 },
+"ipa-pwliseis-oplon": {
+"c": "Κόσμος",
+"k": "ΗΠΑ: αυξάνονται οι πωλήσεις όπλων μετά τις ενδιάμεσες εκλογές|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:03:00+02:00",
+"pub": "2026-12-26T23:03:00+02:00",
+"tags": [
+"ΗΠΑ",
+"Όπλα"
+],
+"title": "ΗΠΑ: αυξάνονται οι πωλήσεις όπλων μετά τις ενδιάμεσες εκλογές",
+"titles": {
+"el": "ΗΠΑ: αυξάνονται οι πωλήσεις όπλων μετά τις ενδιάμεσες εκλογές",
+"en": "US: gun sales rise after the midterm elections",
+"es": "EE. UU.: suben las ventas de armas tras las elecciones de medio mandato",
+"fr": "États-Unis : les ventes d’armes augmentent après les élections de mi-mandat"
+}
+},
 "ipa-somaloi": {
 "c": "Κόσμος",
 "k": "ΗΠΑ: διορία έως τις 15 Φεβρουαρίου στους Σομαλούς πρόσφυγες για να φύγουν|2",
@@ -9085,14 +9373,14 @@
 },
 "irak-presveia-ipa": {
 "c": "Κόσμος",
-"k": "Βαγδάτη: ένοπλη οργάνωση ζητά απομάκρυνση από την πρεσβεία των ΗΠΑ, επιφυλακή στο Ιράκ|31",
+"k": "Βαγδάτη: ένοπλη οργάνωση ζητά απομάκρυνση από την πρεσβεία των ΗΠΑ, επιφυλακή στο Ιράκ|34",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:06:00+02:00",
+"mod": "2026-12-26T22:22:00+02:00",
 "pub": "2026-12-26T15:30:00+02:00",
 "tags": [
 "Ιράκ",
@@ -9207,27 +9495,27 @@
 },
 "iraklis-soumountitsa": {
 "c": "Αθλητικά",
-"k": "Ηρακλής: τέλος ο Ματσάρι, συμφωνία με τον Σουμουντίτσα γράφουν τα μέσα|33",
+"k": "Ηρακλής: τέλος ο Ματσάρι, ναυάγησαν οι συζητήσεις με τον Σουμουντίκα|38",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:27:00+02:00",
+"mod": "2026-12-26T22:21:00+02:00",
 "pub": "2026-12-26T13:35:00+02:00",
 "tags": [
 "Ηρακλής",
 "Βάλτερ Ματσάρι",
-"Μάριους Σουμουντίτσα",
+"Μάριους Σουμουντίκα",
 "Θεσσαλονίκη"
 ],
-"title": "Ηρακλής: τέλος ο Ματσάρι, συμφωνία με τον Σουμουντίτσα γράφουν τα μέσα",
+"title": "Ηρακλής: τέλος ο Ματσάρι, ναυάγησαν οι συζητήσεις με τον Σουμουντίκα",
 "titles": {
-"el": "Ηρακλής: τέλος ο Ματσάρι, συμφωνία με τον Σουμουντίτσα γράφουν τα μέσα",
-"en": "Iraklis part ways with Mazzarri; media report a deal with Sumudica",
-"es": "El Iraklis prescinde de Mazzarri; acuerdo con Sumudica, según los medios",
-"fr": "Iraklis se sépare de Mazzarri ; accord avec Sumudica, selon les médias"
+"el": "Ηρακλής: τέλος ο Ματσάρι, ναυάγησαν οι συζητήσεις με τον Σουμουντίκα",
+"en": "Iraklis: Mazzarri out, talks with Sumudica fall through",
+"es": "Iraklis: Mazzarri, fuera; fracasan las conversaciones con Sumudica",
+"fr": "Iraklis : Mazzarri écarté, les discussions avec Sumudica échouent"
 }
 },
 "iran-afstralia-naftiko": {
@@ -9498,14 +9786,14 @@
 },
 "israil-diadiloseis": {
 "c": "Κόσμος",
-"k": "Ισραήλ: έκτακτο Συμβούλιο Ασφαλείας για τα επεισόδια, νέα διαδήλωση το Σάββατο|26",
+"k": "Ισραήλ: επεισόδια στο Τελ Αβίβ σε διαδήλωση υποστηρικτών του Νετανιάχου|43",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T17:54:00+02:00",
+"mod": "2026-12-26T23:30:00+02:00",
 "pub": "2026-12-25T16:53:00+02:00",
 "tags": [
 "Ισραήλ",
@@ -9514,12 +9802,37 @@
 "Νετανιάχου",
 "Άιζενκοτ"
 ],
-"title": "Ισραήλ: έκτακτο Συμβούλιο Ασφαλείας για τα επεισόδια, νέα διαδήλωση το Σάββατο",
+"title": "Ισραήλ: επεισόδια στο Τελ Αβίβ σε διαδήλωση υποστηρικτών του Νετανιάχου",
 "titles": {
-"el": "Ισραήλ: έκτακτο Συμβούλιο Ασφαλείας για τα επεισόδια, νέα διαδήλωση το Σάββατο",
-"en": "Israel: emergency security council over unrest, new protest on Saturday",
-"es": "Israel: consejo de seguridad urgente por los disturbios y nueva protesta el sábado",
-"fr": "Israël : conseil de sécurité d’urgence après les heurts, nouvelle manifestation samedi"
+"el": "Ισραήλ: επεισόδια στο Τελ Αβίβ σε διαδήλωση υποστηρικτών του Νετανιάχου",
+"en": "Israel: clashes in Tel Aviv at a rally by Netanyahu supporters",
+"es": "Israel: altercados en Tel Aviv en una protesta de partidarios de Netanyahu",
+"fr": "Israël : heurts à Tel-Aviv lors d'une manifestation de partisans de Netanyahou"
+}
+},
+"israil-syria-aizenkot-diapsefsi": {
+"c": "Κόσμος",
+"k": "Άιζενκοτ: διαψεύδει ότι οι ισραηλινές δυνάμεις θα φύγουν από τη Συρία|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:23:00+02:00",
+"pub": "2026-12-26T22:23:00+02:00",
+"tags": [
+"Ισραήλ",
+"Συρία",
+"Άιζενκοτ",
+"Νετανιάχου"
+],
+"title": "Άιζενκοτ: διαψεύδει ότι οι ισραηλινές δυνάμεις θα φύγουν από τη Συρία",
+"titles": {
+"el": "Άιζενκοτ: διαψεύδει ότι οι ισραηλινές δυνάμεις θα φύγουν από τη Συρία",
+"en": "Eisenkot denies Israeli forces will leave Syria",
+"es": "Eisenkot niega que las fuerzas israelíes vayan a salir de Siria",
+"fr": "Eisenkot dément un retrait des forces israéliennes de Syrie"
 }
 },
 "israil-zesti-rekor": {
@@ -9858,14 +10171,14 @@
 },
 "kairos-xristougenna": {
 "c": "Καιρός",
-"k": "Καιρός: κακοκαιρία έως το βράδυ της Κυριακής, άνεμοι έως 9 μποφόρ στο Αιγαίο|106",
+"k": "Καιρός: κακοκαιρία έως το βράδυ της Κυριακής, άνεμοι έως 9 μποφόρ στο Αιγαίο|110",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:18:00+02:00",
+"mod": "2026-12-26T23:08:00+02:00",
 "pub": "2026-12-23T06:31:00+02:00",
 "tags": [
 "Καιρός",
@@ -11013,6 +11326,30 @@
 "fr": "Charges de copropriété : nouvelles règles en Grèce en 2027"
 }
 },
+"kolnago-ernesto": {
+"c": "Αθλητικά",
+"k": "Ποδηλασία: πέθανε ο Ερνέστο Κολνάγκο|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:08:00+02:00",
+"pub": "2026-12-26T23:08:00+02:00",
+"tags": [
+"Ερνέστο Κολνάγκο",
+"Ποδηλασία",
+"Ιταλία"
+],
+"title": "Ποδηλασία: πέθανε ο Ερνέστο Κολνάγκο",
+"titles": {
+"el": "Ποδηλασία: πέθανε ο Ερνέστο Κολνάγκο",
+"en": "Cycling: Ernesto Colnago has died",
+"es": "Ciclismo: muere Ernesto Colnago",
+"fr": "Cyclisme : Ernesto Colnago est mort"
+}
+},
 "kolomvia-farc": {
 "c": "Κόσμος",
 "k": "Κολομβία: νεκρός σε βομβαρδισμό ηγέτης διαφωνούντων των FARC|5",
@@ -11200,14 +11537,14 @@
 },
 "kostoulas-asist-foulam": {
 "c": "Αθλητικά",
-"k": "Premier League: γκολ και ασίστ του Κωστούλα στο 4-0 της Μπράιτον επί της Φούλαμ|36",
+"k": "Premier League: γκολ και ασίστ του Κωστούλα στο 4-0 της Μπράιτον επί της Φούλαμ|38",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T20:50:00+02:00",
+"mod": "2026-12-26T23:00:00+02:00",
 "pub": "2026-12-26T17:31:00+02:00",
 "tags": [
 "Μπάμπης Κωστούλας",
@@ -11323,14 +11660,14 @@
 },
 "kouva-ipa": {
 "c": "Κόσμος",
-"k": "Κούβα: αμερικανικό πολεμικό πλοίο εντοπίστηκε ανοικτά του νησιού|84",
+"k": "Κούβα: οι ΗΠΑ μετέφεραν περίπου 20 αεροσκάφη ανεφοδιασμού στη Φλόριντα|104",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:07:00+02:00",
+"mod": "2026-12-26T23:17:00+02:00",
 "pub": "2026-12-23T21:51:00+02:00",
 "tags": [
 "Κούβα",
@@ -11339,12 +11676,12 @@
 "Γκουτέρες",
 "Τραμπ"
 ],
-"title": "Κούβα: αμερικανικό πολεμικό πλοίο εντοπίστηκε ανοικτά του νησιού",
+"title": "Κούβα: οι ΗΠΑ μετέφεραν περίπου 20 αεροσκάφη ανεφοδιασμού στη Φλόριντα",
 "titles": {
-"el": "Κούβα: αμερικανικό πολεμικό πλοίο εντοπίστηκε ανοικτά του νησιού",
-"en": "Cuba: US warship spotted off the island’s coast",
-"es": "Cuba: avistan un buque de guerra estadounidense frente a la isla",
-"fr": "Cuba : un navire de guerre américain repéré au large de l’île"
+"el": "Κούβα: οι ΗΠΑ μετέφεραν περίπου 20 αεροσκάφη ανεφοδιασμού στη Φλόριντα",
+"en": "Cuba: US moves about 20 aerial refuelling aircraft to Florida",
+"es": "Cuba: EE. UU. traslada unos 20 aviones de reabastecimiento a Florida",
+"fr": "Cuba : les États-Unis déplacent une vingtaine d'avions ravitailleurs en Floride"
 }
 },
 "kouva-trinintant": {
@@ -11861,14 +12198,14 @@
 },
 "larisa-aithalomichli": {
 "c": "Ελλάδα",
-"k": "Λάρισα: πάνω από τα επιτρεπόμενα όρια οι μετρήσεις για την αιθαλομίχλη|1",
+"k": "Λάρισα: πάνω από τα επιτρεπόμενα όρια οι μετρήσεις για την αιθαλομίχλη|2",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:45:00+02:00",
+"mod": "2026-12-26T21:39:00+02:00",
 "pub": "2026-12-26T19:45:00+02:00",
 "tags": [
 "Λάρισα",
@@ -12348,14 +12685,14 @@
 },
 "livanos-xezmpolax-aerodromio": {
 "c": "Κόσμος",
-"k": "Λίβανος: η Χεζμπολάχ απέκλεισε επί ώρες δρόμους προς το αεροδρόμιο της Βηρυτού|21",
+"k": "Βηρυτός: αναστολή πρωινών πτήσεων, υποστηρικτές της Χεζμπολάχ έκλεισαν δρόμους|26",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:01:00+02:00",
+"mod": "2026-12-26T23:18:00+02:00",
 "pub": "2026-12-26T15:50:00+02:00",
 "tags": [
 "Λίβανος",
@@ -12363,12 +12700,12 @@
 "Βηρυτός",
 "Μέση Ανατολή"
 ],
-"title": "Λίβανος: η Χεζμπολάχ απέκλεισε επί ώρες δρόμους προς το αεροδρόμιο της Βηρυτού",
+"title": "Βηρυτός: αναστολή πρωινών πτήσεων, υποστηρικτές της Χεζμπολάχ έκλεισαν δρόμους",
 "titles": {
-"el": "Λίβανος: η Χεζμπολάχ απέκλεισε επί ώρες δρόμους προς το αεροδρόμιο της Βηρυτού",
-"en": "Lebanon: Hezbollah blocked roads to Beirut airport for hours",
-"es": "Líbano: Hezbolá bloqueó durante horas las carreteras al aeropuerto de Beirut",
-"fr": "Liban : le Hezbollah a bloqué pendant des heures les routes vers l’aéroport de Beyrouth"
+"el": "Βηρυτός: αναστολή πρωινών πτήσεων, υποστηρικτές της Χεζμπολάχ έκλεισαν δρόμους",
+"en": "Lebanon: morning flights suspended in Beirut after Hezbollah supporters block roads",
+"es": "Beirut: suspenden vuelos matinales tras cortes de carreteras de afines a Hezbolá",
+"fr": "Liban : vols du matin suspendus à Beyrouth, des partisans du Hezbollah bloquent des routes"
 }
 },
 "liverpool-xristougenniatiki-agora": {
@@ -12467,6 +12804,30 @@
 "en": "Jennifer Lopez in Athens: 36,000 tickets sold in 24 hours",
 "es": "Jennifer Lopez en Atenas: 36.000 entradas vendidas en 24 horas",
 "fr": "Jennifer Lopez à Athènes : 36 000 billets vendus en 24 heures"
+}
+},
+"lopez-minyma-2027": {
+"c": "Lifestyle",
+"k": "Τζένιφερ Λόπεζ: «Μπαίνω στο 2027 με ευγνωμοσύνη, πίστη και τόση χαρά»|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:33:00+02:00",
+"pub": "2026-12-26T23:33:00+02:00",
+"tags": [
+"Τζένιφερ Λόπεζ",
+"Μουσική",
+"Χριστούγεννα"
+],
+"title": "Τζένιφερ Λόπεζ: «Μπαίνω στο 2027 με ευγνωμοσύνη, πίστη και τόση χαρά»",
+"titles": {
+"el": "Τζένιφερ Λόπεζ: «Μπαίνω στο 2027 με ευγνωμοσύνη, πίστη και τόση χαρά»",
+"en": "Jennifer Lopez: entering 2027 with gratitude, faith and joy",
+"es": "Jennifer Lopez entra en 2027 con gratitud, fe y alegría",
+"fr": "Jennifer Lopez aborde 2027 avec gratitude, foi et joie"
 }
 },
 "louis-enrike-mpartselona": {
@@ -12715,26 +13076,26 @@
 },
 "maldives-xristougenna": {
 "c": "Κόσμος",
-"k": "Μαλδίβες: απαγόρευση χριστουγεννιάτικων εορτασμών και στα θέρετρα|1",
+"k": "Μαλδίβες: ανακλήθηκε η απαγόρευση των Χριστουγέννων στα θέρετρα|1",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-25T21:33:00+02:00",
+"mod": "2026-12-26T22:32:00+02:00",
 "pub": "2026-12-25T21:33:00+02:00",
 "tags": [
 "Μαλδίβες",
 "Χριστούγεννα",
 "Τουρισμός"
 ],
-"title": "Μαλδίβες: απαγόρευση χριστουγεννιάτικων εορτασμών και στα θέρετρα",
+"title": "Μαλδίβες: ανακλήθηκε η απαγόρευση των Χριστουγέννων στα θέρετρα",
 "titles": {
-"el": "Μαλδίβες: απαγόρευση χριστουγεννιάτικων εορτασμών και στα θέρετρα",
-"en": "Maldives bans Christmas celebrations, including at resorts",
-"es": "Maldivas prohíbe celebrar la Navidad, también en los complejos turísticos",
-"fr": "Maldives : les fêtes de Noël interdites, même dans les hôtels"
+"el": "Μαλδίβες: ανακλήθηκε η απαγόρευση των Χριστουγέννων στα θέρετρα",
+"en": "Maldives: ban on Christmas at resorts withdrawn",
+"es": "Maldivas: retirada la prohibición de la Navidad en los complejos turísticos",
+"fr": "Maldives : l’interdiction de Noël dans les complexes touristiques est levée"
 }
 },
 "mandas-latsio": {
@@ -12980,14 +13341,14 @@
 },
 "matika-iordanidis-ekpompi": {
 "c": "Lifestyle",
-"k": "Θάλεια Ματίκα: καλεσμένη στην εκπομπή του Τάσου Ιορδανίδη|7",
+"k": "Θάλεια Ματίκα: καλεσμένη στην εκπομπή του Τάσου Ιορδανίδη|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T16:41:00+02:00",
+"mod": "2026-12-26T22:40:00+02:00",
 "pub": "2026-12-26T16:41:00+02:00",
 "tags": [
 "Θάλεια Ματίκα",
@@ -13365,6 +13726,53 @@
 "en": "Thessaloniki Metro to run all night at Christmas",
 "es": "El metro de Salónica funcionará toda la Nochebuena",
 "fr": "Le métro de Thessalonique circule toute la nuit de Noël"
+}
+},
+"mexiko-kokaini": {
+"c": "Κόσμος",
+"k": "Μεξικό: κατασχέθηκαν 1,2 τόνοι κοκαΐνης ανοικτά των ακτών του Ειρηνικού|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:47:00+02:00",
+"pub": "2026-12-26T22:47:00+02:00",
+"tags": [
+"Μεξικό",
+"Ναρκωτικά"
+],
+"title": "Μεξικό: κατασχέθηκαν 1,2 τόνοι κοκαΐνης ανοικτά των ακτών του Ειρηνικού",
+"titles": {
+"el": "Μεξικό: κατασχέθηκαν 1,2 τόνοι κοκαΐνης ανοικτά των ακτών του Ειρηνικού",
+"en": "Mexico: 1.2 tonnes of cocaine seized off the Pacific coast",
+"es": "México: incautadas 1,2 toneladas de cocaína frente a la costa del Pacífico",
+"fr": "Mexique : 1,2 tonne de cocaïne saisie au large de la côte pacifique"
+}
+},
+"mexiko-pyrotexnimata-agora": {
+"c": "Κόσμος",
+"k": "Μεξικό: έκρηξη πυροτεχνημάτων και φωτιά σε χριστουγεννιάτικη αγορά|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:21:00+02:00",
+"pub": "2026-12-26T22:21:00+02:00",
+"tags": [
+"Μεξικό",
+"Πυροτεχνήματα",
+"Πυρκαγιά"
+],
+"title": "Μεξικό: έκρηξη πυροτεχνημάτων και φωτιά σε χριστουγεννιάτικη αγορά",
+"titles": {
+"el": "Μεξικό: έκρηξη πυροτεχνημάτων και φωτιά σε χριστουγεννιάτικη αγορά",
+"en": "Mexico: fireworks explosion and fire at a Christmas market",
+"es": "México: explosión de fuegos artificiales e incendio en un mercado navideño",
+"fr": "Mexique : explosion de feux d’artifice et incendie sur un marché de Noël"
 }
 },
 "mexiko-syggrafeas": {
@@ -15380,14 +15788,14 @@
 },
 "notio-soudan-elikoptero": {
 "c": "Κόσμος",
-"k": "Νότιο Σουδάν: 15 νεκροί από συντριβή στρατιωτικού ελικοπτέρου|4",
+"k": "Νότιο Σουδάν: 15 νεκροί από συντριβή στρατιωτικού ελικοπτέρου|9",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:28:00+02:00",
+"mod": "2026-12-26T23:12:00+02:00",
 "pub": "2026-12-26T16:14:00+02:00",
 "tags": [
 "Νότιο Σουδάν",
@@ -15968,14 +16376,14 @@
 },
 "olympiakos-jordan-loyd": {
 "c": "Αθλητικά",
-"k": "Ολυμπιακός: έφτασε στην Αθήνα ο Τζόρνταν Λόιντ|22",
+"k": "Ολυμπιακός: έφτασε στην Αθήνα ο Τζόρνταν Λόιντ|26",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:08:00+02:00",
+"mod": "2026-12-26T23:30:00+02:00",
 "pub": "2026-12-24T19:16:00+02:00",
 "tags": [
 "Ολυμπιακός",
@@ -16307,14 +16715,14 @@
 },
 "oukrania-drones-kievo": {
 "c": "Κόσμος",
-"k": "Ουκρανία: ένας νεκρός στο Κίεβο, ο Ζελένσκι προειδοποιεί για νέα μαζική επίθεση|118",
+"k": "Ουκρανία: ένας νεκρός στο Κίεβο, ο Ζελένσκι προειδοποιεί για νέα μαζική επίθεση|123",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:32:00+02:00",
+"mod": "2026-12-26T23:11:00+02:00",
 "pub": "2026-12-23T04:04:00+02:00",
 "tags": [
 "Ουκρανία",
@@ -17065,14 +17473,14 @@
 },
 "paragouai-potami": {
 "c": "Κόσμος",
-"k": "Παραγουάη: εκκενώνεται πόλη 7.500 κατοίκων, τουλάχιστον 28 νεκροί από τις πλημμύρες|28",
+"k": "Παραγουάη: εκκενώνεται πόλη 7.500 κατοίκων, τουλάχιστον 28 νεκροί από τις πλημμύρες|30",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T18:49:00+02:00",
+"mod": "2026-12-26T23:16:00+02:00",
 "pub": "2026-12-25T19:20:00+02:00",
 "tags": [
 "Παραγουάη",
@@ -17114,14 +17522,14 @@
 },
 "parnassos-xionodromiko": {
 "c": "Ελλάδα",
-"k": "Παρνασσός: κλειστό το χιονοδρομικό, πάνω από μισό μέτρο χιόνι σε ορεινά χωριά|35",
+"k": "Παρνασσός: κλειστό το χιονοδρομικό, πάνω από μισό μέτρο χιόνι σε ορεινά χωριά|36",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:17:00+02:00",
+"mod": "2026-12-26T22:52:00+02:00",
 "pub": "2026-12-25T17:29:00+02:00",
 "tags": [
 "Παρνασσός",
@@ -18094,6 +18502,31 @@
 "fr": "Water-polo : l'Olympiakos invaincu en tête après 14 journées"
 }
 },
+"polonia-rosiko-drone": {
+"c": "Κόσμος",
+"k": "Πολωνία: ρωσικό drone μπήκε στον εναέριο χώρο της και συνετρίβη, λέει ο στρατός|20",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:33:00+02:00",
+"pub": "2026-12-26T23:33:00+02:00",
+"tags": [
+"Πολωνία",
+"Ρωσία",
+"Drones",
+"ΝΑΤΟ"
+],
+"title": "Πολωνία: ρωσικό drone μπήκε στον εναέριο χώρο της και συνετρίβη, λέει ο στρατός",
+"titles": {
+"el": "Πολωνία: ρωσικό drone μπήκε στον εναέριο χώρο της και συνετρίβη, λέει ο στρατός",
+"en": "Poland: Russian drone entered its airspace and crashed, the army says",
+"es": "Polonia: un dron ruso entró en su espacio aéreo y se estrelló, dice el ejército",
+"fr": "Pologne : un drone russe est entré dans son espace aérien et s’est écrasé, dit l’armée"
+}
+},
 "pomida-akinita": {
 "c": "Οικονομία",
 "k": "Ακίνητα: διπλή ρύθμιση για αδήλωτα τετραγωνικά και δημοτικά τέλη|5",
@@ -18754,14 +19187,14 @@
 },
 "rafina-rema-kykloforia": {
 "c": "Ελλάδα",
-"k": "Ραφήνα: διακοπή κυκλοφορίας λόγω υπερχείλισης ρέματος|4",
+"k": "Ραφήνα: διακοπή κυκλοφορίας λόγω υπερχείλισης ρέματος, αποκαταστάθηκε κατά το Enikos|16",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:25:00+02:00",
+"mod": "2026-12-26T23:18:00+02:00",
 "pub": "2026-12-26T21:25:00+02:00",
 "tags": [
 "Ραφήνα",
@@ -18769,12 +19202,12 @@
 "Κυκλοφορία",
 "Αττική"
 ],
-"title": "Ραφήνα: διακοπή κυκλοφορίας λόγω υπερχείλισης ρέματος",
+"title": "Ραφήνα: διακοπή κυκλοφορίας λόγω υπερχείλισης ρέματος, αποκαταστάθηκε κατά το Enikos",
 "titles": {
-"el": "Ραφήνα: διακοπή κυκλοφορίας λόγω υπερχείλισης ρέματος",
-"en": "Rafina: traffic halted after a stream overflows",
-"es": "Rafina: tráfico cortado por el desbordamiento de un arroyo",
-"fr": "Rafina : circulation interrompue après le débordement d’un cours d’eau"
+"el": "Ραφήνα: διακοπή κυκλοφορίας λόγω υπερχείλισης ρέματος, αποκαταστάθηκε κατά το Enikos",
+"en": "Rafina: road closed by an overflowing stream, reopened according to Enikos",
+"es": "Rafina: vía cortada por el desbordamiento de un arroyo, reabierta según Enikos",
+"fr": "Rafina : route coupée par la crue d’un cours d’eau, rouverte selon Enikos"
 }
 },
 "rafinia-50-gkol": {
@@ -18803,14 +19236,14 @@
 },
 "rasfornt-mpagern": {
 "c": "Αθλητικά",
-"k": "Μπάγερν: εξετάζει την απόκτηση του Ράσφορντ τον Ιανουάριο|4",
+"k": "Μπάγερν: εξετάζει την απόκτηση του Ράσφορντ τον Ιανουάριο|7",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:16:00+02:00",
+"mod": "2026-12-26T23:16:00+02:00",
 "pub": "2026-12-26T21:16:00+02:00",
 "tags": [
 "Μάρκους Ράσφορντ",
@@ -18926,14 +19359,14 @@
 },
 "riant-pyravlos-chouthi": {
 "c": "Κόσμος",
-"k": "Σαουδική Αραβία: δύο γυναίκες νεκρές από συντρίμμια πυραύλου των Χούθι|14",
+"k": "Σαουδική Αραβία: δύο γυναίκες νεκρές από συντρίμμια πυραύλου των Χούθι|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T20:12:00+02:00",
+"mod": "2026-12-26T22:45:00+02:00",
 "pub": "2026-12-26T17:10:00+02:00",
 "tags": [
 "Σαουδική Αραβία",
@@ -18997,6 +19430,31 @@
 "en": "Trabzonspor officially sign Richarlison",
 "es": "El Trabzonspor ficha oficialmente a Richarlison",
 "fr": "Trabzonspor recrute officiellement Richarlison"
+}
+},
+"riner-gouadeloupi": {
+"c": "Κόσμος",
+"k": "Γαλλία: πρώτη μεγάλη συγκέντρωση του υποψηφίου Τεντί Ρινέρ στη Γουαδελούπη|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T21:36:00+02:00",
+"pub": "2026-12-26T21:36:00+02:00",
+"tags": [
+"Γαλλία",
+"Τεντί Ρινέρ",
+"Εκλογές",
+"Γουαδελούπη"
+],
+"title": "Γαλλία: πρώτη μεγάλη συγκέντρωση του υποψηφίου Τεντί Ρινέρ στη Γουαδελούπη",
+"titles": {
+"el": "Γαλλία: πρώτη μεγάλη συγκέντρωση του υποψηφίου Τεντί Ρινέρ στη Γουαδελούπη",
+"en": "France: candidate Teddy Riner holds first major rally in Guadeloupe",
+"es": "Francia: el candidato Teddy Riner celebra su primer gran mitin en Guadalupe",
+"fr": "France : premier grand meeting du candidat Teddy Riner en Guadeloupe"
 }
 },
 "ritsarlison-trampzonspor": {
@@ -19244,14 +19702,14 @@
 },
 "rosiko-lng-ee-apagorefsi": {
 "c": "Οικονομία",
-"k": "Ρωσικό LNG: φορτία σπεύδουν στην ΕΕ πριν από την απαγόρευση εισαγωγών|4",
+"k": "Ρωσικό LNG: φορτία σπεύδουν στην ΕΕ πριν από την απαγόρευση εισαγωγών|5",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T18:44:00+02:00",
+"mod": "2026-12-26T21:33:00+02:00",
 "pub": "2026-12-26T17:21:00+02:00",
 "tags": [
 "Φυσικό αέριο",
@@ -19441,14 +19899,14 @@
 },
 "samaras-minyma-komma": {
 "c": "Πολιτική",
-"k": "Κόμμα Σαμαρά: «όλα έτοιμα» για την ίδρυση, λέει η εκπρόσωπός του|14",
+"k": "Κόμμα Σαμαρά: «όλα έτοιμα» για την ίδρυση, λέει η εκπρόσωπός του|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T16:26:00+02:00",
+"mod": "2026-12-26T21:15:00+02:00",
 "pub": "2026-12-20T12:00:00+02:00",
 "tags": [
 "Κόμμα Σαμαρά",
@@ -19658,6 +20116,29 @@
 "fr": "Hydrocarbures : fin des levés sismiques au bloc A2, cap au sud du Péloponnèse"
 }
 },
+"serbia-polo-omospondia": {
+"c": "Αθλητικά",
+"k": "Πόλο: ζητούν αλλαγή διοίκησης στην ομοσπονδία της Σερβίας|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T21:00:00+02:00",
+"pub": "2026-12-26T21:00:00+02:00",
+"tags": [
+"Σερβία",
+"Πόλο"
+],
+"title": "Πόλο: ζητούν αλλαγή διοίκησης στην ομοσπονδία της Σερβίας",
+"titles": {
+"el": "Πόλο: ζητούν αλλαγή διοίκησης στην ομοσπονδία της Σερβίας",
+"en": "Water polo: calls for a change of leadership at Serbia’s federation",
+"es": "Waterpolo: piden un cambio de dirección en la federación de Serbia",
+"fr": "Water-polo : un changement de direction demandé à la fédération serbe"
+}
+},
 "serres-kalanta-kataggelia": {
 "c": "Ελλάδα",
 "k": "Σέρρες: γυναίκα κατηγορείται ότι πήρε 5.000 ευρώ όταν πήγε για κάλαντα|23",
@@ -19757,14 +20238,14 @@
 },
 "servia-proedrikes-ekloges": {
 "c": "Κόσμος",
-"k": "Σερβία: προεδρικές εκλογές την Κυριακή, φαβορί ο υποψήφιος των φοιτητών|31",
+"k": "Σερβία: προεδρικές εκλογές την Κυριακή, φαβορί ο υποψήφιος των φοιτητών|32",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:31:00+02:00",
+"mod": "2026-12-26T22:15:00+02:00",
 "pub": "2026-12-26T09:20:00+02:00",
 "tags": [
 "Σερβία",
@@ -20466,14 +20947,14 @@
 },
 "stefen-mpitok": {
 "c": "Αθλητικά",
-"k": "Ποδόσφαιρο: πέθανε στα 26 του ο Νιγηριανός Στέφεν Μπίτοκ|4",
+"k": "Ποδόσφαιρο: πέθανε στα 26 του ο Νιγηριανός Στέφεν Μπίτοκ|7",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:18:00+02:00",
+"mod": "2026-12-26T22:59:00+02:00",
 "pub": "2026-12-26T21:18:00+02:00",
 "tags": [
 "Στέφεν Μπίτοκ",
@@ -22061,6 +22542,31 @@
 "fr": "Japon : un train déraille sur un pont à Tokyo"
 }
 },
+"toskani-klopi-krasion": {
+"c": "Κόσμος",
+"k": "Ιταλία: κλοπή 30.000 φιαλών κρασιού στην Τοσκάνη|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:04:00+02:00",
+"pub": "2026-12-26T22:04:00+02:00",
+"tags": [
+"Ιταλία",
+"Τοσκάνη",
+"Κλοπή",
+"Κρασί"
+],
+"title": "Ιταλία: κλοπή 30.000 φιαλών κρασιού στην Τοσκάνη",
+"titles": {
+"el": "Ιταλία: κλοπή 30.000 φιαλών κρασιού στην Τοσκάνη",
+"en": "Italy: 30,000 bottles of wine stolen in Tuscany",
+"es": "Italia: roban 30.000 botellas de vino en la Toscana",
+"fr": "Italie : 30 000 bouteilles de vin volées en Toscane"
+}
+},
 "totenam-mpornmouth-santerlant": {
 "c": "Αθλητικά",
 "k": "Premier League: 1-0 η Τότεναμ την Μπόρνμουθ, 2-0 η Σάντερλαντ στην έδρα της Έβερτον|10",
@@ -22332,14 +22838,14 @@
 },
 "tourkia-s400": {
 "c": "Κόσμος",
-"k": "S-400: το CNN Turk μεταδίδει ότι άρχισε η μεταφορά, η Ινδονησία διαψεύδει|75",
+"k": "S-400: το CNN Turk μεταδίδει ότι άρχισε η μεταφορά, η Ινδονησία διαψεύδει|83",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:29:00+02:00",
+"mod": "2026-12-26T23:04:00+02:00",
 "pub": "2026-12-24T11:26:00+02:00",
 "tags": [
 "Τουρκία",
@@ -22457,14 +22963,14 @@
 },
 "tourkia-xamas-prostasia": {
 "c": "Κόσμος",
-"k": "BBC: υπό προστασία στην Τουρκία ο ηγέτης της Χαμάς, λέει Παλαιστίνιος αξιωματούχος|1",
+"k": "BBC: υπό προστασία στην Τουρκία ο ηγέτης της Χαμάς, λέει Παλαιστίνιος αξιωματούχος|5",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:03:00+02:00",
+"mod": "2026-12-26T23:06:00+02:00",
 "pub": "2026-12-26T21:03:00+02:00",
 "tags": [
 "Τουρκία",
@@ -22729,14 +23235,14 @@
 },
 "trikala-galaktokomeia-listeia": {
 "c": "Ελλάδα",
-"k": "Τρίκαλα: ένοπλοι εισέβαλαν στα Ελληνικά Γαλακτοκομεία, αναζητούνται έξι δράστες|60",
+"k": "Τρίκαλα: ένοπλοι εισέβαλαν στα Ελληνικά Γαλακτοκομεία, αναζητούνται έξι δράστες|67",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T19:02:00+02:00",
+"mod": "2026-12-26T22:58:00+02:00",
 "pub": "2026-12-26T09:30:00+02:00",
 "tags": [
 "Τρίκαλα",
@@ -24155,6 +24661,56 @@
 "fr": "Beyrouth : heurts entre partisans du Hezbollah et forces de sécurité"
 }
 },
+"viritos-pligma-dioikitis-xezmpolax": {
+"c": "Κόσμος",
+"k": "Βηρυτός: το Ισραήλ λέει ότι σκότωσε τον στρατιωτικό διοικητή της Χεζμπολάχ|23",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:25:00+02:00",
+"pub": "2026-12-26T23:25:00+02:00",
+"tags": [
+"Λίβανος",
+"Χεζμπολάχ",
+"Ισραήλ",
+"Βηρυτός",
+"Μέση Ανατολή"
+],
+"title": "Βηρυτός: το Ισραήλ λέει ότι σκότωσε τον στρατιωτικό διοικητή της Χεζμπολάχ",
+"titles": {
+"el": "Βηρυτός: το Ισραήλ λέει ότι σκότωσε τον στρατιωτικό διοικητή της Χεζμπολάχ",
+"en": "Beirut: Israel says it has killed Hezbollah’s military commander",
+"es": "Beirut: Israel dice haber matado al comandante militar de Hezbolá",
+"fr": "Beyrouth : Israël dit avoir tué le commandant militaire du Hezbollah"
+}
+},
+"virtus-dertona": {
+"c": "Αθλητικά",
+"k": "Μπάσκετ: 109-104 η Βίρτους Μπολόνια την Ντερτόνα|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:27:00+02:00",
+"pub": "2026-12-26T23:27:00+02:00",
+"tags": [
+"Βίρτους Μπολόνια",
+"Ντερτόνα",
+"Μπάσκετ"
+],
+"title": "Μπάσκετ: 109-104 η Βίρτους Μπολόνια την Ντερτόνα",
+"titles": {
+"el": "Μπάσκετ: 109-104 η Βίρτους Μπολόνια την Ντερτόνα",
+"en": "Basketball: Virtus Bologna beat Derthona 109-104",
+"es": "Baloncesto: la Virtus Bolonia gana 109-104 al Derthona",
+"fr": "Basket : la Virtus Bologne bat Derthona 109-104"
+}
+},
 "visi-xristougenna": {
 "c": "Lifestyle",
 "k": "Άννα Βίσση: χριστουγεννιάτικες ευχές από εξωτικό προορισμό|9",
@@ -24363,14 +24919,14 @@
 },
 "voreia-korea-xionodromiko": {
 "c": "Κόσμος",
-"k": "Βόρεια Κορέα: ο Κιμ Γιονγκ Ουν εγκαινίασε χιονοδρομικό κέντρο|14",
+"k": "Βόρεια Κορέα: ο Κιμ Γιονγκ Ουν εγκαινίασε χιονοδρομικό κέντρο|17",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T17:12:00+02:00",
+"mod": "2026-12-26T22:53:00+02:00",
 "pub": "2026-12-26T04:42:00+02:00",
 "tags": [
 "Βόρεια Κορέα",
@@ -24434,14 +24990,14 @@
 },
 "votanikos-gipedo-eikones": {
 "c": "Αθλητικά",
-"k": "Παναθηναϊκός: νέες εικόνες από το εσωτερικό του γηπέδου στον Βοτανικό|14",
+"k": "Παναθηναϊκός: νέες εικόνες από το εσωτερικό του γηπέδου στον Βοτανικό|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:18:00+02:00",
+"mod": "2026-12-26T22:19:00+02:00",
 "pub": "2026-12-26T19:33:00+02:00",
 "tags": [
 "Παναθηναϊκός",
@@ -24561,14 +25117,14 @@
 },
 "vrazilia-oikos-evgirias": {
 "c": "Κόσμος",
-"k": "Βραζιλία: φωτιά σε οίκο ευγηρίας στο Πόρτο Μπέλο, τουλάχιστον 14 νεκροί|22",
+"k": "Βραζιλία: φωτιά σε οίκο ευγηρίας στο Πόρτο Μπέλο, τουλάχιστον 14 νεκροί|25",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T15:57:00+02:00",
+"mod": "2026-12-26T23:33:00+02:00",
 "pub": "2026-12-26T04:51:00+02:00",
 "tags": [
 "Βραζιλία",
@@ -24647,6 +25203,30 @@
 "en": "London: police cameras scan passers-by’s faces",
 "es": "Londres: cámaras policiales escanean rostros de peatones",
 "fr": "Londres : des caméras de police scannent les visages"
+}
+},
+"vretania-oikonomia-2044": {
+"c": "Οικονομία",
+"k": "Βρετανία: πρόβλεψη ότι θα είναι η μεγαλύτερη οικονομία της Ευρώπης το 2044|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:13:00+02:00",
+"pub": "2026-12-26T23:13:00+02:00",
+"tags": [
+"Βρετανία",
+"Οικονομία",
+"Ευρώπη"
+],
+"title": "Βρετανία: πρόβλεψη ότι θα είναι η μεγαλύτερη οικονομία της Ευρώπης το 2044",
+"titles": {
+"el": "Βρετανία: πρόβλεψη ότι θα είναι η μεγαλύτερη οικονομία της Ευρώπης το 2044",
+"en": "Britain: forecast to be Europe’s largest economy in 2044",
+"es": "Reino Unido: prevén que sea la mayor economía de Europa en 2044",
+"fr": "Royaume-Uni : première économie d’Europe en 2044, selon une prévision"
 }
 },
 "vretania-vouties": {
@@ -24864,16 +25444,41 @@
 "fr": "Wham! : « Last Christmas » n°1 de Noël au Royaume-Uni pour la 3e fois"
 }
 },
-"xal-liverpoul-tzolakis": {
+"wizards-blazers": {
 "c": "Αθλητικά",
-"k": "Premier League: 1-1 η Χαλ του Τζολάκη με τη Λίβερπουλ|11",
+"k": "NBA: νίκη των Ουίζαρντς με 123-113 επί των Μπλέιζερς|4",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-26T21:34:00+02:00",
+"mod": "2026-12-26T23:10:00+02:00",
+"pub": "2026-12-26T23:10:00+02:00",
+"tags": [
+"Ουίζαρντς",
+"Μπλέιζερς",
+"NBA",
+"Μπάσκετ"
+],
+"title": "NBA: νίκη των Ουίζαρντς με 123-113 επί των Μπλέιζερς",
+"titles": {
+"el": "NBA: νίκη των Ουίζαρντς με 123-113 επί των Μπλέιζερς",
+"en": "NBA: Wizards beat Trail Blazers 123-113",
+"es": "NBA: los Wizards ganan 123-113 a los Trail Blazers",
+"fr": "NBA : les Wizards battent les Trail Blazers 123-113"
+}
+},
+"xal-liverpoul-tzolakis": {
+"c": "Αθλητικά",
+"k": "Premier League: 1-1 η Χαλ του Τζολάκη με τη Λίβερπουλ|40",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:35:00+02:00",
 "pub": "2026-12-26T19:15:00+02:00",
 "tags": [
 "Κωνσταντής Τζολάκης",
@@ -25561,6 +26166,54 @@
 "en": "Wiretapping: new exchange between PASOK and ND, and what the parties say",
 "es": "Escuchas: nuevo cruce entre PASOK y ND, y qué dicen los partidos",
 "fr": "Écoutes : nouvel échange entre PASOK et ND, et ce que disent les partis"
+}
+},
+"ypoklopes-ntilian-kypros-van": {
+"c": "Πολιτική",
+"k": "Υποκλοπές: στο προσκήνιο ξανά η υπόθεση του βαν στην Κύπρο, γράφουν Τα Νέα|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T23:23:00+02:00",
+"pub": "2026-12-26T23:23:00+02:00",
+"tags": [
+"Υποκλοπές",
+"Ταλ Ντίλιαν",
+"Κύπρος"
+],
+"title": "Υποκλοπές: στο προσκήνιο ξανά η υπόθεση του βαν στην Κύπρο, γράφουν Τα Νέα",
+"titles": {
+"el": "Υποκλοπές: στο προσκήνιο ξανά η υπόθεση του βαν στην Κύπρο, γράφουν Τα Νέα",
+"en": "Wiretapping: Cyprus surveillance van case back in focus, writes Ta Nea",
+"es": "Escuchas: vuelve a primer plano el caso de la furgoneta de Chipre, escribe Ta Nea",
+"fr": "Écoutes : l’affaire du van de surveillance à Chypre refait surface, écrit Ta Nea"
+}
+},
+"zakynthos-fyntanis": {
+"c": "Αθλητικά",
+"k": "Ζάκυνθος: τέλος από την τεχνική ηγεσία ο Φυντάνης|2",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-26T22:13:00+02:00",
+"pub": "2026-12-26T22:13:00+02:00",
+"tags": [
+"Ζάκυνθος",
+"Φυντάνης",
+"Ποδόσφαιρο"
+],
+"title": "Ζάκυνθος: τέλος από την τεχνική ηγεσία ο Φυντάνης",
+"titles": {
+"el": "Ζάκυνθος: τέλος από την τεχνική ηγεσία ο Φυντάνης",
+"en": "Zakynthos: Fyntanis leaves as coach",
+"es": "Zakynthos: Fyntanis deja de ser entrenador",
+"fr": "Zakynthos : Fyntanis n’est plus entraîneur"
 }
 },
 "zeka-synentefxi": {
