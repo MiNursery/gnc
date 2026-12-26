@@ -10,9 +10,9 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Άρειος Πάγος Αθήνα κτίριο",
-  "q2": "Supreme Civil and Criminal Court of Greece building",
-  "q3": "courtroom"
+  "q": "Άρειος Πάγος",
+  "q2": "Supreme Civil and Criminal Court of Greece Athens building",
+  "q3": "courthouse building exterior"
  },
  "ypoklopes-kommata": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -74,15 +74,10 @@
   "q2": "Jerusalem old city",
   "q3": "Jerusalem skyline"
  },
- "tsipras-ekloges": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "ballot box"
- },
  "dytiki-attiki-plimmyres": {
-  "q": "Μάνδρα Αττικής πλημμύρα",
-  "q2": "flooded road Greece",
-  "q3": "flooded street rain"
+  "q": "Μάνδρα Αττικής πλημμύρα δρόμος",
+  "q2": "West Attica flooded road Greece",
+  "q3": "flooded street"
  },
  "ipa-kakokairia-xristougenna": {
   "q": "snowstorm airport United States",
@@ -145,14 +140,14 @@
   "q3": "navy frigate at sea"
  },
  "prokatavoli-forou-2027": {
-  "q": "Εφορία Αθήνα ΔΟΥ",
-  "q2": "Greek tax office Athens",
-  "q3": "tax forms calculator"
+  "q": "ΑΑΔΕ εφορία",
+  "q2": "tax office Greece",
+  "q3": "calculator tax documents"
  },
  "alkotest-eorton": {
-  "q": "Τροχαία Ελλάδα έλεγχος",
+  "q": "Τροχαία Ελληνική Αστυνομία έλεγχος",
   "q2": "Hellenic Police traffic checkpoint",
-  "q3": "police traffic checkpoint night"
+  "q3": "breathalyzer test"
  },
  "israil-diadiloseis": {
   "q": "Knesset building Jerusalem",
@@ -175,23 +170,68 @@
   "q3": "computer chip circuit board"
  },
  "pouerta-epistrofi": {
-  "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
-  "q2": "Karaiskakis Stadium Piraeus",
-  "q3": "football training pitch"
- },
- "olympiakos-metagrafika": {
-  "q": "Γήπεδο Καραϊσκάκη Πειραιάς",
-  "q2": "Karaiskakis Stadium exterior",
+  "q": "Γήπεδο Καραϊσκάκη",
+  "q2": "Karaiskakis Stadium interior",
   "q3": "football stadium night"
  },
  "strasvourgo-pyrkagia": {
-  "q": "Strasbourg Neudorf immeubles",
-  "q2": "Strasbourg apartment buildings",
-  "q3": "firefighters fire engine France"
+  "q": "Strasbourg sapeurs-pompiers",
+  "q2": "French fire brigade truck Strasbourg",
+  "q3": "fire engine city street"
  },
  "tsant-mpoko-xaram": {
-  "q": "Lac Tchad rive",
-  "q2": "Lake Chad shore village",
-  "q3": "Sahel desert landscape"
+  "q": "N'Djamena Chad",
+  "q2": "Chad army soldiers Lake Chad region",
+  "q3": "desert road Sahel"
+ },
+ "isimerinos-plimmyres": {
+  "q": "Ecuador flood",
+  "q2": "Ecuador flooded road landslide",
+  "q3": "flooded street"
+ },
+ "afstria-xionia": {
+  "q": "Austria snow road closed",
+  "q2": "Alpine road snowfall Austria snowplow",
+  "q3": "snowy mountain road winter"
+ },
+ "thessaloniki-fotia-diamerisma": {
+  "q": "Πυροσβεστική Θεσσαλονίκη",
+  "q2": "Hellenic Fire Service fire engine Thessaloniki",
+  "q3": "fire engine city street"
+ },
+ "voreia-korea-xionodromiko": {
+  "q": "Masikryong Ski Resort",
+  "q2": "North Korea ski resort",
+  "q3": "ski slope winter chairlift"
+ },
+ "leikers-sixers-lempron": {
+  "q": "Crypto.com Arena interior basketball",
+  "q2": "Staples Center Lakers game",
+  "q3": "basketball arena game"
+ },
+ "gioul-souti-olympiakos": {
+  "q": "EuroLeague Final Four Kaunas Zalgirio Arena",
+  "q2": "EuroLeague basketball game",
+  "q3": "basketball arena game"
+ },
+ "thessaloniki-skoupidia-glenti": {
+  "q": "Θεσσαλονίκη κάδοι απορριμμάτων",
+  "q2": "Thessaloniki street garbage bins",
+  "q3": "garbage bins street"
+ },
+ "vrazilia-kafsonas": {
+  "q": "Rio de Janeiro heat wave",
+  "q2": "Brazil heat thermometer street",
+  "q3": "heat wave thermometer"
+ },
+ "fournie-melomakarona": {
+  "q": "Μελομακάρονα",
+  "q2": "melomakarona Greek Christmas cookies",
+  "q3": "Christmas cookies bakery"
+ },
+ "mouratidis-kritiki": {
+  "q": "Θέατρο Αθήνα σκηνή αυλαία",
+  "q2": "Athens theatre auditorium stage",
+  "q3": "theatre stage curtain"
  }
 }
