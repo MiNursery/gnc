@@ -881,7 +881,7 @@ async function loadFeed(){
     feedCol=col.slice(11,16);feedAt=Date.now()}catch(e){feed=feed||[]}
 }
 function feedList(){
-  let q=plain(fq.trim()),l=(feed||[]).filter(x=>rightOf(x.src)!=="off"&&(fg===""?!FI.has(x.grp):fg==="Αθλητικά"?x.grp.startsWith("Αθλητικά"):x.grp===fg)&&(!q||plain(x.title+" "+x.src).includes(q)));
+  let q=plain(fq.trim()),l=(feed||[]).filter(x=>rightOf(x.src)!=="off"&&(fg===""?!FI.has(x.grp):fg==="Διεθνή μέσα"?FI.has(x.grp):x.grp===fg)&&(!q||plain(x.title+" "+x.src).includes(q)));
   /* αν ο τίτλος ανήκει σε θέμα του GNC, ανοίγει το δικό μας άρθρο (GNC 360°)· αλλιώς την πηγή */
   const nu=u=>String(u||"").replace(/^https?:\/\/(www\.)?/,"").replace(/[?#].*$/,"").replace(/\/$/,"");
   const own=new Map();for(const n of visible())for(const x of n.s||[])own.set(nu(x.u),n.id);
