@@ -10,9 +10,9 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Δικαστικό Μέγαρο Αρείου Πάγου",
-  "q2": "Supreme Civil and Criminal Court of Greece Alexandras Avenue",
-  "q3": "courthouse building exterior"
+  "q": "Άρειος Πάγος δικαστήριο Λεωφόρος Αλεξάνδρας",
+  "q2": "Supreme Court of Greece building Athens",
+  "q3": "courtroom"
  },
  "ypoklopes-kommata": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -75,8 +75,8 @@
   "q3": "Jerusalem skyline"
  },
  "dytiki-attiki-plimmyres": {
-  "q": "Μάνδρα Αττικής δρόμος",
-  "q2": "West Attica road Greece",
+  "q": "Μάνδρα Αττικής πλημμύρα",
+  "q2": "Mandra Attica flood road",
   "q3": "flooded street"
  },
  "ipa-kakokairia-xristougenna": {
@@ -135,14 +135,14 @@
   "q3": "navy frigate at sea"
  },
  "prokatavoli-forou-2027": {
-  "q": "Υπουργείο Οικονομικών Αθήνα",
-  "q2": "Ministry of Finance Greece building",
-  "q3": "euro coins calculator"
+  "q": "Υπουργείο Οικονομικών Σύνταγμα",
+  "q2": "Ministry of Finance Greece Athens",
+  "q3": "tax office documents calculator"
  },
  "alkotest-eorton": {
-  "q": "Τροχαία Ελληνική Αστυνομία μοτοσυκλέτα",
+  "q": "Τροχαία Ελλάδα μπλόκο",
   "q2": "Hellenic Police traffic checkpoint",
-  "q3": "police checkpoint road night"
+  "q3": "police traffic checkpoint night"
  },
  "israil-diadiloseis": {
   "q": "Knesset building Jerusalem",
@@ -159,55 +159,40 @@
   "q2": "Calabar Nigeria city street",
   "q3": "food aid distribution sacks"
  },
- "strasvourgo-pyrkagia": {
-  "q": "Strasbourg sapeurs-pompiers",
-  "q2": "French fire brigade truck Strasbourg",
-  "q3": "fire engine city street"
- },
  "tsant-mpoko-xaram": {
-  "q": "Lake Chad shore",
-  "q2": "Chad Sahel landscape",
-  "q3": "desert road Africa"
+  "q": "Lake Chad region",
+  "q2": "Chad Sahel village",
+  "q3": "Sahel landscape"
  },
  "isimerinos-plimmyres": {
-  "q": "Guayaquil flooding",
-  "q2": "Ecuador flood street",
+  "q": "Ecuador flood",
+  "q2": "Ecuador landslide road",
   "q3": "flooded street"
  },
  "afstria-xionia": {
-  "q": "Tirol Alpenstraße Schnee",
-  "q2": "Austria Alps road snow",
-  "q3": "snowy mountain road"
+  "q": "Tyrol snow road",
+  "q2": "Austria Alps snowfall road",
+  "q3": "snowy road snowfall"
  },
  "thessaloniki-fotia-diamerisma": {
-  "q": "Πυροσβεστική Υπηρεσία Θεσσαλονίκη όχημα",
-  "q2": "Hellenic Fire Service fire engine",
-  "q3": "fire engine Greece"
+  "q": "Πυροσβεστική Θεσσαλονίκη",
+  "q2": "Hellenic Fire Service fire engine Thessaloniki",
+  "q3": "fire engine street"
  },
  "voreia-korea-xionodromiko": {
-  "q": "Kalma ski resort North Korea",
+  "q": "North Korea ski resort",
   "q2": "North Korea ski slope",
-  "q3": "ski resort slope"
+  "q3": "ski slope snow"
  },
  "leikers-sixers-lempron": {
-  "q": "Crypto.com Arena interior Lakers game",
-  "q2": "Crypto.com Arena Los Angeles",
+  "q": "Crypto.com Arena basketball game",
+  "q2": "Los Angeles arena basketball",
   "q3": "basketball arena game"
- },
- "gioul-souti-olympiakos": {
-  "q": "Žalgirio Arena",
-  "q2": "Zalgiris Arena Kaunas interior",
-  "q3": "basketball arena game"
- },
- "thessaloniki-skoupidia-glenti": {
-  "q": "Θεσσαλονίκη Αριστοτέλους κάδοι",
-  "q2": "Thessaloniki street garbage bins",
-  "q3": "garbage bags street"
  },
  "vrazilia-kafsonas": {
-  "q": "Copacabana beach crowd",
-  "q2": "Rio de Janeiro street heat",
-  "q3": "thermometer street heat"
+  "q": "Rio de Janeiro street summer heat",
+  "q2": "São Paulo street heat",
+  "q3": "street thermometer heat"
  },
  "fournie-melomakarona": {
   "q": "Μελομακάρονα",
@@ -215,9 +200,9 @@
   "q3": "Christmas cookies bakery"
  },
  "mouratidis-kritiki": {
-  "q": "θέατρο Αθήνα σκηνή",
-  "q2": "Athens theatre stage",
-  "q3": "theatre stage seats"
+  "q": "θέατρο Αθήνα αίθουσα",
+  "q2": "Athens theatre auditorium",
+  "q3": "theatre auditorium seats"
  },
  "vrazilia-oikos-evgirias": {
   "q": "Porto Belo Santa Catarina centro",
@@ -225,19 +210,9 @@
   "q3": "fire engine Brazil"
  },
  "thanter-timpergoulvs": {
-  "q": "Target Center interior Timberwolves game",
-  "q2": "Target Center Minneapolis arena",
+  "q": "Target Center basketball game",
+  "q2": "Minneapolis arena basketball interior",
   "q3": "basketball arena game"
- },
- "nosokomeia-dorean-exetaseis": {
-  "q": "Νοσοκομείο Αθήνα είσοδος",
-  "q2": "Greek public hospital Athens",
-  "q3": "hospital corridor"
- },
- "foreas-stegastikis-politikis": {
-  "q": "πολυκατοικίες Αθήνα",
-  "q2": "Athens apartment buildings",
-  "q3": "apartment buildings city"
  },
  "louis-enrike-mpartselona": {
   "q": "Camp Nou",
@@ -247,22 +222,17 @@
  "trikala-mylos-xotikon": {
   "q": "Μύλος Ματσόπουλου Τρίκαλα",
   "q2": "Matsopoulos Mill Trikala",
-  "q3": "Christmas village lights"
+  "q3": "Christmas market lights"
  },
  "tzounto-chionostivada": {
-  "q": "avalanche Alps France",
-  "q2": "avalanche debris snow",
-  "q3": "avalanche rescue training"
+  "q": "avalanche rescue France",
+  "q2": "mountain rescue avalanche Alps",
+  "q3": "avalanche snow slope"
  },
  "chari-poter-seira": {
-  "q": "Hogwarts castle model",
-  "q2": "television set living room",
-  "q3": "watching television"
- },
- "aigyptos-katarrefsi": {
-  "q": "Cairo residential buildings",
-  "q2": "Egypt apartment buildings street",
-  "q3": "collapsed building rubble"
+  "q": "television set living room",
+  "q2": "watching television",
+  "q3": "television screen remote"
  },
  "algeria-zarntim": {
   "q": "Stade Nelson Mandela Baraki",
@@ -271,7 +241,27 @@
  },
  "venezouela-seismoi-meleti": {
   "q": "Venezuela earthquake damage",
-  "q2": "Venezuela town street",
+  "q2": "Venezuela collapsed building",
   "q3": "earthquake damage building"
+ },
+ "evvoia-kakokairia-potamia": {
+  "q": "Προκόπι Εύβοια",
+  "q2": "Prokopi Euboea river",
+  "q3": "flooded road river"
+ },
+ "psychiko-ypopto-antikeimeno": {
+  "q": "Ψυχικό Αττικής δρόμος",
+  "q2": "Psychiko Athens street",
+  "q3": "police cordon tape street"
+ },
+ "notia-korea-ypovrychio": {
+  "q": "Republic of Korea Navy submarine",
+  "q2": "South Korea submarine port",
+  "q3": "submarine at sea"
+ },
+ "farmakeio-autokinitou-2027": {
+  "q": "first aid kit car trunk",
+  "q2": "car first aid kit",
+  "q3": "first aid kit"
  }
 }
