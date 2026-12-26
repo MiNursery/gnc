@@ -1037,7 +1037,7 @@ function render(){
   if(location.hash==="#admin"){$("site").hidden=true;$("story").hidden=true;$("adm").hidden=false;renderAdmin();return}
   if(location.hash.startsWith("#s-")){$("site").hidden=true;$("adm").hidden=true;$("story").hidden=false;renderStory(location.hash.slice(3));return}
   $("site").hidden=false;$("adm").hidden=true;$("story").hidden=true;
-  renderPoll();
+  renderPoll();setTimeout(()=>{try{window.GNCsince&&GNCsince.home()}catch(e){}},0);
   const vis=visible();
   $("cats").innerHTML=roiIn(["",...CATS.filter(c=>c===S.cat||vis.some(n=>n.c===c))].map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c?catName(c):T("all"))}</button>`)).join("");
   $("parties").innerHTML=`<span class="lbl">${esc(T("parties"))}</span>`+PARTIES.map(p=>{const k=vis.filter(n=>has(n,p)).length;const pc=PCOL[p]||"#9aa0a6";return `<button type="button" data-p="${esc(p)}" aria-pressed="${p===S.party}" ${k?"":"disabled"} style="--pc:${pc};--pt:${pTxt(pc)}"><i class="pd" aria-hidden="true"></i>${esc(p)}<small>${k}</small></button>`}).join("");
@@ -1093,6 +1093,7 @@ function renderStory(id){
   ${rel.length?`<div class="rel"><h3>${esc(T("rel"))}</h3>${rel.map(x=>`<a href="#s-${esc(x.id)}">${esc(x.V.title)}</a>`).join("")}</div>`:""}`;
   document.title=n.V.title+" – GNC";
   if(lastHit!==id){lastHit=id;hit("story",id)}
+  try{window.GNCsince&&GNCsince.story(id)}catch(e){}
 }
 /* ---------- admin ---------- */
 const SECS={
@@ -1580,6 +1581,53 @@ html.xmas .xgreet{display:block;margin:6px 0 0;font:700 15px/1.3 'Noto Serif',Ge
  const T={el:xm?"Χρόνια πολλά! 🎄":"Καλή Χρονιά! ✨",en:xm?"Merry Christmas! 🎄":"Happy New Year! ✨",fr:xm?"Joyeux Noël ! 🎄":"Bonne année ! ✨",es:xm?"¡Feliz Navidad! 🎄":"¡Feliz Año Nuevo! ✨"};
  const set=()=>{g.textContent=T[(document.documentElement.lang||"el").slice(0,2)]||T.el};set();
  new MutationObserver(set).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})();
+</script>
+<style>
+.since{margin:6px 0 12px;font:600 14px/1.4 Inter,system-ui,sans-serif;color:var(--lnk)}
+.since b{color:var(--red)}
+.x li.gnew::marker{color:var(--red)}
+.nwb{display:inline-block;margin-left:6px;padding:1px 6px;border-radius:6px;background:var(--red);color:#fff;font:800 10px/1.5 Inter,system-ui,sans-serif;letter-spacing:.06em;vertical-align:1px}
+.sincebar{display:flex;align-items:center;gap:10px;margin:14px 0 4px;padding:10px 14px;border-radius:10px;background:var(--card);border-left:4px solid var(--lnk);font-size:14.5px}
+.sincebar .sbt{flex:1;min-width:0}
+.sincebar .sbt b{display:block;font:700 15px/1.3 "Noto Serif",Georgia,serif;margin-bottom:2px}
+.sincebar a{color:var(--lnk);font-weight:600}
+.sincebar .sbx{background:none;border:0;font-size:20px;line-height:1;color:var(--mute);cursor:pointer;padding:4px}
+</style>
+<script>
+/* «Από την τελευταία σας επίσκεψη»: μνήμη μόνο στη συσκευή του αναγνώστη, χωρίς λογαριασμό */
+(()=>{const LG=()=>((document.documentElement.lang||"el").slice(0,2)),E=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));const K="gnc-seen",MAXN=120,DAYS=21;
+ const tok=t=>new Set(String(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").match(/[\p{L}\p{N}]{3,}/gu)||[]);
+ const sim=(a,b)=>{const A=tok(a),B=tok(b);if(!A.size||!B.size)return 0;let i=0;A.forEach(x=>{if(B.has(x))i++});return i/(A.size+B.size-i)};
+ const load=()=>{try{return JSON.parse(localStorage.getItem(K)||"{}")}catch(e){return {}}};
+ const save=o=>{try{const now=Date.now(),e=Object.entries(o).filter(([,v])=>now-v.at<DAYS*864e5).sort((a,b)=>b[1].at-a[1].at).slice(0,MAXN);localStorage.setItem(K,JSON.stringify(Object.fromEntries(e)))}catch(e){}};
+ const facts=n=>((n.V&&n.V.facts)||[]).map(String).slice(0,8);
+ const newFacts=(n,p)=>{if(!p||p.l!==LG())return [];return facts(n).filter(f=>!(p.f||[]).some(o=>sim(f,o)>=.5))};
+ const changed=(n,p)=>p&&p.t!==n.t&&newFacts(n,p).length>0;
+ const fmt=ts=>{try{return new Date(ts).toLocaleDateString({el:"el-GR",en:"en-GB",fr:"fr-FR",es:"es-ES"}[LG()]||"el-GR",{weekday:"short",day:"numeric",month:"numeric",timeZone:"Europe/Athens"})}catch(e){return ""}};
+ const TX={el:{nw:"ΝΕΟ",one:"νέο στοιχείο",many:"νέα στοιχεία",since:"από την τελευταία σας ανάγνωση",bar:"Νέα στοιχεία σε θέματα που διαβάσατε",close:"Κλείσιμο"},
+  en:{nw:"NEW",one:"new fact",many:"new facts",since:"since you last read this",bar:"Updates on stories you read",close:"Close"},
+  fr:{nw:"NOUVEAU",one:"élément nouveau",many:"éléments nouveaux",since:"depuis votre dernière lecture",bar:"Du nouveau sur les sujets que vous avez lus",close:"Fermer"},
+  es:{nw:"NUEVO",one:"dato nuevo",many:"datos nuevos",since:"desde su última lectura",bar:"Novedades en noticias que leyó",close:"Cerrar"}};
+ const tx=()=>TX[LG()]||TX.el;
+ const SESS={};
+ window.GNCsince={};GNCsince.story=function(id){try{
+   const n=(visible()||[]).find(x=>x.id===id);if(!n||n.sens)return;const o=load(),p=o[id];
+   if(!SESS[id])SESS[id]={nf:changed(n,p)?newFacts(n,p):[],at:p&&p.at};
+   const st=document.getElementById("story"),nf=SESS[id].nf;
+   if(st&&nf.length){const h=st.querySelector("h1"),t=tx();
+     if(h&&!st.querySelector(".since"))h.insertAdjacentHTML("afterend",`<p class="since">🔄 <b>${nf.length}</b> ${nf.length===1?t.one:t.many} ${t.since}${SESS[id].at?" ("+fmt(SESS[id].at)+")":""}</p>`);
+     const d=st.querySelector("details.x");if(d){d.open=true;d.querySelectorAll("ul li").forEach(li=>{if(nf.some(f=>sim(li.textContent,f)>=.9)){li.classList.add("gnew");li.insertAdjacentHTML("beforeend",`<span class="nwb">${t.nw}</span>`)}})}}
+   o[id]={t:n.t,l:LG(),f:facts(n).map(f=>f.slice(0,220)),ti:String(n.V.title||"").slice(0,120),at:Date.now()};save(o)}catch(e){}};
+ GNCsince.home=function(){try{
+   const old=document.querySelector(".sincebar");if(old)old.remove();
+   if(location.hash&&location.hash!=="#")return;
+   const o=load(),vis=visible()||[],up=vis.filter(n=>!n.sens&&changed(n,o[n.id]));if(!up.length)return;
+   const sig=up.map(n=>n.id+n.t).join("|");if(sessionStorage.getItem("gnc-sb-x")===sig)return;
+   const lead=document.getElementById("lead");if(!lead)return;const t=tx();
+   lead.insertAdjacentHTML("afterend",`<div class="sincebar" role="status"><span aria-hidden="true">🔄</span><div class="sbt"><b>${t.bar}</b>${up.slice(0,3).map(n=>`<a href="#s-${E(n.id)}">${E(n.V.title)}</a>`).join(" · ")}</div><button type="button" class="sbx" aria-label="${t.close}" title="${t.close}">×</button></div>`);
+   document.querySelector(".sincebar .sbx").onclick=()=>{try{sessionStorage.setItem("gnc-sb-x",sig)}catch(e){}document.querySelector(".sincebar")?.remove()}}catch(e){}};
+ try{if((visible()||[]).length){if(location.hash.startsWith("#s-"))GNCsince.story(decodeURIComponent(location.hash.slice(3)));else GNCsince.home()}}catch(e){}
+})();
 </script>
 </body>
 </html>
