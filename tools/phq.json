@@ -24,11 +24,6 @@
 "q2": "S-400 missile system launcher",
 "q3": "air defense missile system parade"
 },
-"aspropyrgos-fotia-logistics": {
-"q": "Ασπρόπυργος βιομηχανική ζώνη",
-"q2": "Aspropyrgos industrial area warehouses",
-"q3": "fire engine Hellenic Fire Service"
-},
 "efka-dypa-pliromes-telos-2026": {
 "q": "ΕΦΚΑ Αθήνα κτίριο",
 "q2": "ATM machine euro",
@@ -105,9 +100,9 @@
 "q3": "navy frigate at sea"
 },
 "alkotest-eorton": {
-"q": "Τροχαία Αθηνών",
-"q2": "Greek traffic police car",
-"q3": "police checkpoint night road"
+"q": "Τροχαία μπλόκο αλκοτέστ",
+"q2": "Hellenic Police traffic checkpoint",
+"q3": "police breathalyzer checkpoint"
 },
 "israil-diadiloseis": {
 "q": "Knesset building Jerusalem",
@@ -120,29 +115,19 @@
 "q3": "food aid distribution sacks"
 },
 "tsant-mpoko-xaram": {
-"q": "Bol Chad Lake Chad",
-"q2": "Chad Sahel landscape",
-"q3": "desert road Sahel"
+"q": "N'Djamena city",
+"q2": "Chad army soldiers vehicles",
+"q3": "Lake Chad region village"
 },
 "isimerinos-plimmyres": {
-"q": "Alausí Ecuador",
-"q2": "Ecuador Andes road rain",
+"q": "Ecuador flood",
+"q2": "Ecuador landslide road",
 "q3": "flooded street"
 },
-"afstria-xionia": {
-"q": "Tirol Alpen Straße Schnee",
-"q2": "Austria Alps snow road",
-"q3": "snowplow Alps road"
-},
-"thessaloniki-fotia-diamerisma": {
-"q": "Πυροσβεστική Θεσσαλονίκη",
-"q2": "Hellenic Fire Service fire engine Thessaloniki",
-"q3": "fire engine street"
-},
 "voreia-korea-xionodromiko": {
-"q": "Masikryong Ski Resort",
+"q": "Kalma ski resort North Korea",
 "q2": "North Korea ski resort",
-"q3": "ski slope chairlift snow"
+"q3": "ski slope chairlift"
 },
 "leikers-sixers-lempron": {
 "q": "Crypto.com Arena basketball game",
@@ -155,29 +140,24 @@
 "q3": "Christmas cookies bakery"
 },
 "mouratidis-kritiki": {
-"q": "Θέατρο Αθήνα",
+"q": "Θέατρο Αθήνα σκηνή",
 "q2": "Athens theatre auditorium",
-"q3": "theatre auditorium seats"
+"q3": "theatre stage auditorium"
 },
 "vrazilia-oikos-evgirias": {
 "q": "Porto Belo Santa Catarina centro",
 "q2": "Corpo de Bombeiros Santa Catarina",
 "q3": "fire engine Brazil"
 },
-"louis-enrike-mpartselona": {
-"q": "Camp Nou",
-"q2": "Spotify Camp Nou Barcelona stadium",
-"q3": "football stadium night"
-},
 "chari-poter-seira": {
-"q": "Leavesden studios",
-"q2": "television series filming set",
-"q3": "television camera studio"
+"q": "television series filming set",
+"q2": "film set camera crew",
+"q3": "television screen living room"
 },
 "evvoia-kakokairia-potamia": {
-"q": "Μαντούδι Εύβοια ποτάμι",
-"q2": "Kireas river Evia Greece",
-"q3": "flooded street rain Greece"
+"q": "Μαντούδι Εύβοια",
+"q2": "North Euboea village river",
+"q3": "flooded street"
 },
 "psychiko-ypopto-antikeimeno": {
 "q": "Ψυχικό",
@@ -186,8 +166,8 @@
 },
 "farmakeio-autokinitou-2027": {
 "q": "φαρμακείο αυτοκινήτου",
-"q2": "car first aid kit trunk",
-"q3": "first aid kit car"
+"q2": "car first aid kit",
+"q3": "first aid kit"
 },
 "trikala-galaktokomeia-listeia": {
 "q": "Τρίκαλα",
@@ -196,8 +176,8 @@
 },
 "dsa-plevris-ypoklopes": {
 "q": "Δικηγορικός Σύλλογος Αθηνών",
-"q2": "Athens Court of Appeal building",
-"q3": "courtroom"
+"q2": "Athens courthouse Evelpidon",
+"q3": "Greek courtroom"
 },
 "ofi-athanasiou": {
 "q": "Γήπεδο Θεόδωρος Βαρδινογιάννης",
@@ -210,9 +190,9 @@
 "q3": "cable car gondola snow"
 },
 "empola-kongo": {
-"q": "Goma Democratic Republic of the Congo",
-"q2": "Democratic Republic of the Congo hospital",
-"q3": "hospital corridor"
+"q": "Ebola treatment centre Congo",
+"q2": "Ebola treatment unit",
+"q3": "hospital ward isolation"
 },
 "ee-fysiko-aerio-apothemata": {
 "q": "Rehden gas storage",
@@ -220,34 +200,29 @@
 "q3": "natural gas pipeline"
 },
 "georgiadis-kyvernisi-synergasias": {
-"q": "Βουλή των Ελλήνων Σύνταγμα",
-"q2": "Hellenic Parliament Syntagma Athens",
-"q3": "parliament chamber"
+"q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+"q2": "Hellenic Parliament plenary hall",
+"q3": "Syntagma Square Athens"
 },
 "nexi-kyvernoepithesi": {
 "q": "Milan financial district",
 "q2": "payment card terminal",
 "q3": "data center server racks"
 },
-"soudan-aithiopia": {
-"q": "Khartoum city",
-"q2": "Sudan Ethiopia border",
-"q3": "Khartoum Nile bridge"
-},
 "thessaloniki-51xronos-alkotest": {
-"q": "Τροχαία Θεσσαλονίκης",
-"q2": "Thessaloniki street night traffic",
-"q3": "police car night road"
+"q": "Θεσσαλονίκη Τροχαία έλεγχος",
+"q2": "Thessaloniki traffic police",
+"q3": "police breathalyzer checkpoint"
 },
 "olympiakos-serxi-kardona": {
 "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
-"q2": "Karaiskakis Stadium Piraeus",
+"q2": "Karaiskakis Stadium interior",
 "q3": "football stadium night"
 },
 "gaza-tesseris-nekroi": {
 "q": "Gaza City street",
-"q2": "Gaza Strip city skyline",
-"q3": "Gaza city view"
+"q2": "Gaza Strip destroyed buildings 2025",
+"q3": "rubble street"
 },
 "paok-panathinaikos-mpasket": {
 "q": "PAOK Sports Arena",
@@ -255,9 +230,9 @@
 "q3": "basketball arena game"
 },
 "syriza-slapp": {
-"q": "Δικαστήρια Ευελπίδων",
-"q2": "Athens courthouse Evelpidon",
-"q3": "courtroom"
+"q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+"q2": "Hellenic Parliament Athens",
+"q3": "newsroom journalists desk"
 },
 "loverdos-katathesi-ypoklopes": {
 "q": "Εφετείο Αθηνών",
@@ -265,13 +240,13 @@
 "q3": "courtroom"
 },
 "kran-montana-stoicheia": {
-"q": "Crans-Montana village winter",
-"q2": "Crans-Montana Valais street",
-"q3": "Sion Valais courthouse"
+"q": "Crans-Montana village street",
+"q2": "Crans-Montana town centre",
+"q3": "memorial candles flowers"
 },
 "sklavenitis-kyvernoepithesi": {
-"q": "Σκλαβενίτης κατάστημα",
-"q2": "Greece supermarket aisle",
+"q": "Σκλαβενίτης σούπερ μάρκετ",
+"q2": "supermarket checkout Greece",
 "q3": "server room"
 },
 "kostoulas-asist-foulam": {
@@ -281,7 +256,17 @@
 },
 "superyachts-kyvernoepitheseis": {
 "q": "superyacht marina",
-"q2": "superyachts harbour Monaco",
-"q3": "luxury yacht marina"
+"q2": "luxury yacht harbour",
+"q3": "superyacht"
+},
+"riant-pyravlos-chouthi": {
+"q": "Riyadh street",
+"q2": "Riyadh city daytime",
+"q3": "air defense missile interceptor"
+},
+"nigiria-dianomi-doron": {
+"q": "Nigeria street market",
+"q2": "Lagos street crowd",
+"q3": "charity food distribution"
 }
 }
