@@ -28,7 +28,7 @@ def main():
     try:
         up = datetime.datetime.fromisoformat(d['updated'])
         age = (now - up).total_seconds() / 3600
-        if age > 2.6: add("stale", f"Το news.json ενημερώθηκε πριν από {age:.1f} ώρες", sev="alert")
+        if age > (6.6 if now.hour < 7 else 2.6): add("stale", f"Το news.json ενημερώθηκε πριν από {age:.1f} ώρες", sev="alert")
     except Exception: add("stale", "Άκυρο πεδίο updated", sev="alert")
 
     vis = [i for i in I if not i.get('sens')]
@@ -78,6 +78,16 @@ def main():
             if len(el.get('facts') or []) < 2 or len(el.get('views') or []) < 1: add("360", "Ελλιπές GNC 360°", i['id'])
             if not all((i.get(k) or '').strip() for k in ('q', 'q2', 'q3')): add("q", "Λείπουν λέξεις φωτογραφίας", i['id'])
         if i.get('brk') and (i.get('sens') or i.get('brief')): add("brk", "brk μαζί με sens/brief", i['id'])
+        for lg in ('el', 'en', 'fr', 'es'):
+            yu = (L.get(lg) or {}).get('you')
+            if yu is None: continue
+            if i.get('sens'): add("you", "«Τι σημαίνει για εσάς» σε ευαίσθητο θέμα", i['id'])
+            if not isinstance(yu, list) or not 1 <= len(yu) <= 3 or not all(isinstance(x, str) and 0 < len(x) <= 160 for x in yu):
+                add("you", f"{lg}.you: πρέπει να είναι 1–3 σύντομες γραμμές", i['id'])
+            else:
+                for x in yu:
+                    m = BADTXT.search(x) if lg != 'fr' else BADFR.search(x)
+                    if m: add("text", f"{lg}.you: «{x[:60]}»", i['id'])
         if i.get('lead'): add("lead", "Χειροκίνητο θέμα της ημέρας (lead) — ισχύει μόνο τη μέρα του fs", i['id'], "info")
         t = tmin(i.get('t'))
         if t and t - last > 1: add("time", "Ώρα στο μέλλον", i['id'])
