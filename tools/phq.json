@@ -10,19 +10,14 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Άρειος Πάγος δικαστήριο",
-  "q2": "Supreme Civil and Criminal Court of Greece",
-  "q3": "courtroom"
+  "q": "Άρειος Πάγος",
+  "q2": "Supreme Civil and Criminal Court of Greece Athens",
+  "q3": "Hellenic Parliament building"
  },
  "ypoklopes-kommata": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
   "q2": "Hellenic Parliament plenary session",
   "q3": "Syntagma Square Athens"
- },
- "starlink-drones-oukrania": {
-  "q": "Starlink satellite dish Ukraine",
-  "q2": "Starlink user terminal",
-  "q3": "military drone Ukraine"
  },
  "dimitrokallis-symmachia-vouli": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -120,9 +115,9 @@
   "q3": "navy frigate at sea"
  },
  "alkotest-eorton": {
-  "q": "Τροχαία Αττικής",
-  "q2": "Hellenic Police traffic",
-  "q3": "police checkpoint night"
+  "q": "Ελληνική Αστυνομία Τροχαία",
+  "q2": "Hellenic Police traffic police",
+  "q3": "breathalyzer test police"
  },
  "israil-diadiloseis": {
   "q": "Knesset building Jerusalem",
@@ -140,19 +135,19 @@
   "q3": "food aid distribution sacks"
  },
  "tsant-mpoko-xaram": {
-  "q": "N'Djamena Chad",
-  "q2": "Chad army",
+  "q": "Lake Chad",
+  "q2": "Chad Sahel landscape",
   "q3": "desert road Sahel"
  },
  "isimerinos-plimmyres": {
-  "q": "Ecuador river flood",
-  "q2": "Ecuador Andes town",
+  "q": "Quito Ecuador",
+  "q2": "Ecuador landscape rain",
   "q3": "flooded street"
  },
  "afstria-xionia": {
-  "q": "Tyrol snow road",
-  "q2": "Austria Alps snowfall road",
-  "q3": "snowy mountain road"
+  "q": "Tyrol snowfall road",
+  "q2": "Austria Alps snow road winter",
+  "q3": "snowplow road snowfall"
  },
  "thessaloniki-fotia-diamerisma": {
   "q": "Πυροσβεστική Θεσσαλονίκη",
@@ -160,9 +155,9 @@
   "q3": "fire engine street"
  },
  "voreia-korea-xionodromiko": {
-  "q": "North Korea ski resort",
-  "q2": "ski slope North Korea",
-  "q3": "ski slope"
+  "q": "North Korea mountains winter",
+  "q2": "ski resort slope",
+  "q3": "ski slope snow chairlift"
  },
  "leikers-sixers-lempron": {
   "q": "Crypto.com Arena basketball game",
@@ -175,19 +170,14 @@
   "q3": "Christmas cookies bakery"
  },
  "mouratidis-kritiki": {
-  "q": "θέατρο Αθήνα",
-  "q2": "theatre stage Athens",
-  "q3": "theatre stage"
+  "q": "θέατρο Αθήνα σκηνή",
+  "q2": "theatre stage curtain",
+  "q3": "theatre auditorium seats"
  },
  "vrazilia-oikos-evgirias": {
   "q": "Porto Belo Santa Catarina centro",
   "q2": "Corpo de Bombeiros Santa Catarina",
   "q3": "fire engine Brazil"
- },
- "thanter-timpergoulvs": {
-  "q": "Target Center basketball game",
-  "q2": "Minneapolis arena basketball interior",
-  "q3": "basketball arena game"
  },
  "louis-enrike-mpartselona": {
   "q": "Camp Nou",
@@ -196,17 +186,12 @@
  },
  "chari-poter-seira": {
   "q": "television filming set",
-  "q2": "television series production",
-  "q3": "television screen living room"
- },
- "algeria-zarntim": {
-  "q": "Stade Nelson Mandela Baraki",
-  "q2": "Algeria national football team stadium",
-  "q3": "football stadium night"
+  "q2": "film studio set lights",
+  "q3": "television screen remote control"
  },
  "evvoia-kakokairia-potamia": {
   "q": "Μαντούδι Εύβοια",
-  "q2": "Euboea Greece river",
+  "q2": "Mantoudi Euboea Greece",
   "q3": "flooded road"
  },
  "psychiko-ypopto-antikeimeno": {
@@ -214,14 +199,9 @@
   "q2": "Psychiko Athens street",
   "q3": "police car Greece"
  },
- "notia-korea-ypovrychio": {
-  "q": "Republic of Korea Navy submarine",
-  "q2": "South Korea submarine",
-  "q3": "submarine at sea"
- },
  "farmakeio-autokinitou-2027": {
-  "q": "φαρμακείο αυτοκινήτου",
-  "q2": "car first aid kit",
+  "q": "car first aid kit",
+  "q2": "first aid kit car trunk",
   "q3": "first aid kit"
  },
  "trikala-galaktokomeia-listeia": {
@@ -230,13 +210,28 @@
   "q3": "dairy factory"
  },
  "dsa-plevris-ypoklopes": {
-  "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Greece",
-  "q3": "courtroom"
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courthouse Greece"
  },
  "ofi-athanasiou": {
   "q": "Γήπεδο Θεόδωρος Βαρδινογιάννης",
   "q2": "Theodoros Vardinogiannis Stadium Heraklion",
   "q3": "football stadium night"
+ },
+ "tourkia-teleferik": {
+  "q": "Uludağ teleferik",
+  "q2": "Uludağ ski resort Bursa",
+  "q3": "cable car gondola snow"
+ },
+ "empola-kongo": {
+  "q": "North Kivu Democratic Republic of the Congo",
+  "q2": "Goma Democratic Republic of the Congo",
+  "q3": "ebola treatment centre"
+ },
+ "ee-fysiko-aerio-apothemata": {
+  "q": "Rehden gas storage",
+  "q2": "natural gas storage facility Europe",
+  "q3": "natural gas pipeline"
  }
 }
