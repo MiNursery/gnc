@@ -49,11 +49,6 @@
 "q2": "Hollywood Walk of Fame",
 "q3": "cinema theater auditorium"
 },
-"eisenkot-trump": {
-"q": "Knesset Jerusalem",
-"q2": "Jerusalem old city",
-"q3": "Jerusalem skyline"
-},
 "ipa-kakokairia-xristougenna": {
 "q": "snowstorm airport United States",
 "q2": "snow covered highway United States",
@@ -79,11 +74,6 @@
 "q2": "Hellenic Parliament Athens",
 "q3": "ballot box"
 },
-"tsipras-minyma-xristougenna": {
-"q": "κάλπη εκλογές Ελλάδα",
-"q2": "Greek elections ballot box",
-"q3": "ballot box"
-},
 "teli-kykloforias-2027": {
 "q": "Κυκλοφορία αυτοκινήτων Αθήνα",
 "q2": "Athens traffic cars street",
@@ -100,9 +90,9 @@
 "q3": "navy frigate at sea"
 },
 "alkotest-eorton": {
-"q": "Τροχαία μπλόκο αλκοτέστ",
-"q2": "Hellenic Police traffic checkpoint",
-"q3": "police breathalyzer checkpoint"
+"q": "Τροχαία Αττικής έλεγχος",
+"q2": "Greek traffic police checkpoint",
+"q3": "breathalyzer test police"
 },
 "israil-diadiloseis": {
 "q": "Knesset building Jerusalem",
@@ -115,24 +105,19 @@
 "q3": "food aid distribution sacks"
 },
 "tsant-mpoko-xaram": {
-"q": "N'Djamena city",
-"q2": "Chad army soldiers vehicles",
-"q3": "Lake Chad region village"
+"q": "Lake Chad",
+"q2": "Chad army",
+"q3": "Lake Chad village"
 },
 "isimerinos-plimmyres": {
-"q": "Ecuador flood",
+"q": "Quito rain flood",
 "q2": "Ecuador landslide road",
-"q3": "flooded street"
+"q3": "landslide damage road"
 },
 "voreia-korea-xionodromiko": {
-"q": "Kalma ski resort North Korea",
-"q2": "North Korea ski resort",
-"q3": "ski slope chairlift"
-},
-"leikers-sixers-lempron": {
-"q": "Crypto.com Arena basketball game",
-"q2": "Los Angeles arena basketball",
-"q3": "basketball arena game"
+"q": "North Korea ski resort 2026",
+"q2": "North Korea winter mountains",
+"q3": "ski slope snow chairlift"
 },
 "fournie-melomakarona": {
 "q": "Μελομακάρονα",
@@ -142,7 +127,7 @@
 "mouratidis-kritiki": {
 "q": "Θέατρο Αθήνα σκηνή",
 "q2": "Athens theatre auditorium",
-"q3": "theatre stage auditorium"
+"q3": "theatre stage"
 },
 "vrazilia-oikos-evgirias": {
 "q": "Porto Belo Santa Catarina centro",
@@ -155,14 +140,9 @@
 "q3": "television screen living room"
 },
 "evvoia-kakokairia-potamia": {
-"q": "Μαντούδι Εύβοια",
-"q2": "North Euboea village river",
+"q": "Μαντούδι Εύβοια χειμώνας",
+"q2": "North Euboea river flood",
 "q3": "flooded street"
-},
-"psychiko-ypopto-antikeimeno": {
-"q": "Ψυχικό",
-"q2": "Psychiko Athens street",
-"q3": "police car Greece"
 },
 "farmakeio-autokinitou-2027": {
 "q": "φαρμακείο αυτοκινήτου",
@@ -175,14 +155,9 @@
 "q3": "dairy factory"
 },
 "dsa-plevris-ypoklopes": {
-"q": "Δικηγορικός Σύλλογος Αθηνών",
-"q2": "Athens courthouse Evelpidon",
-"q3": "Greek courtroom"
-},
-"ofi-athanasiou": {
-"q": "Γήπεδο Θεόδωρος Βαρδινογιάννης",
-"q2": "Theodoros Vardinogiannis Stadium Heraklion",
-"q3": "football stadium night"
+"q": "Δικαστήρια Ευελπίδων",
+"q2": "Athens Bar Association building",
+"q3": "courtroom"
 },
 "tourkia-teleferik": {
 "q": "Uludağ teleferik",
@@ -191,8 +166,8 @@
 },
 "empola-kongo": {
 "q": "Ebola treatment centre Congo",
-"q2": "Ebola treatment unit",
-"q3": "hospital ward isolation"
+"q2": "Democratic Republic of the Congo health workers",
+"q3": "hospital ward"
 },
 "ee-fysiko-aerio-apothemata": {
 "q": "Rehden gas storage",
@@ -204,25 +179,20 @@
 "q2": "Hellenic Parliament plenary hall",
 "q3": "Syntagma Square Athens"
 },
-"nexi-kyvernoepithesi": {
-"q": "Milan financial district",
-"q2": "payment card terminal",
-"q3": "data center server racks"
-},
 "thessaloniki-51xronos-alkotest": {
-"q": "Θεσσαλονίκη Τροχαία έλεγχος",
-"q2": "Thessaloniki traffic police",
-"q3": "police breathalyzer checkpoint"
+"q": "Τροχαία Θεσσαλονίκης",
+"q2": "Greek police car Thessaloniki",
+"q3": "Greek police car"
 },
 "olympiakos-serxi-kardona": {
 "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
-"q2": "Karaiskakis Stadium interior",
+"q2": "Karaiskakis Stadium Piraeus",
 "q3": "football stadium night"
 },
 "gaza-tesseris-nekroi": {
-"q": "Gaza City street",
-"q2": "Gaza Strip destroyed buildings 2025",
-"q3": "rubble street"
+"q": "Gaza Strip destroyed buildings",
+"q2": "Gaza 2025 ruins street",
+"q3": "rubble destroyed building"
 },
 "paok-panathinaikos-mpasket": {
 "q": "PAOK Sports Arena",
@@ -230,9 +200,9 @@
 "q3": "basketball arena game"
 },
 "syriza-slapp": {
-"q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-"q2": "Hellenic Parliament Athens",
-"q3": "newsroom journalists desk"
+"q": "ΕΣΗΕΑ Αθήνα",
+"q2": "newsroom journalists",
+"q3": "newspaper printing press"
 },
 "loverdos-katathesi-ypoklopes": {
 "q": "Εφετείο Αθηνών",
@@ -240,9 +210,9 @@
 "q3": "courtroom"
 },
 "kran-montana-stoicheia": {
-"q": "Crans-Montana village street",
-"q2": "Crans-Montana town centre",
-"q3": "memorial candles flowers"
+"q": "Crans-Montana village",
+"q2": "Crans-Montana Valais winter",
+"q3": "courthouse Switzerland"
 },
 "sklavenitis-kyvernoepithesi": {
 "q": "Σκλαβενίτης σούπερ μάρκετ",
@@ -254,19 +224,54 @@
 "q2": "Craven Cottage Fulham stadium",
 "q3": "football stadium crowd"
 },
-"superyachts-kyvernoepitheseis": {
-"q": "superyacht marina",
-"q2": "luxury yacht harbour",
-"q3": "superyacht"
-},
 "riant-pyravlos-chouthi": {
-"q": "Riyadh street",
-"q2": "Riyadh city daytime",
-"q3": "air defense missile interceptor"
+"q": "Riyadh skyline",
+"q2": "Riyadh city street",
+"q3": "Riyadh night city"
 },
 "nigiria-dianomi-doron": {
-"q": "Nigeria street market",
-"q2": "Lagos street crowd",
-"q3": "charity food distribution"
+"q": "Nigeria city street crowd",
+"q2": "Nigeria charity food distribution",
+"q3": "food distribution queue"
+},
+"livanos-xezmpolax-aerodromio": {
+"q": "Beirut Rafic Hariri International Airport",
+"q2": "Beirut airport road",
+"q3": "airport road traffic"
+},
+"xal-liverpoul-tzolakis": {
+"q": "MKM Stadium Hull",
+"q2": "Hull City stadium match",
+"q3": "football stadium night"
+},
+"elas-sxedio-esy": {
+"q": "Νοσοκομείο Αττικόν",
+"q2": "Greek public hospital Athens",
+"q3": "hospital corridor"
+},
+"kifisos-troxaio-lamia": {
+"q": "Λεωφόρος Κηφισού",
+"q2": "Kifisos Avenue Athens traffic",
+"q3": "highway traffic jam"
+},
+"syntaxeis-2027-ayxiseis": {
+"q": "ΕΦΚΑ γραφεία",
+"q2": "Greek pensioners bank queue",
+"q3": "elderly people park bench"
+},
+"charakopoulos-epidoma-syntaxiouchon": {
+"q": "ΕΦΚΑ Αθήνα",
+"q2": "Greek pensioners",
+"q3": "elderly people park bench"
+},
+"georgiadis-video-papandreou-ypoklopes": {
+"q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+"q2": "Hellenic Parliament plenary hall",
+"q3": "parliament chamber"
+},
+"rafina-rema-kykloforia": {
+"q": "Ραφήνα",
+"q2": "Rafina Attica street",
+"q3": "flooded street"
 }
 }
