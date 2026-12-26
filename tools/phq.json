@@ -64,11 +64,6 @@
   "q2": "Jerusalem old city",
   "q3": "Jerusalem skyline"
  },
- "dytiki-attiki-plimmyres": {
-  "q": "Μάνδρα Αττικής",
-  "q2": "Mandra Attica Greece",
-  "q3": "flooded street"
- },
  "ipa-kakokairia-xristougenna": {
   "q": "snowstorm airport United States",
   "q2": "snow covered highway United States",
@@ -115,9 +110,9 @@
   "q3": "navy frigate at sea"
  },
  "alkotest-eorton": {
-  "q": "Ελληνική Αστυνομία Τροχαία",
-  "q2": "Hellenic Police traffic police",
-  "q3": "breathalyzer test police"
+  "q": "Τροχαία μπλόκο Αθήνα",
+  "q2": "Greek police traffic checkpoint",
+  "q3": "police traffic checkpoint night"
  },
  "israil-diadiloseis": {
   "q": "Knesset building Jerusalem",
@@ -135,19 +130,19 @@
   "q3": "food aid distribution sacks"
  },
  "tsant-mpoko-xaram": {
-  "q": "Lake Chad",
-  "q2": "Chad Sahel landscape",
-  "q3": "desert road Sahel"
+  "q": "Lake Chad region",
+  "q2": "Chad army desert road",
+  "q3": "Sahel desert road"
  },
  "isimerinos-plimmyres": {
-  "q": "Quito Ecuador",
-  "q2": "Ecuador landscape rain",
-  "q3": "flooded street"
+  "q": "Ecuador flood",
+  "q2": "Ecuador landslide road",
+  "q3": "landslide damage road"
  },
  "afstria-xionia": {
-  "q": "Tyrol snowfall road",
-  "q2": "Austria Alps snow road winter",
-  "q3": "snowplow road snowfall"
+  "q": "Austria Alps snow road closed",
+  "q2": "Tyrol heavy snowfall road",
+  "q3": "snow plow road winter"
  },
  "thessaloniki-fotia-diamerisma": {
   "q": "Πυροσβεστική Θεσσαλονίκη",
@@ -155,9 +150,9 @@
   "q3": "fire engine street"
  },
  "voreia-korea-xionodromiko": {
-  "q": "North Korea mountains winter",
-  "q2": "ski resort slope",
-  "q3": "ski slope snow chairlift"
+  "q": "Masikryong Ski Resort",
+  "q2": "North Korea ski resort",
+  "q3": "snowy mountains North Korea"
  },
  "leikers-sixers-lempron": {
   "q": "Crypto.com Arena basketball game",
@@ -170,9 +165,9 @@
   "q3": "Christmas cookies bakery"
  },
  "mouratidis-kritiki": {
-  "q": "θέατρο Αθήνα σκηνή",
-  "q2": "theatre stage curtain",
-  "q3": "theatre auditorium seats"
+  "q": "θέατρο Αθήνα αίθουσα",
+  "q2": "theatre auditorium Athens empty seats",
+  "q3": "theatre auditorium empty seats"
  },
  "vrazilia-oikos-evgirias": {
   "q": "Porto Belo Santa Catarina centro",
@@ -185,14 +180,14 @@
   "q3": "football stadium night"
  },
  "chari-poter-seira": {
-  "q": "television filming set",
-  "q2": "film studio set lights",
-  "q3": "television screen remote control"
+  "q": "television series filming set",
+  "q2": "film set camera crew",
+  "q3": "television screen living room"
  },
  "evvoia-kakokairia-potamia": {
-  "q": "Μαντούδι Εύβοια",
-  "q2": "Mantoudi Euboea Greece",
-  "q3": "flooded road"
+  "q": "Μαντούδι Εύβοια χειμώνας",
+  "q2": "North Euboea river flood road",
+  "q3": "flooded street"
  },
  "psychiko-ypopto-antikeimeno": {
   "q": "Ψυχικό",
@@ -210,9 +205,9 @@
   "q3": "dairy factory"
  },
  "dsa-plevris-ypoklopes": {
-  "q": "Δικαστήρια Ευελπίδων",
+  "q": "Δικηγορικός Σύλλογος Αθηνών",
   "q2": "Athens courthouse Evelpidon",
-  "q3": "courthouse Greece"
+  "q3": "courtroom"
  },
  "ofi-athanasiou": {
   "q": "Γήπεδο Θεόδωρος Βαρδινογιάννης",
@@ -225,13 +220,28 @@
   "q3": "cable car gondola snow"
  },
  "empola-kongo": {
-  "q": "North Kivu Democratic Republic of the Congo",
-  "q2": "Goma Democratic Republic of the Congo",
-  "q3": "ebola treatment centre"
+  "q": "Ebola treatment centre Democratic Republic of the Congo",
+  "q2": "Ebola treatment unit tent",
+  "q3": "field hospital tent"
  },
  "ee-fysiko-aerio-apothemata": {
   "q": "Rehden gas storage",
   "q2": "natural gas storage facility Europe",
   "q3": "natural gas pipeline"
+ },
+ "georgiadis-kyvernisi-synergasias": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary chamber",
+  "q3": "parliament chamber"
+ },
+ "nexi-kyvernoepithesi": {
+  "q": "Milan financial district",
+  "q2": "payment card terminal",
+  "q3": "data center server racks"
+ },
+ "soudan-aithiopia": {
+  "q": "Khartoum city",
+  "q2": "Sudan Ethiopia border",
+  "q3": "Khartoum Nile bridge"
  }
 }
