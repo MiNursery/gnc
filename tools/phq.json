@@ -10,8 +10,8 @@
   "q3": "shopping street Athens Greece"
  },
  "syriza-minytiria": {
-  "q": "Άρειος Πάγος",
-  "q2": "Supreme Civil and Criminal Court of Greece Athens building",
+  "q": "Δικαστικό Μέγαρο Αρείου Πάγου",
+  "q2": "Supreme Civil and Criminal Court of Greece Alexandras Avenue",
   "q3": "courthouse building exterior"
  },
  "ypoklopes-kommata": {
@@ -75,8 +75,8 @@
   "q3": "Jerusalem skyline"
  },
  "dytiki-attiki-plimmyres": {
-  "q": "Μάνδρα Αττικής πλημμύρα δρόμος",
-  "q2": "West Attica flooded road Greece",
+  "q": "Μάνδρα Αττικής δρόμος",
+  "q2": "West Attica road Greece",
   "q3": "flooded street"
  },
  "ipa-kakokairia-xristougenna": {
@@ -103,11 +103,6 @@
   "q": "Puno Peru",
   "q2": "Puno region Andes village",
   "q3": "mudslide damage road"
- },
- "makron-pezeskian": {
-  "q": "Palais de l'Élysée",
-  "q2": "Élysée Palace courtyard Paris",
-  "q3": "server room"
  },
  "mitsotakis-arthro-dilimma": {
   "q": "Βουλή των Ελλήνων",
@@ -140,14 +135,14 @@
   "q3": "navy frigate at sea"
  },
  "prokatavoli-forou-2027": {
-  "q": "ΑΑΔΕ εφορία",
-  "q2": "tax office Greece",
-  "q3": "calculator tax documents"
+  "q": "Υπουργείο Οικονομικών Αθήνα",
+  "q2": "Ministry of Finance Greece building",
+  "q3": "euro coins calculator"
  },
  "alkotest-eorton": {
-  "q": "Τροχαία Ελληνική Αστυνομία έλεγχος",
+  "q": "Τροχαία Ελληνική Αστυνομία μοτοσυκλέτα",
   "q2": "Hellenic Police traffic checkpoint",
-  "q3": "breathalyzer test"
+  "q3": "police checkpoint road night"
  },
  "israil-diadiloseis": {
   "q": "Knesset building Jerusalem",
@@ -164,65 +159,55 @@
   "q2": "Calabar Nigeria city street",
   "q3": "food aid distribution sacks"
  },
- "openai-ai-agents-gamos": {
-  "q": "data center San Francisco",
-  "q2": "data center servers racks",
-  "q3": "computer chip circuit board"
- },
- "pouerta-epistrofi": {
-  "q": "Γήπεδο Καραϊσκάκη",
-  "q2": "Karaiskakis Stadium interior",
-  "q3": "football stadium night"
- },
  "strasvourgo-pyrkagia": {
   "q": "Strasbourg sapeurs-pompiers",
   "q2": "French fire brigade truck Strasbourg",
   "q3": "fire engine city street"
  },
  "tsant-mpoko-xaram": {
-  "q": "N'Djamena Chad",
-  "q2": "Chad army soldiers Lake Chad region",
-  "q3": "desert road Sahel"
+  "q": "Lake Chad shore",
+  "q2": "Chad Sahel landscape",
+  "q3": "desert road Africa"
  },
  "isimerinos-plimmyres": {
-  "q": "Ecuador flood",
-  "q2": "Ecuador flooded road landslide",
+  "q": "Guayaquil flooding",
+  "q2": "Ecuador flood street",
   "q3": "flooded street"
  },
  "afstria-xionia": {
-  "q": "Austria snow road closed",
-  "q2": "Alpine road snowfall Austria snowplow",
-  "q3": "snowy mountain road winter"
+  "q": "Tirol Alpenstraße Schnee",
+  "q2": "Austria Alps road snow",
+  "q3": "snowy mountain road"
  },
  "thessaloniki-fotia-diamerisma": {
-  "q": "Πυροσβεστική Θεσσαλονίκη",
-  "q2": "Hellenic Fire Service fire engine Thessaloniki",
-  "q3": "fire engine city street"
+  "q": "Πυροσβεστική Υπηρεσία Θεσσαλονίκη όχημα",
+  "q2": "Hellenic Fire Service fire engine",
+  "q3": "fire engine Greece"
  },
  "voreia-korea-xionodromiko": {
-  "q": "Masikryong Ski Resort",
-  "q2": "North Korea ski resort",
-  "q3": "ski slope winter chairlift"
+  "q": "Kalma ski resort North Korea",
+  "q2": "North Korea ski slope",
+  "q3": "ski resort slope"
  },
  "leikers-sixers-lempron": {
-  "q": "Crypto.com Arena interior basketball",
-  "q2": "Staples Center Lakers game",
+  "q": "Crypto.com Arena interior Lakers game",
+  "q2": "Crypto.com Arena Los Angeles",
   "q3": "basketball arena game"
  },
  "gioul-souti-olympiakos": {
-  "q": "EuroLeague Final Four Kaunas Zalgirio Arena",
-  "q2": "EuroLeague basketball game",
+  "q": "Žalgirio Arena",
+  "q2": "Zalgiris Arena Kaunas interior",
   "q3": "basketball arena game"
  },
  "thessaloniki-skoupidia-glenti": {
-  "q": "Θεσσαλονίκη κάδοι απορριμμάτων",
+  "q": "Θεσσαλονίκη Αριστοτέλους κάδοι",
   "q2": "Thessaloniki street garbage bins",
-  "q3": "garbage bins street"
+  "q3": "garbage bags street"
  },
  "vrazilia-kafsonas": {
-  "q": "Rio de Janeiro heat wave",
-  "q2": "Brazil heat thermometer street",
-  "q3": "heat wave thermometer"
+  "q": "Copacabana beach crowd",
+  "q2": "Rio de Janeiro street heat",
+  "q3": "thermometer street heat"
  },
  "fournie-melomakarona": {
   "q": "Μελομακάρονα",
@@ -230,8 +215,63 @@
   "q3": "Christmas cookies bakery"
  },
  "mouratidis-kritiki": {
-  "q": "Θέατρο Αθήνα σκηνή αυλαία",
-  "q2": "Athens theatre auditorium stage",
-  "q3": "theatre stage curtain"
+  "q": "θέατρο Αθήνα σκηνή",
+  "q2": "Athens theatre stage",
+  "q3": "theatre stage seats"
+ },
+ "vrazilia-oikos-evgirias": {
+  "q": "Porto Belo Santa Catarina centro",
+  "q2": "Corpo de Bombeiros Santa Catarina",
+  "q3": "fire engine Brazil"
+ },
+ "thanter-timpergoulvs": {
+  "q": "Target Center interior Timberwolves game",
+  "q2": "Target Center Minneapolis arena",
+  "q3": "basketball arena game"
+ },
+ "nosokomeia-dorean-exetaseis": {
+  "q": "Νοσοκομείο Αθήνα είσοδος",
+  "q2": "Greek public hospital Athens",
+  "q3": "hospital corridor"
+ },
+ "foreas-stegastikis-politikis": {
+  "q": "πολυκατοικίες Αθήνα",
+  "q2": "Athens apartment buildings",
+  "q3": "apartment buildings city"
+ },
+ "louis-enrike-mpartselona": {
+  "q": "Camp Nou",
+  "q2": "Spotify Camp Nou Barcelona stadium",
+  "q3": "football stadium night"
+ },
+ "trikala-mylos-xotikon": {
+  "q": "Μύλος Ματσόπουλου Τρίκαλα",
+  "q2": "Matsopoulos Mill Trikala",
+  "q3": "Christmas village lights"
+ },
+ "tzounto-chionostivada": {
+  "q": "avalanche Alps France",
+  "q2": "avalanche debris snow",
+  "q3": "avalanche rescue training"
+ },
+ "chari-poter-seira": {
+  "q": "Hogwarts castle model",
+  "q2": "television set living room",
+  "q3": "watching television"
+ },
+ "aigyptos-katarrefsi": {
+  "q": "Cairo residential buildings",
+  "q2": "Egypt apartment buildings street",
+  "q3": "collapsed building rubble"
+ },
+ "algeria-zarntim": {
+  "q": "Stade Nelson Mandela Baraki",
+  "q2": "Algeria national football team stadium",
+  "q3": "football stadium night"
+ },
+ "venezouela-seismoi-meleti": {
+  "q": "Venezuela earthquake damage",
+  "q2": "Venezuela town street",
+  "q3": "earthquake damage building"
  }
 }
