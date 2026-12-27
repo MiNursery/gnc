@@ -51,7 +51,7 @@
  },
  "mera25-varoufakis-diki": {
   "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens courthouse Evelpidon",
+  "q2": "Athens Evelpidon courts complex",
   "q3": "courthouse Greece"
  },
  "mitsotakis-arthro-dilimma": {
@@ -90,8 +90,8 @@
   "q3": "flooded street Greece"
  },
  "farmakeio-autokinitou-2027": {
-  "q": "car first aid kit",
-  "q2": "first aid kit car trunk",
+  "q": "φαρμακείο αυτοκινήτου",
+  "q2": "car first aid kit trunk",
   "q3": "first aid kit"
  },
  "trikala-galaktokomeia-listeia": {
@@ -100,8 +100,8 @@
   "q3": "dairy factory"
  },
  "dsa-plevris-ypoklopes": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens courthouse Evelpidon",
+  "q": "Δικηγορικός Σύλλογος Αθηνών",
+  "q2": "Athens Bar Association building",
   "q3": "courtroom"
  },
  "empola-kongo": {
@@ -135,9 +135,9 @@
   "q3": "emergency vehicles street"
  },
  "nigiria-dianomi-doron": {
-  "q": "Nigeria city street",
-  "q2": "Nigeria crowd street market",
-  "q3": "Nigeria emergency services"
+  "q": "Abuja",
+  "q2": "Nigeria city street",
+  "q3": "crowd barrier queue"
  },
  "livanos-xezmpolax-aerodromio": {
   "q": "Beirut Rafic Hariri International Airport",
@@ -151,8 +151,8 @@
  },
  "georgiadis-video-papandreou-ypoklopes": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary chamber",
-  "q3": "parliament chamber"
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Hellenic Parliament Syntagma"
  },
  "polonia-rosiko-drone": {
   "q": "Polish Armed Forces radar",
@@ -165,9 +165,9 @@
   "q3": "concert crowd night"
  },
  "volivia-kafsonas": {
-  "q": "Tarija Bolivia street",
-  "q2": "Bolivia city street sun",
-  "q3": "heat wave street thermometer"
+  "q": "Tarija Bolivia",
+  "q2": "Bolivia city street",
+  "q3": "heat wave city street sun"
  },
  "matika-iordanidis-ekpompi": {
   "q": "τηλεοπτικό στούντιο Αθήνα",
@@ -180,34 +180,34 @@
   "q3": "supermarket shelves"
  },
  "blue-star-mykonos-samos": {
-  "q": "Λιμάνι Σάμου Βαθύ",
-  "q2": "Samos port ferry Greece",
-  "q3": "Blue Star ferry Greek port"
+  "q": "Λιμάνι Σάμου",
+  "q2": "Samos port Vathy",
+  "q3": "Greek ferry port"
  },
  "keratsini-fotia-diamerisma": {
   "q": "Κερατσίνι",
   "q2": "Keratsini Piraeus apartment buildings",
-  "q3": "Hellenic Fire Service fire engine"
+  "q3": "fire truck Greece"
  },
  "aade-ypiresies-ektos-1-ianouariou": {
-  "q": "ΑΑΔΕ Αθήνα κτίριο",
+  "q": "ΑΑΔΕ κτίριο",
   "q2": "Greek tax office Athens",
-  "q3": "laptop online form keyboard"
+  "q3": "laptop online services"
  },
  "dexamenoploio-saoudiki-aravia": {
   "q": "Red Sea oil tanker",
-  "q2": "oil tanker at sea Middle East",
+  "q2": "Saudi Arabia Red Sea port",
   "q3": "oil tanker at sea"
  },
  "nepal-elikoptero": {
-  "q": "Nepal Himalaya helicopter",
-  "q2": "Nepal mountains helicopter",
-  "q3": "helicopter mountains Nepal"
+  "q": "Nepal Himalaya village",
+  "q2": "Nepal mountain valley",
+  "q3": "helicopter airport Nepal"
  },
  "tsimikas-kinito-odigisi": {
-  "q": "England motorway traffic",
-  "q2": "UK road traffic cars",
-  "q3": "mobile phone driving car UK"
+  "q": "Anfield",
+  "q2": "Liverpool Anfield stadium",
+  "q3": "mobile phone while driving"
  },
  "odissos-fortigo-ploio-pligma": {
   "q": "Odesa seaport cargo ship",
@@ -215,9 +215,9 @@
   "q3": "cargo ship port cranes"
  },
  "eklogiko-orio-5-tois-ekato": {
-  "q": "Κάλπη εκλογές Ελλάδα",
-  "q2": "Greek elections ballot box",
-  "q3": "ballot box"
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary session",
+  "q3": "Greek elections ballot box"
  },
  "trapeza-kyprou-kyvernoepithesi": {
   "q": "Λευκωσία κέντρο",
@@ -230,13 +230,13 @@
   "q3": "coast guard boat"
  },
  "olympiakos-mykonos-82-63": {
-  "q": "Στάδιο Ειρήνης και Φιλίας μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball game",
+  "q": "Στάδιο Ειρήνης και Φιλίας",
+  "q2": "Peace and Friendship Stadium Piraeus",
   "q3": "basketball arena game"
  },
  "aris-tsiks-peristeri": {
   "q": "Κλειστό Γυμναστήριο Περιστερίου Ανδρέας Παπανδρέου",
-  "q2": "Peristeri indoor hall basketball",
+  "q2": "Peristeri Indoor Hall basketball",
   "q3": "basketball arena game"
  },
  "poutin-tramp-chimeia": {
@@ -248,5 +248,30 @@
   "q": "data center United Kingdom",
   "q2": "server room data center",
   "q3": "server room"
+ },
+ "oukrania-fp7-ergostasio-mpriansk": {
+  "q": "Bryansk",
+  "q2": "Bryansk Oblast factory",
+  "q3": "Ukraine war damage building"
+ },
+ "mentilimpar-evropaiki-lista": {
+  "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
+  "q2": "Karaiskakis Stadium Piraeus",
+  "q3": "football stadium night"
+ },
+ "christougenniatiki-agora-2026": {
+  "q": "Οδός Ερμού Χριστούγεννα",
+  "q2": "Athens Christmas shopping street",
+  "q3": "Christmas shopping street"
+ },
+ "misthoi-ellada-ee-proteleftaia": {
+  "q": "Αθήνα γραφεία εργαζόμενοι",
+  "q2": "Athens office workers",
+  "q3": "euro banknotes"
+ },
+ "chari-poter-hbo-premiera": {
+  "q": "Leavesden Studios",
+  "q2": "Warner Bros Studios Leavesden",
+  "q3": "television studio"
  }
 }
