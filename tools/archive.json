@@ -1581,14 +1581,14 @@
 },
 "alkotest-attiki": {
 "c": "Ελλάδα",
-"k": "Τροχαία: 34.000 αλκοτέστ στην Αττική, θετικά τα 164|7",
+"k": "Τροχαία: 34.000 αλκοτέστ στην Αττική, θετικά τα 164|9",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:23:00+02:00",
+"mod": "2026-12-27T23:17:00+02:00",
 "pub": "2026-12-27T13:24:00+02:00",
 "tags": [
 "Τροχαία",
@@ -3313,14 +3313,14 @@
 },
 "axios-ipa-iran-synomilies": {
 "c": "Κόσμος",
-"k": "Axios: Βανς και Μπέσεντ ζητούν απευθείας συνομιλίες με το Ιράν|3",
+"k": "Ιράν: οι ΗΠΑ πρότειναν απευθείας συνομιλίες, αναμένεται απάντηση|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:34:00+02:00",
+"mod": "2026-12-27T23:27:00+02:00",
 "pub": "2026-12-27T21:34:00+02:00",
 "tags": [
 "ΗΠΑ",
@@ -3328,12 +3328,37 @@
 "Τζέι Ντι Βανς",
 "Axios"
 ],
-"title": "Axios: Βανς και Μπέσεντ ζητούν απευθείας συνομιλίες με το Ιράν",
+"title": "Ιράν: οι ΗΠΑ πρότειναν απευθείας συνομιλίες, αναμένεται απάντηση",
 "titles": {
-"el": "Axios: Βανς και Μπέσεντ ζητούν απευθείας συνομιλίες με το Ιράν",
-"en": "Axios: Vance and Bessent seek direct talks with Iran",
-"es": "Axios: Vance y Bessent piden conversaciones directas con Irán",
-"fr": "Axios : Vance et Bessent demandent des discussions directes avec l’Iran"
+"el": "Ιράν: οι ΗΠΑ πρότειναν απευθείας συνομιλίες, αναμένεται απάντηση",
+"en": "Iran: US proposes direct talks, reply awaited",
+"es": "Irán: EE. UU. propone conversaciones directas, a la espera de respuesta",
+"fr": "Iran : les États-Unis proposent des discussions directes, réponse attendue"
+}
+},
+"axios-tsip-taivan": {
+"c": "Κόσμος",
+"k": "Λευκός Οίκος: νομοσχέδιο για τσιπ καθιστά «αναπόφευκτη» μια κινεζική επίθεση στην Ταϊβάν|6",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T23:23:00+02:00",
+"pub": "2026-12-27T23:23:00+02:00",
+"tags": [
+"ΗΠΑ",
+"Κίνα",
+"Ταϊβάν",
+"Μικροτσίπ"
+],
+"title": "Λευκός Οίκος: νομοσχέδιο για τσιπ καθιστά «αναπόφευκτη» μια κινεζική επίθεση στην Ταϊβάν",
+"titles": {
+"el": "Λευκός Οίκος: νομοσχέδιο για τσιπ καθιστά «αναπόφευκτη» μια κινεζική επίθεση στην Ταϊβάν",
+"en": "White House: chip bill would make a Chinese attack on Taiwan “inevitable”",
+"es": "Casa Blanca: el proyecto de ley de chips haría «inevitable» un ataque chino a Taiwán",
+"fr": "Maison Blanche : le projet de loi sur les puces rendrait « inévitable » une attaque chinoise contre Taïwan"
 }
 },
 "azermpaitzan-dimosiografos": {
@@ -3604,14 +3629,14 @@
 },
 "bhv-parisi-kleisimo": {
 "c": "Οικονομία",
-"k": "Παρίσι: έκλεισε το πολυκατάστημα BHV μετά από 170 χρόνια|6",
+"k": "Παρίσι: έκλεισε το πολυκατάστημα BHV μετά από 170 χρόνια|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:35:00+02:00",
+"mod": "2026-12-27T23:27:00+02:00",
 "pub": "2026-12-27T21:35:00+02:00",
 "tags": [
 "Γαλλία",
@@ -3821,6 +3846,30 @@
 "fr": "Musique : le CD retrouve son public, surtout grâce à la génération Z"
 }
 },
+"cds-ai-techkolossoi": {
+"c": "Οικονομία",
+"k": "FT: σε επίπεδα ρεκόρ το κόστος ασφάλισης χρέους των μεγάλων της τεχνολογίας|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T21:06:00+02:00",
+"pub": "2026-12-27T21:06:00+02:00",
+"tags": [
+"Τεχνητή νοημοσύνη",
+"Αγορές",
+"Ομόλογα"
+],
+"title": "FT: σε επίπεδα ρεκόρ το κόστος ασφάλισης χρέους των μεγάλων της τεχνολογίας",
+"titles": {
+"el": "FT: σε επίπεδα ρεκόρ το κόστος ασφάλισης χρέους των μεγάλων της τεχνολογίας",
+"en": "FT: cost of insuring big tech debt at record levels",
+"es": "FT: el coste de asegurar la deuda de las grandes tecnológicas, en máximos",
+"fr": "FT : le coût d’assurance de la dette des géants de la tech à un niveau record"
+}
+},
 "chamilton-machitiko": {
 "c": "Αθλητικά",
 "k": "Formula 1: ο Λιούις Χάμιλτον πέταξε με μαχητικό F-16|2",
@@ -3871,14 +3920,14 @@
 },
 "chari-poter-hbo-premiera": {
 "c": "Πολιτισμός",
-"k": "«Χάρι Πότερ»: 2,7 εκατ. τηλεθεατές στην πρεμιέρα της σειράς στη Βρετανία|15",
+"k": "«Χάρι Πότερ»: 2,7 εκατ. τηλεθεατές στην πρεμιέρα της σειράς στη Βρετανία|17",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:03:00+02:00",
+"mod": "2026-12-27T23:19:00+02:00",
 "pub": "2026-12-27T11:35:00+02:00",
 "tags": [
 "Χάρι Πότερ",
@@ -4038,16 +4087,41 @@
 "fr": "Geoffrey Hinton met en garde contre un « Tchernobyl » technologique lié à l’IA"
 }
 },
-"christidou-nedelkos-foto": {
-"c": "Lifestyle",
-"k": "Σίσσυ Χρηστίδου: κοινές φωτογραφίες με τον Στέφανο Νεδέλκο για τη γιορτή του|14",
+"chouthi-energeiakes-ypodomes": {
+"c": "Κόσμος",
+"k": "Χούθι: ανέλαβαν την ευθύνη για επιθέσεις σε ενεργειακές υποδομές της Σ. Αραβίας|1",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:23:00+02:00",
+"mod": "2026-12-27T21:40:00+02:00",
+"pub": "2026-12-27T21:40:00+02:00",
+"tags": [
+"Χούθι",
+"Σαουδική Αραβία",
+"Υεμένη",
+"Ενέργεια"
+],
+"title": "Χούθι: ανέλαβαν την ευθύνη για επιθέσεις σε ενεργειακές υποδομές της Σ. Αραβίας",
+"titles": {
+"el": "Χούθι: ανέλαβαν την ευθύνη για επιθέσεις σε ενεργειακές υποδομές της Σ. Αραβίας",
+"en": "Houthis claim attacks on Saudi energy infrastructure",
+"es": "Los hutíes reivindican ataques a infraestructuras energéticas de Arabia Saudí",
+"fr": "Les Houthis revendiquent des attaques contre des infrastructures énergétiques saoudiennes"
+}
+},
+"christidou-nedelkos-foto": {
+"c": "Lifestyle",
+"k": "Σίσσυ Χρηστίδου: κοινές φωτογραφίες με τον Στέφανο Νεδέλκο για τη γιορτή του|17",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T23:28:00+02:00",
 "pub": "2026-12-27T11:31:00+02:00",
 "tags": [
 "Σίσσυ Χρηστίδου",
@@ -6104,14 +6178,14 @@
 },
 "ektesi-ipa-polemos-iran": {
 "c": "Κόσμος",
-"k": "New York Times: απόρρητη έκθεση για κενά των ΗΠΑ στον πόλεμο με το Ιράν|18",
+"k": "New York Times: απόρρητη έκθεση για κενά των ΗΠΑ στον πόλεμο με το Ιράν|20",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:25:00+02:00",
+"mod": "2026-12-27T22:23:00+02:00",
 "pub": "2026-12-27T19:34:00+02:00",
 "tags": [
 "ΗΠΑ",
@@ -6872,7 +6946,7 @@
 },
 "eortastiko-orario": {
 "c": "Οικονομία",
-"k": "Εορταστικό ωράριο: ανοιχτά την Κυριακή 27/12 τα καταστήματα|82",
+"k": "Εορταστικό ωράριο: ανοιχτά τα καταστήματα έως και την Πέμπτη 31/12|82",
 "langs": [
 "el",
 "en",
@@ -6887,12 +6961,12 @@
 "Σούπερ μάρκετ",
 "Χριστούγεννα"
 ],
-"title": "Εορταστικό ωράριο: ανοιχτά την Κυριακή 27/12 τα καταστήματα",
+"title": "Εορταστικό ωράριο: ανοιχτά τα καταστήματα έως και την Πέμπτη 31/12",
 "titles": {
-"el": "Εορταστικό ωράριο: ανοιχτά την Κυριακή 27/12 τα καταστήματα",
-"en": "Greek holiday hours: shops open on Sunday 27 December",
-"es": "Horario festivo en Grecia: tiendas abiertas el domingo 27 de diciembre",
-"fr": "Horaires des fêtes en Grèce : magasins ouverts dimanche 27 décembre"
+"el": "Εορταστικό ωράριο: ανοιχτά τα καταστήματα έως και την Πέμπτη 31/12",
+"en": "Greek holiday hours: shops open up to and including Thursday 31 December",
+"es": "Horario festivo en Grecia: tiendas abiertas hasta el jueves 31 de diciembre inclusive",
+"fr": "Horaires des fêtes en Grèce : magasins ouverts jusqu’au jeudi 31 décembre inclus"
 }
 },
 "epaggelmatika-misthomata-3": {
@@ -7126,6 +7200,30 @@
 "en": "US: Democrats press for more Epstein case documents",
 "es": "EE. UU.: los demócratas presionan por más documentos del caso Epstein",
 "fr": "États-Unis : les démocrates réclament davantage de documents sur l’affaire Epstein"
+}
+},
+"erasmus-vretania-epistrofi": {
+"c": "Κόσμος",
+"k": "Ευρωβουλή: χαιρετίζει την επιστροφή της Βρετανίας στο Erasmus με τον Mr. Bean|3",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T22:02:00+02:00",
+"pub": "2026-12-27T22:02:00+02:00",
+"tags": [
+"Βρετανία",
+"Erasmus",
+"Ευρωπαϊκό Κοινοβούλιο"
+],
+"title": "Ευρωβουλή: χαιρετίζει την επιστροφή της Βρετανίας στο Erasmus με τον Mr. Bean",
+"titles": {
+"el": "Ευρωβουλή: χαιρετίζει την επιστροφή της Βρετανίας στο Erasmus με τον Mr. Bean",
+"en": "European Parliament welcomes UK’s return to Erasmus with Mr Bean photo",
+"es": "La Eurocámara celebra el regreso del Reino Unido a Erasmus con Mr. Bean",
+"fr": "Le Parlement européen salue le retour du Royaume-Uni dans Erasmus avec Mr Bean"
 }
 },
 "ergose-elegktiko": {
@@ -7756,14 +7854,14 @@
 },
 "evvoia-kakokairia-potamia": {
 "c": "Ελλάδα",
-"k": "Εύβοια: πλημμύρες, κατολισθήσεις και κλειστοί δρόμοι από την κακοκαιρία|88",
+"k": "Εύβοια: πλημμύρες, κατολισθήσεις και κλειστοί δρόμοι από την κακοκαιρία|95",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T16:38:00+02:00",
+"mod": "2026-12-27T23:18:00+02:00",
 "pub": "2026-12-26T09:30:00+02:00",
 "tags": [
 "Εύβοια",
@@ -7879,14 +7977,14 @@
 },
 "farmakeia-thessaloniki-test": {
 "c": "Υγεία",
-"k": "Θεσσαλονίκη: εξαντλήθηκαν τα διαγνωστικά τεστ στα φαρμακεία|16",
+"k": "Θεσσαλονίκη: εξαντλήθηκαν τα διαγνωστικά τεστ στα φαρμακεία|17",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:31:00+02:00",
+"mod": "2026-12-27T21:45:00+02:00",
 "pub": "2026-12-27T21:31:00+02:00",
 "tags": [
 "Θεσσαλονίκη",
@@ -8296,14 +8394,14 @@
 },
 "finlandia-katarripsi": {
 "c": "Κόσμος",
-"k": "Φινλανδία: ο πύραυλος κατευθυνόταν σε αποθήκη πυρομαχικών, κατά τη Washington Post|97",
+"k": "Φινλανδία: ρωσικός πύραυλος Kh-101 το αντικείμενο που καταρρίφθηκε, λέει η αστυνομία|100",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T13:42:00+02:00",
+"mod": "2026-12-27T23:32:00+02:00",
 "pub": "2026-12-25T13:33:00+02:00",
 "tags": [
 "Φινλανδία",
@@ -8311,12 +8409,12 @@
 "Αλεξάντερ Στουμπ",
 "Άμυνα"
 ],
-"title": "Φινλανδία: ο πύραυλος κατευθυνόταν σε αποθήκη πυρομαχικών, κατά τη Washington Post",
+"title": "Φινλανδία: ρωσικός πύραυλος Kh-101 το αντικείμενο που καταρρίφθηκε, λέει η αστυνομία",
 "titles": {
-"el": "Φινλανδία: ο πύραυλος κατευθυνόταν σε αποθήκη πυρομαχικών, κατά τη Washington Post",
-"en": "Finland: missile was heading for an ammunition depot, says the Washington Post",
-"es": "Finlandia: el misil se dirigía a un depósito de municiones, según The Washington Post",
-"fr": "Finlande : le missile se dirigeait vers un dépôt de munitions, selon le Washington Post"
+"el": "Φινλανδία: ρωσικός πύραυλος Kh-101 το αντικείμενο που καταρρίφθηκε, λέει η αστυνομία",
+"en": "Finland: object shot down was a Russian Kh-101 missile, police say",
+"es": "Finlandia: el objeto derribado era un misil ruso Kh-101, según la policía",
+"fr": "Finlande : l’objet abattu était un missile russe Kh-101, selon la police"
 }
 },
 "finos-film-anaskopisi-2026": {
@@ -8345,14 +8443,14 @@
 },
 "fitso-poutin-moscha": {
 "c": "Κόσμος",
-"k": "Σλοβακία: στη Μόσχα ο πρωθυπουργός Φίτσο για συνάντηση με τον Πούτιν|2",
+"k": "Σλοβακία: στη Μόσχα ο πρωθυπουργός Φίτσο για συνάντηση με τον Πούτιν|7",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T18:11:00+02:00",
+"mod": "2026-12-27T23:07:00+02:00",
 "pub": "2026-12-27T18:11:00+02:00",
 "tags": [
 "Σλοβακία",
@@ -9359,21 +9457,22 @@
 },
 "georgiadis-video-papandreou-ypoklopes": {
 "c": "Πολιτική",
-"k": "Υποκλοπές: νέα ανταλλαγή κατηγοριών Γεωργιάδη και ΠΑΣΟΚ|40",
+"k": "Υποκλοπές: νέα ανταλλαγή κατηγοριών Γεωργιάδη και ΠΑΣΟΚ|49",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:28:00+02:00",
+"mod": "2026-12-27T23:15:00+02:00",
 "pub": "2026-12-26T21:32:00+02:00",
 "tags": [
 "Υποκλοπές",
 "Άδωνις Γεωργιάδης",
 "ΝΔ",
 "ΠΑΣΟΚ",
-"Νίκος Ανδρουλάκης"
+"Νίκος Ανδρουλάκης",
+"Ελληνική Λύση"
 ],
 "title": "Υποκλοπές: νέα ανταλλαγή κατηγοριών Γεωργιάδη και ΠΑΣΟΚ",
 "titles": {
@@ -9949,14 +10048,14 @@
 },
 "gripi-ioseis": {
 "c": "Υγεία",
-"k": "Γρίπη και κορωνοϊός: μάσκα για ευάλωτους άνω των 60 συστήνει ο Γεωργιάδης|86",
+"k": "Γρίπη και κορωνοϊός: μάσκα για ευάλωτους άνω των 60 συστήνει ο Γεωργιάδης|95",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T19:21:00+02:00",
+"mod": "2026-12-27T23:09:00+02:00",
 "pub": "2026-12-22T23:18:00+02:00",
 "tags": [
 "Γρίπη",
@@ -11697,14 +11796,14 @@
 },
 "iran-pyrinika-synechisi": {
 "c": "Κόσμος",
-"k": "Ιράν: θα συνεχίσει τις πυρηνικές δραστηριότητες «με μεγαλύτερη δύναμη»|15",
+"k": "Ιράν: θα συνεχίσει τις πυρηνικές δραστηριότητες «με μεγαλύτερη δύναμη»|16",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:39:00+02:00",
+"mod": "2026-12-27T22:57:00+02:00",
 "pub": "2026-12-27T19:28:00+02:00",
 "tags": [
 "Ιράν",
@@ -11796,14 +11895,14 @@
 },
 "isimerinos-navagio-ploio": {
 "c": "Κόσμος",
-"k": "Ισημερινός: έξι νεκροί και τρεις αγνοούμενοι σε ναυάγιο επιβατικού πλοίου|6",
+"k": "Ισημερινός: έξι νεκροί και τρεις αγνοούμενοι σε ναυάγιο επιβατικού πλοίου|8",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:50:00+02:00",
+"mod": "2026-12-27T23:07:00+02:00",
 "pub": "2026-12-27T20:50:00+02:00",
 "tags": [
 "Ισημερινός",
@@ -11988,14 +12087,14 @@
 },
 "israil-chagkari-ekprosopos": {
 "c": "Κόσμος",
-"k": "Ισραήλ: νέος κυβερνητικός εκπρόσωπος ο Ντάνιελ Χαγκάρι|8",
+"k": "Ισραήλ: νέος κυβερνητικός εκπρόσωπος ο Ντάνιελ Χαγκάρι|9",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:27:00+02:00",
+"mod": "2026-12-27T21:40:00+02:00",
 "pub": "2026-12-27T19:31:00+02:00",
 "tags": [
 "Ισραήλ",
@@ -12038,14 +12137,14 @@
 },
 "israil-kentriki-trapeza-giaron": {
 "c": "Οικονομία",
-"k": "Ισραήλ: παραιτήθηκε ο διοικητής της κεντρικής τράπεζας Αμίρ Γιαρόν|11",
+"k": "Ισραήλ: παραιτήθηκε ο διοικητής της κεντρικής τράπεζας Αμίρ Γιαρόν|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T19:57:00+02:00",
+"mod": "2026-12-27T23:17:00+02:00",
 "pub": "2026-12-27T17:24:00+02:00",
 "tags": [
 "Ισραήλ",
@@ -12183,14 +12282,14 @@
 },
 "iss-peripatos-psyxi": {
 "c": "Τεχνολογία & Επιστήμη",
-"k": "ISS: ολοκληρώθηκε ο εξάωρος περίπατος για την επισκευή αντλίας ψύξης|11",
+"k": "ISS: ολοκληρώθηκε ο εξάωρος περίπατος για την επισκευή αντλίας ψύξης|13",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:07:00+02:00",
+"mod": "2026-12-27T22:37:00+02:00",
 "pub": "2026-12-27T17:35:00+02:00",
 "tags": [
 "ISS",
@@ -12493,14 +12592,14 @@
 },
 "kairos-xristougenna": {
 "c": "Καιρός",
-"k": "Καιρός: βελτίωση από τη Δευτέρα, ακόμη βροχές σε Κρήτη και Δωδεκάνησα|146",
+"k": "Καιρός: βελτίωση από τη Δευτέρα, ακόμη βροχές σε Κρήτη και Δωδεκάνησα|149",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:15:00+02:00",
+"mod": "2026-12-27T23:12:00+02:00",
 "pub": "2026-12-23T06:31:00+02:00",
 "tags": [
 "Καιρός",
@@ -13354,6 +13453,30 @@
 "en": "Keratsini: fire destroys flat, resident safe",
 "es": "Keratsini: un incendio destruye un piso; la ocupante está a salvo",
 "fr": "Keratsíni : un incendie détruit un appartement, l’occupante est saine et sauve"
+}
+},
+"kerkyra-plyntiria-syllipseis": {
+"c": "Ελλάδα",
+"k": "Κέρκυρα: τρεις συλλήψεις για κλοπές από πλυντήρια αυτοκινήτων|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T22:30:00+02:00",
+"pub": "2026-12-27T22:30:00+02:00",
+"tags": [
+"Κέρκυρα",
+"Κλοπές",
+"Ελληνική Αστυνομία"
+],
+"title": "Κέρκυρα: τρεις συλλήψεις για κλοπές από πλυντήρια αυτοκινήτων",
+"titles": {
+"el": "Κέρκυρα: τρεις συλλήψεις για κλοπές από πλυντήρια αυτοκινήτων",
+"en": "Corfu: three arrests over thefts from car washes",
+"es": "Corfú: tres detenidos por robos en lavaderos de coches",
+"fr": "Corfou : trois arrestations pour des vols dans des stations de lavage"
 }
 },
 "kifisias-ix-leoforeio": {
@@ -14315,14 +14438,14 @@
 },
 "kostoulas-asist-foulam": {
 "c": "Αθλητικά",
-"k": "Premier League: γκολ και ασίστ του Κωστούλα στο 4-0 της Μπράιτον επί της Φούλαμ|44",
+"k": "Premier League: γκολ και ασίστ του Κωστούλα στο 4-0 της Μπράιτον επί της Φούλαμ|46",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T19:25:00+02:00",
+"mod": "2026-12-27T23:01:00+02:00",
 "pub": "2026-12-26T17:31:00+02:00",
 "tags": [
 "Μπάμπης Κωστούλας",
@@ -14438,14 +14561,14 @@
 },
 "kouva-ipa": {
 "c": "Κόσμος",
-"k": "Κούβα: «δεν θα παραδοθούμε», λέει ο Ντίας-Κανέλ· αμερικανικά αεροσκάφη στη Φλόριντα|183",
+"k": "Κούβα: «δεν θα παραδοθούμε», λέει ο Ντίας-Κανέλ· αμερικανικά αεροσκάφη στη Φλόριντα|200",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:36:00+02:00",
+"mod": "2026-12-27T23:25:00+02:00",
 "pub": "2026-12-23T21:51:00+02:00",
 "tags": [
 "Κούβα",
@@ -14538,14 +14661,14 @@
 },
 "koventri-tselsi-1-3": {
 "c": "Αθλητικά",
-"k": "Premier League: η Τσέλσι νίκησε 3-1 στην έδρα της Κόβεντρι|16",
+"k": "Premier League: η Τσέλσι νίκησε 3-1 στην έδρα της Κόβεντρι|17",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:09:00+02:00",
+"mod": "2026-12-27T23:32:00+02:00",
 "pub": "2026-12-27T19:11:00+02:00",
 "tags": [
 "Τσέλσι",
@@ -14609,6 +14732,31 @@
 "fr": "Prix de la viande en Grèce : dinde jusqu’à 15 euros, agneau jusqu’à 14"
 }
 },
+"kristal-palas-arsenal-1-1": {
+"c": "Αθλητικά",
+"k": "Premier League: ισοπαλία 1-1 της Άρσεναλ στην έδρα της Κρίσταλ Πάλας|20",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T23:32:00+02:00",
+"pub": "2026-12-27T23:32:00+02:00",
+"tags": [
+"Άρσεναλ",
+"Κρίσταλ Πάλας",
+"Premier League",
+"Ποδόσφαιρο"
+],
+"title": "Premier League: ισοπαλία 1-1 της Άρσεναλ στην έδρα της Κρίσταλ Πάλας",
+"titles": {
+"el": "Premier League: ισοπαλία 1-1 της Άρσεναλ στην έδρα της Κρίσταλ Πάλας",
+"en": "Premier League: Arsenal held 1-1 at Crystal Palace",
+"es": "Premier League: el Arsenal empata 1-1 en el campo del Crystal Palace",
+"fr": "Premier League : Arsenal tenu en échec 1-1 à Crystal Palace"
+}
+},
 "kriti-metanastes": {
 "c": "Ελλάδα",
 "k": "Κρήτη: ένας νεκρός και 65 διασωθέντες ανοικτά της Ιεράπετρας|30",
@@ -14637,14 +14785,14 @@
 },
 "kriti-red-code": {
 "c": "Ελλάδα",
-"k": "Κρήτη: κατολισθήσεις και υπερχείλιση ρέματος, σε Red Code το νησί|60",
+"k": "Κρήτη: κατολισθήσεις και υπερχείλιση ρέματος από την κακοκαιρία|62",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:30:00+02:00",
+"mod": "2026-12-27T22:09:00+02:00",
 "pub": "2026-12-26T13:15:00+02:00",
 "tags": [
 "Κρήτη",
@@ -14652,12 +14800,12 @@
 "Red Code",
 "Πολιτική Προστασία"
 ],
-"title": "Κρήτη: κατολισθήσεις και υπερχείλιση ρέματος, σε Red Code το νησί",
+"title": "Κρήτη: κατολισθήσεις και υπερχείλιση ρέματος από την κακοκαιρία",
 "titles": {
-"el": "Κρήτη: κατολισθήσεις και υπερχείλιση ρέματος, σε Red Code το νησί",
-"en": "Crete: landslides and an overflowing stream, island on Red Code",
-"es": "Creta: desprendimientos y desbordamiento de un arroyo, la isla en Red Code",
-"fr": "Crète : glissements de terrain et crue d’un ruisseau, l’île en Red Code"
+"el": "Κρήτη: κατολισθήσεις και υπερχείλιση ρέματος από την κακοκαιρία",
+"en": "Crete: landslides and an overflowing stream after severe weather",
+"es": "Creta: desprendimientos y desbordamiento de un arroyo por el temporal",
+"fr": "Crète : glissements de terrain et crue d’un ruisseau après les intempéries"
 }
 },
 "kriti-tv-agogi": {
@@ -14848,6 +14996,30 @@
 "en": "Land registry: full operation is the priority, Lipas says",
 "es": "Catastro griego: la prioridad es su pleno funcionamiento, dice Lipas",
 "fr": "Cadastre grec : la priorité est son plein fonctionnement, dit Lipas"
+}
+},
+"kykladitika-tyria-unesco": {
+"c": "Πολιτισμός",
+"k": "Κυκλαδίτικα τυριά στον κατάλογο της UNESCO, μεταδίδει το Alpha|1",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T22:04:00+02:00",
+"pub": "2026-12-27T22:04:00+02:00",
+"tags": [
+"Κυκλάδες",
+"Τυριά",
+"UNESCO"
+],
+"title": "Κυκλαδίτικα τυριά στον κατάλογο της UNESCO, μεταδίδει το Alpha",
+"titles": {
+"el": "Κυκλαδίτικα τυριά στον κατάλογο της UNESCO, μεταδίδει το Alpha",
+"en": "Cycladic cheeses on UNESCO list, Alpha reports",
+"es": "Quesos de las Cícladas en la lista de la UNESCO, según Alpha",
+"fr": "Des fromages des Cyclades sur la liste de l’UNESCO, selon Alpha"
 }
 },
 "kypello-elladas": {
@@ -16190,14 +16362,14 @@
 },
 "mantsester-giounaited-forest-2-0": {
 "c": "Αθλητικά",
-"k": "Premier League: 2-0 η Μάντσεστερ Γιουνάιτεντ τη Νότιγχαμ Φόρεστ|31",
+"k": "Premier League: 2-0 η Μάντσεστερ Γιουνάιτεντ τη Νότιγχαμ Φόρεστ|35",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:34:00+02:00",
+"mod": "2026-12-27T23:32:00+02:00",
 "pub": "2026-12-27T21:34:00+02:00",
 "tags": [
 "Μάντσεστερ Γιουνάιτεντ",
@@ -16480,7 +16652,7 @@
 },
 "maximou-ekloges-xronos": {
 "c": "Πολιτική",
-"k": "Μαρινάκης για εκλογικό νόμο: «όχι αδικαιολόγητοι» οι προβληματισμοί, στόχος η αυτοδυναμία|45",
+"k": "Μαρινάκης για εκλογικό νόμο: «όχι αδικαιολόγητοι» οι προβληματισμοί, στόχος η αυτοδυναμία|47",
 "langs": [
 "el",
 "en",
@@ -17283,14 +17455,14 @@
 },
 "mitsotakis-metsovo-anilio": {
 "c": "Πολιτική",
-"k": "Μητσοτάκης: επίσκεψη στο Μέτσοβο, τη Δευτέρα τα εγκαίνια στο Ανήλιο|26",
+"k": "Μητσοτάκης: επίσκεψη στο Μέτσοβο, τη Δευτέρα τα εγκαίνια στο Ανήλιο|32",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:24:00+02:00",
+"mod": "2026-12-27T22:42:00+02:00",
 "pub": "2026-12-27T17:32:00+02:00",
 "tags": [
 "Μητσοτάκης",
@@ -17429,14 +17601,14 @@
 },
 "moreira-motogp-alkotest": {
 "c": "Αθλητικά",
-"k": "MotoGP: σύλληψη του Ντιόγκο Μορέιρα με την υποψία οδήγησης υπό την επήρεια αλκοόλ|1",
+"k": "MotoGP: σύλληψη του Ντιόγκο Μορέιρα με την υποψία οδήγησης υπό την επήρεια αλκοόλ|3",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T19:22:00+02:00",
+"mod": "2026-12-27T21:55:00+02:00",
 "pub": "2026-12-27T19:22:00+02:00",
 "tags": [
 "MotoGP",
@@ -17714,14 +17886,14 @@
 },
 "mpernam-rosika-periousiaka": {
 "c": "Κόσμος",
-"k": "Μπέρναμ: δεσμεύεται για ταχύτερη παράδοση των παγωμένων ρωσικών κεφαλαίων στο Κίεβο|3",
+"k": "Μπέρναμ: δεσμεύεται για ταχύτερη παράδοση των παγωμένων ρωσικών κεφαλαίων στο Κίεβο|4",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:34:00+02:00",
+"mod": "2026-12-27T21:14:00+02:00",
 "pub": "2026-12-26T23:27:00+02:00",
 "tags": [
 "Βρετανία",
@@ -18975,26 +19147,26 @@
 },
 "nigiria-dianomi-doron": {
 "c": "Κόσμος",
-"k": "Νιγηρία: τουλάχιστον 21 νεκροί από νέο συνωστισμό, σε διανομή χριστουγεννιάτικων δώρων|14",
+"k": "Νιγηρία: 12 νεκροί σε τρίτο συνωστισμό πλήθους μέσα στις γιορτές|17",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T19:21:00+02:00",
+"mod": "2026-12-27T23:13:00+02:00",
 "pub": "2026-12-26T19:32:00+02:00",
 "tags": [
 "Νιγηρία",
 "Συνωστισμός",
 "Χριστούγεννα"
 ],
-"title": "Νιγηρία: τουλάχιστον 21 νεκροί από νέο συνωστισμό, σε διανομή χριστουγεννιάτικων δώρων",
+"title": "Νιγηρία: 12 νεκροί σε τρίτο συνωστισμό πλήθους μέσα στις γιορτές",
 "titles": {
-"el": "Νιγηρία: τουλάχιστον 21 νεκροί από νέο συνωστισμό, σε διανομή χριστουγεννιάτικων δώρων",
-"en": "Nigeria: at least 21 killed in second crush, at a Christmas gift handout",
-"es": "Nigeria: al menos 21 muertos en otra avalancha, en un reparto de regalos navideños",
-"fr": "Nigeria : au moins 21 morts dans une nouvelle bousculade lors d’une distribution de cadeaux"
+"el": "Νιγηρία: 12 νεκροί σε τρίτο συνωστισμό πλήθους μέσα στις γιορτές",
+"en": "Nigeria: 12 killed in third crowd crush of the holiday period",
+"es": "Nigeria: 12 muertos en la tercera avalancha humana de estas fiestas",
+"fr": "Nigeria : 12 morts dans une troisième bousculade pendant les fêtes"
 }
 },
 "nigiria-synostismos": {
@@ -20554,14 +20726,14 @@
 },
 "oukrania-drones-kievo": {
 "c": "Κόσμος",
-"k": "Ουκρανία: τουλάχιστον 13 νεκροί από νέα ρωσικά πλήγματα|140",
+"k": "Ουκρανία: τουλάχιστον 13 νεκροί από νέα ρωσικά πλήγματα|142",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:57:00+02:00",
+"mod": "2026-12-27T23:11:00+02:00",
 "pub": "2026-12-23T04:04:00+02:00",
 "tags": [
 "Ουκρανία",
@@ -20604,14 +20776,14 @@
 },
 "oukrania-fp7-ergostasio-mpriansk": {
 "c": "Κόσμος",
-"k": "Ουκρανία: πλήγμα με τον βαλλιστικό πύραυλο FP-7 σε εργοστάσιο στη Ρωσία|20",
+"k": "Ουκρανία: πλήγμα με τον βαλλιστικό πύραυλο FP-7 σε εργοστάσιο στη Ρωσία|22",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:09:00+02:00",
+"mod": "2026-12-27T22:22:00+02:00",
 "pub": "2026-12-27T17:21:00+02:00",
 "tags": [
 "Ουκρανία",
@@ -20795,6 +20967,31 @@
 "fr": "Fani Palamidi, ancienne cheffe du Chœur de l'Opéra national de Grèce, meurt à 89 ans"
 }
 },
+"panathinaikos-asprigia": {
+"c": "Αθλητικά",
+"k": "Παναθηναϊκός: ισπανικά δημοσιεύματα για τον Γιασέρ Ασπρίγια, το SDNA διαψεύδει|7",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T23:24:00+02:00",
+"pub": "2026-12-27T23:24:00+02:00",
+"tags": [
+"Παναθηναϊκός",
+"Γιασέρ Ασπρίγια",
+"Χιρόνα",
+"Ποδόσφαιρο"
+],
+"title": "Παναθηναϊκός: ισπανικά δημοσιεύματα για τον Γιασέρ Ασπρίγια, το SDNA διαψεύδει",
+"titles": {
+"el": "Παναθηναϊκός: ισπανικά δημοσιεύματα για τον Γιασέρ Ασπρίγια, το SDNA διαψεύδει",
+"en": "Panathinaikos: Spanish reports link club with Yáser Asprilla, SDNA denies it",
+"es": "Panathinaikos: medios españoles hablan de Yáser Asprilla, SDNA lo desmiente",
+"fr": "Panathinaïkos : la presse espagnole évoque Yáser Asprilla, SDNA dément"
+}
+},
 "panathinaikos-eyxes": {
 "c": "Αθλητικά",
 "k": "Παναθηναϊκός: χριστουγεννιάτικο γεύμα και ευχές από τον Ομπράντοβιτς|14",
@@ -20818,6 +21015,30 @@
 "en": "Panathinaikos: Christmas lunch and wishes from Obradovic",
 "es": "Panathinaikos: comida navideña y felicitación de Obradovic",
 "fr": "Panathinaïkos : repas de Noël et vœux d’Obradovic"
+}
+},
+"panathinaikos-fener-apousies": {
+"c": "Αθλητικά",
+"k": "Παναθηναϊκός: χωρίς Χέιζ-Ντέιβις και Γιαμπουσέλε με τη Φενέρμπαχτσε|7",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T23:03:00+02:00",
+"pub": "2026-12-27T23:03:00+02:00",
+"tags": [
+"Παναθηναϊκός",
+"Φενέρμπαχτσε",
+"Μπάσκετ"
+],
+"title": "Παναθηναϊκός: χωρίς Χέιζ-Ντέιβις και Γιαμπουσέλε με τη Φενέρμπαχτσε",
+"titles": {
+"el": "Παναθηναϊκός: χωρίς Χέιζ-Ντέιβις και Γιαμπουσέλε με τη Φενέρμπαχτσε",
+"en": "Panathinaikos without Hayes-Davis and Yabusele against Fenerbahçe",
+"es": "Panathinaikos: sin Hayes-Davis ni Yabusele ante el Fenerbahçe",
+"fr": "Panathinaïkos : sans Hayes-Davis ni Yabusele contre Fenerbahçe"
 }
 },
 "panathinaikos-nanasi": {
@@ -21087,6 +21308,30 @@
 "fr": "PAOK : l’achat immédiat de Chérif Ndiaye à l’étude"
 }
 },
+"paok-giourtseven": {
+"c": "Αθλητικά",
+"k": "ΠΑΟΚ: συζητήσεις για τον Ομέρ Γιουρτσεβέν, κατά δημοσιεύματα|10",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T22:46:00+02:00",
+"pub": "2026-12-27T22:46:00+02:00",
+"tags": [
+"ΠΑΟΚ",
+"Ομέρ Γιουρτσεβέν",
+"Μπάσκετ"
+],
+"title": "ΠΑΟΚ: συζητήσεις για τον Ομέρ Γιουρτσεβέν, κατά δημοσιεύματα",
+"titles": {
+"el": "ΠΑΟΚ: συζητήσεις για τον Ομέρ Γιουρτσεβέν, κατά δημοσιεύματα",
+"en": "PAOK in talks over Ömer Yurtseven, reports say",
+"es": "El PAOK negocia con Ömer Yurtseven, según la prensa",
+"fr": "Le PAOK discute avec Ömer Yurtseven, selon la presse"
+}
+},
 "paok-gipedo-adeia": {
 "c": "Αθλητικά",
 "k": "ΠΑΟΚ: κατατέθηκε η αίτηση οικοδομικής άδειας για το νέο γήπεδο|1",
@@ -21164,14 +21409,14 @@
 },
 "paok-panathinaikos-mpasket": {
 "c": "Αθλητικά",
-"k": "Μπάσκετ: ο Παναθηναϊκός νίκησε 76-75 τον ΠΑΟΚ στην Πυλαία|104",
+"k": "Μπάσκετ: ο Παναθηναϊκός νίκησε 76-75 τον ΠΑΟΚ στην Πυλαία|108",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:30:00+02:00",
+"mod": "2026-12-27T22:40:00+02:00",
 "pub": "2026-12-26T15:12:00+02:00",
 "tags": [
 "Παναθηναϊκός",
@@ -21239,14 +21484,14 @@
 },
 "papadopoulos-vasileiadi-gamos": {
 "c": "Lifestyle",
-"k": "Γιώργος Παπαδόπουλος και Γαλάτεια Βασιλειάδη: παντρεύτηκαν στην Κύπρο|15",
+"k": "Γιώργος Παπαδόπουλος και Γαλάτεια Βασιλειάδη: παντρεύτηκαν στην Κύπρο|18",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:08:00+02:00",
+"mod": "2026-12-27T22:31:00+02:00",
 "pub": "2026-12-27T17:34:00+02:00",
 "tags": [
 "Γιώργος Παπαδόπουλος",
@@ -22880,14 +23125,14 @@
 },
 "promitheas-aek-77-76": {
 "c": "Αθλητικά",
-"k": "Μπάσκετ: ο Προμηθέας νίκησε 77-76 την ΑΕΚ στην Πάτρα|8",
+"k": "Μπάσκετ: ο Προμηθέας νίκησε 77-76 την ΑΕΚ στην Πάτρα|39",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:32:00+02:00",
+"mod": "2026-12-27T22:58:00+02:00",
 "pub": "2026-12-27T21:32:00+02:00",
 "tags": [
 "ΑΕΚ",
@@ -24101,6 +24346,30 @@
 "fr": "Mitsotakis plaisante sur le mariage de son fils avec Maria Sakkari"
 }
 },
+"sam-altman-epavli": {
+"c": "Τεχνολογία & Επιστήμη",
+"k": "Σαμ Άλτμαν: έργα ασφαλείας άνω των 14 εκατ. δολαρίων στο σπίτι του, γράφουν μέσα|4",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T22:58:00+02:00",
+"pub": "2026-12-27T22:58:00+02:00",
+"tags": [
+"Σαμ Άλτμαν",
+"OpenAI",
+"Τεχνητή νοημοσύνη"
+],
+"title": "Σαμ Άλτμαν: έργα ασφαλείας άνω των 14 εκατ. δολαρίων στο σπίτι του, γράφουν μέσα",
+"titles": {
+"el": "Σαμ Άλτμαν: έργα ασφαλείας άνω των 14 εκατ. δολαρίων στο σπίτι του, γράφουν μέσα",
+"en": "Sam Altman: security works worth over $14 million at his mansion, reports say",
+"es": "Sam Altman: más de 14 millones de dólares en obras de seguridad en su mansión, según la prensa",
+"fr": "Sam Altman : plus de 14 millions de dollars pour sécuriser sa villa, selon la presse"
+}
+},
 "samara-bali": {
 "c": "Lifestyle",
 "k": "Ευγενία Σαμαρά: Χριστούγεννα στο Μπαλί|11",
@@ -24200,14 +24469,14 @@
 },
 "sao-paolo-aerostato-fotia": {
 "c": "Κόσμος",
-"k": "Σάο Πάολο: αερόστατο έπεσε σε σταθμό λεωφορείων και προκάλεσε φωτιά|1",
+"k": "Σάο Πάολο: αερόστατο έπεσε σε σταθμό λεωφορείων και προκάλεσε φωτιά|4",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:26:00+02:00",
+"mod": "2026-12-27T22:56:00+02:00",
 "pub": "2026-12-27T21:26:00+02:00",
 "tags": [
 "Βραζιλία",
@@ -24368,6 +24637,31 @@
 "fr": "Hydrocarbures : fin des levés sismiques au bloc A2, cap au sud du Péloponnèse"
 }
 },
+"seismos-kasos-kriti": {
+"c": "Ελλάδα",
+"k": "Σεισμός 4,6 Ρίχτερ στη θάλασσα ανάμεσα στην Κρήτη και την Κάσο|15",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T23:35:00+02:00",
+"pub": "2026-12-27T23:35:00+02:00",
+"tags": [
+"Σεισμός",
+"Κάσος",
+"Κρήτη",
+"Λασίθι"
+],
+"title": "Σεισμός 4,6 Ρίχτερ στη θάλασσα ανάμεσα στην Κρήτη και την Κάσο",
+"titles": {
+"el": "Σεισμός 4,6 Ρίχτερ στη θάλασσα ανάμεσα στην Κρήτη και την Κάσο",
+"en": "Magnitude 4.6 earthquake at sea between Crete and Kasos",
+"es": "Terremoto de magnitud 4,6 en el mar entre Creta y Kasos",
+"fr": "Séisme de magnitude 4,6 en mer entre la Crète et Kasos"
+}
+},
 "serbia-polo-omospondia": {
 "c": "Αθλητικά",
 "k": "Πόλο: ζητούν αλλαγή διοίκησης στην ομοσπονδία της Σερβίας|1",
@@ -24490,14 +24784,14 @@
 },
 "servia-proedrikes-ekloges": {
 "c": "Κόσμος",
-"k": "Σερβία: έκλεισαν οι κάλπες στις προεδρικές εκλογές, χαμηλή η συμμετοχή|90",
+"k": "Σερβία: νίκη Σάιτσιτς από τον πρώτο γύρο στις προεδρικές εκλογές, κατά τις εκτιμήσεις|129",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:27:00+02:00",
+"mod": "2026-12-27T23:32:00+02:00",
 "pub": "2026-12-26T09:20:00+02:00",
 "tags": [
 "Σερβία",
@@ -24505,12 +24799,12 @@
 "Ράντομιρ Σάιτσιτς",
 "Αλεξάνταρ Βούτσιτς"
 ],
-"title": "Σερβία: έκλεισαν οι κάλπες στις προεδρικές εκλογές, χαμηλή η συμμετοχή",
+"title": "Σερβία: νίκη Σάιτσιτς από τον πρώτο γύρο στις προεδρικές εκλογές, κατά τις εκτιμήσεις",
 "titles": {
-"el": "Σερβία: έκλεισαν οι κάλπες στις προεδρικές εκλογές, χαμηλή η συμμετοχή",
-"en": "Serbia: polls close in presidential election amid low turnout",
-"es": "Serbia: cierran las urnas en las presidenciales, con baja participación",
-"fr": "Serbie : fin du vote pour la présidentielle, faible participation"
+"el": "Σερβία: νίκη Σάιτσιτς από τον πρώτο γύρο στις προεδρικές εκλογές, κατά τις εκτιμήσεις",
+"en": "Serbia: Saičić wins presidential election in first round, estimates show",
+"es": "Serbia: Saičić gana las presidenciales en primera vuelta, según las estimaciones",
+"fr": "Serbie : Saičić remporte la présidentielle dès le premier tour, selon les estimations"
 }
 },
 "servia-prothypourgos": {
@@ -25096,14 +25390,14 @@
 },
 "soudan-aithiopia-epitithemeno-kratos": {
 "c": "Κόσμος",
-"k": "Σουδάν: χαρακτηρίζει την Αιθιοπία «επιτιθέμενο κράτος»|8",
+"k": "Σουδάν: χαρακτηρίζει την Αιθιοπία «επιτιθέμενο κράτος»|12",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:29:00+02:00",
+"mod": "2026-12-27T22:38:00+02:00",
 "pub": "2026-12-27T21:29:00+02:00",
 "tags": [
 "Σουδάν",
@@ -27568,14 +27862,14 @@
 },
 "tourkia-kypello-gynaikon-epeisodia": {
 "c": "Αθλητικά",
-"k": "Μπάσκετ γυναικών: διακοπή του τελικού Κυπέλλου Τουρκίας μετά από επεισόδια|14",
+"k": "Μπάσκετ γυναικών: διακοπή του τελικού Κυπέλλου Τουρκίας μετά από επεισόδια|15",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:23:00+02:00",
+"mod": "2026-12-27T21:38:00+02:00",
 "pub": "2026-12-27T19:34:00+02:00",
 "tags": [
 "Φενέρμπαχτσε",
@@ -27865,14 +28159,14 @@
 },
 "tramp-emvasmata-somalia": {
 "c": "Κόσμος",
-"k": "Τραμπ: θέλει να απαγορεύσει τα εμβάσματα από τις ΗΠΑ προς τη Σομαλία|7",
+"k": "Τραμπ: θέλει να απαγορεύσει τα εμβάσματα από τις ΗΠΑ προς τη Σομαλία|11",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:32:00+02:00",
+"mod": "2026-12-27T23:17:00+02:00",
 "pub": "2026-12-27T21:32:00+02:00",
 "tags": [
 "Τραμπ",
@@ -28907,6 +29201,29 @@
 "fr": "Loterie grecque Joker : pas de gagnant du jackpot le 24 décembre"
 }
 },
+"tzoker-tzak-pot-29-12": {
+"c": "Ελλάδα",
+"k": "Τζόκερ: τζακ ποτ στην κλήρωση της Κυριακής, πάνω από 6,5 εκατ. ευρώ την Τρίτη|11",
+"langs": [
+"el",
+"en",
+"fr",
+"es"
+],
+"mod": "2026-12-27T22:39:00+02:00",
+"pub": "2026-12-27T22:39:00+02:00",
+"tags": [
+"Τζόκερ",
+"Τυχερά παιχνίδια"
+],
+"title": "Τζόκερ: τζακ ποτ στην κλήρωση της Κυριακής, πάνω από 6,5 εκατ. ευρώ την Τρίτη",
+"titles": {
+"el": "Τζόκερ: τζακ ποτ στην κλήρωση της Κυριακής, πάνω από 6,5 εκατ. ευρώ την Τρίτη",
+"en": "Greek Joker lottery: rollover on Sunday, over €6.5 million on Tuesday",
+"es": "Lotería Joker griega: bote el domingo, más de 6,5 millones de euros el martes",
+"fr": "Loterie Joker : pas de gagnant dimanche, plus de 6,5 millions d’euros mardi"
+}
+},
 "tzounto-chionostivada": {
 "c": "Κόσμος",
 "k": "Γαλλία: πρωταθλητής του τζούντο έσωσε δύο σκιέρ από χιονοστιβάδα|3",
@@ -29152,14 +29469,14 @@
 },
 "vandi-remos-dilosi": {
 "c": "Lifestyle",
-"k": "Δέσποινα Βανδή για Αντώνη Ρέμο: «ούτε στα πιο τρελά μας όνειρα» τέτοια επιτυχία|3",
+"k": "Δέσποινα Βανδή για Αντώνη Ρέμο: «ούτε στα πιο τρελά μας όνειρα» τέτοια επιτυχία|4",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T20:56:00+02:00",
+"mod": "2026-12-27T22:29:00+02:00",
 "pub": "2026-12-27T17:30:00+02:00",
 "tags": [
 "Δέσποινα Βανδή",
@@ -29709,14 +30026,14 @@
 },
 "viritos-pligma-dioikitis-xezmpolax": {
 "c": "Κόσμος",
-"k": "Λίβανος: νεκρός ο στρατιωτικός διοικητής της Χεζμπολάχ από ισραηλινό πλήγμα|119",
+"k": "Λίβανος: νεκρός ο στρατιωτικός διοικητής της Χεζμπολάχ από ισραηλινό πλήγμα|120",
 "langs": [
 "el",
 "en",
 "fr",
 "es"
 ],
-"mod": "2026-12-27T21:02:00+02:00",
+"mod": "2026-12-27T22:06:00+02:00",
 "pub": "2026-12-26T23:25:00+02:00",
 "tags": [
 "Λίβανος",
@@ -31449,7 +31766,7 @@
 },
 "ypoklopes-kommata": {
 "c": "Πολιτική",
-"k": "Υποκλοπές: νέα ανταλλαγή δηλώσεων ΠΑΣΟΚ και ΝΔ, τι λένε τα κόμματα|55",
+"k": "Υποκλοπές: νέα ανταλλαγή δηλώσεων ΠΑΣΟΚ και ΝΔ, τι λένε τα κόμματα|56",
 "langs": [
 "el",
 "en",
