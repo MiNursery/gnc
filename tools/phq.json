@@ -50,8 +50,8 @@
   "q3": "cinema theater auditorium"
  },
  "mera25-varoufakis-diki": {
-  "q": "Δικαστήρια Σχολής Ευελπίδων",
-  "q2": "Evelpidon courthouse Athens",
+  "q": "Δικαστήρια Ευελπίδων Αθήνα",
+  "q2": "Evelpidon court complex Athens",
   "q3": "courtroom"
  },
  "mitsotakis-arthro-dilimma": {
@@ -80,8 +80,8 @@
   "q3": "food aid distribution sacks"
  },
  "isimerinos-plimmyres": {
-  "q": "Ecuador flood",
-  "q2": "flooded street Ecuador",
+  "q": "Ecuador flooding",
+  "q2": "flood Ecuador river overflow",
   "q3": "flooded street"
  },
  "vrazilia-oikos-evgirias": {
@@ -96,8 +96,8 @@
  },
  "farmakeio-autokinitou-2027": {
   "q": "φαρμακείο αυτοκινήτου",
-  "q2": "car first aid kit",
-  "q3": "first aid kit"
+  "q2": "car first aid kit trunk",
+  "q3": "first aid kit contents"
  },
  "trikala-galaktokomeia-listeia": {
   "q": "Τρίκαλα",
@@ -106,7 +106,7 @@
  },
  "dsa-plevris-ypoklopes": {
   "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens courthouse",
+  "q2": "Athens courts Evelpidon",
   "q3": "courtroom"
  },
  "empola-kongo": {
@@ -130,9 +130,9 @@
   "q3": "press microphones"
  },
  "kran-montana-stoicheia": {
-  "q": "Crans-Montana street",
-  "q2": "Crans-Montana town centre",
-  "q3": "courthouse Switzerland"
+  "q": "Sion courthouse Valais",
+  "q2": "Valais tribunal",
+  "q3": "courthouse"
  },
  "sklavenitis-kyvernoepithesi": {
   "q": "Σκλαβενίτης σούπερ μάρκετ",
@@ -150,9 +150,9 @@
   "q3": "emergency vehicles street"
  },
  "nigiria-dianomi-doron": {
-  "q": "Abuja street",
-  "q2": "Nigeria ambulance",
-  "q3": "ambulance"
+  "q": "Nigeria emergency services",
+  "q2": "Nigeria ambulance street",
+  "q3": "emergency ambulance street"
  },
  "livanos-xezmpolax-aerodromio": {
   "q": "Beirut Rafic Hariri International Airport",
@@ -165,8 +165,8 @@
   "q3": "football stadium night"
  },
  "georgiadis-video-papandreou-ypoklopes": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building",
+  "q": "Βουλή των Ελλήνων Ολομέλεια",
+  "q2": "Hellenic Parliament chamber",
   "q3": "parliament chamber"
  },
  "rafina-rema-kykloforia": {
@@ -185,14 +185,14 @@
   "q3": "coast guard patrol boat Greece"
  },
  "kameroun-synostismos-synavlia": {
-  "q": "Stade militaire Yaoundé",
-  "q2": "Yaoundé stadium",
-  "q3": "stadium entrance crowd"
+  "q": "Yaoundé city centre",
+  "q2": "Yaoundé street",
+  "q3": "concert crowd night"
  },
  "volivia-kafsonas": {
-  "q": "Tarija Bolivia",
-  "q2": "Bolivia city street",
-  "q3": "heat wave thermometer"
+  "q": "Tarija street",
+  "q2": "Bolivia city street sun",
+  "q3": "heat wave street"
  },
  "matika-iordanidis-ekpompi": {
   "q": "τηλεοπτικό στούντιο Αθήνα",
@@ -205,34 +205,34 @@
   "q3": "supermarket shelves"
  },
  "blue-star-mykonos-samos": {
-  "q": "Λιμάνι Βαθέος Σάμου",
-  "q2": "Samos port ferry",
-  "q3": "ferry port Greece"
+  "q": "Λιμάνι Σάμου",
+  "q2": "Samos harbour ferry",
+  "q3": "ferry ship Aegean"
  },
  "keratsini-fotia-diamerisma": {
-  "q": "Κερατσίνι",
-  "q2": "fire engine Greece",
-  "q3": "fire truck"
+  "q": "Πυροσβεστική Υπηρεσία όχημα",
+  "q2": "Hellenic Fire Service truck",
+  "q3": "firefighters apartment fire"
  },
  "aade-ypiresies-ektos-1-ianouariou": {
-  "q": "ΑΑΔΕ κτίριο",
+  "q": "ΔΟΥ εφορία",
   "q2": "tax office Greece",
   "q3": "laptop keyboard"
  },
  "dexamenoploio-saoudiki-aravia": {
-  "q": "oil tanker Red Sea",
-  "q2": "oil tanker at sea",
-  "q3": "oil tanker ship"
+  "q": "Red Sea shipping tanker",
+  "q2": "crude oil tanker at sea",
+  "q3": "oil tanker at sea"
  },
  "nepal-elikoptero": {
-  "q": "Nepal helicopter",
-  "q2": "helicopter Himalaya",
-  "q3": "helicopter"
+  "q": "Nepal mountains helicopter rescue",
+  "q2": "mountain rescue helicopter",
+  "q3": "helicopter rescue team"
  },
  "tsimikas-kinito-odigisi": {
-  "q": "Liverpool street traffic",
-  "q2": "mobile phone while driving",
-  "q3": "car driving road"
+  "q": "UK road traffic",
+  "q2": "mobile phone driving UK",
+  "q3": "texting while driving"
  },
  "odissos-fortigo-ploio-pligma": {
   "q": "Odesa seaport cargo ship",
@@ -240,28 +240,38 @@
   "q3": "cargo ship port cranes"
  },
  "eklogiko-orio-5-tois-ekato": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "parliament chamber"
+  "q": "κάλπη εκλογές Ελλάδα",
+  "q2": "Greek elections ballot box",
+  "q3": "ballot box"
  },
  "trapeza-kyprou-kyvernoepithesi": {
   "q": "Λευκωσία κέντρο",
   "q2": "Nicosia city centre",
   "q3": "server room"
  },
- "kokkina-daneia-neo-plaisio": {
-  "q": "Τράπεζα της Ελλάδος",
-  "q2": "Athens bank street",
-  "q3": "bank ATM"
- },
  "ierapetra-45-metanastes": {
   "q": "Λιμενικό Σώμα σκάφος",
   "q2": "Hellenic Coast Guard vessel",
   "q3": "coast guard boat"
  },
- "mple-timologia-revma": {
-  "q": "μετρητής ρεύματος",
-  "q2": "electricity meter Greece",
-  "q3": "electricity meter"
+ "olympiakos-mykonos-82-63": {
+  "q": "ΣΕΦ μπάσκετ",
+  "q2": "Peace and Friendship Stadium basketball",
+  "q3": "basketball arena game"
+ },
+ "aris-tsiks-peristeri": {
+  "q": "Κλειστό Περιστερίου Ανδρέας Παπανδρέου",
+  "q2": "Peristeri indoor hall basketball",
+  "q3": "basketball game indoor arena"
+ },
+ "poutin-tramp-chimeia": {
+  "q": "Moscow Kremlin winter",
+  "q2": "Kremlin snow",
+  "q3": "Moscow Kremlin"
+ },
+ "metaxa-metra-gripi": {
+  "q": "Νοσοκομείο Μεταξά Πειραιάς",
+  "q2": "Metaxa hospital Piraeus",
+  "q3": "hospital corridor"
  }
 }
