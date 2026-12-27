@@ -691,7 +691,7 @@ function visible(){
 }
 const has=(n,t)=>(n.tags||[]).some(x=>norm(x)===norm(t));
 function tkeyMin(n){const m=String(n.t||"").match(/(\d{1,2})\/(\d{1,2})(?:,\s*(\d{1,2}):(\d{2}))?/);if(!m)return 0;const y=new Date().getFullYear();let d=new Date(y,+m[2]-1,+m[1],m[3]?+m[3]:0,m[4]?+m[4]:0);if(d-new Date()>864e5*30)d=new Date(y-1,+m[2]-1,+m[1],m[3]?+m[3]:0,m[4]?+m[4]:0);return d.getTime()/6e4}
-let hotNow=0,hotAt=0;function hotScore(n){if(Date.now()-hotAt>5000){hotAt=Date.now();hotNow=Math.max(0,...(window.gncData||[]).map(tkeyMin))}const age=Math.max(0,(hotNow-tkeyMin(n))/60);return (n.h+indep(n.s)*3)/(1+age/10)}
+let hotNow=0,hotAt=0;function hotScore(n){if(Date.now()-hotAt>5000){hotAt=Date.now();hotNow=Math.max(0,...(window.gncData||[]).map(tkeyMin))}const age=Math.max(0,(hotNow-tkeyMin(n))/60);const rc=TH24&&TH24[n.id]!=null?TH24[n.id]:indep(n.s);let fd=1;const m=/^(\d\d)\/(\d\d)/.exec(n.fs||"");if(m){const now=new Date(),y=now.getFullYear(),d0=new Date(+m[2]>now.getMonth()+1?y-1:y,+m[2]-1,+m[1]),days=Math.floor((now-d0)/864e5);if(days>=2)fd=1/days}return (Math.min(n.h,60)+rc*4)/(1+age/10)*fd}
 function indep(s){const names=new Set(),origs=new Set();s.forEach(x=>x.o?origs.add(x.o):names.add(x.n));return names.size+origs.size}
 /* Πάνω από 4 πηγές: φαίνονται 3 και οι υπόλοιπες ανοίγουν. Ποιες 3 αλλάζει ανά θέμα, ώστε να μην προβάλλονται πάντα τα ίδια μέσα */
 const srcOpen=new Set();
