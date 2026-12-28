@@ -1,190 +1,95 @@
 {
- "date": "12-27",
+ "date": "12-28",
  "items": [
   {
-   "y": 537,
+   "y": 1065,
+   "s": "world",
+   "L": {
+    "el": "Καθαγιάζεται στο Λονδίνο το Αβαείο του Ουεστμίνστερ.",
+    "en": "Westminster Abbey is consecrated in London.",
+    "fr": "L’abbaye de Westminster est consacrée à Londres.",
+    "es": "Se consagra en Londres la abadía de Westminster."
+   }
+  },
+  {
+   "y": 1394,
    "s": "gr",
    "L": {
-    "el": "Εγκαινιάζεται στην Κωνσταντινούπολη η Αγία Σοφία, επί αυτοκράτορα Ιουστινιανού.",
-    "en": "Hagia Sophia is consecrated in Constantinople under Emperor Justinian.",
-    "fr": "Sainte-Sophie est consacrée à Constantinople, sous l’empereur Justinien.",
-    "es": "Se consagra Santa Sofía en Constantinopla, bajo el emperador Justiniano."
+    "el": "Πεθαίνει η Μαρία Αγγελίνα Δούκαινα Παλαιολογίνα, βασίλισσα της Ηπείρου.",
+    "en": "Maria Angelina Doukaina Palaiologina, queen of Epirus, dies.",
+    "fr": "Mort de Marie Angelina Doukaina Paléologue, reine d’Épire.",
+    "es": "Muere María Angelina Ducaina Paleóloga, reina de Epiro."
    }
   },
   {
-   "y": 1571,
+   "y": 1885,
    "s": "world",
    "L": {
-    "el": "Γεννιέται ο Γερμανός αστρονόμος και μαθηματικός Γιοχάνες Κέπλερ.",
-    "en": "Birth of German astronomer and mathematician Johannes Kepler.",
-    "fr": "Naissance de l’astronome et mathématicien allemand Johannes Kepler.",
-    "es": "Nace el astrónomo y matemático alemán Johannes Kepler."
+    "el": "Ιδρύεται το Ινδικό Εθνικό Κογκρέσο.",
+    "en": "The Indian National Congress is founded.",
+    "fr": "Fondation du Congrès national indien.",
+    "es": "Se funda el Congreso Nacional Indio."
    }
   },
   {
-   "y": 1809,
+   "y": 1895,
+   "s": "world",
+   "L": {
+    "el": "Οι αδελφοί Λιμιέρ κάνουν στο Παρίσι την πρώτη εμπορική κινηματογραφική προβολή.",
+    "en": "The Lumière brothers hold the first commercial film screening in Paris.",
+    "fr": "Les frères Lumière organisent à Paris la première projection commerciale de cinéma.",
+    "es": "Los hermanos Lumière ofrecen en París la primera proyección comercial de cine."
+   }
+  },
+  {
+   "y": 1903,
+   "s": "world",
+   "L": {
+    "el": "Γεννιέται ο μαθηματικός Τζον φον Νόιμαν, από τους θεμελιωτές της πληροφορικής.",
+    "en": "Birth of mathematician John von Neumann, a pioneer of computer science.",
+    "fr": "Naissance du mathématicien John von Neumann, pionnier de l’informatique.",
+    "es": "Nace el matemático John von Neumann, pionero de la informática."
+   }
+  },
+  {
+   "y": 1908,
+   "s": "world",
+   "L": {
+    "el": "Ισχυρός σεισμός πλήττει τη Μεσίνα στη νότια Ιταλία, με δεκάδες χιλιάδες θύματα.",
+    "en": "A powerful earthquake strikes Messina in southern Italy, with tens of thousands of victims.",
+    "fr": "Un puissant séisme frappe Messine, dans le sud de l’Italie, faisant des dizaines de milliers de victimes.",
+    "es": "Un fuerte terremoto sacude Mesina, en el sur de Italia, con decenas de miles de víctimas."
+   }
+  },
+  {
+   "y": 1937,
+   "s": "world",
+   "L": {
+    "el": "Πεθαίνει ο Γάλλος συνθέτης Μορίς Ραβέλ, δημιουργός του «Μπολερό».",
+    "en": "French composer Maurice Ravel, who wrote “Boléro”, dies.",
+    "fr": "Mort du compositeur français Maurice Ravel, auteur du « Boléro ».",
+    "es": "Muere el compositor francés Maurice Ravel, autor del «Bolero»."
+   }
+  },
+  {
+   "y": 1942,
    "s": "gr",
    "L": {
-    "el": "Γεννιέται ο Αλέξανδρος Ρίζος Ραγκαβής, ποιητής, λόγιος και υπουργός Εξωτερικών της Ελλάδας.",
-    "en": "Birth of Alexandros Rizos Rangavis, poet, scholar and foreign minister of Greece.",
-    "fr": "Naissance d’Alexandros Rizos Rangavis, poète, érudit et ministre des Affaires étrangères de la Grèce.",
-    "es": "Nace Alexandros Rizos Rangavis, poeta, erudito y ministro de Asuntos Exteriores de Grecia."
+    "el": "Στην Κατοχή, η γερμανική Οδηγία 47 ορίζει μέτρα άμυνας για την Κρήτη, το Αιγαίο και τα Βαλκάνια.",
+    "en": "During the Occupation, German Directive 47 sets out defence measures for Crete, the Aegean and the Balkans.",
+    "fr": "Sous l’Occupation, la directive allemande n° 47 fixe des mesures de défense pour la Crète, l’Égée et les Balkans.",
+    "es": "Durante la Ocupación, la Directiva 47 alemana fija medidas de defensa para Creta, el Egeo y los Balcanes."
    }
   },
   {
-   "y": 1822,
+   "y": 1973,
    "s": "world",
    "L": {
-    "el": "Γεννιέται ο Γάλλος χημικός και μικροβιολόγος Λουί Παστέρ.",
-    "en": "Birth of French chemist and microbiologist Louis Pasteur.",
-    "fr": "Naissance du chimiste et microbiologiste français Louis Pasteur.",
-    "es": "Nace el químico y microbiólogo francés Louis Pasteur."
-   }
-  },
-  {
-   "y": 1831,
-   "s": "world",
-   "L": {
-    "el": "Ο Κάρολος Δαρβίνος ξεκινά το ταξίδι του με το πλοίο «Beagle».",
-    "en": "Charles Darwin sets off on his voyage aboard HMS Beagle.",
-    "fr": "Charles Darwin entame son voyage à bord du HMS Beagle.",
-    "es": "Charles Darwin inicia su viaje a bordo del HMS Beagle."
-   }
-  },
-  {
-   "y": 1945,
-   "s": "world",
-   "L": {
-    "el": "Με συμφωνία που υπογράφουν 29 κράτη ιδρύεται το Διεθνές Νομισματικό Ταμείο.",
-    "en": "The International Monetary Fund is created by an agreement signed by 29 states.",
-    "fr": "Le Fonds monétaire international est créé par un accord signé par 29 États.",
-    "es": "Se crea el Fondo Monetario Internacional mediante un acuerdo firmado por 29 Estados."
-   }
-  },
-  {
-   "y": 1950,
-   "s": "gr",
-   "L": {
-    "el": "Γεννιέται η τραγουδίστρια Χάρις Αλεξίου.",
-    "en": "Birth of Greek singer Haris Alexiou.",
-    "fr": "Naissance de la chanteuse grecque Haris Alexiou.",
-    "es": "Nace la cantante griega Haris Alexiou."
-   }
-  },
-  {
-   "y": 1968,
-   "s": "world",
-   "L": {
-    "el": "Το «Απόλλων 8» επιστρέφει στη Γη, μετά την πρώτη επανδρωμένη πτήση γύρω από τη Σελήνη.",
-    "en": "Apollo 8 returns to Earth after the first crewed flight around the Moon.",
-    "fr": "Apollo 8 revient sur Terre après le premier vol habité autour de la Lune.",
-    "es": "El Apolo 8 regresa a la Tierra tras el primer vuelo tripulado alrededor de la Luna."
-   }
-  },
-  {
-   "y": 1976,
-   "s": "gr",
-   "L": {
-    "el": "Γεννιέται ο ποδοσφαιριστής Νίκος Γεωργέας.",
-    "en": "Birth of Greek footballer Nikos Georgeas.",
-    "fr": "Naissance du footballeur grec Nikos Georgeas.",
-    "es": "Nace el futbolista griego Nikos Georgeas."
+    "el": "Υπογράφεται στις ΗΠΑ ο νόμος για την προστασία των απειλούμενων ειδών.",
+    "en": "The Endangered Species Act is signed into law in the United States.",
+    "fr": "La loi sur les espèces menacées est promulguée aux États-Unis.",
+    "es": "Se promulga en Estados Unidos la Ley de Especies en Peligro de Extinción."
    }
   }
- ],
- "next": {
-  "date": "12-28",
-  "items": [
-   {
-    "y": 1065,
-    "s": "world",
-    "L": {
-     "el": "Καθαγιάζεται στο Λονδίνο το Αβαείο του Ουεστμίνστερ.",
-     "en": "Westminster Abbey is consecrated in London.",
-     "fr": "L’abbaye de Westminster est consacrée à Londres.",
-     "es": "Se consagra en Londres la abadía de Westminster."
-    }
-   },
-   {
-    "y": 1394,
-    "s": "gr",
-    "L": {
-     "el": "Πεθαίνει η Μαρία Αγγελίνα Δούκαινα Παλαιολογίνα, βασίλισσα της Ηπείρου.",
-     "en": "Maria Angelina Doukaina Palaiologina, queen of Epirus, dies.",
-     "fr": "Mort de Marie Angelina Doukaina Paléologue, reine d’Épire.",
-     "es": "Muere María Angelina Ducaina Paleóloga, reina de Epiro."
-    }
-   },
-   {
-    "y": 1885,
-    "s": "world",
-    "L": {
-     "el": "Ιδρύεται το Ινδικό Εθνικό Κογκρέσο.",
-     "en": "The Indian National Congress is founded.",
-     "fr": "Fondation du Congrès national indien.",
-     "es": "Se funda el Congreso Nacional Indio."
-    }
-   },
-   {
-    "y": 1895,
-    "s": "world",
-    "L": {
-     "el": "Οι αδελφοί Λιμιέρ κάνουν στο Παρίσι την πρώτη εμπορική κινηματογραφική προβολή.",
-     "en": "The Lumière brothers hold the first commercial film screening in Paris.",
-     "fr": "Les frères Lumière organisent à Paris la première projection commerciale de cinéma.",
-     "es": "Los hermanos Lumière ofrecen en París la primera proyección comercial de cine."
-    }
-   },
-   {
-    "y": 1903,
-    "s": "world",
-    "L": {
-     "el": "Γεννιέται ο μαθηματικός Τζον φον Νόιμαν, από τους θεμελιωτές της πληροφορικής.",
-     "en": "Birth of mathematician John von Neumann, a pioneer of computer science.",
-     "fr": "Naissance du mathématicien John von Neumann, pionnier de l’informatique.",
-     "es": "Nace el matemático John von Neumann, pionero de la informática."
-    }
-   },
-   {
-    "y": 1908,
-    "s": "world",
-    "L": {
-     "el": "Ισχυρός σεισμός πλήττει τη Μεσίνα στη νότια Ιταλία, με δεκάδες χιλιάδες θύματα.",
-     "en": "A powerful earthquake strikes Messina in southern Italy, with tens of thousands of victims.",
-     "fr": "Un puissant séisme frappe Messine, dans le sud de l’Italie, faisant des dizaines de milliers de victimes.",
-     "es": "Un fuerte terremoto sacude Mesina, en el sur de Italia, con decenas de miles de víctimas."
-    }
-   },
-   {
-    "y": 1937,
-    "s": "world",
-    "L": {
-     "el": "Πεθαίνει ο Γάλλος συνθέτης Μορίς Ραβέλ, δημιουργός του «Μπολερό».",
-     "en": "French composer Maurice Ravel, who wrote “Boléro”, dies.",
-     "fr": "Mort du compositeur français Maurice Ravel, auteur du « Boléro ».",
-     "es": "Muere el compositor francés Maurice Ravel, autor del «Bolero»."
-    }
-   },
-   {
-    "y": 1942,
-    "s": "gr",
-    "L": {
-     "el": "Στην Κατοχή, η γερμανική Οδηγία 47 ορίζει μέτρα άμυνας για την Κρήτη, το Αιγαίο και τα Βαλκάνια.",
-     "en": "During the Occupation, German Directive 47 sets out defence measures for Crete, the Aegean and the Balkans.",
-     "fr": "Sous l’Occupation, la directive allemande n° 47 fixe des mesures de défense pour la Crète, l’Égée et les Balkans.",
-     "es": "Durante la Ocupación, la Directiva 47 alemana fija medidas de defensa para Creta, el Egeo y los Balcanes."
-    }
-   },
-   {
-    "y": 1973,
-    "s": "world",
-    "L": {
-     "el": "Υπογράφεται στις ΗΠΑ ο νόμος για την προστασία των απειλούμενων ειδών.",
-     "en": "The Endangered Species Act is signed into law in the United States.",
-     "fr": "La loi sur les espèces menacées est promulguée aux États-Unis.",
-     "es": "Se promulga en Estados Unidos la Ley de Especies en Peligro de Extinción."
-    }
-   }
-  ]
- }
+ ]
 }
