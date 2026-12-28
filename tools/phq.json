@@ -19,11 +19,6 @@
   "q2": "Hellenic Parliament plenary hall",
   "q3": "Hellenic Parliament Syntagma Square"
  },
- "tourkia-s400": {
-  "q": "S-400 Triumf",
-  "q2": "S-400 missile system launcher",
-  "q3": "air defense missile system parade"
- },
  "efka-dypa-pliromes-telos-2026": {
   "q": "ΕΦΚΑ Αθήνα κτίριο",
   "q2": "ATM machine euro",
@@ -45,9 +40,9 @@
   "q3": "courtroom"
  },
  "mera25-varoufakis-diki": {
-  "q": "Πρώην Σχολή Ευελπίδων δικαστήρια",
-  "q2": "Evelpidon courthouse Athens building",
-  "q3": "courtroom"
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Evelpidon courthouse Athens",
+  "q3": "courthouse Athens Greece"
  },
  "teli-kykloforias-2027": {
   "q": "Κυκλοφορία αυτοκινήτων Αθήνα",
@@ -60,29 +55,14 @@
   "q3": "air defense radar"
  },
  "israil-diadiloseis": {
-  "q": "Kaplan Street Tel Aviv",
-  "q2": "Tel Aviv street night",
-  "q3": "Tel Aviv protest Kaplan"
- },
- "isimerinos-plimmyres": {
-  "q": "Ecuador flooding",
-  "q2": "flood Ecuador river overflow",
-  "q3": "flooded street"
- },
- "vrazilia-oikos-evgirias": {
-  "q": "Porto Belo Santa Catarina centro",
-  "q2": "Corpo de Bombeiros Santa Catarina",
-  "q3": "fire engine Brazil"
+  "q": "Kaplan Street Tel Aviv demonstration police",
+  "q2": "Tel Aviv police street",
+  "q3": "Tel Aviv Azrieli towers"
  },
  "evvoia-kakokairia-potamia": {
   "q": "Μαντούδι Εύβοια ποτάμι",
   "q2": "Euboea river flood Greece",
   "q3": "flooded street Greece"
- },
- "farmakeio-autokinitou-2027": {
-  "q": "φαρμακείο αυτοκινήτου πορτμπαγκάζ",
-  "q2": "car first aid kit trunk",
-  "q3": "first aid kit car"
  },
  "trikala-galaktokomeia-listeia": {
   "q": "Τρίκαλα",
@@ -93,11 +73,6 @@
   "q": "Ebola treatment centre Democratic Republic of the Congo",
   "q2": "Ebola treatment unit",
   "q3": "hospital ward"
- },
- "gaza-tesseris-nekroi": {
-  "q": "Gaza Strip destroyed buildings",
-  "q2": "Gaza 2025 ruins street",
-  "q3": "rubble destroyed building"
  },
  "paok-panathinaikos-mpasket": {
   "q": "PAOK Sports Arena",
@@ -120,54 +95,24 @@
   "q3": "emergency vehicles street"
  },
  "nigiria-dianomi-doron": {
-  "q": "Ibadan Nigeria street",
-  "q2": "Nigeria city market street",
-  "q3": "crowd barrier stadium gate"
- },
- "livanos-xezmpolax-aerodromio": {
-  "q": "Beirut Rafic Hariri International Airport",
-  "q2": "Beirut airport road",
-  "q3": "airport road traffic"
- },
- "xal-liverpoul-tzolakis": {
-  "q": "MKM Stadium Hull",
-  "q2": "Hull City stadium match",
-  "q3": "football stadium night"
+  "q": "Lagos street crowd",
+  "q2": "Nigeria city street",
+  "q3": "crowd street Nigeria market"
  },
  "georgiadis-video-papandreou-ypoklopes": {
-  "q": "Ολομέλεια Βουλής των Ελλήνων",
-  "q2": "Hellenic Parliament plenary hall interior",
-  "q3": "parliament chamber"
- },
- "polonia-rosiko-drone": {
-  "q": "Polish Armed Forces radar",
-  "q2": "Poland military air defence",
-  "q3": "military radar"
+  "q": "Αίθουσα Ολομέλειας Βουλής",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Hellenic Parliament building Athens"
  },
  "kameroun-synostismos-synavlia": {
   "q": "Yaoundé city centre",
   "q2": "Yaoundé street",
   "q3": "concert crowd night"
  },
- "volivia-kafsonas": {
-  "q": "Tarija Bolivia plaza",
-  "q2": "Bolivia dry heat road Chaco",
-  "q3": "heat wave thermometer street"
- },
  "posokanei-fthinoteri-mera": {
   "q": "σούπερ μάρκετ Ελλάδα",
   "q2": "supermarket Greece",
   "q3": "supermarket shelves"
- },
- "blue-star-mykonos-samos": {
-  "q": "Λιμάνι Σάμου Βαθύ",
-  "q2": "Samos port ferry",
-  "q3": "Blue Star ferry Greece port"
- },
- "keratsini-fotia-diamerisma": {
-  "q": "Πυροσβεστική Υπηρεσία Αθήνα όχημα",
-  "q2": "Hellenic Fire Service fire engine",
-  "q3": "fire engine Greece"
  },
  "aade-ypiresies-ektos-1-ianouariou": {
   "q": "ΑΑΔΕ Αθήνα κτίριο",
@@ -175,29 +120,24 @@
   "q3": "laptop online form"
  },
  "dexamenoploio-saoudiki-aravia": {
-  "q": "oil tanker Persian Gulf",
-  "q2": "crude oil tanker underway sea",
+  "q": "Red Sea oil tanker",
+  "q2": "oil tanker Persian Gulf",
   "q3": "oil tanker at sea"
  },
  "nepal-elikoptero": {
-  "q": "Nepal Himalaya mountain village",
-  "q2": "Nepal mountain valley Solukhumbu",
-  "q3": "mountain rescue team"
+  "q": "Nepal helicopter",
+  "q2": "helicopter Nepal mountains rescue",
+  "q3": "helicopter landing pad mountain"
  },
  "tsimikas-kinito-odigisi": {
-  "q": "Liverpool street traffic",
-  "q2": "England road traffic police car",
-  "q3": "mobile phone driving"
- },
- "odissos-fortigo-ploio-pligma": {
-  "q": "Odesa seaport cargo ship",
-  "q2": "Odesa port cranes",
-  "q3": "cargo ship port cranes"
+  "q": "Anfield Liverpool",
+  "q2": "Liverpool street traffic",
+  "q3": "mobile phone while driving"
  },
  "eklogiko-orio-5-tois-ekato": {
-  "q": "Ολομέλεια Βουλής",
-  "q2": "Hellenic Parliament plenary chamber",
-  "q3": "parliament chamber"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament chamber",
+  "q3": "ballot box Greece"
  },
  "trapeza-kyprou-kyvernoepithesi": {
   "q": "Λευκωσία κέντρο",
@@ -210,13 +150,13 @@
   "q3": "coast guard boat"
  },
  "olympiakos-mykonos-82-63": {
-  "q": "ΣΕΦ Φάληρο κλειστό",
-  "q2": "Peace and Friendship Stadium Piraeus basketball",
+  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας",
+  "q2": "Peace and Friendship Stadium basketball",
   "q3": "basketball arena game"
  },
  "aris-tsiks-peristeri": {
-  "q": "Κλειστό Περιστερίου Ανδρέας Παπανδρέου",
-  "q2": "Peristeri indoor arena Athens",
+  "q": "Κλειστό Γυμναστήριο Περιστερίου Ανδρέας Παπαδόπουλος",
+  "q2": "Peristeri indoor hall basketball",
   "q3": "basketball arena game"
  },
  "poutin-tramp-chimeia": {
@@ -231,12 +171,12 @@
  },
  "oukrania-fp7-ergostasio-mpriansk": {
   "q": "Bryansk factory",
-  "q2": "Bryansk Oblast industry",
-  "q3": "industrial plant chimneys winter"
+  "q2": "Bryansk Russia industrial",
+  "q3": "missile launch test"
  },
  "mentilimpar-evropaiki-lista": {
-  "q": "Γήπεδο Καραϊσκάκη εσωτερικό",
-  "q2": "Karaiskakis Stadium Piraeus stands",
+  "q": "Γήπεδο Γεώργιος Καραϊσκάκης",
+  "q2": "Karaiskakis Stadium Piraeus",
   "q3": "football stadium night"
  },
  "christougenniatiki-agora-2026": {
@@ -245,19 +185,19 @@
   "q3": "Christmas shopping street"
  },
  "chari-poter-hbo-premiera": {
-  "q": "Warner Bros. Studios Leavesden",
-  "q2": "television filming set London",
-  "q3": "watching television living room"
+  "q": "Leavesden Studios",
+  "q2": "Warner Bros Studios Leavesden",
+  "q3": "television living room screen"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
-  "q": "Gallabat",
-  "q2": "Al Qadarif Sudan",
-  "q3": "Sudan desert road"
+  "q": "Gallabat Sudan",
+  "q2": "Sudan Ethiopia border",
+  "q3": "Sudan desert road village"
  },
  "isimerinos-navagio-ploio": {
   "q": "Manta Ecuador port",
-  "q2": "Ecuador Pacific coast boats",
-  "q3": "coast guard rescue boat sea"
+  "q2": "Ecuador Pacific coast boat",
+  "q3": "passenger ferry boat sea"
  },
  "promitheas-aek-77-76": {
   "q": "Κλειστό Δημητρίου Τόφαλου Πάτρα",
@@ -265,23 +205,43 @@
   "q3": "basketball game"
  },
  "kairos-xristougenna": {
-  "q": "βροχή Αθήνα δρόμος",
-  "q2": "rain Athens street Greece",
+  "q": "βροχή Ηράκλειο Κρήτη",
+  "q2": "rain Heraklion Crete street",
   "q3": "rain street umbrella"
  },
  "christidou-nedelkos-foto": {
-  "q": "Αθήνα χριστουγεννιάτικος στολισμός",
-  "q2": "Athens Christmas lights street",
-  "q3": "birthday cake candles"
+  "q": "τούρτα γενεθλίων",
+  "q2": "birthday cake candles",
+  "q3": "celebration candles table"
  },
  "viritos-ekrixeis-chai-manti": {
-  "q": "Haret Hreik",
-  "q2": "Dahieh Beirut street",
-  "q3": "fire brigade night fire"
+  "q": "Hay el-Madi Beirut",
+  "q2": "Beirut southern suburbs street",
+  "q3": "firefighters fire factory night"
  },
  "vandi-remos-dilosi": {
-  "q": "συναυλία Αθήνα σκηνή",
-  "q2": "Greek music concert stage Athens",
-  "q3": "concert stage lights crowd"
+  "q": "συναυλία Αθήνα",
+  "q2": "concert Greece stage",
+  "q3": "concert crowd stage lights"
+ },
+ "oman-chasamp-dexamenoploio": {
+  "q": "Khasab harbour Oman",
+  "q2": "Strait of Hormuz ship",
+  "q3": "oil tanker at sea"
+ },
+ "rosia-oukrania-ekecheiria-protochronias": {
+  "q": "Kremlin winter Moscow",
+  "q2": "Moscow Kremlin snow",
+  "q3": "winter frontline trench Ukraine"
+ },
+ "aade-psifiako-pelatologio-ekdiloseis": {
+  "q": "αίθουσα δεξιώσεων",
+  "q2": "wedding reception hall tables",
+  "q3": "banquet hall table setting"
+ },
+ "kyvernoepitheseis-elliniki-agora": {
+  "q": "κυβερνοασφάλεια Ελλάδα",
+  "q2": "data center Greece",
+  "q3": "computer keyboard code screen"
  }
 }
