@@ -54,25 +54,10 @@
   "q2": "Finland military air defence missile system",
   "q3": "air defense radar"
  },
- "israil-diadiloseis": {
-  "q": "Kaplan Street Tel Aviv demonstration police",
-  "q2": "Tel Aviv police street",
-  "q3": "Tel Aviv Azrieli towers"
- },
- "evvoia-kakokairia-potamia": {
-  "q": "Μαντούδι Εύβοια ποτάμι",
-  "q2": "Euboea river flood Greece",
-  "q3": "flooded street Greece"
- },
  "trikala-galaktokomeia-listeia": {
   "q": "Τρίκαλα",
   "q2": "Trikala Greece city",
   "q3": "dairy factory"
- },
- "empola-kongo": {
-  "q": "Ebola treatment centre Democratic Republic of the Congo",
-  "q2": "Ebola treatment unit",
-  "q3": "hospital ward"
  },
  "paok-panathinaikos-mpasket": {
   "q": "PAOK Sports Arena",
@@ -89,20 +74,10 @@
   "q2": "Craven Cottage Fulham stadium",
   "q3": "football stadium crowd"
  },
- "riant-pyravlos-chouthi": {
-  "q": "Riyadh street",
-  "q2": "Riyadh city view",
-  "q3": "emergency vehicles street"
- },
- "nigiria-dianomi-doron": {
-  "q": "Abuja Nigeria street",
-  "q2": "Nigeria city street crowd",
-  "q3": "crowd control barriers"
- },
  "georgiadis-video-papandreou-ypoklopes": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary session",
-  "q3": "Syntagma Square Athens"
+  "q": "Βουλή των Ελλήνων διάδρομος",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "press conference microphones"
  },
  "kameroun-synostismos-synavlia": {
   "q": "Yaoundé city centre",
@@ -118,11 +93,6 @@
   "q": "ΑΑΔΕ Αθήνα κτίριο",
   "q2": "Greek tax office Athens",
   "q3": "laptop online form"
- },
- "dexamenoploio-saoudiki-aravia": {
-  "q": "Ras Tanura oil terminal",
-  "q2": "Red Sea oil tanker",
-  "q3": "oil tanker at sea"
  },
  "eklogiko-orio-5-tois-ekato": {
   "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
@@ -140,14 +110,14 @@
   "q3": "coast guard boat"
  },
  "olympiakos-mykonos-82-63": {
-  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball game",
+  "q": "Στάδιο Ειρήνης και Φιλίας",
+  "q2": "Peace and Friendship Stadium Piraeus basketball",
   "q3": "basketball arena game"
  },
  "aris-tsiks-peristeri": {
-  "q": "Κλειστό Γήπεδο Περιστερίου Ανδρέας Παπανδρέου",
+  "q": "Κλειστό Γυμναστήριο Περιστερίου Ανδρέας Παπαδόπουλος",
   "q2": "Peristeri indoor hall basketball",
-  "q3": "basketball arena game"
+  "q3": "basketball game indoor arena"
  },
  "poutin-tramp-chimeia": {
   "q": "Moscow Kremlin winter",
@@ -159,30 +129,25 @@
   "q2": "server room data center",
   "q3": "server room"
  },
- "oukrania-fp7-ergostasio-mpriansk": {
-  "q": "Bryansk factory",
-  "q2": "Bryansk city",
-  "q3": "industrial plant smoke stacks"
- },
  "christougenniatiki-agora-2026": {
   "q": "Οδός Ερμού Χριστούγεννα",
   "q2": "Athens Christmas shopping street",
   "q3": "Christmas shopping street"
  },
  "chari-poter-hbo-premiera": {
-  "q": "Leavesden Studios",
-  "q2": "film studio London",
-  "q3": "television remote control living room"
+  "q": "Warner Bros. Studios Leavesden",
+  "q2": "Leavesden studios",
+  "q3": "television living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
-  "q2": "Sudan Ethiopia border",
-  "q3": "refugee camp tents Sudan"
+  "q2": "Gedaref Sudan town",
+  "q3": "refugee camp tents"
  },
  "isimerinos-navagio-ploio": {
   "q": "Guayaquil port Ecuador",
-  "q2": "Ecuador Pacific coast ferry",
-  "q3": "coast guard rescue boat sea"
+  "q2": "Ecuador Pacific coast boats",
+  "q3": "coast guard rescue boat"
  },
  "promitheas-aek-77-76": {
   "q": "Κλειστό Δημητρίου Τόφαλου Πάτρα",
@@ -190,9 +155,9 @@
   "q3": "basketball game"
  },
  "kairos-xristougenna": {
-  "q": "Σύνταγμα Αθήνα χειμώνας",
+  "q": "Ηράκλειο Κρήτης βροχή",
   "q2": "Athens winter sunny day",
-  "q3": "weather clouds sky Greece"
+  "q3": "sunny winter day city"
  },
  "christidou-nedelkos-foto": {
   "q": "Αθήνα Χριστούγεννα στολισμός",
@@ -202,12 +167,12 @@
  "viritos-ekrixeis-chai-manti": {
   "q": "Haret Hreik Beirut",
   "q2": "Beirut southern suburbs street",
-  "q3": "fire brigade night fire"
+  "q3": "fire brigade night"
  },
  "vandi-remos-dilosi": {
-  "q": "Θέατρο Λυκαβηττού συναυλία",
-  "q2": "Athens concert stage",
-  "q3": "concert stage lights microphone"
+  "q": "Μουσική σκηνή Αθήνα",
+  "q2": "Greek music stage live",
+  "q3": "concert stage microphone"
  },
  "oman-chasamp-dexamenoploio": {
   "q": "Khasab Oman",
@@ -221,18 +186,18 @@
  },
  "aade-psifiako-pelatologio-ekdiloseis": {
   "q": "ΑΑΔΕ κτίριο Αθήνα",
-  "q2": "Greek tax office Athens",
-  "q3": "banquet hall tables wedding reception"
+  "q2": "wedding reception hall tables",
+  "q3": "banquet hall empty tables"
  },
  "kyvernoepitheseis-elliniki-agora": {
-  "q": "κέντρο δεδομένων Ελλάδα",
-  "q2": "data center Greece",
-  "q3": "server room"
+  "q": "Ψηφιακή ασφάλεια υπολογιστές",
+  "q2": "data center corridor",
+  "q3": "computer keyboard code screen"
  },
  "leverkouzen-katarrefsi": {
   "q": "Leverkusen Alkenrath",
-  "q2": "Leverkusen residential street",
-  "q3": "fire engine Germany Feuerwehr"
+  "q2": "Leverkusen street residential",
+  "q3": "rescue workers rubble"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -245,9 +210,9 @@
   "q3": "fire engine Greece Πυροσβεστική"
  },
  "syriza-kouva": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary",
-  "q3": "Havana Cuba street"
+  "q": "Πλατεία Συντάγματος Αθήνα",
+  "q2": "Hellenic Parliament building exterior",
+  "q3": "press conference microphones"
  },
  "kysea-paratasi-archigon": {
   "q": "Μέγαρο Μαξίμου",
@@ -257,11 +222,26 @@
  "proypologismos-11mino-2026": {
   "q": "Υπουργείο Οικονομικών Αθήνα",
   "q2": "Greek Ministry of Finance building",
-  "q3": "euro banknotes calculator"
+  "q3": "calculator financial documents"
  },
  "eok-fasoulas-eisaggeleas": {
   "q": "Δικαστήρια Ευελπίδων",
   "q2": "Evelpidon courts Athens",
   "q3": "courtroom"
+ },
+ "kouva-diethneis-antidraseis": {
+  "q": "Havana Malecon",
+  "q2": "Havana city street",
+  "q3": "United Nations Security Council chamber"
+ },
+ "kouva-yperptiseis": {
+  "q": "José Martí International Airport Havana",
+  "q2": "Havana airport terminal",
+  "q3": "airport departures board cancelled"
+ },
+ "eok-ds-diafonies": {
+  "q": "Ελληνική Ομοσπονδία Καλαθοσφαίρισης",
+  "q2": "Greek basketball federation",
+  "q3": "meeting room conference table"
  }
 }
