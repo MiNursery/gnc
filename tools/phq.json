@@ -100,24 +100,24 @@
   "q3": "coast guard boat"
  },
  "chari-poter-hbo-premiera": {
-  "q": "Leavesden Studios",
-  "q2": "Warner Bros Studios Leavesden building",
-  "q3": "television remote living room"
+  "q": "Warner Bros Studios Leavesden",
+  "q2": "Leavesden studios building",
+  "q3": "television watching living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
-  "q2": "Metema Ethiopia Sudan border",
-  "q3": "refugee camp tents Sudan"
+  "q2": "Sudan Ethiopia border",
+  "q3": "refugees camp Sudan"
  },
  "isimerinos-navagio-ploio": {
-  "q": "Manta Ecuador port",
-  "q2": "Ecuador Pacific coast boats",
-  "q3": "passenger boat Pacific ocean"
+  "q": "Ecuador coast Pacific port",
+  "q2": "Ecuador passenger boat",
+  "q3": "coast guard rescue boat sea"
  },
  "kairos-xristougenna": {
-  "q": "Πλάκα Αθήνα δρόμος",
-  "q2": "Athens Ermou street people",
-  "q3": "Heraklion Crete street winter"
+  "q": "Κυκλάδες χειμώνας",
+  "q2": "Greek island winter clouds",
+  "q3": "rain street umbrella"
  },
  "christidou-nedelkos-foto": {
   "q": "Αθήνα Χριστούγεννα στολισμός",
@@ -130,8 +130,8 @@
   "q3": "Beirut residential street"
  },
  "vandi-remos-dilosi": {
-  "q": "Ηρώδειο συναυλία",
-  "q2": "Greek music concert stage Athens",
+  "q": "Συναυλία Αθήνα σκηνή",
+  "q2": "Athens concert stage",
   "q3": "concert stage lights crowd"
  },
  "oman-chasamp-dexamenoploio": {
@@ -150,14 +150,14 @@
   "q3": "banquet hall empty tables"
  },
  "kyvernoepitheseis-elliniki-agora": {
-  "q": "Αθήνα γραφεία επιχειρήσεις",
-  "q2": "computer network cables",
-  "q3": "data center corridor"
+  "q": "Τράπεζα της Ελλάδος κτίριο",
+  "q2": "Athens business district offices",
+  "q3": "data center servers"
  },
  "leverkouzen-katarrefsi": {
   "q": "Leverkusen Alkenrath",
   "q2": "Leverkusen residential street",
-  "q3": "Feuerwehr Einsatzfahrzeug Deutschland"
+  "q3": "building collapse rescue workers"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -170,9 +170,9 @@
   "q3": "fire engine Greece Πυροσβεστική"
  },
  "syriza-kouva": {
-  "q": "Υπουργείο Εξωτερικών Βασιλίσσης Σοφίας",
-  "q2": "Ministry of Foreign Affairs Greece Athens building",
-  "q3": "Havana Capitolio street"
+  "q": "Υπουργείο Εξωτερικών Αθήνα κτίριο",
+  "q2": "Ministry of Foreign Affairs Greece building",
+  "q3": "Hellenic Parliament Syntagma Square"
  },
  "kysea-paratasi-archigon": {
   "q": "Μέγαρο Μαξίμου",
@@ -185,9 +185,9 @@
   "q3": "euro banknotes coins"
  },
  "eok-fasoulas-eisaggeleas": {
-  "q": "Δικαστήρια Ευελπίδων κτίριο",
-  "q2": "Evelpidon courthouse Athens",
-  "q3": "basketball arena game"
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Evelpidon courts Athens",
+  "q3": "courtroom"
  },
  "kouva-diethneis-antidraseis": {
   "q": "United Nations Security Council chamber",
@@ -217,11 +217,51 @@
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
   "q2": "Athens Bar Association building",
-  "q3": "law books library"
+  "q3": "courtroom"
  },
  "kypello-elladas-proimitelika": {
-  "q": "Γήπεδο Λεωφόρου Αλεξάνδρας",
-  "q2": "Toumba Stadium Thessaloniki",
+  "q": "Γήπεδο Απόστολος Νικολαΐδης",
+  "q2": "Leoforos Alexandras Stadium football",
   "q3": "football stadium night"
+ },
+ "androulakis-paidon-pentelis": {
+  "q": "Νοσοκομείο Παίδων Πεντέλης",
+  "q2": "Penteli children's hospital Greece",
+  "q3": "hospital corridor Greece"
+ },
+ "ntorsei-olympiakos-euroleague": {
+  "q": "Στάδιο Ειρήνης και Φιλίας μπάσκετ",
+  "q2": "Peace and Friendship Stadium basketball",
+  "q3": "basketball arena game"
+ },
+ "kefalidis-aek": {
+  "q": "OPAP Arena Νέα Φιλαδέλφεια",
+  "q2": "Agia Sophia Stadium Athens",
+  "q3": "football stadium empty"
+ },
+ "marinakis-kyvernoepitheseis-enoikia": {
+  "q": "Μέγαρο Μαξίμου",
+  "q2": "Maximos Mansion Athens",
+  "q3": "apartment buildings Athens"
+ },
+ "latinopoulou-girasmena-aftokinita": {
+  "q": "Κυκλοφορία αυτοκινήτων Αθήνα",
+  "q2": "Athens traffic cars street",
+  "q3": "old cars parked street"
+ },
+ "kalifornia-naos-sich": {
+  "q": "Gurdwara California",
+  "q2": "Sikh temple California",
+  "q3": "police tape street"
+ },
+ "farmakeio-aftokinitou-2027": {
+  "q": "Αυτοκίνητα σε δρόμο Αθήνα",
+  "q2": "Athens street cars",
+  "q3": "car first aid kit"
+ },
+ "israil-netaniachou-diadiloseis": {
+  "q": "Knesset Jerusalem building",
+  "q2": "Knesset front view",
+  "q3": "protest Tel Aviv street"
  }
 }
