@@ -64,11 +64,6 @@
   "q2": "PAOK Sports Arena Pylaia Thessaloniki",
   "q3": "basketball arena game"
  },
- "sklavenitis-kyvernoepithesi": {
-  "q": "Σκλαβενίτης σούπερ μάρκετ",
-  "q2": "supermarket checkout Greece",
-  "q3": "server room"
- },
  "kostoulas-asist-foulam": {
   "q": "Craven Cottage",
   "q2": "Craven Cottage Fulham stadium",
@@ -76,18 +71,13 @@
  },
  "georgiadis-video-papandreou-ypoklopes": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary chamber",
-  "q3": "parliament chamber"
+  "q2": "Hellenic Parliament building Syntagma",
+  "q3": "microphone press conference podium"
  },
  "kameroun-synostismos-synavlia": {
   "q": "Yaoundé city centre",
   "q2": "Yaoundé street",
   "q3": "concert crowd night"
- },
- "posokanei-fthinoteri-mera": {
-  "q": "σούπερ μάρκετ Ελλάδα",
-  "q2": "supermarket Greece",
-  "q3": "supermarket shelves"
  },
  "aade-ypiresies-ektos-1-ianouariou": {
   "q": "ΑΑΔΕ Αθήνα κτίριο",
@@ -109,45 +99,25 @@
   "q2": "Hellenic Coast Guard vessel",
   "q3": "coast guard boat"
  },
- "olympiakos-mykonos-82-63": {
-  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball",
-  "q3": "basketball arena game"
- },
- "vodafone-vretania-kyvernoepithesi": {
-  "q": "data center United Kingdom",
-  "q2": "server room data center",
-  "q3": "server room"
- },
- "christougenniatiki-agora-2026": {
-  "q": "Οδός Ερμού Χριστούγεννα",
-  "q2": "Athens Christmas shopping street",
-  "q3": "Christmas shopping street"
- },
  "chari-poter-hbo-premiera": {
-  "q": "Warner Bros. Studios Leavesden",
-  "q2": "Leavesden studios",
-  "q3": "television studio set"
+  "q": "Leavesden Studios",
+  "q2": "Warner Bros Studios Leavesden building",
+  "q3": "television remote living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
-  "q": "Gallabat",
-  "q2": "Sudan Ethiopia border Metemma",
-  "q3": "Sudan village landscape"
+  "q": "Gallabat Sudan",
+  "q2": "Metema Ethiopia Sudan border",
+  "q3": "refugee camp tents Sudan"
  },
  "isimerinos-navagio-ploio": {
-  "q": "Guayaquil port",
-  "q2": "Ecuador coast boat",
-  "q3": "passenger boat Pacific coast"
- },
- "promitheas-aek-77-76": {
-  "q": "Κλειστό Δημητρίου Τόφαλου Πάτρα",
-  "q2": "Patras Dimitris Tofalos Arena",
-  "q3": "basketball game"
+  "q": "Manta Ecuador port",
+  "q2": "Ecuador Pacific coast boats",
+  "q3": "passenger boat Pacific ocean"
  },
  "kairos-xristougenna": {
-  "q": "Σύνταγμα Αθήνα χειμώνας",
-  "q2": "Athens winter sunny street",
-  "q3": "sunny winter street Greece"
+  "q": "Πλάκα Αθήνα δρόμος",
+  "q2": "Athens Ermou street people",
+  "q3": "Heraklion Crete street winter"
  },
  "christidou-nedelkos-foto": {
   "q": "Αθήνα Χριστούγεννα στολισμός",
@@ -156,12 +126,12 @@
  },
  "viritos-ekrixeis-chai-manti": {
   "q": "Haret Hreik Beirut",
-  "q2": "Beirut southern suburbs street",
-  "q3": "Beirut street buildings"
+  "q2": "Dahieh southern suburbs Beirut street",
+  "q3": "Beirut residential street"
  },
  "vandi-remos-dilosi": {
-  "q": "συναυλία Αθήνα",
-  "q2": "Greek concert stage Athens",
+  "q": "Ηρώδειο συναυλία",
+  "q2": "Greek music concert stage Athens",
   "q3": "concert stage lights crowd"
  },
  "oman-chasamp-dexamenoploio": {
@@ -180,14 +150,14 @@
   "q3": "banquet hall empty tables"
  },
  "kyvernoepitheseis-elliniki-agora": {
-  "q": "κέντρο δεδομένων Ελλάδα",
-  "q2": "data center Greece",
-  "q3": "network switch cables"
+  "q": "Αθήνα γραφεία επιχειρήσεις",
+  "q2": "computer network cables",
+  "q3": "data center corridor"
  },
  "leverkouzen-katarrefsi": {
   "q": "Leverkusen Alkenrath",
-  "q2": "Leverkusen residential buildings",
-  "q3": "collapsed building rescue"
+  "q2": "Leverkusen residential street",
+  "q3": "Feuerwehr Einsatzfahrzeug Deutschland"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -200,9 +170,9 @@
   "q3": "fire engine Greece Πυροσβεστική"
  },
  "syriza-kouva": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "parliament chamber"
+  "q": "Υπουργείο Εξωτερικών Βασιλίσσης Σοφίας",
+  "q2": "Ministry of Foreign Affairs Greece Athens building",
+  "q3": "Havana Capitolio street"
  },
  "kysea-paratasi-archigon": {
   "q": "Μέγαρο Μαξίμου",
@@ -210,19 +180,19 @@
   "q3": "Greek armed forces parade tanks"
  },
  "proypologismos-11mino-2026": {
-  "q": "Υπουργείο Οικονομικών Αθήνα",
-  "q2": "Ministry of Finance Greece Syntagma",
-  "q3": "euro banknotes"
+  "q": "Γενικό Λογιστήριο του Κράτους",
+  "q2": "Greek Ministry of Finance Syntagma",
+  "q3": "euro banknotes coins"
  },
  "eok-fasoulas-eisaggeleas": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens courts Evelpidon",
-  "q3": "courtroom"
+  "q": "Δικαστήρια Ευελπίδων κτίριο",
+  "q2": "Evelpidon courthouse Athens",
+  "q3": "basketball arena game"
  },
  "kouva-diethneis-antidraseis": {
-  "q": "Élysée Palace",
-  "q2": "United Nations Security Council chamber",
-  "q3": "diplomatic conference room"
+  "q": "United Nations Security Council chamber",
+  "q2": "United Nations headquarters New York",
+  "q3": "Havana Malecon street"
  },
  "kouva-yperptiseis": {
   "q": "José Martí International Airport Havana",
@@ -234,15 +204,10 @@
   "q2": "Athens Olympic Indoor Hall basketball",
   "q3": "basketball arena game"
  },
- "kouva-diakopi-scheseon": {
-  "q": "Embassy of the United States, Havana",
-  "q2": "Havana Malecon",
-  "q3": "Havana street"
- },
  "elgo-kyvernoepithesi": {
   "q": "ΕΛΓΟ ΔΗΜΗΤΡΑ",
-  "q2": "Hellenic Agricultural Organization Demeter",
-  "q3": "server room"
+  "q2": "computer code screen",
+  "q3": "data center racks"
  },
  "trapeza-chanion-kyvernoepithesi": {
   "q": "Τράπεζα Χανίων",
@@ -251,11 +216,11 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q2": "Athens Bar Association building",
+  "q3": "law books library"
  },
  "kypello-elladas-proimitelika": {
-  "q": "Γήπεδο Απόστολος Νικολαΐδης",
+  "q": "Γήπεδο Λεωφόρου Αλεξάνδρας",
   "q2": "Toumba Stadium Thessaloniki",
   "q3": "football stadium night"
  }
