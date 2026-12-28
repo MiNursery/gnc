@@ -101,22 +101,22 @@
  },
  "chari-poter-hbo-premiera": {
   "q": "Warner Bros Studios Leavesden",
-  "q2": "Leavesden studios building",
-  "q3": "television watching living room"
+  "q2": "television studio set",
+  "q3": "family watching television"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
   "q2": "Sudan Ethiopia border",
-  "q3": "refugees camp Sudan"
+  "q3": "refugee camp tents"
  },
  "isimerinos-navagio-ploio": {
-  "q": "Ecuador coast Pacific port",
-  "q2": "Ecuador passenger boat",
+  "q": "Manta Ecuador port",
+  "q2": "Ecuador Pacific coast boats",
   "q3": "coast guard rescue boat sea"
  },
  "kairos-xristougenna": {
-  "q": "Κυκλάδες χειμώνας",
-  "q2": "Greek island winter clouds",
+  "q": "Σύνταγμα βροχή",
+  "q2": "Athens rain street",
   "q3": "rain street umbrella"
  },
  "christidou-nedelkos-foto": {
@@ -130,9 +130,9 @@
   "q3": "Beirut residential street"
  },
  "vandi-remos-dilosi": {
-  "q": "Συναυλία Αθήνα σκηνή",
-  "q2": "Athens concert stage",
-  "q3": "concert stage lights crowd"
+  "q": "Συναυλία Αθήνα",
+  "q2": "Greek music concert stage",
+  "q3": "concert stage lights"
  },
  "oman-chasamp-dexamenoploio": {
   "q": "Khasab Oman",
@@ -157,7 +157,7 @@
  "leverkouzen-katarrefsi": {
   "q": "Leverkusen Alkenrath",
   "q2": "Leverkusen residential street",
-  "q3": "building collapse rescue workers"
+  "q3": "rescue workers collapsed building"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -186,8 +186,8 @@
  },
  "eok-fasoulas-eisaggeleas": {
   "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Evelpidon courts Athens",
-  "q3": "courtroom"
+  "q2": "Evelpidon courthouse Athens",
+  "q3": "basketball arena game"
  },
  "kouva-diethneis-antidraseis": {
   "q": "United Nations Security Council chamber",
@@ -220,23 +220,23 @@
   "q3": "courtroom"
  },
  "kypello-elladas-proimitelika": {
-  "q": "Γήπεδο Απόστολος Νικολαΐδης",
-  "q2": "Leoforos Alexandras Stadium football",
+  "q": "Στάδιο Απόστολος Νικολαΐδης",
+  "q2": "Greek football stadium",
   "q3": "football stadium night"
  },
  "androulakis-paidon-pentelis": {
   "q": "Νοσοκομείο Παίδων Πεντέλης",
-  "q2": "Penteli children's hospital Greece",
-  "q3": "hospital corridor Greece"
+  "q2": "Penteli children's hospital",
+  "q3": "hospital corridor"
  },
  "ntorsei-olympiakos-euroleague": {
-  "q": "Στάδιο Ειρήνης και Φιλίας μπάσκετ",
+  "q": "Στάδιο Ειρήνης και Φιλίας",
   "q2": "Peace and Friendship Stadium basketball",
   "q3": "basketball arena game"
  },
  "kefalidis-aek": {
   "q": "OPAP Arena Νέα Φιλαδέλφεια",
-  "q2": "Agia Sophia Stadium Athens",
+  "q2": "Agia Sophia Stadium AEK",
   "q3": "football stadium empty"
  },
  "marinakis-kyvernoepitheseis-enoikia": {
@@ -245,14 +245,14 @@
   "q3": "apartment buildings Athens"
  },
  "latinopoulou-girasmena-aftokinita": {
-  "q": "Κυκλοφορία αυτοκινήτων Αθήνα",
-  "q2": "Athens traffic cars street",
-  "q3": "old cars parked street"
+  "q": "Κίνηση αυτοκινήτων Αθήνα",
+  "q2": "Athens traffic cars",
+  "q3": "traffic jam city cars"
  },
  "kalifornia-naos-sich": {
   "q": "Gurdwara California",
-  "q2": "Sikh temple California",
-  "q3": "police tape street"
+  "q2": "Sikh temple United States",
+  "q3": "police cordon tape"
  },
  "farmakeio-aftokinitou-2027": {
   "q": "Αυτοκίνητα σε δρόμο Αθήνα",
@@ -263,5 +263,60 @@
   "q": "Knesset Jerusalem building",
   "q2": "Knesset front view",
   "q3": "protest Tel Aviv street"
+ },
+ "mozamviki-epithesi-ekklisia": {
+  "q": "Cabo Delgado",
+  "q2": "Mozambique village church",
+  "q3": "rural church Africa"
+ },
+ "nba-chit-chornets-129-123": {
+  "q": "Kaseya Center Miami",
+  "q2": "Miami Heat arena",
+  "q3": "basketball arena game"
+ },
+ "thessaloniki-mnimeio-gynaikon": {
+  "q": "Νέα Παραλία Θεσσαλονίκης γλυπτά",
+  "q2": "Thessaloniki New Waterfront park",
+  "q3": "public monument plaque"
+ },
+ "dikaiosyni-chronos-apofaseon": {
+  "q": "Πρωτοδικείο Αθηνών",
+  "q2": "Athens courthouse",
+  "q3": "courtroom"
+ },
+ "pasok-tsoukalas-chourdakis-ekloges": {
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament chamber",
+  "q3": "parliament chamber"
+ },
+ "ote-syllogikes-symvaseis": {
+  "q": "Κτίριο ΟΤΕ Μαρούσι",
+  "q2": "telecommunications office building Athens",
+  "q3": "office workers desk"
+ },
+ "agia-varvara-narkotika": {
+  "q": "Αγία Βαρβάρα Αττικής",
+  "q2": "Greek police car",
+  "q3": "police car night street"
+ },
+ "trump-ennea-epemvaseis": {
+  "q": "White House Washington",
+  "q2": "Pentagon building",
+  "q3": "aircraft carrier at sea"
+ },
+ "kouva-oplostasio-cnn": {
+  "q": "Havana Malecón",
+  "q2": "Havana coastline",
+  "q3": "military drone"
+ },
+ "kouva-diadiloseis-evropi": {
+  "q": "Πρεσβεία ΗΠΑ Αθήνα",
+  "q2": "US Embassy Athens",
+  "q3": "protest march banners street"
+ },
+ "eleftherios-venizelos-kokaini-59": {
+  "q": "Διεθνής Αερολιμένας Αθηνών",
+  "q2": "Athens airport cargo terminal",
+  "q3": "airport cargo warehouse"
  }
 }
