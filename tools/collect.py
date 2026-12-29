@@ -39,7 +39,6 @@ SOURCES = [
  ("Πρώτο Θέμα","Ειδησεογραφικά","https://www.protothema.gr",["https://www.protothema.gr/rss/"]),
  ("Τα Νέα","Ειδησεογραφικά","https://www.tanea.gr",["https://www.tanea.gr/feed/"]),
  ("Το Βήμα","Ειδησεογραφικά","https://www.tovima.gr",["https://www.tovima.gr/feed/"]),
- ("Φωνή της Ροδόπης","Ειδησεογραφικά","https://fonirodopis.gr",["https://fonirodopis.gr/feed/"]),  # Κομοτηνή – Ροδόπη – Θράκη
  ("Alpha","Τηλεοπτικά","https://www.alphatv.gr",["https://www.alphatv.gr/feed/"]),
  ("ANT1","Τηλεοπτικά","https://www.antenna.gr/news",["https://www.ant1news.gr/rss","https://www.ant1news.gr/feed"]),
  ("ΕΡΤnews","Τηλεοπτικά","https://www.ertnews.gr",["https://www.ertnews.gr/feed/"]),
