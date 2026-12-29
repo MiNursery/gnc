@@ -1,0 +1,11 @@
+<html><body style="margin:0;background:#fff;font:19px system-ui;color:#111"><div style="padding:40px 60px"><h2 style="margin:0 0 26px">Earth: Not Ready Uploader — User flow</h2>
+<ol style="line-height:2.1">
+<li>Owner finishes an episode or Short (MP4) and its thumbnail (JPG).</li>
+<li>Owner runs: <code>python3 enr_upload.py video.mp4 "Title" "Description" --thumb t.jpg --playlist ID --publish-at TIME</code></li>
+<li>Script refreshes the owner's OAuth token (first run only: owner signs in with Google and approves the "youtube" scope).</li>
+<li><b>videos.insert</b> (resumable): uploads the video with title, description, tags, category, not-made-for-kids, privacy/publishAt.</li>
+<li><b>thumbnails.set</b>: sets the custom thumbnail.</li>
+<li><b>playlistItems.insert</b>: adds the video to the channel's "Every Episode" playlist.</li>
+<li>Video goes live on YouTube at the scheduled time (or immediately). Script prints the video URL.</li>
+<li>Optional: <b>videos.update</b> to fix metadata later; <b>videos.list / channels.list</b> to read the channel's own stats.</li>
+</ol></div></body></html>
