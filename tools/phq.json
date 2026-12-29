@@ -1,7 +1,7 @@
 {
  "oukrania-drones-kievo": {
-  "q": "Χάρκοβο κέντρο χειμώνας",
-  "q2": "Kharkiv city winter",
+  "q": "Χάρκοβο κέντρο",
+  "q2": "Kharkiv city centre winter",
   "q3": "firefighters Ukraine damaged building"
  },
  "eortastiko-orario": {
@@ -71,13 +71,13 @@
  },
  "chari-poter-hbo-premiera": {
   "q": "Leavesden Studios",
-  "q2": "film studio soundstage",
-  "q3": "television living room watching"
+  "q2": "television screen living room",
+  "q3": "watching television"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
   "q2": "Sudan Ethiopia border",
-  "q3": "refugees Sudan border crossing"
+  "q3": "refugee camp Sudan tents"
  },
  "kairos-xristougenna": {
   "q": "Αθήνα χειμώνας",
@@ -95,9 +95,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "leverkouzen-katarrefsi": {
-  "q": "Leverkusen Alkenrath Wohnhäuser",
-  "q2": "Leverkusen residential street",
-  "q3": "building collapse rescue workers"
+  "q": "Leverkusen Alkenrath",
+  "q2": "Leverkusen city Germany",
+  "q3": "German fire brigade rescue vehicles"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -142,11 +142,11 @@
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
   "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q3": "courtroom bench wooden"
  },
  "androulakis-paidon-pentelis": {
   "q": "Νοσοκομείο Παίδων Πεντέλης",
-  "q2": "children's hospital Greece",
+  "q2": "Penteli Children's Hospital",
   "q3": "hospital corridor"
  },
  "latinopoulou-girasmena-aftokinita": {
@@ -160,14 +160,14 @@
   "q3": "protest Tel Aviv street"
  },
  "mozamviki-epithesi-ekklisia": {
-  "q": "Cabo Delgado Mozambique village",
-  "q2": "Mozambique church",
-  "q3": "rural church Africa"
+  "q": "Cabo Delgado Mozambique",
+  "q2": "Mozambique village church",
+  "q3": "church in Mozambique"
  },
  "pasok-tsoukalas-chourdakis-ekloges": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament chamber",
-  "q3": "parliament chamber"
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Syntagma Square Athens"
  },
  "eleftherios-venizelos-kokaini-59": {
   "q": "Διεθνής Αερολιμένας Αθηνών",
@@ -176,8 +176,8 @@
  },
  "ymeni-moka-vomvardismos": {
   "q": "Mocha Yemen",
-  "q2": "Yemen town street",
-  "q3": "damaged buildings Yemen"
+  "q2": "Mocha port Yemen",
+  "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
   "q": "Ukraine prisoner exchange",
@@ -190,14 +190,14 @@
   "q3": "snow covered road avalanche"
  },
  "pasok-venizelos-eidikos-skopos": {
-  "q": "Βουλή των Ελλήνων Ολομέλεια έδρανα",
-  "q2": "Hellenic Parliament interior",
-  "q3": "parliament chamber"
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Hellenic Parliament building Athens"
  },
  "thessaloniki-drapetis-kassandras": {
-  "q": "Αστυνομία Θεσσαλονίκη περιπολικό",
-  "q2": "Hellenic Police car",
-  "q3": "prison fence barbed wire"
+  "q": "Φυλακές Κασσάνδρας",
+  "q2": "Hellenic Police car Thessaloniki",
+  "q3": "Greek police car"
  },
  "psakk-charalampopoulos-proedros": {
   "q": "Κλειστό γήπεδο μπάσκετ Αθήνα",
@@ -225,9 +225,9 @@
   "q3": "euro banknotes cash"
  },
  "kouva-moroua": {
-  "q": "Havana street",
-  "q2": "Havana Cuba city view",
-  "q3": "police car Havana"
+  "q": "Capitolio Havana",
+  "q2": "Havana Cuba street",
+  "q3": "Malecon Havana"
  },
  "ste-ktimatografisi": {
   "q": "Συμβούλιο της Επικρατείας Αθήνα",
@@ -235,8 +235,33 @@
   "q3": "land surveying equipment"
  },
  "polonia-drone-rosiko-tousk": {
-  "q": "Warsaw winter",
-  "q2": "Polish Armed Forces radar",
-  "q3": "military drone wreckage"
+  "q": "Polish Army air defence",
+  "q2": "Poland military radar",
+  "q3": "Warsaw Presidential Palace"
+ },
+ "axios-kouva-paraskinio": {
+  "q": "Havana Capitolio",
+  "q2": "Havana Cuba skyline",
+  "q3": "Malecon Havana"
+ },
+ "peiraias-ekrixi-ygraeriou": {
+  "q": "Πειραιάς πολυκατοικίες",
+  "q2": "Piraeus residential street",
+  "q3": "Hellenic Fire Service fire engine"
+ },
+ "ispania-feicho-entoli": {
+  "q": "Palacio de la Zarzuela",
+  "q2": "Congreso de los Diputados facade Madrid",
+  "q3": "Congreso de los Diputados lions"
+ },
+ "aade-pelatologio-ekdiloseon": {
+  "q": "ΑΑΔΕ κτίριο",
+  "q2": "wedding reception hall tables",
+  "q3": "banquet hall tables"
+ },
+ "stournaras": {
+  "q": "Τράπεζα της Ελλάδος Πανεπιστημίου",
+  "q2": "Bank of Greece building Athens",
+  "q3": "Bank of Greece entrance"
  }
 }
