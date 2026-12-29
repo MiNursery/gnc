@@ -1,8 +1,8 @@
 {
  "oukrania-drones-kievo": {
-  "q": "Sumy city centre",
-  "q2": "Kharkiv street winter",
-  "q3": "Ukraine city street snow"
+  "q": "Kharkiv apartment block winter",
+  "q2": "Kharkiv residential district",
+  "q3": "rescue workers ruined building Ukraine"
  },
  "eortastiko-orario": {
   "q": "Οδός Ερμού Αθήνα",
@@ -80,14 +80,14 @@
   "q3": "coast guard boat"
  },
  "chari-poter-hbo-premiera": {
-  "q": "television streaming remote",
-  "q2": "watching television living room",
-  "q3": "television screen"
+  "q": "Warner Bros Studios Leavesden",
+  "q2": "television filming set",
+  "q3": "television remote control living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
-  "q2": "Gedaref Sudan",
-  "q3": "Sudan refugees displaced camp"
+  "q2": "Sudan Ethiopia border",
+  "q3": "refugees walking road Africa"
  },
  "kairos-xristougenna": {
   "q": "Αθήνα χειμώνας",
@@ -127,7 +127,7 @@
  "leverkouzen-katarrefsi": {
   "q": "Leverkusen Alkenrath Wohnhaus",
   "q2": "Leverkusen residential street",
-  "q3": "rescue workers rubble search"
+  "q3": "building collapse rescue workers"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -155,9 +155,9 @@
   "q3": "euro banknotes coins"
  },
  "eok-fasoulas-eisaggeleas": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Evelpidon courthouse Athens",
-  "q3": "basketball arena game"
+  "q": "Δικαστήρια Ευελπίδων κτίριο",
+  "q2": "Athens courts Evelpidon entrance",
+  "q3": "courtroom"
  },
  "kouva-diethneis-antidraseis": {
   "q": "United Nations Security Council chamber",
@@ -185,49 +185,44 @@
   "q3": "data center servers"
  },
  "ypoklopes-dsa-georgiadis": {
-  "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens Bar Association building",
-  "q3": "courthouse Athens Greece"
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Athens Evelpidon courthouse building",
+  "q3": "courtroom"
  },
  "kypello-elladas-proimitelika": {
   "q": "Γήπεδο Απόστολος Νικολαΐδης",
-  "q2": "Toumba Stadium Thessaloniki",
+  "q2": "Leoforos Alexandras stadium Athens",
   "q3": "football stadium night"
  },
  "androulakis-paidon-pentelis": {
   "q": "Νοσοκομείο Παίδων Πεντέλης",
-  "q2": "Greek public hospital Athens",
-  "q3": "hospital corridor Greece"
+  "q2": "children's hospital Penteli Athens",
+  "q3": "hospital corridor"
  },
  "ntorsei-olympiakos-euroleague": {
   "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας",
-  "q2": "Peace and Friendship Stadium basketball",
+  "q2": "Peace and Friendship Stadium Piraeus basketball",
   "q3": "basketball arena game"
  },
  "kefalidis-aek": {
-  "q": "Γήπεδο Αγία Σοφιά ΑΕΚ",
+  "q": "OPAP Arena Αγιά Σοφιά",
   "q2": "Agia Sophia Stadium Nea Filadelfeia",
-  "q3": "empty football stadium seats"
+  "q3": "football stadium empty stands"
  },
  "marinakis-kyvernoepitheseis-enoikia": {
-  "q": "Μέγαρο Μαξίμου",
-  "q2": "Athens apartment buildings rent",
-  "q3": "server room"
+  "q": "Μαξίμου Αθήνα",
+  "q2": "apartment for rent sign",
+  "q3": "network cables data center"
  },
  "latinopoulou-girasmena-aftokinita": {
-  "q": "παλιά αυτοκίνητα Αθήνα",
-  "q2": "old cars parked street Greece",
-  "q3": "used car lot"
+  "q": "Αυτοκίνητα στάθμευση Αθήνα",
+  "q2": "old cars parked Greece street",
+  "q3": "parked cars street"
  },
  "kalifornia-naos-sich": {
   "q": "Gurdwara California",
   "q2": "Sikh gurdwara United States exterior",
   "q3": "police tape crime scene night"
- },
- "farmakeio-aftokinitou-2027": {
-  "q": "Αυτοκίνητα σε δρόμο Αθήνα",
-  "q2": "Athens street cars",
-  "q3": "car first aid kit"
  },
  "israil-netaniachou-diadiloseis": {
   "q": "Knesset Jerusalem building",
@@ -235,13 +230,13 @@
   "q3": "protest Tel Aviv street"
  },
  "mozamviki-epithesi-ekklisia": {
-  "q": "Cabo Delgado Mozambique",
-  "q2": "Pemba Mozambique town",
-  "q3": "Mozambique village church"
+  "q": "Cabo Delgado church",
+  "q2": "Mozambique church building",
+  "q3": "church interior Africa"
  },
  "pasok-tsoukalas-chourdakis-ekloges": {
-  "q": "κάλπη εκλογές Ελλάδα",
-  "q2": "Greek election ballot box",
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary chamber",
   "q3": "ballot box"
  },
  "kouva-oplostasio-cnn": {
@@ -256,22 +251,32 @@
  },
  "ymeni-moka-vomvardismos": {
   "q": "Mocha Yemen town",
-  "q2": "Taiz Yemen street",
-  "q3": "Yemen war damaged buildings"
+  "q2": "Yemen town street",
+  "q3": "destroyed building rubble"
  },
  "oukrania-rosia-antallagi-1400": {
-  "q": "Ukraine Belarus border crossing",
-  "q2": "prisoner exchange Ukraine Russia",
-  "q3": "Ukrainian soldiers bus homecoming"
+  "q": "Ukraine Belarus border checkpoint",
+  "q2": "prisoner exchange Ukraine buses",
+  "q3": "border checkpoint road barrier"
  },
  "kasmir-chionoptosi": {
-  "q": "Srinagar snow street",
-  "q2": "Kashmir snowfall road blocked",
-  "q3": "snow covered road snowplough"
+  "q": "Srinagar snow",
+  "q2": "Kashmir valley snowfall road",
+  "q3": "snow covered mountain road"
  },
  "pasok-venizelos-eidikos-skopos": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens parliament"
+  "q": "Βουλή των Ελλήνων Σύνταγμα",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
+ },
+ "thessaloniki-drapetis-kassandras": {
+  "q": "Φυλακές Κασσάνδρας",
+  "q2": "Hellenic Police car Thessaloniki",
+  "q3": "Greek police car"
+ },
+ "psakk-charalampopoulos-proedros": {
+  "q": "Κλειστό γυμναστήριο μπάσκετ Αθήνα",
+  "q2": "basketball court Greece indoor",
+  "q3": "basketball hoop court"
  }
 }
