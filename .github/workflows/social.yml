@@ -1,4 +1,4 @@
-name: GNC – Instagram (αναρτήσεις και stories)
+name: GNC – Instagram και Facebook (αναρτήσεις και stories)
 on:
   schedule:
     - cron: "20 7,12,18 * * *"   # 09:20, 14:20, 20:20 ώρα Ελλάδας (χειμώνας)
@@ -36,7 +36,7 @@ jobs:
           f=$(python -c "import json;print(json.load(open('tools/social.json'))['pending']['feed'])")
           for i in $(seq 1 30); do c=$(curl -s -o /dev/null -w '%{http_code}' "https://gnc.gr/social/$f"); [ "$c" = 200 ] && exit 0; sleep 10; done
           echo "Η εικόνα δεν εμφανίστηκε στο gnc.gr"; exit 1
-      - name: Ανάρτηση στο Instagram
+      - name: Ανάρτηση στο Instagram και στο Facebook
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}

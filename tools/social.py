@@ -242,6 +242,22 @@ def publish(image_url, cap=None, story=False):
     raise RuntimeError("media not ready")
 
 
+def fb_post(image_url, cap, story_id):
+    """Ανάρτηση στη Σελίδα Facebook (φωτογραφία με λεζάντα και σύνδεσμο στο άρθρο)."""
+    tok = page_token()
+    pid = os.environ.get("FB_PAGE_ID", "1564674086724045")
+    link = f"https://gnc.gr/n/{story_id}/"
+    msg = cap.replace("📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.",
+                      "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°): " + link)
+    data = urllib.parse.urlencode({"url": image_url, "caption": msg, "access_token": tok}).encode()
+    req = urllib.request.Request(f"https://graph.facebook.com/v21.0/{pid}/photos", data=data)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(e.read().decode()[:300])
+
+
 def pick(items, state):
     today = datetime.now(ATH).strftime("%d/%m")
     done = set(state.get("posted", []))
@@ -282,12 +298,18 @@ def post_pending():
         print("social: δεν υπάρχει IG_TOKEN — μόνο εικόνες")
     else:
         base = "https://gnc.gr/social/"
-        r1 = publish(base + p["feed"], p["caption"])
-        print("feed:", r1)
+        try:
+            print("instagram feed:", publish(base + p["feed"], p["caption"]))
+        except Exception as e:
+            print("instagram feed σφάλμα:", e)
         try:
             print("story:", publish(base + p["story"], story=True))
         except Exception as e:
             print("story σφάλμα:", e)
+        try:
+            print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
+        except Exception as e:
+            print("facebook σφάλμα:", e)
         state["posted"] = (state.get("posted", []) + [p["id"]])[-300:]
         state["last"] = datetime.now(ATH).isoformat(timespec="minutes")
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
