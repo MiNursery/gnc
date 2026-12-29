@@ -1,8 +1,8 @@
 {
  "oukrania-drones-kievo": {
-  "q": "Χάρκοβο κέντρο",
-  "q2": "Kharkiv city centre winter",
-  "q3": "firefighters Ukraine damaged building"
+  "q": "Χάρκοβο κέντρο χειμώνας",
+  "q2": "Kharkiv street winter",
+  "q3": "Ukraine emergency service rescuers"
  },
  "eortastiko-orario": {
   "q": "Οδός Ερμού Αθήνα",
@@ -29,20 +29,10 @@
   "q2": "Γήπεδο Νέας Σμύρνης",
   "q3": "Nea Smyrni stadium"
  },
- "pleusi-kalesma-psifodeltia": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "Greek election ballot papers"
- },
  "ypoklopes-diki": {
   "q": "Δικαστήρια Ευελπίδων",
   "q2": "Athens courthouse",
   "q3": "courtroom"
- },
- "mera25-varoufakis-diki": {
-  "q": "Δικαστήρια Ευελπίδων είσοδος",
-  "q2": "Evelpidon courts Athens entrance",
-  "q3": "courtroom Greece"
  },
  "teli-kykloforias-2027": {
   "q": "Κυκλοφορία αυτοκινήτων Αθήνα",
@@ -53,11 +43,6 @@
   "q": "Finnish Air Force air defence",
   "q2": "Finland military air defence missile system",
   "q3": "air defense radar"
- },
- "aade-ypiresies-ektos-1-ianouariou": {
-  "q": "ΑΑΔΕ Αθήνα κτίριο",
-  "q2": "Greek tax office Athens",
-  "q3": "laptop online form"
  },
  "eklogiko-orio-5-tois-ekato": {
   "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
@@ -76,8 +61,8 @@
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
-  "q2": "Sudan Ethiopia border",
-  "q3": "refugee camp Sudan tents"
+  "q2": "Gedaref Sudan",
+  "q3": "Sudanese refugees camp eastern Sudan"
  },
  "kairos-xristougenna": {
   "q": "Αθήνα χειμώνας",
@@ -95,9 +80,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "leverkouzen-katarrefsi": {
-  "q": "Leverkusen Alkenrath",
-  "q2": "Leverkusen city Germany",
-  "q3": "German fire brigade rescue vehicles"
+  "q": "Leverkusen Wiesdorf street",
+  "q2": "Leverkusen residential buildings",
+  "q3": "collapsed building rescue Germany"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -141,42 +126,27 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom bench wooden"
+  "q2": "Athens Bar Association building Akadimias",
+  "q3": "Evelpidon courts Athens"
  },
  "androulakis-paidon-pentelis": {
   "q": "Νοσοκομείο Παίδων Πεντέλης",
-  "q2": "Penteli Children's Hospital",
-  "q3": "hospital corridor"
+  "q2": "Penteli children's hospital Greece",
+  "q3": "hospital ward beds"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
   "q2": "old cars parked street Greece",
   "q3": "traffic street Athens"
  },
- "israil-netaniachou-diadiloseis": {
-  "q": "Knesset Jerusalem building",
-  "q2": "Knesset front view",
-  "q3": "protest Tel Aviv street"
- },
- "mozamviki-epithesi-ekklisia": {
-  "q": "Cabo Delgado Mozambique",
-  "q2": "Mozambique village church",
-  "q3": "church in Mozambique"
- },
  "pasok-tsoukalas-chourdakis-ekloges": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
- },
- "eleftherios-venizelos-kokaini-59": {
-  "q": "Διεθνής Αερολιμένας Αθηνών",
-  "q2": "Athens airport cargo terminal",
-  "q3": "airport cargo warehouse"
+  "q": "Βουλή των Ελλήνων αίθουσα",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "ymeni-moka-vomvardismos": {
   "q": "Mocha Yemen",
-  "q2": "Mocha port Yemen",
+  "q2": "Mokha port Yemen",
   "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
@@ -190,13 +160,13 @@
   "q3": "snow covered road avalanche"
  },
  "pasok-venizelos-eidikos-skopos": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Hellenic Parliament building Athens"
+  "q": "Βουλή των Ελλήνων Ολομέλεια",
+  "q2": "Hellenic Parliament plenary chamber",
+  "q3": "parliament chamber"
  },
  "thessaloniki-drapetis-kassandras": {
-  "q": "Φυλακές Κασσάνδρας",
-  "q2": "Hellenic Police car Thessaloniki",
+  "q": "Θεσσαλονίκη αστυνομία περιπολικό",
+  "q2": "Thessaloniki police car",
   "q3": "Greek police car"
  },
  "psakk-charalampopoulos-proedros": {
@@ -225,9 +195,9 @@
   "q3": "euro banknotes cash"
  },
  "kouva-moroua": {
-  "q": "Capitolio Havana",
-  "q2": "Havana Cuba street",
-  "q3": "Malecon Havana"
+  "q": "Havana Old Town street",
+  "q2": "Havana Habana Vieja street",
+  "q3": "Havana street police"
  },
  "ste-ktimatografisi": {
   "q": "Συμβούλιο της Επικρατείας Αθήνα",
@@ -235,17 +205,17 @@
   "q3": "land surveying equipment"
  },
  "polonia-drone-rosiko-tousk": {
-  "q": "Polish Army air defence",
-  "q2": "Poland military radar",
-  "q3": "Warsaw Presidential Palace"
+  "q": "Warsaw Chancellery of the Prime Minister",
+  "q2": "Poland eastern border",
+  "q3": "military drone wreckage"
  },
  "axios-kouva-paraskinio": {
-  "q": "Havana Capitolio",
-  "q2": "Havana Cuba skyline",
-  "q3": "Malecon Havana"
+  "q": "Havana Plaza de la Revolución",
+  "q2": "Havana government buildings",
+  "q3": "Havana street"
  },
  "peiraias-ekrixi-ygraeriou": {
-  "q": "Πειραιάς πολυκατοικίες",
+  "q": "Πειραιάς πολυκατοικίες δρόμος",
   "q2": "Piraeus residential street",
   "q3": "Hellenic Fire Service fire engine"
  },
@@ -255,13 +225,33 @@
   "q3": "Congreso de los Diputados lions"
  },
  "aade-pelatologio-ekdiloseon": {
-  "q": "ΑΑΔΕ κτίριο",
-  "q2": "wedding reception hall tables",
+  "q": "Κέντρο δεξιώσεων Ελλάδα",
+  "q2": "wedding reception hall tables Greece",
   "q3": "banquet hall tables"
  },
- "stournaras": {
-  "q": "Τράπεζα της Ελλάδος Πανεπιστημίου",
-  "q2": "Bank of Greece building Athens",
-  "q3": "Bank of Greece entrance"
+ "ypourgiko-symvoulio-30-12": {
+  "q": "Μέγαρο Μαξίμου",
+  "q2": "Maximos Mansion Athens Herodou Attikou",
+  "q3": "government cabinet meeting room"
+ },
+ "google-gemini-kodikas": {
+  "q": "Googleplex Mountain View",
+  "q2": "Google data center",
+  "q3": "server room"
+ },
+ "fysikes-katastrofes-98-ekat": {
+  "q": "Υπουργείο Οικονομικών Σύνταγμα",
+  "q2": "Ministry of Finance Greece Nikis street",
+  "q3": "flood damaged road repair"
+ },
+ "panathinaikos-kataggelies-bartzokas": {
+  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας μπάσκετ",
+  "q2": "Peace and Friendship Stadium basketball game",
+  "q3": "basketball arena game"
+ },
+ "kke-esy": {
+  "q": "Νοσοκομείο Ευαγγελισμός",
+  "q2": "Athens hospital Greece",
+  "q3": "hospital corridor"
  }
 }
