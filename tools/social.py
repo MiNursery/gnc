@@ -107,7 +107,7 @@ def card(it, ed, W, H, story=False):
     d = ImageDraw.Draw(im)
     e = ed.get(it["id"]) or {}
     ph = get_img(e["img"]) if e.get("img") else None
-    ph_h = int(H * (0.46 if story else 0.5)) if ph else 0
+    ph_h = int(H * (0.40 if story else 0.5)) if ph else 0
     if ph:
         im.paste(cover(ph, W, ph_h), (0, 0))
         g = Image.new("L", (1, 160))
@@ -126,7 +126,7 @@ def card(it, ed, W, H, story=False):
     s = re.split(r"(?<=[.!;])\s", s)[0] if len(s) > 220 else s
     sf, sl = fit(d, s, "NotoSans-Regular.ttf", [36, 33, 30] if story else [32, 30, 28], W - 2 * pad, 5 if story else 4)
     block = 84 + len(tl) * int(tf.size * 1.22) + 20 + len(sl) * int(sf.size * 1.35)
-    bottom = H - (230 if story else 150)
+    bottom = H - (380 if story else 150)
     if ph:
         y = max(ph_h - 40, 90)
     else:  # χωρίς φωτογραφία: σήμα πάνω και το κείμενο στο κέντρο του χώρου που μένει
@@ -149,14 +149,22 @@ def card(it, ed, W, H, story=False):
         d.text((pad, y), ln, font=sf, fill=MUTED)
         y += int(sf.size * 1.35)
     # κάτω μέρος
-    by = H - (230 if story else 150)
+    by = H - (380 if story else 150)
     d.line((pad, by, W - pad, by), fill=(60, 86, 130), width=2)
-    nf = font("NotoSans-Bold.ttf", 34 if story else 30)
+    nf = font("NotoSans-Bold.ttf", 30 if story else 30)
     n = len({x["n"] for x in it.get("s", [])})
     msg = f"GNC 360° · {n} μέσα · Όλες οι οπτικές στο gnc.gr" if n > 1 else "Όλες οι οπτικές στο gnc.gr"
-    d.text((pad, by + 28), msg, font=nf, fill=WHITE)
-    if story:
-        d.text((pad, by + 84), "Ο σύνδεσμος είναι στο προφίλ μας", font=font("NotoSans-Regular.ttf", 30), fill=MUTED)
+    d.text((pad, by + 26), msg, font=nf, fill=WHITE if not story else MUTED)
+    if story:  # μεγάλο κουμπί-πρόσκληση
+        cta = "Διαβάστε όλο το άρθρο στο gnc.gr"
+        for sz in (50, 46, 42, 38):
+            bf = font("NotoSans-Bold.ttf", sz)
+            if d.textlength(cta, font=bf) <= W - 2 * pad - 70: break
+        y0, y1 = by + 92, by + 212
+        d.rounded_rectangle((pad, y0, W - pad, y1), 60, fill=RED)
+        tw = d.textlength(cta, font=bf)
+        bb = d.textbbox((0, 0), cta, font=bf)
+        d.text(((W - tw) / 2, y0 + (y1 - y0 - (bb[3] - bb[1])) / 2 - bb[1]), cta, font=bf, fill=WHITE)
     ka = logo_ka(46 if story else 40)
     im.paste(ka, (W - pad - ka.width, H - ka.height - (50 if story else 34)), ka)
     if ph:
