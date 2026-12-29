@@ -114,15 +114,29 @@ def main():
     day = None
     for win in (6 * 60, 12 * 60, 24 * 60):
         c = [i for i in vis if ok(i) and (tmin(i.get('t')) or 0) >= last - win]
-        if c: day = max(c, key=lambda i: (rc(i, R12), i.get('h', 0))); break
-    th = sorted([i for i in vis if not i.get('brief') and not i.get('pin') and (tmin(i.get('t')) or 0) >= last - 24 * 60 and rc(i, R24) > 0],
+        if c:
+            c.sort(key=lambda i: (-rc(i, R12), -i.get('h', 0))); t = c[0]; pool = []
+            if t.get('brk'): pool = [t]
+            else:
+                seen = set()
+                for i in c[:8]:
+                    if len(pool) >= 3: break
+                    if i is not t and rc(i, R12) < max(4, rc(t, R12) * 0.35): continue
+                    k = re.split(r'[:–—]', i['L']['el']['title'])[0].strip().lower()
+                    if k in seen: continue
+                    seen.add(k); pool.append(i)
+            day = pool[(now.hour // 2) % len(pool)]
+            break
+    th = sorted([i for i in vis if i is not day and not i.get('brief') and not i.get('pin') and (tmin(i.get('t')) or 0) >= last - 24 * 60 and rc(i, R24) > 0],
                 key=lambda i: (-rc(i, R24), -i.get('h', 0)))[:5]
-    bl = [i for i in vis if not i.get('pin') and i['c'] not in ('Καιρός', 'Lifestyle') and (tmin(i.get('t')) or 0) >= last - 12 * 60 and 1 <= srcn(i) <= 3 and i.get('h', 0) >= 20]
+    bl = [i for i in vis if i is not day and not i.get('pin') and i['c'] not in ('Καιρός', 'Lifestyle') and (tmin(i.get('t')) or 0) >= last - 12 * 60 and 1 <= srcn(i) <= 3 and i.get('h', 0) >= 20]
     bl.sort(key=lambda i: (bool(i.get('brief')), -i.get('h', 0)))
     home = {"day": day and [day['id'], day['L']['el']['title'], rc(day, R12)],
+            "day_rotation": [[i['id'], rc(i, R12)] for i in (pool if day else [])],
             "thermo": [[i['id'], rc(i, R24)] for i in th],
             "blind": bl and [bl[0]['id'], bl[0]['L']['el']['title'], srcn(bl[0])]}
-    if day and rc(day, R12) == 0: add("home", "Το θέμα της ημέρας δεν έχει κανένα μέσο τις τελευταίες 12 ώρες", day['id'])
+    for i in (pool if day else []):
+        if rc(i, R12) == 0: add("home", "Θέμα της ημέρας (εναλλαγή) χωρίς κανένα μέσο τις τελευταίες 12 ώρες", i['id'])
     if len(th) < 3: add("home", "Το θερμόμετρο έχει λιγότερα από 3 θέματα")
 
     # on this day

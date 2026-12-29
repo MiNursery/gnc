@@ -794,7 +794,9 @@ const nSites=n=>TH12&&TH12[n.id]!=null?TH12[n.id]:indep(n.s);
 const tmin=n=>{const m=String(n.t||"").match(/(\d{1,2})\/(\d{1,2})(?:,\s*(\d{1,2}):(\d{2}))?/);if(!m)return 0;const now=new Date();let y=now.getFullYear();if(+m[2]===12&&now.getMonth()===0)y--;return new Date(y,+m[2]-1,+m[1],m[3]?+m[3]:12,m[4]?+m[4]:0).getTime()/60000};
 const dayStory=vis=>{const last=Math.max(0,...vis.map(tmin));const _td=(()=>{const x=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Athens"}));return String(x.getDate()).padStart(2,"0")+"/"+String(x.getMonth()+1).padStart(2,"0")})();const forced=vis.find(n=>n.lead&&n.fs===_td&&!n.sens&&n.c!=="Καιρός"&&last-tmin(n)<=12*60);if(forced)return forced;
   const ok=n=>!n.sens&&n.c!=="Καιρός"&&n.c!=="Lifestyle";
-  for(const win of [6*60,12*60,24*60]){const c=vis.filter(n=>ok(n)&&last-tmin(n)<=win);if(c.length)return c.reduce((b,n)=>!b||nSites(n)>nSites(b)||(nSites(n)===nSites(b)&&n.h>b.h)?n:b,null)}
+  /* εναλλαγή: κάθε 2 ώρες (ώρα Ελλάδας) αλλάζει ανάμεσα στα έως 3 μεγαλύτερα θέματα· το ΕΚΤΑΚΤΟ μένει πρώτο */
+  const _hr=new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Athens"})).getHours();
+  for(const win of [6*60,12*60,24*60]){const c=vis.filter(n=>ok(n)&&last-tmin(n)<=win).sort((a,b)=>nSites(b)-nSites(a)||b.h-a.h);if(c.length){const t=c[0];if(t.brk)return t;const tk=n=>(n.V&&n.V.title||n.L&&n.L.el&&n.L.el.title||"").split(/[:–—]/)[0].trim().toLowerCase(),seen=new Set(),pool=[];for(const n of c.slice(0,8)){if(pool.length>=3)break;if(n!==t&&nSites(n)<Math.max(4,nSites(t)*0.35))continue;const k=tk(n);if(seen.has(k))continue;seen.add(k);pool.push(n)}return pool[Math.floor(_hr/2)%pool.length]}}
   return vis.find(ok)||null};
 function renderDay(vis){
   const el=$("day");
