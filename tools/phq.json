@@ -1,7 +1,7 @@
 {
  "oukrania-drones-kievo": {
-  "q": "Χάρκοβο κέντρο χειμώνας",
-  "q2": "Kharkiv street winter",
+  "q": "Kharkiv city winter",
+  "q2": "Kharkiv residential district",
   "q3": "Ukraine emergency service rescuers"
  },
  "eortastiko-orario": {
@@ -56,13 +56,13 @@
  },
  "chari-poter-hbo-premiera": {
   "q": "Leavesden Studios",
-  "q2": "television screen living room",
-  "q3": "watching television"
+  "q2": "film studio soundstage",
+  "q3": "watching television living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
-  "q2": "Gedaref Sudan",
-  "q3": "Sudanese refugees camp eastern Sudan"
+  "q2": "Sudan Ethiopia border",
+  "q3": "refugee camp tents Sudan"
  },
  "kairos-xristougenna": {
   "q": "Αθήνα χειμώνας",
@@ -80,9 +80,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "leverkouzen-katarrefsi": {
-  "q": "Leverkusen Wiesdorf street",
-  "q2": "Leverkusen residential buildings",
-  "q3": "collapsed building rescue Germany"
+  "q": "Leverkusen city",
+  "q2": "Leverkusen Wiesdorf street",
+  "q3": "building collapse rescue Germany fire brigade"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -126,13 +126,13 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens Bar Association building Akadimias",
-  "q3": "Evelpidon courts Athens"
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "Athens court building"
  },
  "androulakis-paidon-pentelis": {
   "q": "Νοσοκομείο Παίδων Πεντέλης",
-  "q2": "Penteli children's hospital Greece",
-  "q3": "hospital ward beds"
+  "q2": "Penteli Children's Hospital",
+  "q3": "Greek hospital building"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
@@ -140,9 +140,9 @@
   "q3": "traffic street Athens"
  },
  "pasok-tsoukalas-chourdakis-ekloges": {
-  "q": "Βουλή των Ελλήνων αίθουσα",
-  "q2": "Hellenic Parliament building Athens",
-  "q3": "parliament chamber"
+  "q": "Χαριλάου Τρικούπη ΠΑΣΟΚ",
+  "q2": "Hellenic Parliament plenary",
+  "q3": "Athens Syntagma Square day"
  },
  "ymeni-moka-vomvardismos": {
   "q": "Mocha Yemen",
@@ -160,8 +160,8 @@
   "q3": "snow covered road avalanche"
  },
  "pasok-venizelos-eidikos-skopos": {
-  "q": "Βουλή των Ελλήνων Ολομέλεια",
-  "q2": "Hellenic Parliament plenary chamber",
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament building",
   "q3": "parliament chamber"
  },
  "thessaloniki-drapetis-kassandras": {
@@ -195,9 +195,9 @@
   "q3": "euro banknotes cash"
  },
  "kouva-moroua": {
-  "q": "Havana Old Town street",
-  "q2": "Havana Habana Vieja street",
-  "q3": "Havana street police"
+  "q": "Havana Capitolio",
+  "q2": "Havana street",
+  "q3": "Havana Plaza de la Revolución"
  },
  "ste-ktimatografisi": {
   "q": "Συμβούλιο της Επικρατείας Αθήνα",
@@ -205,18 +205,18 @@
   "q3": "land surveying equipment"
  },
  "polonia-drone-rosiko-tousk": {
-  "q": "Warsaw Chancellery of the Prime Minister",
-  "q2": "Poland eastern border",
-  "q3": "military drone wreckage"
+  "q": "Chancellery of the Prime Minister of Poland",
+  "q2": "Warsaw Ujazdowskie Avenue",
+  "q3": "Polish Armed Forces radar"
  },
  "axios-kouva-paraskinio": {
-  "q": "Havana Plaza de la Revolución",
-  "q2": "Havana government buildings",
-  "q3": "Havana street"
+  "q": "White House West Wing",
+  "q2": "White House south lawn",
+  "q3": "Havana Malecon"
  },
  "peiraias-ekrixi-ygraeriou": {
-  "q": "Πειραιάς πολυκατοικίες δρόμος",
-  "q2": "Piraeus residential street",
+  "q": "Πειραιάς πολυκατοικίες",
+  "q2": "Piraeus street",
   "q3": "Hellenic Fire Service fire engine"
  },
  "ispania-feicho-entoli": {
@@ -225,33 +225,53 @@
   "q3": "Congreso de los Diputados lions"
  },
  "aade-pelatologio-ekdiloseon": {
-  "q": "Κέντρο δεξιώσεων Ελλάδα",
-  "q2": "wedding reception hall tables Greece",
-  "q3": "banquet hall tables"
+  "q": "κέντρο δεξιώσεων",
+  "q2": "wedding reception hall Greece",
+  "q3": "empty banquet hall tables"
  },
  "ypourgiko-symvoulio-30-12": {
   "q": "Μέγαρο Μαξίμου",
-  "q2": "Maximos Mansion Athens Herodou Attikou",
-  "q3": "government cabinet meeting room"
+  "q2": "Maximos Mansion Athens",
+  "q3": "Herodou Attikou street Athens"
  },
  "google-gemini-kodikas": {
-  "q": "Googleplex Mountain View",
-  "q2": "Google data center",
+  "q": "Google data center",
+  "q2": "data center server racks",
   "q3": "server room"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "Υπουργείο Οικονομικών Σύνταγμα",
-  "q2": "Ministry of Finance Greece Nikis street",
-  "q3": "flood damaged road repair"
+  "q": "Θεσσαλία πλημμύρα δρόμος",
+  "q2": "Greece flood damaged road",
+  "q3": "road repair works"
  },
  "panathinaikos-kataggelies-bartzokas": {
-  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball game",
+  "q": "ΣΕΦ Ολυμπιακός μπάσκετ",
+  "q2": "Peace and Friendship Stadium basketball",
   "q3": "basketball arena game"
  },
  "kke-esy": {
-  "q": "Νοσοκομείο Ευαγγελισμός",
-  "q2": "Athens hospital Greece",
+  "q": "νοσοκομείο Αθήνα",
+  "q2": "Greek public hospital",
   "q3": "hospital corridor"
+ },
+ "kouva-politico-ektheseis": {
+  "q": "CIA headquarters Langley",
+  "q2": "Office of the Director of National Intelligence",
+  "q3": "White House West Wing exterior"
+ },
+ "elliniki-lysi-anilio": {
+  "q": "Χιονοδρομικό Ανηλίου",
+  "q2": "Anilio Metsovo ski",
+  "q3": "Metsovo winter snow"
+ },
+ "netaniachou-katoikia": {
+  "q": "Beit Aghion Jerusalem",
+  "q2": "Balfour Street Jerusalem",
+  "q3": "Jerusalem Rehavia street"
+ },
+ "lex-oaka-2027": {
+  "q": "ΟΑΚΑ Σπύρος Λούης",
+  "q2": "Athens Olympic Stadium Calatrava roof",
+  "q3": "stadium concert crowd stage"
  }
 }
