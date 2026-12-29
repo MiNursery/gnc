@@ -320,8 +320,27 @@ def post_pending():
             os.remove(os.path.join(OUT, f))
 
 
+def check():
+    """Έλεγχος σύνδεσης χωρίς ανάρτηση: τυπώνει μόνο ονόματα, ποτέ το token."""
+    tok = page_token()
+    pid = os.environ.get("FB_PAGE_ID", "1564674086724045")
+    for path in (f"{pid}?fields=name", os.environ.get("IG_USER_ID", "17841414855786246") + "?fields=username"):
+        with urllib.request.urlopen("https://graph.facebook.com/v21.0/" + path + "&access_token=" + urllib.parse.quote(tok), timeout=30) as r:
+            print("ok:", {k: v for k, v in json.load(r).items() if k != "id"})
+
+
+def live():
+    try:
+        return bool(json.load(open(STATE, encoding="utf-8")).get("live"))
+    except Exception:
+        return False
+
+
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["publish"]:
+    if sys.argv[1:2] == ["check"]:
+        check()
+        print("live=1" if live() else "live=0 — οι αυτόματες αναρτήσεις περιμένουν έγκριση")
+    elif sys.argv[1:2] == ["publish"]:
         post_pending()
     else:
         main()
