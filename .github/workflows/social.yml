@@ -26,6 +26,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
+          pip install -q pillow
           python tools/social.py check
           python -c "import json,sys;sys.exit(0 if json.load(open('tools/social.json')).get('live') else 1)" 2>/dev/null || { echo "Αναμονή έγκρισης — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; }
       - name: Εικόνες για το επόμενο θέμα
