@@ -49,20 +49,15 @@
   "q2": "Hellenic Parliament chamber",
   "q3": "ballot box Greece"
  },
- "ierapetra-45-metanastes": {
-  "q": "Λιμενικό Σώμα σκάφος",
-  "q2": "Hellenic Coast Guard vessel",
-  "q3": "coast guard boat"
- },
  "chari-poter-hbo-premiera": {
-  "q": "Leavesden Studios",
-  "q2": "film studio soundstage",
-  "q3": "watching television living room"
+  "q": "Warner Bros Studios Leavesden",
+  "q2": "Leavesden studios",
+  "q3": "television remote control living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
-  "q": "Gallabat Sudan",
-  "q2": "Sudan Ethiopia border",
-  "q3": "refugee camp tents Sudan"
+  "q": "Gallabat Sudan border",
+  "q2": "Metema Ethiopia Sudan border crossing",
+  "q3": "refugee camp tents"
  },
  "kairos-xristougenna": {
   "q": "Αθήνα χειμώνας",
@@ -80,9 +75,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "leverkouzen-katarrefsi": {
-  "q": "Leverkusen city",
-  "q2": "Leverkusen Wiesdorf street",
-  "q3": "building collapse rescue Germany fire brigade"
+  "q": "Leverkusen Wiesdorf",
+  "q2": "Leverkusen city centre buildings",
+  "q3": "fire brigade rescue rubble Germany"
  },
  "dei-metlen-apothikefsi": {
   "q": "ΔΕΗ Πτολεμαΐδα σταθμός",
@@ -126,13 +121,13 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "Athens court building"
+  "q2": "Athens Bar Association building",
+  "q3": "courtroom"
  },
  "androulakis-paidon-pentelis": {
   "q": "Νοσοκομείο Παίδων Πεντέλης",
-  "q2": "Penteli Children's Hospital",
-  "q3": "Greek hospital building"
+  "q2": "Penteli Children's Hospital Greece",
+  "q3": "hospital building Greece"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
@@ -140,13 +135,13 @@
   "q3": "traffic street Athens"
  },
  "pasok-tsoukalas-chourdakis-ekloges": {
-  "q": "Χαριλάου Τρικούπη ΠΑΣΟΚ",
-  "q2": "Hellenic Parliament plenary",
-  "q3": "Athens Syntagma Square day"
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "ymeni-moka-vomvardismos": {
-  "q": "Mocha Yemen",
-  "q2": "Mokha port Yemen",
+  "q": "Mocha Yemen town",
+  "q2": "Mokha Yemen port",
   "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
@@ -161,18 +156,8 @@
  },
  "pasok-venizelos-eidikos-skopos": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament building",
-  "q3": "parliament chamber"
- },
- "thessaloniki-drapetis-kassandras": {
-  "q": "Θεσσαλονίκη αστυνομία περιπολικό",
-  "q2": "Thessaloniki police car",
-  "q3": "Greek police car"
- },
- "psakk-charalampopoulos-proedros": {
-  "q": "Κλειστό γήπεδο μπάσκετ Αθήνα",
-  "q2": "basketball indoor court Greece",
-  "q3": "basketball arena game"
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "Hellenic Parliament building"
  },
  "social-media-kato-15": {
   "q": "smartphone hands social media",
@@ -216,8 +201,8 @@
  },
  "peiraias-ekrixi-ygraeriou": {
   "q": "Πειραιάς πολυκατοικίες",
-  "q2": "Piraeus street",
-  "q3": "Hellenic Fire Service fire engine"
+  "q2": "Piraeus residential street",
+  "q3": "fire engine Greece street"
  },
  "ispania-feicho-entoli": {
   "q": "Palacio de la Zarzuela",
@@ -225,29 +210,29 @@
   "q3": "Congreso de los Diputados lions"
  },
  "aade-pelatologio-ekdiloseon": {
-  "q": "κέντρο δεξιώσεων",
-  "q2": "wedding reception hall Greece",
-  "q3": "empty banquet hall tables"
+  "q": "κέντρο δεξιώσεων Ελλάδα",
+  "q2": "wedding reception hall tables",
+  "q3": "banquet hall interior"
  },
  "ypourgiko-symvoulio-30-12": {
   "q": "Μέγαρο Μαξίμου",
-  "q2": "Maximos Mansion Athens",
-  "q3": "Herodou Attikou street Athens"
+  "q2": "Maximos Mansion Athens facade",
+  "q3": "cabinet meeting room table"
  },
  "google-gemini-kodikas": {
   "q": "Google data center",
-  "q2": "data center server racks",
+  "q2": "data center server racks corridor",
   "q3": "server room"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "Θεσσαλία πλημμύρα δρόμος",
-  "q2": "Greece flood damaged road",
-  "q3": "road repair works"
+  "q": "Θεσσαλία πλημμύρα Daniel αποκατάσταση",
+  "q2": "Greece flood damaged road repair",
+  "q3": "road construction works Greece"
  },
  "panathinaikos-kataggelies-bartzokas": {
-  "q": "ΣΕΦ Ολυμπιακός μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball",
-  "q3": "basketball arena game"
+  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας",
+  "q2": "Peace and Friendship Stadium interior basketball",
+  "q3": "basketball arena game Europe"
  },
  "kke-esy": {
   "q": "νοσοκομείο Αθήνα",
@@ -256,22 +241,27 @@
  },
  "kouva-politico-ektheseis": {
   "q": "CIA headquarters Langley",
-  "q2": "Office of the Director of National Intelligence",
-  "q3": "White House West Wing exterior"
+  "q2": "Office of the Director of National Intelligence building",
+  "q3": "White House exterior day"
  },
  "elliniki-lysi-anilio": {
-  "q": "Χιονοδρομικό Ανηλίου",
-  "q2": "Anilio Metsovo ski",
-  "q3": "Metsovo winter snow"
+  "q": "Χιονοδρομικό κέντρο Ανιλίου Μέτσοβο",
+  "q2": "Metsovo ski resort",
+  "q3": "ski resort chairlift snow"
  },
  "netaniachou-katoikia": {
   "q": "Beit Aghion Jerusalem",
-  "q2": "Balfour Street Jerusalem",
+  "q2": "Prime Minister's Residence Jerusalem Balfour",
   "q3": "Jerusalem Rehavia street"
  },
  "lex-oaka-2027": {
   "q": "ΟΑΚΑ Σπύρος Λούης",
   "q2": "Athens Olympic Stadium Calatrava roof",
   "q3": "stadium concert crowd stage"
+ },
+ "ekptoseis-2027": {
+  "q": "Οδός Ερμού Αθήνα καταστήματα",
+  "q2": "Ermou Street Athens shopping",
+  "q3": "shop window sale sign"
  }
 }
