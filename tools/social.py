@@ -323,7 +323,7 @@ def post_pending():
     if not os.environ.get("IG_TOKEN"):
         print("social: δεν υπάρχει IG_TOKEN — μόνο εικόνες")
     else:
-        base = "https://gnc.gr/social/"
+        base = os.environ.get("SOCIAL_BASE") or "https://gnc.gr/social/"
         try:
             print("instagram feed:", publish(base + p["feed"], p["caption"]))
         except Exception as e:
