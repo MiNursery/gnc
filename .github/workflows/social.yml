@@ -1,7 +1,7 @@
 name: GNC – Instagram και Facebook (αναρτήσεις και stories)
 on:
   schedule:
-    - cron: "20 7,12,18 * * *"   # 09:20, 14:20, 20:20 ώρα Ελλάδας (χειμώνας)
+    - cron: "20 6,9,12,16,19 * * *"   # 08:20, 11:20, 14:20, 18:20, 21:20 ώρα Ελλάδας (χειμώνας)
   workflow_dispatch: {}
 permissions:
   contents: write
