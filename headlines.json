@@ -1,8 +1,8 @@
 {
-"collected": "2026-12-29T19:36+02:00",
+"collected": "2026-12-29T19:54+02:00",
 "sources_ok": 78,
 "sources": 80,
-"count": 2161,
+"count": 2159,
 "status": {
 "The Athletic": {
 "ok": true,
@@ -324,7 +324,7 @@
 },
 "BBC Sport": {
 "ok": true,
-"n": 39,
+"n": 37,
 "feed": "https://feeds.bbci.co.uk/sport/rss.xml",
 "err": null
 },
@@ -378,7 +378,7 @@
 },
 "Deutsche Welle": {
 "ok": true,
-"n": 7,
+"n": 8,
 "feed": "https://rss.dw.com/rdf/rss-en-world",
 "err": null
 },
@@ -468,7 +468,7 @@
 },
 "Queen": {
 "ok": true,
-"n": 36,
+"n": 35,
 "feed": "https://www.queen.gr/sitemap-news",
 "err": null
 },
@@ -486,6 +486,27 @@
 }
 },
 "items": [
+{
+"src": "OPEN",
+"grp": "Τηλεοπτικά",
+"title": "Υποκλοπές: Αύριο στο υπουργικό συμβούλιο η «γραμμή άμυνας» από τον πρωθυπουργό",
+"url": "https://www.tvopen.gr/watch/287470/ypoklopesayriostoypoyrgikosymboyliohgrammhamynasapotonprothypoyrgo",
+"time": "29/12 21:53"
+},
+{
+"src": "OPEN",
+"grp": "Τηλεοπτικά",
+"title": "Υποκλοπές: «Πυρά» στελεχών της ΝΔ για τον τρόπο διεξαγωγής της δίκης",
+"url": "https://www.tvopen.gr/watch/287469/ypoklopespyrastelexonthsndgiatontropodiexagoghsthsdikhs",
+"time": "29/12 21:45"
+},
+{
+"src": "OPEN",
+"grp": "Τηλεοπτικά",
+"title": "Exxonmobil: Αποχώρησε από το θαλάσσιο οικόπεδο «Νοτιοδυτικά της Κρήτης»",
+"url": "https://www.tvopen.gr/watch/287468/exxonmobilapoxorhseapotothalassiooikopedonotiodytikathskrhths",
+"time": "29/12 21:40"
+},
 {
 "src": "OPEN",
 "grp": "Τηλεοπτικά",
@@ -578,11 +599,165 @@
 "time": "29/12 20:03"
 },
 {
+"src": "ieidiseis",
+"grp": "Ειδησεογραφικά",
+"title": "Αθήνα: Έφοδος της ΕΛ.ΑΣ. σε παράνομο καζίνο με 21 κάμερες και τσιλιαδόρους – 15 συλλήψεις (βίντεο)",
+"url": "https://www.ieidiseis.gr/ellada/947471/athina-efodos-tis-el-as-se-paranomo-kazino-me-21-kameres-kai-tsiliadoroys-15-syllipseis-vinteo/",
+"time": "29/12 19:54"
+},
+{
+"src": "Τα Νέα",
+"grp": "Ειδησεογραφικά",
+"title": "ΠΑΟΚ: Εκτός 12άδας ο Μοτιεγιούνας, μέσα ο Κακλαμανάκης για τη Μπαχτσεσεχίρ",
+"url": "https://www.tanea.gr/2026/12/29/sports/basketball/paok-ektos-12adas-o-motiegiounas-mesa-o-kaklamanakis-gia-ti-mpaxtsesexir/",
+"time": "29/12 19:53"
+},
+{
 "src": "OPEN",
 "grp": "Τηλεοπτικά",
 "title": "Δεκάδες κενά και ελάχιστες προσλήψεις στο μάθημα της θεατρικής αγωγής",
 "url": "https://www.tvopen.gr/watch/287440/dekadeskenakaielaxistesproslhpseisstomathhmathstheatrikhsagoghs",
 "time": "29/12 19:53"
+},
+{
+"src": "Gazzetta",
+"grp": "Αθλητικά",
+"title": "Παρί: Στο στόχαστρο ο Γιλντίζ, 120 εκατ. ευρώ ζητά η Γιουβέντους",
+"url": "https://www.gazzetta.gr/football/ligue-1/2598935/pari-sto-stohastro-o-gilntiz-120-ekat-eyro-zita-i-gioybentoys",
+"time": "29/12 19:53"
+},
+{
+"src": "Newsit",
+"grp": "Ειδησεογραφικά",
+"title": "Η αγκαλιά του Ομπράντοβιτς με τον Γιασικεβίτσιους πριν από το Φενέρμπαχτσε – Παναθηναϊκός",
+"url": "https://www.newsit.gr/athlitika/i-agkalia-tou-omprantovits-me-ton-giasikevitsious-prin-apo-to-fenermpaxtse-panathinaikos/4858676/",
+"time": "29/12 19:52"
+},
+{
+"src": "Ναυτεμπορική",
+"grp": "Οικονομία",
+"title": "Πρέσβης Κούβας στην Ελλάδα: Θα υπερασπιστούμε την πατρίδα μας – Απαράδεκτος και γελοίος ο ισχυρισμός των ΗΠΑ περί απειλής",
+"url": "https://www.naftemporiki.gr/kosmos/2209714/presvis-koyvas-stin-ellada-tha-yperaspistoyme-tin-patrida-mas-aparadektos-kai-geloios-o-ischyrismos-ton-ipa-peri-apeilis/?utm_source=rss&utm_medium=rss&utm_campaign=presvis-koyvas-stin-ellada-tha-yperaspistoyme-tin-patrida-mas-aparadektos-kai-geloios-o-ischyrismos-ton-ipa-peri-apeilis",
+"time": "29/12 19:52"
+},
+{
+"src": "Novasports",
+"grp": "Αθλητικά",
+"title": "Επιστολή στον Φασούλα έστειλαν Δελημπαλταδάκης και Παπαδόπουλος ζητώντας έκτακτο Δ.Σ.",
+"url": "https://www.novasports.gr/sport/mpasket/event/basket-league/article/15314953/epistoli-ston-fasoula-esteilan-delimpaltadakis-kai-papadopoulos-zitontas-ektakto-d-s/",
+"time": "29/12 19:52"
+},
+{
+"src": "CNN Greece",
+"grp": "Ειδησεογραφικά",
+"title": "«Ανάσα» 98,3 εκατ. ευρώ σε Δήμους και Περιφέρειες για ζημιές από φυσικές καταστροφές",
+"url": "https://www.cnn.gr/oikonomia/chrima/story/569483/anasa-98-3-ekat-evro-se-dimous-kai-perifereies-gia-zimies-apo-fysikes-katastrofes",
+"time": "29/12 19:51"
+},
+{
+"src": "Documento",
+"grp": "Ειδησεογραφικά",
+"title": "Νιου Γιορκ Κόσμος: Λουκέτο για τρίτη φορά η θρυλική ομάδα των Πελέ, Κρόιφ και Μπεκενμπάουερ",
+"url": "https://www.documentonews.gr/article/niou-giork-kosmos-louketo-gia-triti-fora-i-thryliki-omada-ton-pele-kroif-kai-bekenbaouer/",
+"time": "29/12 19:51"
+},
+{
+"src": "Εφημερίδα των Συντακτών",
+"grp": "Ειδησεογραφικά",
+"title": "Ο πρόεδρος της Κούβας ευχαρίστησε δημόσια τον Πούτιν: «Λάβαμε αλληλεγγύη και υποστήριξη»",
+"url": "https://www.efsyn.gr/kosmos/1540152/o-proedros-tis-koyvas-eyharistise-dimosia-ton-poytin-lavame-allileggyi-kai-ypostirixi/",
+"time": "29/12 19:51"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Τα Γλυπτά και ο δήμαρχος του Λονδίνου",
+"url": "https://www.kathimerini.gr/culture/564681226/ta-glypta-kai-o-dimarchos-toy-londinoy/",
+"time": "29/12 19:51"
+},
+{
+"src": "The Athletic",
+"grp": "Αθλητικά – διεθνή",
+"title": "What to know about the NFL's new Pro Bowl honor, included the first player selected",
+"url": "https://www.nytimes.com/athletic/7896507/2026/12/29/nfl-2027-pro-bowl-honor-jahmyr-gibbs/",
+"time": "29/12 19:50"
+},
+{
+"src": "Parapolitika",
+"grp": "Ειδησεογραφικά",
+"title": "Ρωσία: Τελεσίγραφο στη Δύση από τον Λαβρόφ - Ζητά επιστροφή του ΝΑΤΟ στα σύνορα του 1997 και να σταματήσει η διεύρυνσή του",
+"url": "https://www.parapolitika.gr/diethni/article/1841587/rosia-telesigrafo-sti-dusi-apo-ton-lavrof-zita-epistrofi-tou-nato-sta-sunora-tou-1997-kai-na-stamatisei-i-dieurunsi-tou/",
+"time": "29/12 19:50"
+},
+{
+"src": "in.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Χαμός στην Έβερτον με τον Μόγιες – Η γκρίνια των οπαδών και η στήριξη της διοίκησης",
+"url": "https://www.in.gr/2026/12/29/sports/on-field/xamos-stin-everton-me-ton-mogies-i-gkrinia-ton-opadon-kai-i-stiriksi-tis-dioikisis/",
+"time": "29/12 19:50"
+},
+{
+"src": "LiFO",
+"grp": "Ειδησεογραφικά",
+"title": "Τεχνητή νοημοσύνη: Οι επικεφαλής 5 κολοσσών της τεχνολογίας θα καταθέσουν ενώπιον του Κογκρέσου τον Φεβρουάριο",
+"url": "https://www.lifo.gr/now/tech-science/tehniti-noimosyni-oi-epikefalis-5-kolosson-tis-tehnologias-tha-katathesoyn-enopion",
+"time": "29/12 19:49"
+},
+{
+"src": "Ναυτεμπορική",
+"grp": "Οικονομία",
+"title": "29 Δεκεμβρίου 1918: Η μνημειώδης επιστολή του Γερμανού Καραβαγγέλη για τα δεινά των Ελλήνων του Πόντου",
+"url": "https://www.naftemporiki.gr/society/2209719/29-dekemvrioy-1918-i-mnimeiodis-epistoli-toy-germanoy-karavaggeli-gia-ta-deina-ton-ellinon-toy-pontoy/?utm_source=rss&utm_medium=rss&utm_campaign=29-dekemvrioy-1918-i-mnimeiodis-epistoli-toy-germanoy-karavaggeli-gia-ta-deina-ton-ellinon-toy-pontoy",
+"time": "29/12 19:49"
+},
+{
+"src": "Gazzetta",
+"grp": "Αθλητικά",
+"title": "Άρης – ΝΟΠΕΡ 0-3: Περίπατος στην Μίκρα οι Κρητικοί",
+"url": "https://www.gazzetta.gr/volleyball/volley-league/2598934/aris-noper-0-3-peripatos-stin-mikra-oi-kritikoi",
+"time": "29/12 19:49"
+},
+{
+"src": "Gazzetta",
+"grp": "Αθλητικά",
+"title": "Μπαομπάμπ ηλικίας 300 ετών ξεριζώθηκαν στη Νότια Αφρική χωρίς άδεια: 4 μήνες μετά, κατάφεραν να τα ξαναφυτέψουν",
+"url": "https://www.gazzetta.gr/plus/2598929/mpaompamp-ilikias-300-eton-xerizothikan-sti-notia-afriki-horis-adeia-4-mines-meta",
+"time": "29/12 19:49"
+},
+{
+"src": "The New York Times",
+"grp": "Διεθνή μέσα",
+"title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+"url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+"time": "29/12 19:49"
+},
+{
+"src": "Εφημερίδα των Συντακτών",
+"grp": "Ειδησεογραφικά",
+"title": "Κυβερνοεπίθεση στη Google: Χάκερ έκλεψε κώδικα του Gemini",
+"url": "https://www.efsyn.gr/epistimi/1540148/kyvernoepithesi-sti-google-haker-eklepse-kodika-toy-gemini/",
+"time": "29/12 19:48"
+},
+{
+"src": "BBC",
+"grp": "Διεθνή μέσα",
+"title": "Hawaii volcano breaks record with 59th eruption since 2024",
+"url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+"time": "29/12 19:48"
+},
+{
+"src": "in.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Σερβία: «Πιο κοντά στην αλήθεια» η εισαγγελία για την έκρηξη στο Μπάριτς – Διεθνής έρευνα με πιθανή συμμετοχή της Ρωσίας",
+"url": "https://www.in.gr/2026/12/29/world/servia-pio-konta-stin-alitheia-i-eisaggelia-gia-tin-ekriksi-sto-mparits-diethnis-ereyna-me-pithani-symmetoxi-tis-rosias/",
+"time": "29/12 19:47"
+},
+{
+"src": "Πρώτο Θέμα",
+"grp": "Ειδησεογραφικά",
+"title": "Ισπανία: Στις 12 και 13 Ιανουαρίου η συζήτηση στη Βουλή για την παροχή ψήφου εμπιστοσύνης στον Φεϊχό",
+"url": "https://www.protothema.gr/world/article/1934892/ispania-stis-12-kai-13-ianouariou-i-suzitisi-sti-vouli-gia-tin-parohi-psifou-ebistosunis-ston-feiho/?utm_source=rss",
+"time": "29/12 19:47"
 },
 {
 "src": "OPEN",
@@ -592,11 +767,466 @@
 "time": "29/12 19:47"
 },
 {
+"src": "Οικονομικός Ταχυδρόμος",
+"grp": "Οικονομία",
+"title": "Quest: Η Uni Systems απέκτησε το 60% της Get Map",
+"url": "https://www.ot.gr/2026/12/29/epixeiriseis/quest-i-uni-systems-apektise-to-60-tis-get-map/",
+"time": "29/12 19:47"
+},
+{
+"src": "Onsports",
+"grp": "Αθλητικά",
+"title": "ΠΑΟΚ - Μπαχτσεσεχίρ: Η δωδεκάδα του «Δικεφάλου»",
+"url": "https://www.onsports.gr/basket/story/882698/paok-baxtsesexir-i-dodekada-tou-dikefalou",
+"time": "29/12 19:47"
+},
+{
+"src": "Gazzetta dello Sport",
+"grp": "Αθλητικά – διεθνή",
+"title": "Fiorentina, rivoluzione ai vertici: l'ex Inter Antonello è il nuovo Ceo",
+"url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/29-12-2026/fiorentina-antonello-nuovo-ceo.shtml",
+"time": "29/12 19:47"
+},
+{
+"src": "Gossip-tv",
+"grp": "Lifestyle",
+"title": "Λένα Ζευγαρά: Γιορτινή απόδραση στην Κωνσταντινούπολη πριν το 2027 - Νέες φωτογραφίες του ταξιδιού!",
+"url": "https://www.gossip-tv.gr/showbiz/story/886291/lena-zevgara-giortini-apodrasi-stin-konstantinoypoli-prin-to-2027-nees-fotografies-tou-taksidioy",
+"time": "29/12 19:47"
+},
+{
+"src": "The Athletic",
+"grp": "Αθλητικά – διεθνή",
+"title": "Super Bowl odds: Chiefs, Seahawks in clear tier after 49ers, Bills, Bears, Jaguars",
+"url": "https://www.nytimes.com/athletic/7896394/2026/12/29/super-bowl-odds-chiefs-seahawks-in-clear-tier-after-49ers-bills-bears-jaguars/",
+"time": "29/12 19:46"
+},
+{
+"src": "Parapolitika",
+"grp": "Ειδησεογραφικά",
+"title": "Μπραντ Πιτ: Τα έξι χαστούκια από την Ελίζαμπεθ Ντεμπίκι και όσα συνέβησαν στα γυρίσματα του \"The Further Mis-Adventures of Cliff Booth\" (Βίντεο)",
+"url": "https://www.parapolitika.gr/lifestyle/article/1841586/brad-pit-ta-exi-hastoukia-apo-tin-elizabeth-debiki-kai-osa-sunevisan-sta-gurismata-tou-the-further-mis-adventures-of-cliff-booth-video/",
+"time": "29/12 19:46"
+},
+{
+"src": "in.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Συμβούλιο Ασφαλείας του ΟΗΕ: Νέα καταδίκη των αμερικανικών πληγμάτων από τον Γκουτέρες",
+"url": "https://www.in.gr/2026/12/29/world/symvoulio-asfaleias-tou-oie-nea-katadiki-ton-amerikanikon-pligmaton-apo-ton-gkouteres/",
+"time": "29/12 19:46"
+},
+{
+"src": "Athens Voice",
+"grp": "Lifestyle",
+"title": "ΚΑΕ Ολυμπιακός: «Δύο νέες καταγγελίες της ΚΑΕ Παναθηναϊκός, εναντίον Μπαρτζώκα και ομάδας»",
+"url": "https://www.athensvoice.gr/epikairotita/athlitismos/1006456/kae-olubiakos-duo-nees-kataggelies-tis-kae-panathinaikos-enadion-bartzoka-kai-omadas/?utm_source=rss",
+"time": "29/12 19:46"
+},
+{
+"src": "The Athletic",
+"grp": "Αθλητικά – διεθνή",
+"title": "Submit your questions for Kevin Fishbain's Bears mailbag",
+"url": "https://www.nytimes.com/athletic/7896497/2026/12/29/bears-mailbag-questions-66/",
+"time": "29/12 19:45"
+},
+{
+"src": "The Athletic",
+"grp": "Αθλητικά – διεθνή",
+"title": "Everton vs Manchester City live updates: Premier League match team news, predictions and more",
+"url": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
+"time": "29/12 19:45"
+},
+{
+"src": "Parapolitika",
+"grp": "Ειδησεογραφικά",
+"title": "Η ανθρωπογεωγραφία του ΠΑΣΟΚ στη συνεστίαση της Πατησίων - Οι παρέες και η απουσία Γερουλάνου",
+"url": "https://www.parapolitika.gr/parapolitika/article/1841585/i-anthropogeografia-tou-pasok-sti-sunestiasi-tis-patision-oi-parees-kai-i-apousia-geroulanou/",
+"time": "29/12 19:45"
+},
+{
+"src": "Δημοκρατία",
+"grp": "Ειδησεογραφικά",
+"title": "Παράταση στην υγειονομική κάλυψη των παιδιών μετά τα 18",
+"url": "https://www.dimokratia.gr/ellada/782388/paratasi-stin-ygeionomiki-kalypsi-ton-paidion-meta-ta-18/",
+"time": "29/12 19:45"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Υπέρβαση φορολογικών εσόδων στο 11μηνο με «σύμμαχο» την ακρίβεια",
+"url": "https://www.kathimerini.gr/economy/local/564681403/ypervasi-forologikon-esodon-sto-11mino-me-symmacho-tin-akriveia/",
+"time": "29/12 19:45"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Ενα στα 10 παιδιά γεννιέται με εξωσωματική στην Ελλάδα",
+"url": "https://www.kathimerini.gr/life/health/564682789/ena-sta-10-paidia-gennietai-me-exosomatiki-stin-ellada/",
+"time": "29/12 19:45"
+},
+{
+"src": "Πρώτο Θέμα",
+"grp": "Ειδησεογραφικά",
+"title": "Ο Μάριος Ηλιόπουλος θα εξοφλήσει τα χρέη της Ερασιτεχνικής ΑΕΚ προς τους εργαζόμενους",
+"url": "https://www.protothema.gr/sports/article/1934902/o-marios-iliopoulos-tha-exoflisei-ta-hrei-tis-erasitehnikis-aek-pros-tous-ergazomenous/?utm_source=rss",
+"time": "29/12 19:45"
+},
+{
+"src": "Sport-FM",
+"grp": "Αθλητικά",
+"title": "Μάριος Ηλιόπουλος: Αναλαμβάνει την εξόφληση πα|||Μάριος Ηλιόπουλος: Αναλαμβάνει την εξόφληση παλαιών οφειλών της Ερασιτ",
+"url": "http://www.sport-fm.gr/article/5170607?utm_medium=feed&utm_source=yahoo&utm_campaign=yahoo_rss",
+"time": "29/12 19:45"
+},
+{
+"src": "Enikos",
+"grp": "Ειδησεογραφικά",
+"title": "Άδωνις Γεωργιάδης: Η απρόσμενη «εισβολή» στον αέρα του «Καλημέρα Ελλάδα» – «Δεν κρατιέται ο υπουργός» – ΒΙΝΤΕΟ",
+"url": "https://www.enikos.gr/politics/adonis-georgiadis-i-aprosmeni-eisvoli-ston-aera-tou-kalimera-ellada-den-kratietai-o-ypourgos-vinteo/2700044/",
+"time": "29/12 19:44"
+},
+{
+"src": "Real.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Ισπανία: 12 και 13 Ιανουαρίου η συζήτηση στη Βουλή για παροχή ψήφου εμπιστοσύνης στην κυβέρνηση Φεϊχό",
+"url": "https://www.real.gr/kosmos/arthro/ispania-12-13-ianouariou-i-syzitisi-sti-vouli-gia-parochi-psifou-ebistosynis-stin-kyvernisi-feicho-985751/",
+"time": "29/12 19:44"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Η διαρκής συζήτηση για τον εκλογικό νόμο",
+"url": "https://www.kathimerini.gr/politics/564681031/i-diarkis-syzitisi-gia-ton-eklogiko-nomo/",
+"time": "29/12 19:44"
+},
+{
+"src": "Newsit",
+"grp": "Ειδησεογραφικά",
+"title": "ΗΠΑ: Οι ηγέτες της τεχνητής νοημοσύνης ενώπιον του Κογκρέσου στις 9 Φεβρουαρίου",
+"url": "https://www.newsit.gr/kosmos/ipa-oi-igetes-tis-texnitis-noimosynis-enopion-tou-kogkresou-stis-9-fevrouariou/4858667/",
+"time": "29/12 19:44"
+},
+{
+"src": "Newsit",
+"grp": "Ειδησεογραφικά",
+"title": "Μιχάλης Οικονόμου: «Θέλω ο γιος μου να είναι ανεξάρτητος και ελεύθερος»",
+"url": "https://www.newsit.gr/lifestyle/mixalis-oikonomou-thelo-o-gios-mou-na-einai-aneksartitos-kai-eleytheros/4858668/",
+"time": "29/12 19:44"
+},
+{
+"src": "Mononews",
+"grp": "Οικονομία",
+"title": "ΟΗΕ: Οι ΗΠΑ αντιμετωπίζουν τη Λατινική Αμερική ως «πίσω αυλή» τους, λέει η Ρωσία – Σταματήστε τις επιχειρήσεις, λέει η Κίνα",
+"url": "https://www.mononews.gr/politics/global-politics/oie-oi-ipa-antimetopizoun-ti-latiniki-ameriki-os-piso-avli-tous-leei-i-rosia-stamatiste-tis-epicheiriseis-leei-i-kina",
+"time": "29/12 19:43"
+},
+{
+"src": "iefimerida",
+"grp": "Ειδησεογραφικά",
+"title": "Το υπουργείο Τουρισμού απαντά στις επικρίσεις Κατρίνη για τη χρηματοδότηση του Χιονοδρομικού Κέντρου Ανηλίου -«Άγνοια ή συνειδητός λαϊκισμός»",
+"url": "https://www.iefimerida.gr/politiki/ypoyrgeio-toyrismoy-apanta-ston-mihali-katrini?utm_source=rss",
+"time": "29/12 19:43"
+},
+{
+"src": "Τα Νέα",
+"grp": "Ειδησεογραφικά",
+"title": "ΑΙ: Από τον Μασκ μέχρι τον Άλτμαν – Οι ισχυροί της τεχνολογίας ενώπιον του Κογκρέσου",
+"url": "https://www.tanea.gr/2026/12/29/world/ai-apo-ton-mask-mexri-ton-altman-oi-isxyroi-tis-texnologias-enopion-tou-kogkresou/",
+"time": "29/12 19:43"
+},
+{
+"src": "Enikos",
+"grp": "Ειδησεογραφικά",
+"title": "Αθήνα: Έφοδος της ΕΛΑΣ σε παράνομο καζίνο με φρουτάκια και ρουλέτες – 15 συλλήψεις, αναζητείται ο ιδιοκτήτης",
+"url": "https://www.enikos.gr/uncategorized/athina-efodos-tis-elas-se-paranomo-kazino-me-froutakia-kai-rouletes-15-syllipseis-anaziteitai-o-idioktitis/2700003/",
+"time": "29/12 19:42"
+},
+{
+"src": "ieidiseis",
+"grp": "Ειδησεογραφικά",
+"title": "Ολυμπιακός: Δύο νέες καταγγελίες από τον Παναθηναϊκό για Μπαρτζώκα και ΚΑΕ",
+"url": "https://www.ieidiseis.gr/athlitismos/947464/olympiakos-dyo-nees-kataggelies-apo-ton-panathinaiko-gia-mpartzoka-kai-kae/",
+"time": "29/12 19:42"
+},
+{
+"src": "Insider",
+"grp": "Οικονομία",
+"title": "Space Hellas: Έκδοση 5ετούς ομολογιακού δανείου έως 7 εκατ. ευρώ",
+"url": "https://www.insider.gr/epiheiriseis/438548/space-hellas-ekdosi-5etoys-omologiakoy-daneioy-eos-7-ekat-eyro",
+"time": "29/12 19:42"
+},
+{
+"src": "Newsbomb",
+"grp": "Ειδησεογραφικά",
+"title": "Μεγάλη φωτιά σε διαμέρισμα στο Άργος Ορεστικό - Απεγκλωβίστηκε ο ένοικος",
+"url": "https://www.newsbomb.gr/ellada/story/1786485/megali-fotia-se-diamerisma-sto-argos-orestikoy-apegklovistike-o-enoikos",
+"time": "29/12 19:42"
+},
+{
+"src": "Πρώτο Θέμα",
+"grp": "Ειδησεογραφικά",
+"title": "Έδιωξαν ιερέα με γάγγραινα από τα επείγοντα του νοσοκομείου Βόλου και χρειάστηκε επείγουσα επέμβαση, τρεις ΕΔΕ σε βάρος του γιατρού",
+"url": "https://www.protothema.gr/greece/article/1934895/edioxan-ierea-me-gaggraina-fournie-apo-ta-epeigoda-tou-nosokomeiou-volou-treis-ede-se-varos-tou-giatrou/?utm_source=rss",
+"time": "29/12 19:42"
+},
+{
+"src": "ΣΚΑΪ",
+"grp": "Τηλεοπτικά",
+"title": "ERGO Ασφαλιστική και CrediaBank υπέγραψαν δεκαετή συμφωνία για τη διάθεση ασφαλιστικών προϊόντων Ζωής, Υγείας και Επενδυτικών Προγραμμάτων",
+"url": "https://www.skai.gr/news/business/ergo-asfalistiki-kai-crediabank-ypegrapsan-dekaeti-symfonia-gia-ti-diathesi-asfalistikon-p",
+"time": "29/12 19:42"
+},
+{
+"src": "Ναυτεμπορική",
+"grp": "Οικονομία",
+"title": "Πρέσβης Κούβας στον ΟΗΕ: «Δειλή» η επίθεση των ΗΠΑ – Έκκληση για αποτροπή και αποκλιμάκωση",
+"url": "https://www.naftemporiki.gr/kosmos/2209715/presvis-koyvas-ston-oie-deili-i-epithesi-ton-ipa-ekklisi-gia-apotropi-kai-apoklimakosi/?utm_source=rss&utm_medium=rss&utm_campaign=presvis-koyvas-ston-oie-deili-i-epithesi-ton-ipa-ekklisi-gia-apotropi-kai-apoklimakosi",
+"time": "29/12 19:42"
+},
+{
+"src": "Gazzetta",
+"grp": "Αθλητικά",
+"title": "ΑΕΚ: Ο Μάριος Ηλιόπουλος ξεχρεώνει όλα τα παλιά οφειλόμενα σε υπαλλήλους της Ερασιτεχνικής",
+"url": "https://www.gazzetta.gr/football/superleague/2598932/aek-o-marios-iliopoylos-xehreonei-ola-ta-palia-ofeilomena-se",
+"time": "29/12 19:42"
+},
+{
+"src": "Bloomberg",
+"grp": "Διεθνή μέσα",
+"title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+"url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
+"time": "29/12 19:42"
+},
+{
+"src": "The Guardian",
+"grp": "Διεθνή μέσα",
+"title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+"url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+"time": "29/12 19:42"
+},
+{
+"src": "The Athletic",
+"grp": "Αθλητικά – διεθνή",
+"title": "NBA season live updates: Damian Lillard cleared to return from calf injury, 'planning' to play vs. Nets",
+"url": "https://www.nytimes.com/athletic/live-blogs/nba-news-games-schedule-scores-live-updates-2026/DF56Fwa9zsmf/",
+"time": "29/12 19:41"
+},
+{
+"src": "CNN Greece",
+"grp": "Ειδησεογραφικά",
+"title": "Αντιπαράθεση Υπουργείου Τουρισμού - Κατρίνη για τη χρηματοδότηση στο Χιονοδρομικό Κέντρο Ανηλίου",
+"url": "https://www.cnn.gr/politiki/story/569481/antiparathesi-ypourgeiou-tourismoy-katrini-gia-ti-xrimatodotisi-sto-xionodromiko-kentro-aniliou",
+"time": "29/12 19:41"
+},
+{
+"src": "Newmoney",
+"grp": "Οικονομία",
+"title": "Ευάγγελος Πιστιόλης: Άλμα 33,6% στην καθαρή αξία ενεργητικού της TOP Ships – Με έκπτωση 82% η μετοχή στη Wall Street",
+"url": "https://www.newmoney.gr/roh/palmos-oikonomias/nautilia/evangelos-pistiolis-alma-336-stin-kathari-axia-energitikou-tis-top-ships-me-ekptosi-82-i-metochi-sti-wall-street/",
+"time": "29/12 19:41"
+},
+{
+"src": "Real.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Ψηφιακό «μπλόκο» στους ανηλίκους: Τέλος τα social media για παιδιά κάτω των 15 ετών από 1η Ιανουαρίου – Τι αλλάζει",
+"url": "https://www.real.gr/koinonia/arthro/psifiako-bloko-stous-anilikous-telos-ta-social-media-gia-paidia-kato-ton-15-eton-apo-1i-ianouariou-ti-allazei-985745-985745/",
+"time": "29/12 19:40"
+},
+{
+"src": "Τα Νέα",
+"grp": "Ειδησεογραφικά",
+"title": "Politico: Καμία ένδειξη για άμεση απειλή από την Κούβα στις εκθέσεις των αμερικανικών μυστικών υπηρεσιών",
+"url": "https://www.tanea.gr/2026/12/29/world/politico-kamia-endeiksi-gia-amesi-apeili-apo-tin-kouva-stis-ektheseis-ton-amerikanikon-mystikon-ypiresion/",
+"time": "29/12 19:40"
+},
+{
+"src": "Τα Νέα",
+"grp": "Ειδησεογραφικά",
+"title": "Live: Φενέρμπαχτσε – Παναθηναϊκός 6-7 (5′)",
+"url": "https://www.tanea.gr/2026/12/29/sports/basketball/live-fenermpaxtse-panathinaikos-3/",
+"time": "29/12 19:40"
+},
+{
+"src": "STAR",
+"grp": "Τηλεοπτικά",
+"title": "Τάσος Γιαννόπουλος: Ο Μάκης από το «Ευτυχισμένοι Μαζί» παντρεύτηκε!",
+"url": "https://www.star.gr/lifestyle/celebrities/738115/eytyxismenoi-mazi-tasos-giannopoylos-pantreythke-o-makhs",
+"time": "29/12 19:40"
+},
+{
+"src": "Newmoney",
+"grp": "Οικονομία",
+"title": "Από το Vinted έως το eBay: Πώς να πουλήσετε με ασφάλεια τα χριστουγεννιάτικα δώρα σας",
+"url": "https://www.newmoney.gr/roh/viral/apo-to-vinted-eos-to-ebay-pos-na-poulisete-me-asfalia-ta-christougenniatika-dora-sas/",
+"time": "29/12 19:40"
+},
+{
+"src": "Gazzetta",
+"grp": "Αθλητικά",
+"title": "Βλαχόπουλος στο Gazzetta: «Η φιλοδοξία παραμένει η ίδια, τα χρυσά μετάλλια με την εθνική ομάδα»",
+"url": "https://www.gazzetta.gr/polo/2598931/blahopoylos-sto-gazzetta-i-filodoxia-paramenei-i-idia-ta-hrysa-metallia-me-tin-ethniki",
+"time": "29/12 19:40"
+},
+{
+"src": "Novasports",
+"grp": "Αθλητικά",
+"title": "ΠΑΟΚ: Η δωδεκάδα για το ματς με τη Μπαχτσεσεχίρ – Εκτός ο Μοτιεγιούνας",
+"url": "https://www.novasports.gr/sport/mpasket/event/diethneis-eurocup-mpasket/article/15314939/paok-i-dodekada-gia-to-mats-me-ti-mpaxtsesexir-ektos-o-motiegiounas/",
+"time": "29/12 19:40"
+},
+{
+"src": "TLife",
+"grp": "Lifestyle",
+"title": "Ιωάννα Τούνη: Η έξοδος με τον σύντροφό της και την βαφτισιμιά της – «Θέλει μόνο την αγκαλιά του»",
+"url": "https://www.tlife.gr/eidhseis-nea/ioanna-touni-i-eksodos-me-ton-syntrofo-tis-kai-tin-vaftisimia-tis-thelei-mono-tin-agkalia-tou/1811871/",
+"time": "29/12 19:40"
+},
+{
+"src": "iefimerida",
+"grp": "Ειδησεογραφικά",
+"title": "Politico: Έγγραφα των μυστικών υπηρεσιών των ΗΠΑ αμφισβητούν τους ισχυρισμούς Τραμπ για στρατιωτική απειλή της Κούβας",
+"url": "https://www.iefimerida.gr/kosmos/eggrafa-mystikon-ypiresion-ipa-amfisbitoyn-tramp-gia-koyba?utm_source=rss",
+"time": "29/12 19:39"
+},
+{
+"src": "in.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Έκρηξη στον Πειραιά: «Ακούσαμε μεγάλο μπαμ, βγαίνω και βλέπω το ντουβάρι κάτω» λέει αυτόπτης μάρτυρας",
+"url": "https://www.in.gr/2026/12/29/greece/ekriksi-ston-peiraia-akousame-megalo-mpam-vgaino-kai-vlepo-to-ntouvari-kato-leei-aytoptis-martyras/",
+"time": "29/12 19:39"
+},
+{
+"src": "SDNA",
+"grp": "Αθλητικά",
+"title": "Μπαρτσελόνα: Επέστρεψε στις προπονήσεις ο Γιαμάλ μπροστά σε 6.000 κόσμο!",
+"url": "https://www.sdna.gr/podosfairo/1501140_mpartselona-epestrepse-stis-proponiseis-o-giamal-mprosta-se-6000-kosmo",
+"time": "29/12 19:39"
+},
+{
+"src": "SDNA",
+"grp": "Αθλητικά",
+"title": "«Dame time»: Επιστρέφει στην αγωνιστική δράση ο Λίλαρντ",
+"url": "https://www.sdna.gr/mpasket/1501145_dame-time-epistrefei-stin-agonistiki-drasi-o-lilarnt",
+"time": "29/12 19:39"
+},
+{
+"src": "Protagon",
+"grp": "Ειδησεογραφικά",
+"title": "text",
+"url": "https://www.protagon.gr/protagon_text/text-8137-44343495558",
+"time": "29/12 19:38"
+},
+{
+"src": "Sportal",
+"grp": "Αθλητικά",
+"title": "Η δωδεκάδα του ΠΑΟΚ για την αναμέτρηση με την Μπαχτσεσεχίρ",
+"url": "https://www.sportal.gr/basket/article/i-dodekada-tou-paok-gia-tin-anametrisi-me-tin-bachtsesechir",
+"time": "29/12 19:38"
+},
+{
+"src": "Vradini",
+"grp": "Ειδησεογραφικά",
+"title": "Politico: Η Κούβα δεν θεωρούνταν άμεση απειλή για τις ΗΠΑ στις εκθέσεις των μυστικών υπηρεσιών",
+"url": "https://www.vradini.gr/kosmos/politico-i-koyva-den-theoroyntan-amesi-apeili-gia-tis-ipa-stis-ektheseis-ton-mystikon-ypiresion/1838122/",
+"time": "29/12 19:38"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Το δώρο που χρειάζεται η ελληνική οικονομία",
+"url": "https://www.kathimerini.gr/economy/564675388/to-doro-poy-chreiazetai-i-elliniki-oikonomia/",
+"time": "29/12 19:38"
+},
+{
+"src": "Πρώτο Θέμα",
+"grp": "Ειδησεογραφικά",
+"title": "Ζούκερμπεργκ, Μασκ, Άλτμαν και άλλοι τρεις κολοσσοί της τεχνολογίας καλούνται στο Κογκρέσο για κανόνες στην Τεχνητή Νοημοσύνη",
+"url": "https://www.protothema.gr/world/article/1934898/zoukerberg-mask-altman-kai-alloi-treis-kolossoi-tis-tehnologias-kaloudai-sto-kogreso-gia-kanones-stin-tehniti-noimosuni/?utm_source=rss",
+"time": "29/12 19:38"
+},
+{
+"src": "Sportal",
+"grp": "Αθλητικά",
+"title": "Ο Ζοτς δεν χάλασε χατίρι στους φίλους της Φενέρμπαχτσε που τον αποθέωσαν απόλυτα (vid)",
+"url": "https://www.sportal.gr/basket/article/o-zots-den-chalase-chatiri-stous-filous-tis-fenerbachtse-vid",
+"time": "29/12 19:37"
+},
+{
+"src": "iefimerida",
+"grp": "Ειδησεογραφικά",
+"title": "Τα φάρμακα αδυνατίσματος ενδέχεται να επιβραδύνουν τη διαδικασία της γήρανσης, υποστηρίζουν επιστήμονες",
+"url": "https://www.iefimerida.gr/ygeia/ta-farmaka-adynatismatos-diadikasia-tis-giransis?utm_source=rss",
+"time": "29/12 19:37"
+},
+{
+"src": "iefimerida",
+"grp": "Ειδησεογραφικά",
+"title": "Ο Γιώργος Λιάγκας για τον Νίκο Στραβελάκη: «Η Παπακωστοπούλου του “έφαγε” την εκπομπή -Δεν θα ξαναγυρίσει ποτέ» [βίντεο]",
+"url": "https://www.iefimerida.gr/media/giorgos-liagkas-niko-strabelaki-papakostopoyloy?utm_source=rss",
+"time": "29/12 19:37"
+},
+{
+"src": "Newsit",
+"grp": "Ειδησεογραφικά",
+"title": "Φενέρμπαχτσε – Παναθηναϊκός live για την 20η αγωνιστική της Euroleague",
+"url": "https://www.newsit.gr/athlitika/fenermpaxtse-panathinaikos-live-gia-tin-20i-agonistiki-tis-euroleague/4858496/",
+"time": "29/12 19:37"
+},
+{
+"src": "ΕΡΤnews",
+"grp": "Τηλεοπτικά",
+"title": "Ο Λευκός Πύργος ετοιμάζεται να λάμψει: Υποδοχή του 2027 με ηλεκτρονική μουσική και φαντασμαγορικό laser show",
+"url": "https://www.ertnews.gr/ert3/o-leykos-pyrgos-etoimazetai-na-lampsei-ypodoxi-tou-2027-me-ilektroniki-mousiki-kai-fantasmagoriko-laser-show/",
+"time": "29/12 19:37"
+},
+{
+"src": "ΕΡΤnews",
+"grp": "Τηλεοπτικά",
+"title": "Θεσσαλονίκη: Αίσιο τέλος στη περιπέτεια 15χρονης που είχε εξαφανιστεί",
+"url": "https://www.ertnews.gr/roi-idiseon/thessaloniki-aisio-telos-sti-peripeteia-15xronis-pou-eixe-eksafanistei/",
+"time": "29/12 19:37"
+},
+{
 "src": "OPEN",
 "grp": "Τηλεοπτικά",
 "title": "Βαρουφάκης: «Ο κ. Μητσοτάκης ούτε σήμερα καταδίκασε την παραβίαση του Διεθνούς Δικαίου στην Κούβα»",
 "url": "https://www.tvopen.gr/watch/287436/baroyfakhsokmhtsotakhsoyteshmerakatadikasethnparabiashtoydiethnoysdikaioysthnkoyba",
 "time": "29/12 19:37"
+},
+{
+"src": "ΣΚΑΪ",
+"grp": "Τηλεοπτικά",
+"title": "Ζάκερμπεργκ, Μασκ, Άλτμαν και Αμοντέι καταθέτουν στο Κογκρέσο στις 9 Φεβρουαρίου για τη ρύθμιση της AI",
+"url": "https://www.skai.gr/news/world/kogkreso-zakermpergk-mask-altman-kai-amontei-katathetoun-gia-ti-rythmisi-tis-ai",
+"time": "29/12 19:37"
+},
+{
+"src": "Le Monde",
+"grp": "Διεθνή μέσα",
+"title": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+"url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html",
+"time": "29/12 19:37"
+},
+{
+"src": "ieidiseis",
+"grp": "Ειδησεογραφικά",
+"title": "Υπουργικό Συμβούλιο: Το σχέδιο για το 2027 στο επίκεντρο – Η ατζέντα της τελευταίας συνεδρίασης",
+"url": "https://www.ieidiseis.gr/politiki/947456/ypoyrgiko-symvoylio-ora-apofaseon-gia-ton-eklogiko-nomo-ti-anamenetai-na-anakoinosei-o-mitsotakis/",
+"time": "29/12 19:36"
+},
+{
+"src": "Sportal",
+"grp": "Αθλητικά",
+"title": "Ο Μίλωνας «έσπασε» το ρόδι λίγο πριν τη νέα χρονιά – Μεγάλη ανατροπή επί του ΠΑΟΚ",
+"url": "https://www.sportal.gr/sports/article/o-milonas-espase-to-rodi-ligo-prin-ti-nea-chronia-megali-anatropi-epi-tou-paok",
+"time": "29/12 19:36"
+},
+{
+"src": "Ελεύθερος Τύπος",
+"grp": "Ειδησεογραφικά",
+"title": "Άρης: «πέταξε» με απουσίες για τη Λιουμπλιάνα",
+"url": "https://www.eleftherostypos.gr/sports/basket/aris-petaxe-me-apousies-gia-ti-lioubliana",
+"time": "29/12 19:36"
 },
 {
 "src": "Ελεύθερος Τύπος",
@@ -606,10 +1236,52 @@
 "time": "29/12 19:36"
 },
 {
+"src": "Newsbomb",
+"grp": "Ειδησεογραφικά",
+"title": "Καιρός - Κολυδάς: Αλκυονίδες ή… Πιγκουινίδες; Όταν ο ήλιος ξεγελά!",
+"url": "https://www.newsbomb.gr/kairos/story/1786484/kairos-kolydas-alkyonides-i-pigkouinides-otan-o-ilios-ksegela",
+"time": "29/12 19:36"
+},
+{
+"src": "Τα Νέα",
+"grp": "Ειδησεογραφικά",
+"title": "ΚΑΕ Ολυμπιακός: «Νέες καταγγελίες από τον Παναθηναϊκό κατά Μπαρτζώκα και της ομάδας, καλή χρονιά σε όλους»",
+"url": "https://www.tanea.gr/2026/12/29/sports/basketball/olympiakos-nees-kataggelies-apo-ton-panathinaiko-kata-mpartzoka-kai-tis-omadas-kali-xronia-se-olous/",
+"time": "29/12 19:36"
+},
+{
+"src": "ΕΡΤnews",
+"grp": "Τηλεοπτικά",
+"title": "Επίσκεψη στη Σκεπαστή Αγορά της Καλλιθέας πραγματοποίησε ο υφυπουργός Ανάπτυξης, Β. Σπανάκης",
+"url": "https://www.ertnews.gr/eidiseis/oikonomia/episkepsi-sti-skepasti-agora-tis-kallitheas-pragmatopoiise-o-yfypourgos-anaptyksis-v-spanakis/",
+"time": "29/12 19:36"
+},
+{
+"src": "The Athletic",
+"grp": "Αθλητικά – διεθνή",
+"title": "NFL Week 17 playoff scenarios: The entire 14-team field could be decided",
+"url": "https://www.nytimes.com/athletic/7896086/2026/12/29/nfl-week-17-playoff-clinching-scenarios-nfc-north/",
+"time": "29/12 19:35"
+},
+{
 "src": "Ελεύθερος Τύπος",
 "grp": "Ειδησεογραφικά",
 "title": "Διόδια: «Ποδαρικό» το 2027 με αυξήσεις – Πόσο θα κοστίζει ένα ταξίδι – Αναλυτικά παραδείγματα",
 "url": "https://www.eleftherostypos.gr/oikonomia/diodia-podariko-to-2027-me-afxiseis-poso-tha-kostizei-ena-taxidi-analytika-paradeigmata",
+"time": "29/12 19:35"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Υπάρχουν ακόμα τα παιχνιδάδικα της γειτονιάς;",
+"url": "https://www.kathimerini.gr/k/k-magazine/564678478/yparchoyn-akoma-ta-paichnidadika-tis-geitonias/",
+"time": "29/12 19:35"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Νίκη της εγχώριας δραματουργίας",
+"url": "https://www.kathimerini.gr/culture/564674764/niki-tis-egchorias-dramatoyrgias/",
 "time": "29/12 19:35"
 },
 {
@@ -624,6 +1296,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Καστοριά: Φωτιά σε κεραμοσκεπή με φωτοβολταϊκά στο Άργος Ορεστικού – Βγήκαν μόνοι τους οι ένοικοι της πολυκατοικίας",
 "url": "https://www.enikos.gr/society/kastoria-fotia-se-keramoskepi-me-fotovoltaika-sto-argos-orestikou-vgikan-monoi-tous-oi-enoikoi-tis-polykatoikias/2700066/",
+"time": "29/12 19:34"
+},
+{
+"src": "Η Καθημερινή",
+"grp": "Ειδησεογραφικά",
+"title": "Τρία διλήμματα ψηλά στην ατζέντα Ανδρουλάκη",
+"url": "https://www.kathimerini.gr/politics/564681049/tria-dilimmata-psila-stin-atzenta-androylaki/",
 "time": "29/12 19:34"
 },
 {
@@ -648,6 +1327,13 @@
 "time": "29/12 19:34"
 },
 {
+"src": "SDNA",
+"grp": "Αθλητικά",
+"title": "Ο Μάριος Ηλιόπουλος βάζει τέλος σε παλιές οφειλές της Ερασιτεχνικής ΑΕΚ!",
+"url": "https://www.sdna.gr/podosfairo/1501144_o-marios-iliopoylos-bazei-telos-se-palies-ofeiles-tis-erasitehnikis-aek",
+"time": "29/12 19:34"
+},
+{
 "src": "Insider",
 "grp": "Οικονομία",
 "title": "Foodlink: Απέκτησε επιπλέον 50% στην κυπριακή GE Smart Merchandising",
@@ -659,6 +1345,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Νότια Κορέα: Διέρρευσαν τα προσωπικά στοιχεία 398.000 ανθρώπων λόγω κυβερνοεπιθέσεων",
 "url": "https://www.lifo.gr/now/world/notia-korea-dierreysan-ta-prosopika-stoiheia-398000-anthropon-logo-kybernoepitheseon",
+"time": "29/12 19:33"
+},
+{
+"src": "STAR",
+"grp": "Τηλεοπτικά",
+"title": "BMW Group: Επαναγορά μετοχών συνολικής αξίας 500 εκατ. ευρώ",
+"url": "https://www.star.gr/eidiseis/autokinito/737009/bmw-group-epanagora-metoxwn-synolikhs-axias-500-ekat-eyrw",
 "time": "29/12 19:33"
 },
 {
@@ -680,6 +1373,13 @@
 "grp": "Αθλητικά",
 "title": "Φενέρμπαχτσε - Παναθηναϊκός: Η θερμή αγκαλιά και τα πειράγματα Ομπράντοβιτς, Γιασικεβίτσιους (video)",
 "url": "https://www.onsports.gr/basket/euroleague/story/882697/fenermpaxtse-panathinaikos-i-thermi-agkalia-kai-ta-peiragmata-omprantovits-giasikevitsious-video",
+"time": "29/12 19:33"
+},
+{
+"src": "Sport-FM",
+"grp": "Αθλητικά",
+"title": "Μίλων-ΠΑΟΚ 3-2: Η ομάδα της Νέας Σμύρνης έβαλε|||Μίλων-ΠΑΟΚ 3-2: Η ομάδα της Νέας Σμύρνης έβαλε σε προβλήματα τον δικέφ",
+"url": "http://www.sport-fm.gr/article/5170606?utm_medium=feed&utm_source=yahoo&utm_campaign=yahoo_rss",
 "time": "29/12 19:33"
 },
 {
@@ -727,8 +1427,15 @@
 {
 "src": "Sportal",
 "grp": "Αθλητικά",
-"title": "Ο Ηλιόπουλος μπαίνει μπροστά και στην Ερασιτεχνική – Ξεχρεώνει όλα τα παλαιά οφειλόμενα στους εργαζομένους",
+"title": "Ο Ηλιόπουλος μπαίνει μπροστά και στην Ερασιτεχνική ΑΕΚ – Ξεχρεώνει όλα τα παλαιά οφειλόμενα στους εργαζομένους",
 "url": "https://www.sportal.gr/sports/article/o-iliopoulos-bainei-brosta-kai-stin-erasitechniki-xechreonei-ola-ta-palaia-ofeilomena-stous-ergazomenous",
+"time": "29/12 19:31"
+},
+{
+"src": "CNN Greece",
+"grp": "Ειδησεογραφικά",
+"title": "«Οι ΗΠΑ θεωρούν τη Λατινική Αμερική πίσω αυλή τους» - Πυρά Μόσχας για Κούβα",
+"url": "https://www.cnn.gr/kosmos/story/569477/oi-ipa-theoroyn-ti-latiniki-ameriki-piso-avli-tous-pyra-mosxas-gia-koyva",
 "time": "29/12 19:31"
 },
 {
@@ -783,23 +1490,9 @@
 {
 "src": "The New York Times",
 "grp": "Διεθνή μέσα",
-"title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-"url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
-"time": "29/12 19:31"
-},
-{
-"src": "The New York Times",
-"grp": "Διεθνή μέσα",
 "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
 "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
 "time": "29/12 19:31"
-},
-{
-"src": "The Athletic",
-"grp": "Αθλητικά – διεθνή",
-"title": "Everton vs Manchester City live updates: Premier League match team news, predictions and more",
-"url": "https://www.nytimes.com/athletic/live-blogs/everton-vs-manchester-city-live-updates-premier-league-score-result/BnQRrZXtqsRB/",
-"time": "29/12 19:30"
 },
 {
 "src": "ieidiseis",
@@ -869,6 +1562,13 @@
 "grp": "Αθλητικά",
 "title": "ΠΑΟΚ: Η δωδεκάδα για το ντέρμπι κορυφής με την Μπαχτσεσεχίρ – Εκτός ο Μοτιεγιούνας",
 "url": "https://www.sdna.gr/mpasket/1501141_paok-i-dodekada-gia-ntermpi-koryfis-me-tin-mpahtsesehir-ektos-o-motiegioynas",
+"time": "29/12 19:30"
+},
+{
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "Entre affluences en hausse et délocalisations, le basket et le volley font le plein entre Noël et le Jour de l'An",
+"url": "https://www.lequipe.fr/Basket/Article/Entre-affluences-en-hausse-et-delocalisations-le-basket-et-le-volley-font-le-plein-entre-noel-et-le-jour-de-l-an/1753736#at_medium=RSS_feeds",
 "time": "29/12 19:30"
 },
 {
@@ -970,13 +1670,6 @@
 "time": "29/12 19:28"
 },
 {
-"src": "The Guardian",
-"grp": "Διεθνή μέσα",
-"title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-"url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-"time": "29/12 19:28"
-},
-{
 "src": "Ελεύθερος Τύπος",
 "grp": "Ειδησεογραφικά",
 "title": "Καστοριά: Φωτιά σε φωτοβολταϊκά πολυκατοικίας – Απομακρύνθηκαν οι ένοικοι",
@@ -993,7 +1686,7 @@
 {
 "src": "iefimerida",
 "grp": "Ειδησεογραφικά",
-"title": "Ιωάννινα: 7χρονος έσπασε ρεκόρ -Βρέθηκε τριπλά θετικός σε κορωνοϊό, γριπη Α και γρίπη Β, «οι γιατροί δεν το πίστευαν», λέει η μητέρα του",
+"title": "Ιωάννινα: Επτάχρονος έσπασε ρεκόρ -Βρέθηκε τριπλά θετικός σε κορωνοϊό, γρίπη Α και γρίπη Β, οι γιατροί δεν το πίστευαν",
 "url": "https://www.iefimerida.gr/ellada/ioannina-7hronos-espase-rekor-tripla-thetikos?utm_source=rss",
 "time": "29/12 19:27"
 },
@@ -1002,6 +1695,13 @@
 "grp": "Αθλητικά",
 "title": "ΠΑΟΚ: Η 12άδα κόντρα στη Μπαχτσεσεχίρ",
 "url": "https://www.gazzetta.gr/basketball/eurocup/2598928/paok-i-12ada-kontra-sti-mpahtsesehir",
+"time": "29/12 19:27"
+},
+{
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "Et si le vrai héros de «Maman j'ai raté l'avion» n'était pas Macaulay Culkin ?",
+"url": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Et-si-le-vrai-heros-de-maman-j-ai-rate-l-avion-n-etait-pas-macaulay-culkin/1751868#at_medium=RSS_feeds",
 "time": "29/12 19:27"
 },
 {
@@ -1023,6 +1723,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Συνεδριάζει την Τετάρτη το υπουργικό – Στο τραπέζι κυβερνητικός σχεδιασμός για το 2027",
 "url": "https://www.kathimerini.gr/politics/government/564682786/synedriazei-tin-tetarti-to-ypoyrgiko-sto-trapezi-kyvernitikos-schediasmos-gia-to-2027/",
+"time": "29/12 19:26"
+},
+{
+"src": "Alpha",
+"grp": "Τηλεοπτικά",
+"title": "Θεσσαλονίκη: Επανέφεραν στη ζωή 62χρονο που υπέστη καρδιακή ανακοπή στη δουλειά του",
+"url": "https://www.alphatv.gr/koinonia/thessaloniki-epaneferan-sti-zoi-62xrono-pou-ipesti-kardiaki-anakopi-sti-douleia-tou/",
 "time": "29/12 19:26"
 },
 {
@@ -1051,6 +1758,13 @@
 "grp": "Αθλητικά",
 "title": "H συνάντηση Ομπράντοβιτς - Γιασικεβίτσιους και το πείραγμα του Σάρας (vid)",
 "url": "https://www.sdna.gr/mpasket/1501142_h-synantisi-omprantobits-giasikebitsioys-kai-peiragma-toy-saras-vid",
+"time": "29/12 19:26"
+},
+{
+"src": "Bloomberg",
+"grp": "Διεθνή μέσα",
+"title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+"url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
 "time": "29/12 19:26"
 },
 {
@@ -1084,7 +1798,7 @@
 {
 "src": "Πρώτο Θέμα",
 "grp": "Ειδησεογραφικά",
-"title": "Συμβούλιο Ασφαλείας ΟΗΕ: Δεν θα γίνουν Χούθι της Καραϊβικής, λένε οι ΗΠΑ - Σταματήστε αμέσως τις επιχειρήσεις, προειδοποιούν οι Κινέζοι",
+"title": "Συμβούλιο Ασφαλείας ΟΗΕ: Οι Κουβανοί δεν θα γίνουν Χούθι της Καραϊβικής, λένε οι ΗΠΑ - Σταματήστε αμέσως τις επιχειρήσεις, προειδοποιούν οι Κινέζοι",
 "url": "https://www.protothema.gr/world/article/1934891/den-tha-epitrepsoume-sto-kouvaniko-kathestos-na-metatrepsei-ti-hora-se-houthi-tis-karaivikis-amerikanos-presveutis/?utm_source=rss",
 "time": "29/12 19:24"
 },
@@ -1320,6 +2034,13 @@
 "time": "29/12 19:19"
 },
 {
+"src": "Deutsche Welle",
+"grp": "Διεθνή μέσα",
+"title": "More than just doner: 65 years of Turkish cuisine in Germany",
+"url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-world-4025-rdf",
+"time": "29/12 19:19"
+},
+{
 "src": "The Athletic",
 "grp": "Αθλητικά – διεθνή",
 "title": "How to watch ReliaQuest Bowl No. 18 Florida vs. Nebraska: TV channel and streaming options for December 31",
@@ -1422,6 +2143,13 @@
 "grp": "Αθλητικά",
 "title": "Μια απόφαση της τελευταίας στιγμής μπορεί να α|||Μια απόφαση της τελευταίας στιγμής μπορεί να αλλάξει το 2027 για αυτά",
 "url": "http://www.sport-fm.gr/article/5170460?utm_medium=feed&utm_source=yahoo&utm_campaign=yahoo_rss",
+"time": "29/12 19:17"
+},
+{
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "« Tout me brûlait, tout me faisait mal » : Alison dos Santos raconte sa course folle vers le record du monde du 400 m haies à Zurich",
+"url": "https://www.lequipe.fr/Athletisme/Article/-tout-me-brulait-tout-me-faisait-mal-alison-dos-santos-raconte-sa-course-folle-vers-le-record-du-monde-du-400-m-haies-a-zurich/1753304#at_medium=RSS_feeds",
 "time": "29/12 19:17"
 },
 {
@@ -1978,6 +2706,13 @@
 "time": "29/12 19:05"
 },
 {
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "À quelle heure et sur quelle chaîne voir Memphis Grizzlies - San Antonio Spurs en NBA ?",
+"url": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-memphis-grizzlies-san-antonio-spurs-en-nba/1753719#at_medium=RSS_feeds",
+"time": "29/12 19:05"
+},
+{
 "src": "iefimerida",
 "grp": "Ειδησεογραφικά",
 "title": "Στόχος κυβερνοεπίθεσης η Google: Χάκερ υπέκλεψε κώδικα δύο μοντέλων τεχνητής νοημοσύνης -«Δεν διαπιστώθηκε παραβίαση δεδομένων χρηστών»",
@@ -1996,6 +2731,20 @@
 "grp": "Οικονομία",
 "title": "Ευρωπαικά Χρηματιστήρια: Οριακές μεταβολές στις αγορές – Πιέσεις στα ομόλογα",
 "url": "https://www.ot.gr/2026/12/29/agores/eyropaika-xrimatistiria/eyropaika-xrimatistiria-oriakes-metavoles-stis-agores-pieseis-sta-omologa/",
+"time": "29/12 19:04"
+},
+{
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "Votez pour votre documentaire L'Equipe explore préféré de l'année",
+"url": "https://www.lequipe.fr/Medias/Actualites/Votez-pour-votre-documentaire-l-equipe-explore-prefere-de-l-annee-2026/1751856#at_medium=RSS_feeds",
+"time": "29/12 19:04"
+},
+{
+"src": "Al Jazeera",
+"grp": "Διεθνή μέσα",
+"title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+"url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
 "time": "29/12 19:04"
 },
 {
@@ -2076,13 +2825,6 @@
 "time": "29/12 19:03"
 },
 {
-"src": "Parapolitika",
-"grp": "Ειδησεογραφικά",
-"title": "Μια λακκούβα στο Μάντσεστερ έγινε...\"καταρράκτης\" - Φαρσέρ ξεγελούσαν τα θύματα μέσω Google Maps!",
-"url": "https://www.parapolitika.gr/diethni/article/1841571/mia-lakkouva-sto-madsester-eginekatarraktis-farser-xegelousan-ta-thumata-meso-google-maps/",
-"time": "29/12 19:02"
-},
-{
 "src": "in.gr",
 "grp": "Ειδησεογραφικά",
 "title": "Ο Φρανσίσκο στη 12άδα του Παναθηναϊκού κόντρα στη Φενέρμπαχτσε",
@@ -2101,6 +2843,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Αποκάλυψη Politico: Ούτε ως... αστερίσκος δεν υπήρχε στις εκθέσεις της CIA η «απειλή» της Κούβας - Έκθετος ο Τραμπ από τις ίδιες τις μυστικές υπηρεσίες του",
 "url": "https://www.protothema.gr/world/article/1934870/apokalupsi-politico-oute-os-asteriskos-den-upirhe-stis-ektheseis-tis-cia-i-apeili-tis-kouvas-ekthetos-o-trab/?utm_source=rss",
+"time": "29/12 19:02"
+},
+{
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "Mauricio Pochettino relativise le rôle de Donald Trump dans l'affaire Folarin Balogun à la Coupe du monde : « Je ne crois pas que ce soit ce que les gens pensent »",
+"url": "https://www.lequipe.fr/Football/Actualites/Mauricio-pochettino-relativise-le-role-de-donald-trump-dans-l-affaire-folarin-balogun-a-la-coupe-du-monde-je-ne-crois-pas-que-ce-soit-ce-que-les-gens-pensent/1753731#at_medium=RSS_feeds",
 "time": "29/12 19:02"
 },
 {
@@ -2125,20 +2874,6 @@
 "time": "29/12 19:01"
 },
 {
-"src": "Parapolitika",
-"grp": "Ειδησεογραφικά",
-"title": "Συναγερμός στη Google μετά την υποκλοπή κώδικα δύο μοντέλων Gemini - Άγνωστη παραμένει η έκταση της παραβίασης",
-"url": "https://www.parapolitika.gr/diethni/article/1841569/sunagermos-sti-google-meta-tin-upoklopi-kodika-duo-modelon-gemini-anisuhia-gia-pithani-diarroi-polutimis-tehnologias-ai/",
-"time": "29/12 19:01"
-},
-{
-"src": "Parapolitika",
-"grp": "Ειδησεογραφικά",
-"title": "Βασιλιάς Κάρολος: Το πιο εργαζόμενο μέλος της βρετανικής βασιλικής οικογένειας - Αύξησε τη διαφορά από την πριγκίπισσα Άννα",
-"url": "https://www.parapolitika.gr/diethni/article/1841568/vasilias-karolos-to-pio-ergazomeno-melos-tis-vretanikis-vasilikis-oikogeneias-auxise-ti-diafora-apo-tin-prigipissa-anna/",
-"time": "29/12 19:01"
-},
-{
 "src": "Vradini",
 "grp": "Ειδησεογραφικά",
 "title": "Γιαννακόπουλος: Θέλω κι εγώ να γίνω η πιο επιτυχημένη ομάδα",
@@ -2155,7 +2890,7 @@
 {
 "src": "Η Καθημερινή",
 "grp": "Ειδησεογραφικά",
-"title": "Google: Χάκερ έκλεψε κώδικα του Gemini",
+"title": "Google: Χάκερ υπέκλεψε κώδικα του Gemini",
 "url": "https://www.kathimerini.gr/life/technology/564682759/google-chaker-eklepse-ton-kodika-toy-gemini/",
 "time": "29/12 19:01"
 },
@@ -2195,11 +2930,11 @@
 "time": "29/12 19:01"
 },
 {
-"src": "The Athletic",
+"src": "L'Équipe",
 "grp": "Αθλητικά – διεθνή",
-"title": "NBA season live updates: Celtics win 12th straight; DeMar DeRozan, Nuggets part ways and more NBA news",
-"url": "https://www.nytimes.com/athletic/live-blogs/nba-news-games-schedule-scores-live-updates-2026/DF56Fwa9zsmf/",
-"time": "29/12 19:00"
+"title": "« Si l'objectif est de libérer Cuba, c'est un espoir » : après les frappes aériennes lancées par Donald Trump, Dariel Bernal raconte le quotidien de son pays",
+"url": "https://www.lequipe.fr/Respire/Message-personnel/Article/-si-l-objectif-est-de-liberer-cuba-c-est-un-espoir-apres-les-frappes-aeriennes-lancees-par-donald-trump-sur-la-havane-dariel-bernal-raconte-le-quotidien-de-son-pays/1753709#at_medium=RSS_feeds",
+"time": "29/12 19:01"
 },
 {
 "src": "Enikos",
@@ -2281,13 +3016,6 @@
 {
 "src": "L'Équipe",
 "grp": "Αθλητικά – διεθνή",
-"title": "Mauricio Pochettino relativise le rôle de Donald Trump dans l'affaire Folarin Balogun à la Coupe du monde : « Je ne crois pas que ce soit ce que les gens pensent »",
-"url": "https://www.lequipe.fr/Football/Actualites/Mauricio-pochettino-relativise-le-role-de-donald-trump-dans-l-affaire-folarin-balogun-a-la-coupe-du-monde-je-ne-crois-pas-que-ce-soit-ce-que-les-gens-pensent/1753731#at_medium=RSS_feeds",
-"time": "29/12 19:00"
-},
-{
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
 "title": "Esteban Capilla attendu contre Toulouse avec Bayonne, pas Tom Spring",
 "url": "https://www.lequipe.fr/Rugby/Actualites/Esteban-capilla-attendu-contre-toulouse-avec-bayonne-pas-tom-spring/1753730#at_medium=RSS_feeds",
 "time": "29/12 19:00"
@@ -2295,22 +3023,8 @@
 {
 "src": "L'Équipe",
 "grp": "Αθλητικά – διεθνή",
-"title": "Votez pour votre documentaire L'Equipe explore préféré de l'année",
-"url": "https://www.lequipe.fr/Medias/Actualites/Votez-pour-votre-documentaire-l-equipe-explore-prefere-de-l-annee-2026/1751856#at_medium=RSS_feeds",
-"time": "29/12 19:00"
-},
-{
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
 "title": "Finish du WRC, retraite de Marquez, départ de Stellantis... Les moments chocs de l'année 2026 en sport mécaniques",
 "url": "https://www.lequipe.fr/Sport-auto/Actualites/Finish-du-wrc-retraite-de-marquez-depart-de-stellantis-les-moments-chocs-de-l-annee-2026-en-sport-mecaniques/1753339#at_medium=RSS_feeds",
-"time": "29/12 19:00"
-},
-{
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "À quelle heure et sur quelle chaîne voir Memphis Grizzlies - San Antonio Spurs en NBA ?",
-"url": "https://www.lequipe.fr/Basket/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-memphis-grizzlies-san-antonio-spurs-en-nba/1753719#at_medium=RSS_feeds",
 "time": "29/12 19:00"
 },
 {
@@ -2344,15 +3058,15 @@
 {
 "src": "The Telegraph",
 "grp": "Διεθνή μέσα",
-"title": "Andrew’s arrest, Earl Spencer’s scandal and the Sussexes’ return: A royal year in review",
-"url": "https://www.telegraph.co.uk/news/2026/12/29/daily-t-royal-t-royal-year-in-review-2026/",
+"title": "The best (and worst) supermarket taramasalata, tried and tested",
+"url": "https://www.telegraph.co.uk/recommended/taste-tests/best-worst-taramasalata/",
 "time": "29/12 19:00"
 },
 {
 "src": "The Telegraph",
 "grp": "Διεθνή μέσα",
-"title": "The best (and worst) supermarket taramasalata, tried and tested",
-"url": "https://www.telegraph.co.uk/recommended/taste-tests/best-worst-taramasalata/",
+"title": "Andrew’s arrest, Earl Spencer’s scandal and the Sussexes’ return: A royal year in review",
+"url": "https://www.telegraph.co.uk/news/2026/12/29/daily-t-royal-t-royal-year-in-review-2026/",
 "time": "29/12 19:00"
 },
 {
@@ -2573,6 +3287,13 @@
 "time": "29/12 18:55"
 },
 {
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "Les totems du foot anglais (4/5) : quasiment vidé de sa dimension contestataire, le style casual continue d'habiller les tribunes britanniques",
+"url": "https://www.lequipe.fr/Football/Article/Les-totems-du-foot-anglais-4-5-quasiment-vide-de-sa-dimension-contestataire-le-style-casual-continue-d-habiller-les-tribunes-britanniques/1753291#at_medium=RSS_feeds",
+"time": "29/12 18:55"
+},
+{
 "src": "Business Daily",
 "grp": "Οικονομία",
 "title": "ΗΠΑ: Δεν θα αφήσουμε την Κούβα να γίνει «Χούθι της Καραϊβικής»",
@@ -2661,13 +3382,6 @@
 "grp": "Αθλητικά",
 "title": "Ποτσετίνο: «Δεν κοίταξα τη βαθμολογία τις τελευταίες εβδομάδες...»",
 "url": "https://www.sdna.gr/podosfairo/1501132_potsetino-den-koitaxa-ti-bathmologia-tis-teleytaies-ebdomades",
-"time": "29/12 18:53"
-},
-{
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "Les totems du foot anglais (4/5) : quasiment vidé de sa dimension contestataire, le style casual continue d'habiller les tribunes britanniques",
-"url": "https://www.lequipe.fr/Football/Article/Les-totems-du-foot-anglais-4-5-quasiment-vide-de-sa-dimension-contestataire-le-style-casual-continue-d-habiller-les-tribunes-britanniques/1753291#at_medium=RSS_feeds",
 "time": "29/12 18:53"
 },
 {
@@ -2825,13 +3539,6 @@
 "time": "29/12 18:51"
 },
 {
-"src": "ieidiseis",
-"grp": "Ειδησεογραφικά",
-"title": "Πειραιάς: Έκρηξη από φιάλη υγραερίου γκρέμισε τοίχο σπιτιού – «Άγιο είχαμε όλοι», λέει γειτόνισσα",
-"url": "https://www.ieidiseis.gr/ellada/947404/ekrixi-ston-peiraia-fiali-ygraerioy/",
-"time": "29/12 18:51"
-},
-{
 "src": "Ελεύθερος Τύπος",
 "grp": "Ειδησεογραφικά",
 "title": "Δωρεάν είσοδος σε μουσεία και αρχαιολογικούς χώρους την πρώτη Κυριακή του 2027",
@@ -2916,18 +3623,18 @@
 "time": "29/12 18:50"
 },
 {
+"src": "L'Équipe",
+"grp": "Αθλητικά – διεθνή",
+"title": "Le nouveau monde de Maja Chwalinska, finaliste surprise à Roland-Garros : « Ce n'est pas mal d'être le personnage principal dans Cendrillon, non ? »",
+"url": "https://www.lequipe.fr/Tennis/Article/Le-nouveau-monde-de-maja-chwalinska-finaliste-surprise-a-roland-garros-ce-n-est-pas-mal-d-etre-le-personnage-principal-dans-cendrillon-non/1753700#at_medium=RSS_feeds",
+"time": "29/12 18:50"
+},
+{
 "src": "The Telegraph",
 "grp": "Διεθνή μέσα",
 "title": "Visit the Aarhus region this winter and embrace the season as the Danes do",
 "url": "https://www.telegraph.co.uk/travel/visit-aarhus-denmark/winter-city-break/",
 "time": "29/12 18:50"
-},
-{
-"src": "ieidiseis",
-"grp": "Ειδησεογραφικά",
-"title": "Εντολή Ραούλ Κάστρο στην οικογένειά του: «Σκοτώστε με αν εισβάλουν οι ΗΠΑ στην Κούβα για να με πιάσουν»",
-"url": "https://www.ieidiseis.gr/kosmos/947368/entoli-raoyl-kastro-stin-oikogeneia-toy-skotoste-me-an-eisvaloyn-oi-ipa-stin-koyva-gia-na-me-piasoyn/",
-"time": "29/12 18:49"
 },
 {
 "src": "Ελεύθερος Τύπος",
@@ -3063,6 +3770,13 @@
 "time": "29/12 18:47"
 },
 {
+"src": "BBC Sport",
+"grp": "Αθλητικά – διεθνή",
+"title": "Celtic not in 'bad shape' for title run-in - Forrest",
+"url": "https://www.bbc.co.uk/sport/football/articles/cxj00q7r03rlo?at_medium=RSS&at_campaign=rss",
+"time": "29/12 18:47"
+},
+{
 "src": "Al Jazeera",
 "grp": "Διεθνή μέσα",
 "title": "Why is Trump doubling down on the Monroe Doctrine now?",
@@ -3151,6 +3865,13 @@
 "grp": "Διεθνή μέσα",
 "title": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
 "url": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
+"time": "29/12 18:46"
+},
+{
+"src": "France 24",
+"grp": "Διεθνή μέσα",
+"title": "French drug trafficker on the run after court blunder",
+"url": "https://www.france24.com/en/live-news/20261229-french-drug-trafficker-on-the-run-after-court-blunder",
 "time": "29/12 18:46"
 },
 {
@@ -3462,13 +4183,6 @@
 "time": "29/12 18:40"
 },
 {
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "Le nouveau monde de Maja Chwalinska, finaliste surprise à Roland-Garros : « Ce n'est pas mal d'être le personnage principal dans Cendrillon, non ? »",
-"url": "https://www.lequipe.fr/Tennis/Article/Le-nouveau-monde-de-maja-chwalinska-finaliste-surprise-a-roland-garros-ce-n-est-pas-mal-d-etre-le-personnage-principal-dans-cendrillon-non/1753700#at_medium=RSS_feeds",
-"time": "29/12 18:40"
-},
-{
 "src": "The Telegraph",
 "grp": "Διεθνή μέσα",
 "title": "Google AI code stolen in Christmas Day hack",
@@ -3551,13 +4265,6 @@
 "title": "Blizzards Hit the Pacific Northwest, Nor'easter Eases in the East",
 "url": "https://www.bloomberg.com/news/videos/2026-12-29/pacific-storms-bring-heavy-snow-and-travel-disruptions-video",
 "time": "29/12 18:39"
-},
-{
-"src": "ieidiseis",
-"grp": "Ειδησεογραφικά",
-"title": "Παρέμβαση Πούτιν μετά την επίθεση των ΗΠΑ στην Κούβα – Το τηλεφώνημα στον Ντίας-Κανέλ και η προειδοποίηση στην Ουάσινγκτον",
-"url": "https://www.ieidiseis.gr/kosmos/947390/paremvasi-poytin-meta-tin-epithesi-ton-ipa-stin-koyva-to-tilefonima-ston-ntias-kanel-kai-i-proeidopoiisi-sti-oyasingkton/",
-"time": "29/12 18:38"
 },
 {
 "src": "Documento",
@@ -3931,16 +4638,9 @@
 "time": "29/12 18:30"
 },
 {
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "« Si l'objectif est de libérer Cuba, c'est un espoir » : après les frappes aériennes lancées par Donald Trump, Dariel Bernal raconte le quotidien de son pays",
-"url": "https://www.lequipe.fr/Respire/Message-personnel/Article/-si-l-objectif-est-de-liberer-cuba-c-est-un-espoir-apres-les-frappes-aeriennes-lancees-par-donald-trump-sur-la-havane-dariel-bernal-raconte-le-quotidien-de-son-pays/1753709#at_medium=RSS_feeds",
-"time": "29/12 18:30"
-},
-{
 "src": "Sky Sports",
 "grp": "Αθλητικά – διεθνή",
-"title": "Wrexham vs Blackburn team news LIVE!",
+"title": "Wrexham vs Blackburn LIVE!",
 "url": "https://www.skysports.com/football/wrexham-vs-blackburn-rovers/live/560785",
 "time": "29/12 18:30"
 },
@@ -4124,13 +4824,6 @@
 "grp": "Οικονομία",
 "title": "Ανησυχία Κιέβου για αποδυνάμωση διεθνούς στήριξης λόγω Κούβας",
 "url": "https://www.businessdaily.gr/diethni/251498_anisyhia-kieboy-gia-apodynamosi-diethnoys-stirixis-logo-krisis-stin-koyba?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=auto",
-"time": "29/12 18:24"
-},
-{
-"src": "Ελεύθερος Τύπος",
-"grp": "Ειδησεογραφικά",
-"title": "Πρωτοχρονιάτικο Λαχείο 2027: Μοιράζει 5 εκατ. ευρώ – Η ώρα της κλήρωσης και τα κέρδη",
-"url": "https://www.eleftherostypos.gr/ellada/protochroniatiko-lacheio-2027-moirazei-5-ekat-evro-i-ora-tis-klirosis-kai-ta-kerdi",
 "time": "29/12 18:24"
 },
 {
@@ -4453,13 +5146,6 @@
 "grp": "Αθλητικά",
 "title": "Φοφανά: «Οφείλω να ζητήσω συγγνώμη από τους φιλάθλους και τον σύλλογο»",
 "url": "https://www.sdna.gr/podosfairo/1501115_fofana-ofeilo-na-zitiso-syggnomi-apo-toys-filathloys-kai-ton-syllogo",
-"time": "29/12 18:18"
-},
-{
-"src": "Sport-FM",
-"grp": "Αθλητικά",
-"title": "Ολυμπιακός: Η αλήθεια για τον Μεντιλίμπαρ και |||Ολυμπιακός: Η αλήθεια για τον Μεντιλίμπαρ και η αυλή του Μαρινάκη",
-"url": "http://www.sport-fm.gr/article/5170597?utm_medium=feed&utm_source=yahoo&utm_campaign=yahoo_rss",
 "time": "29/12 18:18"
 },
 {
@@ -4981,13 +5667,6 @@
 "time": "29/12 18:06"
 },
 {
-"src": "Sport-FM",
-"grp": "Αθλητικά",
-"title": "ΕΟΚ: Έκτακτη συνεδρίαση ζητούν 15 μέλη του Δ.Σ|||ΕΟΚ: Έκτακτη συνεδρίαση ζητούν 15 μέλη του Δ.Σ. για τη λίστα των διεθν",
-"url": "http://www.sport-fm.gr/article/5170595?utm_medium=feed&utm_source=yahoo&utm_campaign=yahoo_rss",
-"time": "29/12 18:06"
-},
-{
 "src": "The New York Times",
 "grp": "Διεθνή μέσα",
 "title": "‘Sex Contracts’ Scandal Roils Colombia and Gustavo Petro",
@@ -5359,13 +6038,6 @@
 "time": "29/12 18:00"
 },
 {
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "Et si le vrai héros de «Maman j'ai raté l'avion» n'était pas Macaulay Culkin ?",
-"url": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Et-si-le-vrai-heros-de-maman-j-ai-rate-l-avion-n-etait-pas-macaulay-culkin/1751868#at_medium=RSS_feeds",
-"time": "29/12 18:00"
-},
-{
 "src": "Bloomberg",
 "grp": "Διεθνή μέσα",
 "title": "A Key Question for Markets in 2027",
@@ -5447,13 +6119,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "«Δεν μπορούμε να υποστηρίξουμε την επίθεση των ΗΠΑ στην Κούβα» λέει ο Μπέρναμ – «Δεν ενημερωθήκαμε»",
 "url": "https://www.vradini.gr/kosmos/den-mporoyme-na-ypostirixoyme-tin-epithesi-ton-ipa-stin-koyva-leei-o-mpernam-den-enimerothikame/1837993/",
-"time": "29/12 17:58"
-},
-{
-"src": "Πρώτο Θέμα",
-"grp": "Ειδησεογραφικά",
-"title": "Τέσσερις φορές έκλεψε από το ίδιο σούπερ μάρκετ στα Ιωάννινα, πάνω από 4.000 ευρώ η λεία του",
-"url": "https://www.protothema.gr/greece/article/1934813/tesseris-fores-eklepse-apo-to-idio-souper-market-sta-ioannina-pano-apo-4000-euro-i-leia-tou/?utm_source=rss",
 "time": "29/12 17:58"
 },
 {
@@ -5681,13 +6346,6 @@
 "time": "29/12 17:53"
 },
 {
-"src": "Πρώτο Θέμα",
-"grp": "Ειδησεογραφικά",
-"title": "Γκόρντον Ράμσεϊ για τη νεογέννητη εγγονή του: Όταν σκέφτεσαι τη λέξη «παππούς» πανικοβάλλεσαι, αλλά μετά λιώνεις σαν παγάκι",
-"url": "https://www.protothema.gr/life-style/article/1934810/gordon-ramsei-gia-ti-neogenniti-eggoni-tou-otan-skeftesai-ti-lexi-pappous-panikovallesai-alla-meta-lioneis-san-pagaki/?utm_source=rss",
-"time": "29/12 17:53"
-},
-{
 "src": "Τα Νέα",
 "grp": "Ειδησεογραφικά",
 "title": "Φυσικές καταστροφές: 98,3 εκατ. ευρώ σε Δήμους και Περιφέρειες για την αποκατάσταση ζημιών",
@@ -5863,24 +6521,10 @@
 "time": "29/12 17:50"
 },
 {
-"src": "Πρώτο Θέμα",
-"grp": "Ειδησεογραφικά",
-"title": "Σούλης Παπαδόπουλος: «Έχω αδικήσει τον εαυτό μου, ευλογία ο Ελ Αραμπί, κομβικό το ΠΑΟΚ - Ολυμπιακός»",
-"url": "https://www.protothema.gr/sports/article/1934809/soulis-papadopoulos-eho-adikisei-ton-eauto-mou-eulogia-o-el-arabi-komviko-to-paok-olubiakos/?utm_source=rss",
-"time": "29/12 17:49"
-},
-{
 "src": "Mononews",
 "grp": "Οικονομία",
 "title": "Motor Oil: Προχωρά κανονικά η κάλυψη ομολογιακού έως 10 εκατ. ευρώ της OFC Τεχνική",
 "url": "https://www.mononews.gr/business/motor-oil-prochora-kanonika-i-kalypsi-omologiakou-eos-10-ekat-evro-tis-ofc-techniki",
-"time": "29/12 17:48"
-},
-{
-"src": "Δημοκρατία",
-"grp": "Ειδησεογραφικά",
-"title": "Έρχεται το Ψηφιακό Πελατολόγιο για εκδηλώσεις – Ποιες επιχειρήσεις πιάνει και τι αλλάζει",
-"url": "https://www.dimokratia.gr/oikonomia/782366/erchetai-to-psifiako-pelatologio-gia-ekdiloseis-poies-epicheiriseis-pianei-kai-ti-allazei/",
 "time": "29/12 17:48"
 },
 {
@@ -5923,13 +6567,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Axios: «Απέκτησε δίψα για αίμα» – Το παρασκήνιο της επίθεσης Τραμπ στην Κούβα",
 "url": "https://www.protagon.gr/epikairotita/axios-apektise-dipsa-gia-aima-to-paraskinio-tis-epithesis-trab-stin-kouva-44343495576",
-"time": "29/12 17:47"
-},
-{
-"src": "Sportal",
-"grp": "Αθλητικά",
-"title": "Πρόταση που θα αλλάξει τις ισορροπίες στο παγκόσμιο ποδόσφαιρο από τον Σμάιχελ: «Να μπει salary cap, όπως υπάρχει και σε άλλα αθλήματα»",
-"url": "https://www.sportal.gr/podosfairo/article/protasi-pou-tha-allaxei-tis-isorropies-sto-pagkosmio-podosfairo-apo-ton-smaichel-na-bei-salary-cap-opos-yparchei-kai-se-alla-athlimata",
 "time": "29/12 17:47"
 },
 {
@@ -5979,13 +6616,6 @@
 "grp": "Οικονομία",
 "title": "Ζελένσκι: Προειδοποίησε ξανά για πιθανή νέα «μαζική επίθεση» της Ρωσίας πριν την εκεχειρία της Πρωτοχρονιάς",
 "url": "https://www.mononews.gr/politics/global-politics/zelenski-proeidopoiise-xana-gia-pithani-nea-maziki-epithesi-tis-rosias-prin-tin-ekecheiria-tis-protochronias",
-"time": "29/12 17:46"
-},
-{
-"src": "Πρώτο Θέμα",
-"grp": "Ειδησεογραφικά",
-"title": "Ποτσετίνο: «Δεν κοίταξα τη βαθμολογία, προσπάθησα να το αποφύγω»",
-"url": "https://www.protothema.gr/sports/article/1934808/potsetino-den-koitaxa-ti-vathmologia-prospathisa-na-to-apofugo/?utm_source=rss",
 "time": "29/12 17:46"
 },
 {
@@ -6154,13 +6784,6 @@
 "grp": "Οικονομία",
 "title": "CrediaBank και ERGO Ασφαλιστική συνάπτουν δεκαετή αποκλειστική στρατηγική συνεργασία",
 "url": "https://www.insider.gr/epiheiriseis/438527/crediabank-kai-ergo-asfalistiki-synaptoyn-dekaeti-apokleistiki-stratigiki",
-"time": "29/12 17:43"
-},
-{
-"src": "Sportal",
-"grp": "Αθλητικά",
-"title": "«Έπεσαν» οι υπογραφές και ο στίβος μετακομίζει στο «The Ellinikon Sports Park»",
-"url": "https://www.sportal.gr/sports/article/epesan-oi-ypografes-kai-o-stivos-metakomizei-sto-the-ellinikon-sports-park",
 "time": "29/12 17:43"
 },
 {
@@ -6710,13 +7333,6 @@
 "time": "29/12 17:30"
 },
 {
-"src": "Sportal",
-"grp": "Αθλητικά",
-"title": "Το ελληνικό μπάσκετ τίμησε τη μνήμη του Σούλη Μαρκόπουλου σε μια ξεχωριστή ημερίδα",
-"url": "https://www.sportal.gr/basket/article/soulis-markopoulos-proponitiki-imerida-mnimi",
-"time": "29/12 17:30"
-},
-{
 "src": "Αυγή",
 "grp": "Ειδησεογραφικά",
 "title": "Αγοράζει αντι-drone ραντάρ αξίας 80 εκατ. ευρώ μετά τις παραβιάσεις του εναέριου χώρου της",
@@ -7200,13 +7816,6 @@
 "time": "29/12 17:19"
 },
 {
-"src": "ΣΚΑΪ",
-"grp": "Τηλεοπτικά",
-"title": "ΑΑΔΕ: Ψηφιακό Πελατολόγιο για γάμους, βαπτίσεις και εκδηλώσεις- Πότε ξεκινά και ποιες επιχειρήσεις εξαιρούνται",
-"url": "https://www.skai.gr/news/finance/aade-psifiako-pelatologio-gia-gamous-vaptiseis-kai-ekdiloseis",
-"time": "29/12 17:19"
-},
-{
 "src": "Insider",
 "grp": "Οικονομία",
 "title": "Axios: Τι οδήγησε τον Τραμπ να επιτεθεί στην Κούβα - «Γεύτηκε αίμα και θέλει κι άλλο»",
@@ -7228,17 +7837,17 @@
 "time": "29/12 17:18"
 },
 {
-"src": "ΣΚΑΪ",
-"grp": "Τηλεοπτικά",
-"title": "Συμφώνησε με τον ΠΑΟΚ για τα επόμενα 2,5 χρόνια ο Γιούρτσεβεν",
-"url": "https://www.skai.gr/news/sports/simantiki-kinisi-tou-paok-ekleise-gia-25-xronia-ton-giourtseven",
-"time": "29/12 17:18"
-},
-{
 "src": "Sportday",
 "grp": "Αθλητικά",
 "title": "Άρης: Το κάλεσμα του επενδυτικού fund στην πλευρά Καρυπίδη",
 "url": "https://sportday.gr/podosfairo/370029_aris-to-kalesma-tou-ependytikou-fund-stin-plevra-karypidi.html",
+"time": "29/12 17:18"
+},
+{
+"src": "BBC Sport",
+"grp": "Αθλητικά – διεθνή",
+"title": "Cardiff recall Wilde from Ospreys ahead of Welsh derby",
+"url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3y005vkxr2lo?at_medium=RSS&at_campaign=rss",
 "time": "29/12 17:18"
 },
 {
@@ -7335,8 +7944,8 @@
 {
 "src": "iefimerida",
 "grp": "Ειδησεογραφικά",
-"title": "Τραμπ: Είμαστε ένα βήμα πριν από συμφωνία με το Ιράν - Θα ήταν ιστορική για τις ΗΠΑ και τον κόσμο",
-"url": "https://www.iefimerida.gr/kosmos/tramp-symfonia-iran-istoriki-ipa-kosmo?utm_source=rss",
+"title": "Τραμπ: Είμαστε ένα βήμα πριν από συμφωνία με το Ιράν -Θα ήταν ιστορική για τις ΗΠΑ και τον κόσμο",
+"url": "https://www.iefimerida.gr/kosmos/tramp-symfonia-iran-ipa-istoriki?utm_source=rss",
 "time": "29/12 17:15"
 },
 {
@@ -7585,13 +8194,6 @@
 "time": "29/12 17:10"
 },
 {
-"src": "Protagon",
-"grp": "Ειδησεογραφικά",
-"title": "Eκεχειρία Ρωσίας – Ουκρανίας για την Πρωτοχρονιά και ανταλλαγή 1.400 αιχμαλώτων",
-"url": "https://www.protagon.gr/epikairotita/ekexeiria-rwsias-oukranias-gia-tin-prwtoxronia-kai-antallagi-1-400-aixmalwtwn-44343495557",
-"time": "29/12 17:09"
-},
-{
 "src": "Real.gr",
 "grp": "Ειδησεογραφικά",
 "title": "Ζελένσκι: Προειδοποιεί εκ νέου για πιθανή «μαζική επίθεση» της Ρωσίας στην Ουκρανία πριν από την εκεχειρία της Πρωτοχρονιάς",
@@ -7634,25 +8236,11 @@
 "time": "29/12 17:08"
 },
 {
-"src": "iefimerida",
-"grp": "Ειδησεογραφικά",
-"title": "Κλιντ Ίστγουντ: Η κόρη του πόσταρε την τελευταία φωτογραφία του -«Μέχρι το τέλος, η λάμψη στα μάτια του παρέμενε»",
-"url": "https://www.iefimerida.gr/zoi/klint-istgoynt-kori-teleytaia-fotografia-matia?utm_source=rss",
-"time": "29/12 17:08"
-},
-{
 "src": "Bloomberg",
 "grp": "Διεθνή μέσα",
 "title": "Sweden to Deepen Stegra Analysis Before State Support Decision",
 "url": "https://www.bloomberg.com/news/articles/2026-12-29/sweden-to-deepen-stegra-analysis-before-state-support-decision",
 "time": "29/12 17:08"
-},
-{
-"src": "iefimerida",
-"grp": "Ειδησεογραφικά",
-"title": "Η Μαρία Ολυμπία με το χτένισμα που «κόβει» 20 χρόνια και φέρνει τύχη -Ιδανικό για το ρεβεγιόν της Πρωτοχρονιάς",
-"url": "https://www.iefimerida.gr/gynaika/maria-olympia-me-htenisma-poy-kobei-20-hronia?utm_source=rss",
-"time": "29/12 17:07"
 },
 {
 "src": "Τα Νέα",
@@ -7673,13 +8261,6 @@
 "grp": "Οικονομία",
 "title": "Αλληλέγγυος στον λαό της Κούβας ο Βλαντίμιρ Πούτιν",
 "url": "https://www.insider.gr/politiki/438523/allileggyos-ston-lao-tis-koybas-o-blantimir-poytin",
-"time": "29/12 17:06"
-},
-{
-"src": "Ναυτεμπορική",
-"grp": "Οικονομία",
-"title": "Ρωσία: Σε φυλάκιση 6 μηνών καταδικάστηκε ο πρώην υφυπουργός Άμυνας Τιμούρ Ιβάνοφ – Του είχε ήδη επιβληθεί ποινή 13 ετών για διαφθορά",
-"url": "https://www.naftemporiki.gr/kosmos/2209653/rosia-se-fylakisi-6-minon-katadikastike-o-proin-yfypoyrgos-amynas-timoyr-ivanof-toy-eiche-idi-epivlithei-poini-13-eton-gia-diafthora/?utm_source=rss&utm_medium=rss&utm_campaign=rosia-se-fylakisi-6-minon-katadikastike-o-proin-yfypoyrgos-amynas-timoyr-ivanof-toy-eiche-idi-epivlithei-poini-13-eton-gia-diafthora",
 "time": "29/12 17:06"
 },
 {
@@ -7718,13 +8299,6 @@
 "time": "29/12 17:05"
 },
 {
-"src": "Documento",
-"grp": "Ειδησεογραφικά",
-"title": "Τσουκαλάς κατά Κυρανάκη: Με το Predator παρακολουθήθηκαν υπουργοί και σύζυγοί τους – Είναι τρομοκράτες αυτοί;",
-"url": "https://www.documentonews.gr/article/tsoukalas-kata-kyranaki-me-to-predator-parakolouthithikan-ypourgoi-kai-syzygoi-tous-einai-tromokrates-aftoi/",
-"time": "29/12 17:05"
-},
-{
 "src": "Alpha",
 "grp": "Τηλεοπτικά",
 "title": "Κωνσταντίνος Κουλιεράκης – «Όχι» στην πρόταση του Παναθηναϊκού γράφουν οι Ιταλοί",
@@ -7743,20 +8317,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Παπαστράτος: 95 χρόνια ιστορικής διαδρομής και ένα μήνυμα συλλογικής φιλοδοξίας",
 "url": "https://www.real.gr/oikonomia/arthro/papastratos-95-chronia-istorikis-diadromis-kai-ena-minyma-syllogikis-filodoxias-985647/",
-"time": "29/12 17:04"
-},
-{
-"src": "iefimerida",
-"grp": "Ειδησεογραφικά",
-"title": "Τα δεδομένα για τον Τάιλερ Ντόρσεϊ -Η στάση του Ολυμπιακού και η θέληση του ΠΑΟΚ",
-"url": "https://www.iefimerida.gr/spor/dedomena-gia-tailer-ntorsei-kai-i-thelisi-toy-paok?utm_source=rss",
-"time": "29/12 17:04"
-},
-{
-"src": "iefimerida",
-"grp": "Ειδησεογραφικά",
-"title": "Τραμπ: Ρωσία και Ουκρανία θα ανταλλάξουν 1.400 αιχμαλώτους στις 30 και 31 Δεκεμβρίου - «Τώρα, ας τελειώσουμε τον πόλεμο»",
-"url": "https://www.iefimerida.gr/kosmos/tramp-rosia-oykrania-aihmalotoys-polemoy?utm_source=rss",
 "time": "29/12 17:04"
 },
 {
@@ -8089,13 +8649,6 @@
 "time": "29/12 16:57"
 },
 {
-"src": "Real.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Ρωσία: Οι ουκρανικές δυνάμεις βομβάρδισαν το Μπέλγκοροντ – Ένας νεκρός, τρεις τραυματίες",
-"url": "https://www.real.gr/kosmos/arthro/rosia-oi-oukranikes-dynameis-vomvardisan-to-belgkoront-enas-nekros-treis-travmaties-985643/",
-"time": "29/12 16:56"
-},
-{
 "src": "Vradini",
 "grp": "Ειδησεογραφικά",
 "title": "Κορμός από βασιλόπιτα με φρέσκο τυρί κρέμα από τον Στέλιο Παρλιάρο",
@@ -8107,13 +8660,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Το Ελ Νίνιο αλλάζει τη γεύση των ψαριών",
 "url": "https://www.kathimerini.gr/life/environment/564682540/to-el-ninio-allazei-ti-geysi-ton-psarion/",
-"time": "29/12 16:56"
-},
-{
-"src": "Ναυτεμπορική",
-"grp": "Οικονομία",
-"title": "Αλληλεγγύη στον Κουβανικό Λαό εξέφρασε ο Βλαντιμίρ Πούτιν",
-"url": "https://www.naftemporiki.gr/kosmos/2209649/allileggyi-ston-koyvaniko-lao-exefrase-o-vlantimir-poytin/?utm_source=rss&utm_medium=rss&utm_campaign=allileggyi-ston-koyvaniko-lao-exefrase-o-vlantimir-poytin",
 "time": "29/12 16:56"
 },
 {
@@ -8180,25 +8726,11 @@
 "time": "29/12 16:53"
 },
 {
-"src": "Alpha",
-"grp": "Τηλεοπτικά",
-"title": "Πολιτική αντιπαράθεση για τις υποκλοπές",
-"url": "https://www.alphatv.gr/politika/politiki-antiparathesi-gia-tis-ipoklopes/",
-"time": "29/12 16:53"
-},
-{
 "src": "Athens Voice",
 "grp": "Lifestyle",
 "title": "Η εταιρεία ουίσκι που πούλησε 27.467 βαρέλια προς μόλις 486 δολάρια το καθένα",
 "url": "https://www.athensvoice.gr/epikairotita/diethni/1006418/i-etaireia-ouiski-pou-poulise-27467-varelia-pros-molis-486-dolaria-to-kathena/?utm_source=rss",
 "time": "29/12 16:53"
-},
-{
-"src": "Mononews",
-"grp": "Οικονομία",
-"title": "Τραμπ: Το Ιράν επιθυμεί απεγνωσμένα συμφωνία, οι Δημοκρατικοί εμποδίζουν τον τερματισμό του πολέμου",
-"url": "https://www.mononews.gr/politics/global-politics/trab-to-iran-epithymei-apegnosmena-symfonia-oi-dimokratikoi-ebodizoun-ton-termatismo-tou-polemou",
-"time": "29/12 16:52"
 },
 {
 "src": "CNN Greece",
@@ -8212,13 +8744,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Μογγολία: Ποιος είναι ο 11χρονος που ενθρονίστηκε ως ανώτατος πνευματικός ηγέτης – Γιατί αντιδρά η Κίνα",
 "url": "https://www.newsit.gr/kosmos/moggolia-poios-einai-o-11xronos-pou-enthronistike-os-anotatos-pneymatikos-igetis-giati-antidra-i-kina/4858493/",
-"time": "29/12 16:52"
-},
-{
-"src": "Gazzetta",
-"grp": "Αθλητικά",
-"title": "Γιούρτσεβεν: Οι Βάιπερς τον διέγραψαν από το ρόστερ τους",
-"url": "https://www.gazzetta.gr/basketball/basket-league/2598887/gioyrtseben-oi-baipers-ton-diegrapsan-apo-roster-toys",
 "time": "29/12 16:52"
 },
 {
@@ -8243,13 +8768,6 @@
 "time": "29/12 16:51"
 },
 {
-"src": "Bloomberg",
-"grp": "Διεθνή μέσα",
-"title": "Trump’s Next Steps in Question Following Cuban Airstrikes",
-"url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-next-steps-in-question-after-cuban-airstrikes-video",
-"time": "29/12 16:51"
-},
-{
 "src": "Insider",
 "grp": "Οικονομία",
 "title": "Από 1η Απριλίου το Ψηφιακό Πελατολόγιο Εκδηλώσεων: Τι επιχειρήσεις αφορά - Ποιοι εξαιρούνται",
@@ -8257,24 +8775,10 @@
 "time": "29/12 16:50"
 },
 {
-"src": "Real.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Διάστημα: Τρίτη έξοδος αστροναυτών από τον Διεθνή Διαστημικό Σταθμό για ολοκλήρωση επισκευών",
-"url": "https://www.real.gr/kosmos/arthro/diastima-triti-exodos-astronafton-apo-ton-diethni-diastimiko-stathmo-gia-oloklirosi-episkevon-985633/",
-"time": "29/12 16:50"
-},
-{
 "src": "Εφημερίδα των Συντακτών",
 "grp": "Ειδησεογραφικά",
 "title": "Αγορές ηλεκτρονικών επικοινωνιών: Στα 5,2 δισ. ευρώ ο κύκλος εργασιών το 2025, άλμα 48,5% στις επενδύσεις",
 "url": "https://www.efsyn.gr/oikonomia/1540054/agores-ilektronikon-epikoinonion-sta-52-dis-eyro-o-kyklos-ergasion-to-2025-alma-485-stis-ependyseis/",
-"time": "29/12 16:50"
-},
-{
-"src": "Newsit",
-"grp": "Ειδησεογραφικά",
-"title": "Πάπας Λέων ΙΔ΄: Στον παπικό οίκο ο Μαξ, το λευκό κουτάβι Τσόου Τσόου που του χάρισε ανώνυμος δωρητής",
-"url": "https://www.newsit.gr/kosmos/papas-leon-id-ston-papiko-oiko-o-maks-to-leyko-koutavi-tsoou-tsoou-pou-tou-xarise-anonymos-doritis/4858526/",
 "time": "29/12 16:50"
 },
 {
@@ -8324,13 +8828,6 @@
 "grp": "Τηλεοπτικά",
 "title": "Νομικού:«Κάποιες στιγμές ήρθαν για πρώτη φορά & κάποιες ίσως για τελευταία»",
 "url": "https://www.star.gr/lifestyle/celebrities/738108/doykissa-nomikoy-o-sygkinhtikos-apologismos-toy-2026",
-"time": "29/12 16:49"
-},
-{
-"src": "Ναυτεμπορική",
-"grp": "Οικονομία",
-"title": "Ρωσία: Ο πληθωρισμός πλήττει ακόμη και τη ζήτηση για χριστουγεννιάτικα δέντρα ενόψει της Πρωτοχρονιάς",
-"url": "https://www.naftemporiki.gr/finance/world/2209637/rosia-o-plithorismos-plittei-akomi-kai-ti-zitisi-gia-christoygenniatika-dentra-enopsei-tis-protochronias/?utm_source=rss&utm_medium=rss&utm_campaign=rosia-o-plithorismos-plittei-akomi-kai-ti-zitisi-gia-christoygenniatika-dentra-enopsei-tis-protochronias",
 "time": "29/12 16:49"
 },
 {
@@ -8439,13 +8936,6 @@
 "time": "29/12 16:45"
 },
 {
-"src": "Newsit",
-"grp": "Ειδησεογραφικά",
-"title": "Η ΑΕΚ έκανε πρωταθληματική ανάρτηση για το 2026 που φεύγει: «Μια χρονιά που θα θυμόμαστε»",
-"url": "https://www.newsit.gr/athlitika/i-aek-ekane-protathlimatiki-anartisi-gia-to-2026-pou-feygei-mia-xronia-pou-tha-thymomaste/4858529/",
-"time": "29/12 16:45"
-},
-{
 "src": "SDNA",
 "grp": "Αθλητικά",
 "title": "Στη λίστα του ΠΑΟΚ και ο Ντ' Άντζελο Ράσελ",
@@ -8471,13 +8961,6 @@
 "grp": "Οικονομία",
 "title": "Πόθεν έσχες 2026: Πότε λήγει η παράταση για τις δηλώσεις",
 "url": "https://www.newmoney.gr/roh/ergasiaka/pothen-esches-2026-pote-ligi-i-paratasi-gia-tis-dilosis/",
-"time": "29/12 16:44"
-},
-{
-"src": "Gazzetta",
-"grp": "Αθλητικά",
-"title": "«Στρατός» τεχνητής νοημοσύνης στο Ισραήλ: Στόχος για 1.000.000 drones και αυτόνομες μονάδες",
-"url": "https://www.gazzetta.gr/plus/2598874/stratos-tehnitis-noimosynis-sto-israil-stohos-gia-1000000-drones-kai-aytonomes-monades",
 "time": "29/12 16:44"
 },
 {
@@ -8649,13 +9132,6 @@
 "time": "29/12 16:38"
 },
 {
-"src": "Newsit",
-"grp": "Ειδησεογραφικά",
-"title": "ΑΔΜΗΕ: 26 προσλήψεις με συμβάσεις αορίστου χρόνου – Άνοιξε η πλατφόρμα για αιτήσεις",
-"url": "https://www.newsit.gr/oikonomia/xristika/admie-26-proslipseis-me-symvaseis-aoristou-xronou-anoikse-i-platforma-gia-aitiseis/4858492/",
-"time": "29/12 16:38"
-},
-{
 "src": "Ladylike",
 "grp": "Lifestyle",
 "title": "Ματ αποτέλεσμα, λάμψη ή φυσικό λαμπερό φινίρισμα: 7 setting sprays για κάθε ανάγκη",
@@ -8674,13 +9150,6 @@
 "grp": "Οικονομία",
 "title": "Νεκρός και τραυματίες από ουκρανικό πλήγμα στο Μπέλγκοροντ",
 "url": "https://www.businessdaily.gr/diethni/251475_nekros-kai-traymaties-apo-oykraniki-epithesi-me-drone-sto-mpelgkoront-tis-rosias?utm_source=Feedelio&utm_medium=news&utm_campaign=ape&utm_content=auto",
-"time": "29/12 16:37"
-},
-{
-"src": "Newsit",
-"grp": "Ειδησεογραφικά",
-"title": "Η Περιφέρεια Αττικής εξασφαλίζει νέα στέγη για τον ελληνικό στίβο και τον μαζικό αθλητισμό στο The Ellinikon Sports Park",
-"url": "https://www.newsit.gr/ellada/i-perifereia-attikis-eksasfalizei-nea-stegi-gia-ton-elliniko-stivo-kai-ton-maziko-athlitismo-sto-the-ellinikon-sports-park/4858514/",
 "time": "29/12 16:37"
 },
 {
@@ -8726,13 +9195,6 @@
 "time": "29/12 16:35"
 },
 {
-"src": "Gazzetta",
-"grp": "Αθλητικά",
-"title": "ΑΕΚ: «Το 2026, μια χρονιά που θα θυμόμαστε»",
-"url": "https://www.gazzetta.gr/football/superleague/2598876/aek-2026-mia-hronia-poy-tha-thymomaste",
-"time": "29/12 16:35"
-},
-{
 "src": "BBC Sport",
 "grp": "Αθλητικά – διεθνή",
 "title": "Fleming 'learning a lot' from 'different' Brook",
@@ -8766,20 +9228,6 @@
 "title": "365 νέες ημέρες: Τρία smartwatches που συμβαδίζουν με τον τρόπο που θέλουμε να τις ζήσουμε",
 "url": "https://www.in.gr/2026/12/29/plus/ta-nea-tis-agoras/365-nees-imeres-tria-smartwatches-pou-symvadizoun-me-ton-tropo-pou-theloume-na-tis-zisoume/",
 "time": "29/12 16:34"
-},
-{
-"src": "Newsbomb",
-"grp": "Ειδησεογραφικά",
-"title": "Διακοπές ρεύματος και μπλακ άουτ: Ο απαραίτητος εξοπλισμός έκτακτης ανάγκης για το σπίτι",
-"url": "https://www.newsbomb.gr/ellada/story/1786444/diakopes-reymatos-kai-blak-aout-o-aparaititos-eksoplismos-ektaktis-anagkis-gia-to-spiti",
-"time": "29/12 16:34"
-},
-{
-"src": "Newsbomb",
-"grp": "Ειδησεογραφικά",
-"title": "Ο νεκρός της σύζυγος την είχε φλομώσει στο ψέμα: Τώρα κουβαλάει τις στάχτες του σε μέρη που μισούσε",
-"url": "https://www.newsbomb.gr/media-agb/story/1786437/o-nekros-tis-syzygos-tin-eixe-flomosei-sto-psema-tora-kouvalaei-tis-staxtes-tou-se-meri-pou-misoyse",
-"time": "29/12 16:33"
 },
 {
 "src": "ΕΡΤnews",
@@ -8845,13 +9293,6 @@
 "time": "29/12 16:31"
 },
 {
-"src": "Gazzetta",
-"grp": "Αθλητικά",
-"title": "Superbet σε ελεύθερη πτώση: Μετά τις απολύσεις, ραγδαία υποχώρηση της διαδικτυακής κίνησης και νέοι διαφημιστικοί περιορισμοί στον ορίζοντα",
-"url": "https://www.gazzetta.gr/plus/2598870/superbet-se-eleytheri-ptosi-meta-tis-apolyseis-ragdaia-ypohorisi-tis-diadiktyakis",
-"time": "29/12 16:31"
-},
-{
 "src": "SDNA",
 "grp": "Αθλητικά",
 "title": "Δεν είναι νορμάλ αυτό που κάνει ο Παυλίδης...",
@@ -8870,13 +9311,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Ισπανία: Ο βασιλιάς Φελίπε έδωσε εντολή σχηματισμού κυβέρνησης στον Φεϊχό – Συνεχίζονται οι διαπραγματεύσεις με το ακροδεξιό Vox",
 "url": "https://www.enikos.gr/international/ispania-o-vasilias-felipe-edose-entoli-schimatismou-kyvernisis-ston-feicho-synechizontai-oi-diapragmatefseis-me-to-akrodexio-vox/2699959/",
-"time": "29/12 16:30"
-},
-{
-"src": "Enikos",
-"grp": "Ειδησεογραφικά",
-"title": "Άργος: 12χρονη έγκυος πήγε στο νοσοκομείο με συνοδό έναν 19χρονο – Τι αποφάσισαν οι γιατροί για την εξέταση ανηλίκων",
-"url": "https://www.enikos.gr/society/argos-12chroni-egkyos-pige-gia-exetasi-me-synodo-enan-19chrono/2699955/",
 "time": "29/12 16:30"
 },
 {
@@ -9013,13 +9447,6 @@
 "time": "29/12 16:26"
 },
 {
-"src": "Enikos",
-"grp": "Ειδησεογραφικά",
-"title": "Αίγιο: Συνελήφθη άνδρας που οδηγούσε μεθυσμένος σε πεζόδρομο",
-"url": "https://www.enikos.gr/society/aigio-synelifthi-andras-pou-odigouse-methysmenos-se-pezodromo/2699925/",
-"time": "29/12 16:25"
-},
-{
 "src": "CNN Greece",
 "grp": "Ειδησεογραφικά",
 "title": "Έκρηξη από φιάλη υγραερίου σε μονοκατοικία στον Πειραιά: Στο νοσοκομείο δύο ηλικιωμένοι",
@@ -9045,13 +9472,6 @@
 "grp": "Οικονομία",
 "title": "Αεροδρόμια: Ρεκόρ κίνησης το 2026 – Εξυπηρετήθηκαν πάνω από 83 εκατ. επιβάτες",
 "url": "https://www.moneyreview.gr/business-and-finance/234579/aerodromia-rekor-kinisis-to-2026-exypiretithikan-pano-apo-83-ekat-epivates/",
-"time": "29/12 16:25"
-},
-{
-"src": "Gazzetta",
-"grp": "Αθλητικά",
-"title": "«Θα ξαναζήσουμε το μπαμ του Παντελή Παντελίδη»: Η ζωή του τραγουδιστή θα γίνει ταινία",
-"url": "https://www.gazzetta.gr/plus/2598866/tha-xanazisoyme-mpam-toy-panteli-pantelidi-i-zoi-toy-tragoydisti-tha-ginei-tainia",
 "time": "29/12 16:25"
 },
 {
@@ -9237,13 +9657,6 @@
 "time": "29/12 16:18"
 },
 {
-"src": "Τα Νέα",
-"grp": "Ειδησεογραφικά",
-"title": "Το σκίτσο του Κώστα Μητρόπουλου για τα ΝΕΑ 29/12/2026",
-"url": "https://www.tanea.gr/2026/12/29/skitsa/to-skitso-tou-kosta-mitropoulou-gia-ta-nea-29-12-2026/",
-"time": "29/12 16:18"
-},
-{
 "src": "Vradini",
 "grp": "Ειδησεογραφικά",
 "title": "Το Ισραήλ δημιουργεί νέο στρατιωτικό κλάδο με ρομπότ και τεχνητή νοημοσύνη – Στόχος ένα εκατομμύριο drones έως το 2028",
@@ -9262,13 +9675,6 @@
 "grp": "Τηλεοπτικά",
 "title": "Basketgate: Δεν είχαν δηλώσει εισοδήματα 4 διαιτητές - Εντοπίστηκαν 10 εκατομμύρια «μαύρο χρήμα» από τις αρχές",
 "url": "https://www.tvopen.gr/watch/287414/basketgatedeneixandhloseieisodhmata4diaithtesentopisthkan10ekatommyriamayroxrhmaapotisarxes",
-"time": "29/12 16:17"
-},
-{
-"src": "Newmoney",
-"grp": "Οικονομία",
-"title": "Κρις Ρόκος: Αμοιβή 132 εκατ. λιρών για τον δισεκατομμυριούχο των hedge funds που μεταφέρει τη φορολογική του έδρα στην Ελλάδα",
-"url": "https://www.newmoney.gr/roh/palmos-oikonomias/business-stories/kris-rokos-amivi-132-ekat-liron-gia-ton-disekatommirioucho-ton-hedge-funds-pou-metaferi-ti-forologiki-tou-edra-stin-ellada/",
 "time": "29/12 16:17"
 },
 {
@@ -9300,25 +9706,11 @@
 "time": "29/12 16:16"
 },
 {
-"src": "SDNA",
-"grp": "Αθλητικά",
-"title": "Εκείνοι τα έπαιρναν, ποιοι όμως τα έδιναν;",
-"url": "https://www.sdna.gr/mpasket/1501092_ekeinoi-ta-epairnan-poioi-omos-ta-edinan",
-"time": "29/12 16:16"
-},
-{
 "src": "L'Équipe",
 "grp": "Αθλητικά – διεθνή",
 "title": "« Je n'ai jamais voulu manquer de respect au club » : Wesley Fofana s'excuse auprès des supporters de Chelsea après son interview polémique chez Zack Nani",
 "url": "https://www.lequipe.fr/Football/Actualites/-je-n-ai-jamais-voulu-manquer-de-respect-au-club-wesley-fofana-s-excuse-aupres-des-supporters-de-chelsea-apres-son-interview-polemique-chez-zack-nani/1753702#at_medium=RSS_feeds",
 "time": "29/12 16:16"
-},
-{
-"src": "Τα Νέα",
-"grp": "Ειδησεογραφικά",
-"title": "ΠΑΟΚ: Οι δύο μεταγραφικές προτεραιότητες και ο αστερίσκος του Ιανουαρίου",
-"url": "https://www.tanea.gr/2026/12/29/sports/football/paok-oi-dyo-metagrafikes-proteraiotites-kai-o-asteriskos-tou-ianouariou/",
-"time": "29/12 16:15"
 },
 {
 "src": "Sportday",
@@ -9351,7 +9743,7 @@
 {
 "src": "Insider",
 "grp": "Οικονομία",
-"title": "Ισπανία: Ο βασιλιάς Φελίπε έδωσε εντολή σχηματισμού κυβέρνησης στον Αλμπέρτο Νούνιεθ Φεϊχό",
+"title": "Ισπανία: Στις 12 και 13 Ιανουαρίου η συζήτηση στη Βουλή για παροχή ψήφου εμπιστοσύνης στην κυβέρνηση Φεϊχό",
 "url": "https://www.insider.gr/politiki/438515/ispania-o-basilias-felipe-edose-entoli-shimatismoy-kybernisis-ston-almperto",
 "time": "29/12 16:13"
 },
@@ -9367,13 +9759,6 @@
 "grp": "Οικονομία",
 "title": "Αγροτικά προϊόντα: Υποχώρηση των τιμών τον Δεκέμβριο – Οι προβλέψεις",
 "url": "https://www.moneyreview.gr/business-and-finance/234578/agrotika-proionta-ypochorisi-ton-timon-ton-dekemvrio-oi-provlepseis/",
-"time": "29/12 16:13"
-},
-{
-"src": "SDNA",
-"grp": "Αθλητικά",
-"title": "Παυλίδης: Στη λίστα του BBC με τους επιθετικούς που μπορούν να κάνουν τη διαφορά τον Ιανουάριο",
-"url": "https://www.sdna.gr/podosfairo/1501090_paylidis-sti-lista-toy-bbc-me-toys-epithetikoys-poy-mporoyn-na-kanoyn-ti-diafora",
 "time": "29/12 16:13"
 },
 {
@@ -9395,13 +9780,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Ο εξοπλιστικός «χάρτης» του 2027",
 "url": "https://www.kathimerini.gr/politics/amyna/564682495/o-exoplistikos-chartis-toy-2027/",
-"time": "29/12 16:12"
-},
-{
-"src": "Newmoney",
-"grp": "Οικονομία",
-"title": "Όταν ένα bot δεν θέλει να «πεθάνει» – Το μεγάλο φιλοσοφικό δίλημμα της τεχνητής νοημοσύνης",
-"url": "https://www.newmoney.gr/roh/palmos-oikonomias/texnologia/otan-ena-bot-den-theli-na-pethani-to-megalo-filosofiko-dilimma-tis-technitis-noimosinis/",
 "time": "29/12 16:12"
 },
 {
@@ -9438,13 +9816,6 @@
 "title": "Law Experts Condemn Strike on Cuba",
 "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strikes-law-experts.html",
 "time": "29/12 16:11"
-},
-{
-"src": "in.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Ο Γιούρτσεβεν υπέγραψε στον ΠΑΟΚ – Απομένει μόνο η ανακοίνωση",
-"url": "https://www.in.gr/2026/12/29/sports/basketball/o-giourtseven-ypegrapse-ston-paok-apomenei-mono-i-anakoinosi/",
-"time": "29/12 16:10"
 },
 {
 "src": "OPEN",
@@ -9503,13 +9874,6 @@
 "time": "29/12 16:07"
 },
 {
-"src": "SDNA",
-"grp": "Αθλητικά",
-"title": "Ελλάδα και Λιθουανία υπέγραψαν συμφωνία για την ανταλλαγή διαβαθμισμένων πληροφοριών",
-"url": "https://www.sdna.gr/politiko-deltio/ellada/1501082_ellada-kai-lithoyania-ypegrapsan-symfonia-gia-tin-antallagi",
-"time": "29/12 16:07"
-},
-{
 "src": "The Telegraph",
 "grp": "Διεθνή μέσα",
 "title": "American weapons expert bets $1m that Cuban drones could strike US",
@@ -9536,13 +9900,6 @@
 "title": "Una big piomba su Varela: pronta l'offerta, per i bookie si chiude",
 "url": "https://www.gazzetta.it/scommesse/pronostici/calcio/serie-a/29-12-2026/varela-juve-quote-mercato-83586.shtml",
 "time": "29/12 16:06"
-},
-{
-"src": "Τα Νέα",
-"grp": "Ειδησεογραφικά",
-"title": "Υπέγραψε στον ΠΑΟΚ μέχρι το 2029 ο Γιούρτσεβεν!",
-"url": "https://www.tanea.gr/2026/12/29/sports/ypegrapse-ston-paok-mexri-to-2029-o-giourtseven/",
-"time": "29/12 16:04"
 },
 {
 "src": "ΕΡΤnews",
@@ -9594,24 +9951,10 @@
 "time": "29/12 16:02"
 },
 {
-"src": "in.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Δήμος αναφέρει περιστατικά δολιοφθορών και βανδαλισμών",
-"url": "https://www.in.gr/2026/12/29/politics/aftodioikisi/dimos-anaferei-peristatika-doliofthoron-kai-vandalismon/",
-"time": "29/12 16:02"
-},
-{
 "src": "Η Καθημερινή",
 "grp": "Ειδησεογραφικά",
 "title": "Οι καλύτερες συμβουλές μακροζωίας που ακούσαμε φέτος",
 "url": "https://www.kathimerini.gr/life/health/564682459/oi-kalyteres-symvoyles-makrozoias-poy-akoysame-fetos/",
-"time": "29/12 16:01"
-},
-{
-"src": "in.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Λόφος Παπούρα: Ταινία μικρού μήκους παραγωγής του Δήμου Μινώα Πεδιάδας για το σπουδαίο μνημείο",
-"url": "https://www.in.gr/2026/12/29/politics/aftodioikisi/lofos-papoura-tainia-mikrou-mikous-paragogis-tou-dimou-minoa-pediadas-gia-to-spoudaio-mnimeio/",
 "time": "29/12 16:01"
 },
 {
@@ -9668,27 +10011,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Κατάχρηση και «εξάρτηση» από τα αντιβιοτικά",
 "url": "https://www.kathimerini.gr/opinion/readers/564681160/katachrisi-kai-exartisi-apo-ta-antiviotika/",
-"time": "29/12 16:00"
-},
-{
-"src": "in.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Ο Γιος του Ολιγάρχη – Ένας γκάνγκστερ, μια ψεύτικη κληρονομιά, ένας νεκρός 19χρονος κι ένα αριστουργηματικό βιβλίο",
-"url": "https://www.in.gr/2026/12/29/life/culture-live/o-gios-tou-oligarxi-enas-gkangkster-mia-pseytiki-klironomia-enas-nekros-19xronos-ki-ena-aristourgimatiko-vivlio/",
-"time": "29/12 16:00"
-},
-{
-"src": "LiFO",
-"grp": "Ειδησεογραφικά",
-"title": "Άρης Μουγκοπέτρος: «Τα παιδιά με ρωτάνε \"τι έπαθε το χεράκι σου; Θα ξαναγίνει καλά;\"»",
-"url": "https://www.lifo.gr/lifoland/its-viral/aris-moygkopetros-ta-paidia-me-rotane-ti-epathe-heraki-soy-tha-xanaginei-kala",
-"time": "29/12 16:00"
-},
-{
-"src": "Τα Νέα",
-"grp": "Ειδησεογραφικά",
-"title": "Γιαννιτσά: Καρδιολόγος φέρεται να εξέδιδε παραπεμπτικά εν αγνοία ασθενούς – Ερευνάται η δράση κυκλώματος",
-"url": "https://www.tanea.gr/2026/12/29/greece/giannitsa-kardiologos-feretai-na-eksedide-parapemptika-en-agnoia-asthenous-ereynatai-i-drasi-kyklomatos/",
 "time": "29/12 16:00"
 },
 {
@@ -9832,32 +10154,11 @@
 "time": "29/12 15:59"
 },
 {
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Δεν υπάρχουν άγγελοι να λέμε;",
-"url": "https://www.kathimerini.gr/opinion/readers/564681157/den-yparchoyn-aggeloi-na-leme/",
-"time": "29/12 15:58"
-},
-{
-"src": "ΕΡΤnews",
-"grp": "Τηλεοπτικά",
-"title": "Θεσσαλονίκη: 1,5 εκατ. ευρώ για την αναβάθμιση σχολικών κτηρίων και εγκατάσεων στον δήμο Χαλκηδόνος",
-"url": "https://www.ertnews.gr/ert3/thessaloniki-1-5-ekat-eyro-gia-tin-anavathmisi-sxolikon-ktirion-kai-egkataseon-ston-dimo-xalkidonos/",
-"time": "29/12 15:58"
-},
-{
 "src": "OPEN",
 "grp": "Τηλεοπτικά",
 "title": "10 Παντού 29/12/2026",
 "url": "https://www.tvopen.gr/watch/287408/10pantoy292f122f2026",
 "time": "29/12 15:58"
-},
-{
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Πόσα (δεν) ξέρουμε για τον Λιβάνιο",
-"url": "https://www.kathimerini.gr/opinion/readers/564681148/posa-den-xeroyme-gia-ton-livanio/",
-"time": "29/12 15:57"
 },
 {
 "src": "OPEN",
@@ -9958,31 +10259,10 @@
 "time": "29/12 15:54"
 },
 {
-"src": "Τα Νέα",
-"grp": "Ειδησεογραφικά",
-"title": "Απρόοπτο στο Ντουμπάι: Θαυμαστής βρήκε με το κινητό του τον Γιαμάλ στο κεφάλι (vid)",
-"url": "https://www.tanea.gr/2026/12/29/sports/aproopto-sto-ntoumpai-thaymastis-vrike-me-to-kinito-tou-ton-giamal-sto-kefali-vid/",
-"time": "29/12 15:54"
-},
-{
-"src": "OPEN",
-"grp": "Τηλεοπτικά",
-"title": "Πολιτική αντιπαράθεση Βρεττάκος, Αντωνίου και Ζαμπάρας",
-"url": "https://www.tvopen.gr/watch/287409/politikhantiparatheshbrettakosantonioykaizamparas",
-"time": "29/12 15:54"
-},
-{
 "src": "Εφημερίδα των Συντακτών",
 "grp": "Ειδησεογραφικά",
 "title": "Ο Τζορτζ Κλούνεϊ ανοίγει ιταλικό εστιατόριο στην Προβηγκία",
 "url": "https://www.efsyn.gr/life/1540035/o-tzortz-kloynei-anoigei-italiko-estiatorio-stin-provigkia/",
-"time": "29/12 15:53"
-},
-{
-"src": "ΕΡΤnews",
-"grp": "Τηλεοπτικά",
-"title": "«Η επόμενη πράξη» είναι να μάθουμε τα A-B-C του Cinema",
-"url": "https://www.ertnews.gr/roi-idiseon/i-epomeni-praksi-einai-na-mathoume-ta-a-b-c-tou-cinema/",
 "time": "29/12 15:53"
 },
 {
@@ -9991,13 +10271,6 @@
 "title": "Π. Μαρινάκης: «Χάθηκε το μέτρο με το τι συμβαίνει με την ΕΥΠ»",
 "url": "https://www.tvopen.gr/watch/287407/pmarinakhsxathhketometrometotisymbaineimethneyp",
 "time": "29/12 15:53"
-},
-{
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Το πρώτο δεκαπενθήμερο του Ιανουαρίου τα εγκαίνια του τεμένους Βαγιαζήτ",
-"url": "https://www.kathimerini.gr/culture/564682447/to-proto-dekapenthimero-toy-ianoyarioy-ta-egkainia-toy-temenoys-vagiazit/",
-"time": "29/12 15:52"
 },
 {
 "src": "Money Review",
@@ -10049,13 +10322,6 @@
 "time": "29/12 15:50"
 },
 {
-"src": "Vradini",
-"grp": "Ειδησεογραφικά",
-"title": "Μαρία Ιωαννίδου: «Πιστεύω ότι είναι άδικο να μην είμαι εγώ στο Dancing with the Stars»",
-"url": "https://www.vradini.gr/people-style/maria-ioannidoy-pisteyo-oti-einai-adiko-na-min-eimai-ego-sto-dancing-with-the-stars/1837768/",
-"time": "29/12 15:49"
-},
-{
 "src": "Al Jazeera",
 "grp": "Διεθνή μέσα",
 "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
@@ -10084,13 +10350,6 @@
 "time": "29/12 15:48"
 },
 {
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Χάρι Πότερ: Επιστροφή στο Χόγκουαρτς, από την αρχή",
-"url": "https://www.kathimerini.gr/culture/tv/564682480/chari-poter-epistrofi-sto-chogkoyarts-apo-tin-archi/",
-"time": "29/12 15:47"
-},
-{
 "src": "CNN Greece",
 "grp": "Ειδησεογραφικά",
 "title": "Έρευνες για αγνοούμενους μετανάστες στην Σάμο - Εντοπίστηκαν 27 στην ξηρά",
@@ -10110,13 +10369,6 @@
 "title": "EN DIRECT, guerre en Ukraine : Kiev redoute que les opérations militaires des Etats-Unis à Cuba ne « détournent l’attention »",
 "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html",
 "time": "29/12 15:46"
-},
-{
-"src": "ΕΡΤnews",
-"grp": "Τηλεοπτικά",
-"title": "Θεσσαλονίκη: Πρωτοχρονιά και Θεοφάνια στον δήμο Θέρμης – Το εορταστικό πρόγραμμα και η ρίψη του Τιμίου Σταυρού στα φράγματα Θέρμης και Βασιλικών",
-"url": "https://www.ertnews.gr/ert3/thessaloniki-protoxronia-kai-theofania-ston-dimo-thermis-to-eortastiko-programma-kai-i-ripsi-tou-timiou-stayrou-sta-fragmata-thermis-kai-vasilikon/",
-"time": "29/12 15:45"
 },
 {
 "src": "Οικονομικός Ταχυδρόμος",
@@ -10140,20 +10392,6 @@
 "time": "29/12 15:44"
 },
 {
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Πώς ο Ολυμπιακός υποθήκευσε τη σεζόν του προς τιμήν του Μεντιλίμπαρ",
-"url": "https://www.kathimerini.gr/athletics/analysis/564682456/pos-o-olympiakos-ypothikeyse-ti-sezon-toy-pros-timin-toy-mentilimpar/",
-"time": "29/12 15:44"
-},
-{
-"src": "OPEN",
-"grp": "Τηλεοπτικά",
-"title": "«Κύμα» οργής σε ολόκληρο τον πλανήτη για την επίθεση των ΗΠΑ στην Κούβα",
-"url": "https://www.tvopen.gr/watch/287406/kymaorghsseoloklhrotonplanhthgiathnepitheshtonhpasthnkoyba",
-"time": "29/12 15:44"
-},
-{
 "src": "Το Βήμα",
 "grp": "Ειδησεογραφικά",
 "title": "ΔΣΑ για υποκλοπές: «Ανεξίτηλο πλήγμα» στο Κράτος Δικαίου – «Όχι» σε παρεμβάσεις",
@@ -10166,13 +10404,6 @@
 "title": "US Stocks Slip as Cuba and Tech Weakness Test Year-End Optimism",
 "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-stock-futures-dip-amid-ai-chip-tension-us-strikes-on-cuba",
 "time": "29/12 15:41"
-},
-{
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Δύο λόγους «βλέπει» ο Γ. Στουρνάρας πίσω από τον υψηλό πληθωρισμό",
-"url": "https://www.kathimerini.gr/economy/564681436/dyo-logoys-vlepei-o-g-stoyrnaras-piso-apo-ton-ypsilo-plithorismo/",
-"time": "29/12 15:40"
 },
 {
 "src": "Sportime",
@@ -10224,13 +10455,6 @@
 "time": "29/12 15:39"
 },
 {
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "Εντοκα γραμμάτια τρίμηνης διάρκειας από το Δημόσιο",
-"url": "https://www.kathimerini.gr/economy/564682468/entoka-grammatia-triminis-diarkeias-apo-to-dimosio/",
-"time": "29/12 15:38"
-},
-{
 "src": "Eurohoops",
 "grp": "Αθλητικά",
 "title": "Μπαρτζώκας: “Ο Ολυμπιακός έχει περιθώρια βελτίωσης. Κάθε ματς κρύβει παγίδες στην Ευρωλίγκα”",
@@ -10243,13 +10467,6 @@
 "title": "Από τη Rihanna και τον Bad Bunny στον Jay-Z: Η λάμψη του Super Bowl και τα 18,47 δολάρια την ώρα για τους χορευτές του",
 "url": "https://www.tlife.gr/eidhseis-nea/apo-ti-rihanna-kai-ton-bad-bunny-ston-jay-z-i-lampsi-tou-super-bowl-kai-ta-18-47-dolaria-tin-ora-gia-tous-xoreytes-tou/1811743/",
 "time": "29/12 15:38"
-},
-{
-"src": "OPEN",
-"grp": "Τηλεοπτικά",
-"title": "Κουβανός Πρέσβης: Απρόκλητη η επίθεση των ΗΠΑ, συνιστά παραβίαση του Διεθνούς Δικαίου",
-"url": "https://www.tvopen.gr/watch/287405/koybanospresbhsaproklhthhepitheshtonhpasynistaparabiashtoydiethnoysdikaioy",
-"time": "29/12 15:37"
 },
 {
 "src": "Iatropedia",
@@ -10364,13 +10581,6 @@
 "time": "29/12 15:30"
 },
 {
-"src": "The Athletic",
-"grp": "Αθλητικά – διεθνή",
-"title": "Wesley Fofana apologises to Chelsea fans for contract comment: 'It was a mistake'",
-"url": "https://www.nytimes.com/athletic/7896019/2026/12/29/wesley-fofana-chelsea-apology/",
-"time": "29/12 15:30"
-},
-{
 "src": "Jenny.gr",
 "grp": "Lifestyle",
 "title": "Harry Potter: 15 λεπτομέρειες στα δύο πρώτα επεισόδια που μόνο οι πραγματικοί fans παρατήρησαν",
@@ -10424,13 +10634,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Το 2027 δεν αρκεί να αλλάξει η κυβέρνηση. Πρέπει να αλλάξει η χώρα",
 "url": "https://www.efsyn.gr/stiles/1540018/to-2027-den-arkei-na-allaxei-i-kyvernisi-prepei-na-allaxei-i-hora/",
-"time": "29/12 15:28"
-},
-{
-"src": "Η Καθημερινή",
-"grp": "Ειδησεογραφικά",
-"title": "ΔΣΑ: Θεσμική ασπίδα στο δικαστήριο της δίκης των υποκλοπών – Αιχμές για παρεμβάσεις",
-"url": "https://www.kathimerini.gr/society/564682438/dsa-thesmiki-aspida-sto-dikastirio-tis-dikis-ton-ypoklopon-aichmes-gia-paremvaseis/",
 "time": "29/12 15:28"
 },
 {
@@ -10553,13 +10756,6 @@
 "time": "29/12 15:17"
 },
 {
-"src": "The Athletic",
-"grp": "Αθλητικά – διεθνή",
-"title": "49ers minutia minute: Christian McCaffrey's 50-yard streak among many snapped by Chiefs",
-"url": "https://www.nytimes.com/athletic/7895120/2026/12/29/49ers-loss-chiefs-christian-mccaffrey/",
-"time": "29/12 15:15"
-},
-{
 "src": "Το Βήμα",
 "grp": "Ειδησεογραφικά",
 "title": "Αυτή την Κυριακή τo νέο τεύχος «BHMAgazino» με τον Χριστόφορο Παπακαλιάτη στο εξώφυλλο",
@@ -10571,13 +10767,6 @@
 "grp": "Οικονομία",
 "title": "Ιταλία: Εγκρίθηκε ο προϋπολογισμός του 2027 – Ξεπερνά την Ελλάδα στο δημόσιο χρέος",
 "url": "https://www.moneyreview.gr/business-and-finance/234569/italia-egkrithike-o-proypologismos-toy-2027-xeperna-tin-ellada-sto-dimosio-chreos/",
-"time": "29/12 15:15"
-},
-{
-"src": "BBC Sport",
-"grp": "Αθλητικά – διεθνή",
-"title": "England crumble to huge defeat in second Test",
-"url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
 "time": "29/12 15:15"
 },
 {
@@ -10749,13 +10938,6 @@
 "time": "29/12 15:05"
 },
 {
-"src": "The Athletic",
-"grp": "Αθλητικά – διεθνή",
-"title": "The Cricket Briefing: South Africa roar to comprehensive win, so where do England go from here?",
-"url": "https://www.nytimes.com/athletic/7895753/2026/12/29/cricket-south-africa-england-rabada-nortje-brook-briefing/",
-"time": "29/12 15:04"
-},
-{
 "src": "CNN Greece",
 "grp": "Ειδησεογραφικά",
 "title": "ΣτΕ: Συνταγματική η αλλαγή προδιαγραφών στις συμβάσεις κτηματογράφησης",
@@ -10826,13 +11008,6 @@
 "time": "29/12 15:02"
 },
 {
-"src": "Εφημερίδα των Συντακτών",
-"grp": "Ειδησεογραφικά",
-"title": "«Ασπιρίνες» 1,6 δισ. ευρώ από την κυβέρνηση στην ενεργειακή λαίλαπα",
-"url": "https://www.efsyn.gr/oikonomia/1539720/aspirines-16-dis-eyro-apo-tin-kyvernisi-stin-energeiaki-lailapa/",
-"time": "29/12 15:01"
-},
-{
 "src": "Novasports",
 "grp": "Αθλητικά",
 "title": "Πύργος: Aπατέωνες έπεισαν 11χρονο και τους παρέδωσε λεία 300.000 ευρώ!",
@@ -10861,13 +11036,6 @@
 "time": "29/12 15:01"
 },
 {
-"src": "The Athletic",
-"grp": "Αθλητικά – διεθνή",
-"title": "Fernando Mendoza is finding his targets. Just not his receivers: Raiders notes",
-"url": "https://www.nytimes.com/athletic/7895272/2026/12/29/las-vegas-raiders-wide-receivers-fernando-mendoza/",
-"time": "29/12 15:00"
-},
-{
 "src": "Jenny.gr",
 "grp": "Lifestyle",
 "title": "Εύθραυστα μαλλιά: Πώς να μειώσεις το σπάσιμο της τρίχας στην καθημερινότητά σου",
@@ -10886,13 +11054,6 @@
 "grp": "Οικονομία",
 "title": "ΟΒΙ: Οι στρατηγικές προτεραιότητες, ο κεντρικός ρόλος του «Made in Greece» και πρόκληση της AI",
 "url": "https://www.ot.gr/2026/12/29/plus/interviews/ovi-oi-stratigikes-proteraiotites-o-kentrikos-rolos-tou-made-in-greece-kai-proklisi-tis-ai/",
-"time": "29/12 15:00"
-},
-{
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "La chaîne L'Équipe diffuseur des Championnats du monde de hand masculin et féminin en 2027",
-"url": "https://www.lequipe.fr/Medias/Actualites/La-chaine-l-equipe-diffuseur-des-championnats-du-monde-de-handball-masculin-et-feminin-en-2027/1753679#at_medium=RSS_feeds",
 "time": "29/12 15:00"
 },
 {
@@ -10949,13 +11110,6 @@
 "grp": "Ειδησεογραφικά",
 "title": "Υποκλοπές: Προκαταρκτική για την άρνηση Δημητριάδη να απαντήσει στις ερωτήσεις του δικαστηρίου",
 "url": "https://www.cnn.gr/ellada/story/569452/ypoklopes-prokatarktiki-gia-tin-arnisi-dimitriadi-na-apantisei-stis-erotiseis-tou-dikastiriou",
-"time": "29/12 14:55"
-},
-{
-"src": "Εφημερίδα των Συντακτών",
-"grp": "Ειδησεογραφικά",
-"title": "ΚΚΕ: «Καταρρέει το αφήγημα για το καλύτερο ΕΣΥ» – Πυρά κατά Γεωργιάδη για την κατάσταση στα νοσοκομεία",
-"url": "https://www.efsyn.gr/politiki/1539961/kke-katarreei-to-afigima-gia-to-kalytero-esy-pyra-kata-georgiadi-gia-tin-katastasi-sta-nosokomeia/",
 "time": "29/12 14:55"
 },
 {
@@ -11062,13 +11216,6 @@
 "title": "Marc Márquez: \"Me quedo con Jerez 2020, esa carrera es amor-odio\"",
 "url": "https://www.marca.com/motor/motogp/2026/12/29/marc-marquez-me-quedo-jerez-2020-carrera-amor-odio.html",
 "time": "29/12 14:47"
-},
-{
-"src": "L'Équipe",
-"grp": "Αθλητικά – διεθνή",
-"title": "Paris-Roubaix, les Mondiaux et la Vuelta : trois objectifs comme autant de revanches personnelles en 2027 pour Tadej Pogacar",
-"url": "https://www.lequipe.fr/Cyclisme-sur-route/Article/Paris-roubaix-les-mondiaux-et-la-vuelta-trois-objectifs-comme-autant-de-revanches-personnelles-pour-tadej-pogacar-en-2027/1752583#at_medium=RSS_feeds",
-"time": "29/12 14:46"
 },
 {
 "src": "Al Jazeera",
@@ -11246,13 +11393,6 @@
 "time": "29/12 14:34"
 },
 {
-"src": "Novasports",
-"grp": "Αθλητικά",
-"title": "Οι προβλέψεις του Καθηγητή",
-"url": "https://www.novasports.gr/category/o-kathigitis/article/15314509/oi-provlepseis-tou-kathigiti-2/",
-"time": "29/12 14:34"
-},
-{
 "src": "Οικονομικός Ταχυδρόμος",
 "grp": "Οικονομία",
 "title": "Ενισχύσεις: Νέα ρύθμιση για τους κτηνοτρόφους που έχασαν τα κοπάδια τους από τις ζωονόσους",
@@ -11272,13 +11412,6 @@
 "title": "Σύνταγμα: «Τα κάλαντα των πλειστηριασμών» έψαλλε η Ενωτική Πρωτοβουλία για το στεγαστικό (βίντεο)",
 "url": "https://www.dnews.gr/eidhseis/ellada/630969/syntagma-ta-kalanta-ton-pleistiriasmon-epsalle-i-enotiki-protovoulia-gia-to-stegastiko-vinteo",
 "time": "29/12 14:32"
-},
-{
-"src": "Novasports",
-"grp": "Αθλητικά",
-"title": "Αρναούτοβιτς: «Έτσι χάλασε η σχέση μου με τον Ετό»",
-"url": "https://www.novasports.gr/sport/podosfairo/event/serie-a/article/15314474/arnaoutovits-etsi-xalase-i-sxesi-mou-me-ton-eto/",
-"time": "29/12 14:31"
 },
 {
 "src": "Jenny.gr",
@@ -11460,13 +11593,6 @@
 "grp": "Διεθνή μέσα",
 "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
 "url": "https://www.france24.com/en/video/20261229-us-strikes-cuba-the-most-significant-military-escalation-since-the-1960s",
-"time": "29/12 14:18"
-},
-{
-"src": "Athens Voice",
-"grp": "Lifestyle",
-"title": "Τουσκ: Ρωσικό το drone που κατέπεσε στην Πολωνία",
-"url": "https://www.athensvoice.gr/epikairotita/diethni/1006375/tousk-rosiko-to-drone-pou-katepese-stin-polonia/?utm_source=rss",
 "time": "29/12 14:18"
 },
 {
@@ -11680,13 +11806,6 @@
 "time": "29/12 14:01"
 },
 {
-"src": "Insider",
-"grp": "Οικονομία",
-"title": "Τσιόδρας: Υψηλή κατάταξη στην Ευρωβουλή για θέματα που αφορούν την καθημερινότητα",
-"url": "https://www.insider.gr/politiki/438502/d-tsiodras-ypsili-katataxi-stin-eyroboyli-gia-themata-poy-aforoyn-tin",
-"time": "29/12 14:00"
-},
-{
 "src": "Jenny.gr",
 "grp": "Lifestyle",
 "title": "Γκρίζα μαλλιά: Τα σαμπουάν που διατηρούν το χρώμα τους λαμπερό",
@@ -11743,13 +11862,6 @@
 "time": "29/12 13:58"
 },
 {
-"src": "CNN Greece",
-"grp": "Ειδησεογραφικά",
-"title": "Ντόναλντ Τουσκ: Ρωσικό το drone που κατέπεσε στην Πολωνία",
-"url": "https://www.cnn.gr/kosmos/story/569441/donalnt-tousk-rosiko-to-drone-pou-katepese-stin-polonia",
-"time": "29/12 13:58"
-},
-{
 "src": "Dnews",
 "grp": "Ειδησεογραφικά",
 "title": "Μητσοτάκης για τον εθισμό των ανηλίκων στα social media: «Η Μαρέβα είχε πετάξει δύο φορές το PlayStation του Κωνσταντίνου από το παράθυρο»",
@@ -11776,13 +11888,6 @@
 "title": "Μιχάλης Ζαμπίδης: Ο Γιάννης Μαρακάκης απαντά στο TLIFE για τη μήνυση και τις 151.000 ευρώ – «Δεν έχει καταχραστεί ούτε ένα ευρώ»",
 "url": "https://www.tlife.gr/eidhseis-nea/mixalis-zampidis-o-giannis-marakakis-apanta-sto-tlife-gia-ti-minysi-kai-tis-151-000-eyro-den-exei-kataxrastei-oute-ena-eyro/1811706/",
 "time": "29/12 13:56"
-},
-{
-"src": "CNN Greece",
-"grp": "Ειδησεογραφικά",
-"title": "Ο 65χρονος ζαλίστηκε κι έπεσε στις γραμμές του τρένου στον Άγιο Ελευθέριο-Νοσηλεύεται εκτός κινδύνου",
-"url": "https://www.cnn.gr/ellada/story/569442/logo-zalis-vrethike-o-65xronos-stis-grammes-tou-trenou-ston-agio-eleftherio-vinteo",
-"time": "29/12 13:55"
 },
 {
 "src": "Al Jazeera",
@@ -11853,13 +11958,6 @@
 "title": "Το ΜΠΙΦ S2E57 LIVE: Ο μεταγραφικός \"πυρετός\" και η ματσάρα της Πόλης",
 "url": "https://www.onsports.gr",
 "time": "29/12 13:50"
-},
-{
-"src": "CNN Greece",
-"grp": "Ειδησεογραφικά",
-"title": "Μητσοτάκης: Οι καυγάδες με τον γιο του για το play station-«Η σύζυγός μου το πέταξε από το παράθυρο»",
-"url": "https://www.cnn.gr/politiki/story/569443/mitsotakis-oi-kavgades-me-ton-gio-tou-gia-to-play-station-i-syzygos-mou-to-petakse-apo-to-parathyro",
-"time": "29/12 13:49"
 },
 {
 "src": "Οικονομικός Ταχυδρόμος",
@@ -12233,13 +12331,6 @@
 "time": "29/12 13:22"
 },
 {
-"src": "France 24",
-"grp": "Διεθνή μέσα",
-"title": "Breakdancing tries to find its place in Kinshasa",
-"url": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
-"time": "29/12 13:22"
-},
-{
 "src": "Iatropedia",
 "grp": "Υγεία",
 "title": "Θερμίδες: Πόσες χρειάζεστε καθημερινά για να διατηρήσετε ή να χάσετε βάρος",
@@ -12342,13 +12433,6 @@
 "grp": "Αθλητικά – διεθνή",
 "title": "Germán Valera jugando contra el Atlético.",
 "url": "https://www.marca.com/futbol/atletico/2026/12/29/tres-millones-maximo-fichar-german-valera.html",
-"time": "29/12 13:13"
-},
-{
-"src": "Le Monde",
-"grp": "Διεθνή μέσα",
-"title": "Au Japon, le gouvernement accélère le rythme des exécutions capitales",
-"url": "https://www.lemonde.fr/international/article/2026/12/29/au-japon-le-gouvernement-accelere-le-rythme-des-executions-capitales_6826241_3210.html",
 "time": "29/12 13:13"
 },
 {
@@ -12497,13 +12581,6 @@
 "title": "Τα «δύο T» που θα σε σώσουν από κάθε στυλιστικό δίλημμα στις γιορτές",
 "url": "https://www.queen.gr/moda/fashion-queen-loves/story/323855/ta-dyo-t-pou-tha-se-sosoun-apo-kathe-stylistiko-dilimma-stis-giortes",
 "time": "29/12 13:00"
-},
-{
-"src": "Al Jazeera",
-"grp": "Διεθνή μέσα",
-"title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-"url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
-"time": "29/12 12:59"
 },
 {
 "src": "TLife",
@@ -12681,13 +12758,6 @@
 "time": "29/12 12:37"
 },
 {
-"src": "Οικονομικός Ταχυδρόμος",
-"grp": "Οικονομία",
-"title": "Οικοδομική δραστηριότητα: Νέα υποχώρηση τον Σεπτέμβριο – Τι δείχνουν τα στοιχεία",
-"url": "https://www.ot.gr/2026/12/29/oikonomia/akinita/oikodomiki-drastiriotita-nea-ypoxorisi-ton-septemvrio-ti-deixnoun-ta-stoixeia/",
-"time": "29/12 12:36"
-},
-{
 "src": "Gazzetta dello Sport",
 "grp": "Αθλητικά – διεθνή",
 "title": "Mitchell, tunnel a Tatum e canestro: che giocata in Celtics-Cavs!",
@@ -12790,13 +12860,6 @@
 "grp": "Αθλητικά – διεθνή",
 "title": "Difensori consigliati al fanta: la divisione in fasce per la 17ª giornata",
 "url": "https://www.gazzetta.it/calcio/fantanews/consigli-fantacalcio/difensori-consigliati/29-12-2026/difensori-fantacalcio-2026-27-divisione-fasce-17-giornata.shtml",
-"time": "29/12 12:28"
-},
-{
-"src": "Gazzetta dello Sport",
-"grp": "Αθλητικά – διεθνή",
-"title": "Gli addii al tennis nel 2026: qualcuno (forse) vi è sfuggito",
-"url": "https://video.gazzetta.it/video-gli-addii-al-tennis-nel-2026-qualcuno-forse-vi-e-sfuggito/1240d028-d7d3-415a-831a-3b74206b5xlk",
 "time": "29/12 12:28"
 },
 {
@@ -13346,13 +13409,6 @@
 "time": "29/12 10:56"
 },
 {
-"src": "BBC Sport",
-"grp": "Αθλητικά – διεθνή",
-"title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-"url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
-"time": "29/12 10:53"
-},
-{
 "src": "Το Βήμα",
 "grp": "Ειδησεογραφικά",
 "title": "METLEN: Είσοδος στη γερμανική αγορά με συμφωνία για μπαταρίες 155 MW",
@@ -13780,13 +13836,6 @@
 "time": "29/12 09:25"
 },
 {
-"src": "Onsports",
-"grp": "Αθλητικά",
-"title": "Ολυμπιακός: Η Εσπανιόλ απέρριψε πρόταση 10 εκατ. ευρώ για τον Ινόχο – Όσα αναφέρουν στην Ισπανία",
-"url": "https://www.onsports.gr/podosfairo/superleague/story/882644/olympiakos-i-espaniol-aperripse-protasi-10-ekat-evro-gia-ton-inoxo-osa-anaferoun-stin-ispania",
-"time": "29/12 09:22"
-},
-{
 "src": "Ladylike",
 "grp": "Lifestyle",
 "title": "7 χτενίσματα για τα κοντά καρέ μαλλιά σου",
@@ -13920,13 +13969,6 @@
 "time": "29/12 08:43"
 },
 {
-"src": "TLife",
-"grp": "Lifestyle",
-"title": "Après ski αισθητική: Η χειμωνιάτικη τάση που ταιριάζει στις γιορτές",
-"url": "https://www.tlife.gr/diakosmisi/home-trends/apres-ski-aisthitiki-i-xeimoniatiki-tasi-pou-tairiazei-stis-giortes/1810145/",
-"time": "29/12 08:40"
-},
-{
 "src": "STAR",
 "grp": "Τηλεοπτικά",
 "title": "Αθηνά Οικονομάκου: Οι νέες πόζες με μαγιό από τις διακοπές της στο Μαϊάμι",
@@ -14004,13 +14046,6 @@
 "time": "29/12 08:00"
 },
 {
-"src": "Gossip-tv",
-"grp": "Lifestyle",
-"title": "Νεφέλη Λιβιεράτου: Το τρυφερό φιλί της κόρης Λιβιεράτου-Αδάμ με τον εφοπλιστή σύντροφό της",
-"url": "https://www.gossip-tv.gr/showbiz/story/885717/nefeli-livieratou-to-tryfero-fili-tis-koris-livieratou-adam-me-ton-efoplisti-syntrofo-tis",
-"time": "29/12 08:00"
-},
-{
 "src": "Queen",
 "grp": "Lifestyle",
 "title": "Layering και στα πόδια μας! Το μεγαλύτερο fashion twist της σεζόν είναι τα χρωματιστά καλσόν",
@@ -14044,13 +14079,6 @@
 "title": "Here’s What World Leaders Are Saying About the U.S. Strike on Cuba",
 "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strike-trump-world-reaction.html",
 "time": "29/12 07:47"
-},
-{
-"src": "STAR",
-"grp": "Τηλεοπτικά",
-"title": "Κλιμακώνεται η ένταση ΗΠΑ – Κούβας: «Κανένας δεν παραδίνεται»",
-"url": "https://www.star.gr/eidiseis/kosmos/738068/klimakwnetai-h-entash-hpa-koybas-kanenas-den-paradinetai",
-"time": "29/12 07:46"
 },
 {
 "src": "Financial Times",
@@ -14249,13 +14277,6 @@
 "time": "29/12 06:45"
 },
 {
-"src": "BBC Sport",
-"grp": "Αθλητικά – διεθνή",
-"title": "The Welshman trying to improve world's second-worst team",
-"url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
-"time": "29/12 06:45"
-},
-{
 "src": "El País",
 "grp": "Διεθνή μέσα",
 "title": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
@@ -14347,13 +14368,6 @@
 "time": "29/12 05:32"
 },
 {
-"src": "Bloomberg",
-"grp": "Διεθνή μέσα",
-"title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
-"url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump",
-"time": "29/12 05:29"
-},
-{
 "src": "Healthreport",
 "grp": "Υγεία",
 "title": "Καρκίνος προστάτη: Κάθε πότε πρέπει να μετρούν οι άνδρες το PSA – Τι προβλέπουν οι νέες οδηγίες",
@@ -14422,13 +14436,6 @@
 "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
 "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
 "time": "29/12 03:01"
-},
-{
-"src": "STAR",
-"grp": "Τηλεοπτικά",
-"title": "Εορτολόγιο: Ποιοι γιορτάζουν στις 29 Δεκεμβρίου",
-"url": "https://www.star.gr/eidiseis/san-simera/707594/eortologio-poioi-giortazoyn-shmera-29-dekembrioy",
-"time": "29/12 03:00"
 },
 {
 "src": "Bloomberg",
@@ -14872,13 +14879,6 @@
 "time": "28/12 17:45"
 },
 {
-"src": "BBC Sport",
-"grp": "Αθλητικά – διεθνή",
-"title": "Sunderland great Kerr dies aged 79",
-"url": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss",
-"time": "28/12 17:41"
-},
-{
 "src": "Ladylike",
 "grp": "Lifestyle",
 "title": "10 σκληρές αλήθειες που σημάδεψαν τις γυναίκες το 2026",
@@ -14912,13 +14912,6 @@
 "title": "Crowds in Miami's Little Havana celebrate US military strikes on Cuba",
 "url": "https://www.euronews.com/video/2026/12/28/crowds-in-miamis-little-havana-celebrate-us-military-strikes-on-cuba",
 "time": "28/12 16:54"
-},
-{
-"src": "BBC",
-"grp": "Διεθνή μέσα",
-"title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-"url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-"time": "28/12 16:47"
 },
 {
 "src": "The New York Times",
@@ -15145,13 +15138,6 @@
 "time": "28/12 13:59"
 },
 {
-"src": "Queen",
-"grp": "Lifestyle",
-"title": "Μαζί για το Παιδί: 3.940 δώρα σε παιδιά μέσα από τις γιορτινές δράσεις Secret Santa & Breakfast Box",
-"url": "https://www.queen.gr/oikogeneia/story/323834/mazi-gia-to-paidi-3-940-dora-se-paidia-mesa-apo-tis-giortines-draseis-secret-santa-breakfast-box",
-"time": "28/12 13:45"
-},
-{
 "src": "ANT1",
 "grp": "Τηλεοπτικά",
 "title": "«Η Κούβα δεν είναι Βενεζουέλα»: Τι λένε οι αναλυτές για τη στρατηγική των ΗΠΑ μετά την επίθεση Από τη σύλληψη του Μαδούρο τον Ιανουάριο, ο Τραμπ επιχειρεί να φέρει σε απόγνωση μια ήδη εξαθλιωμένη χώρα",
@@ -15202,6 +15188,22 @@
 {
 "src": "ANT1",
 "grp": "Τηλεοπτικά",
+"title": "Καστοριά: Πυρκαγιά σε στέγη πολυκατοικίας με φωτοβολταϊκά στο Άργος Ορεστικό",
+"url": "https://www.antenna.gr/Society/article/4/eatn61vgd3j9yn04w4u38ul5/kastoria-pyrkagia-se-stegi-polykatoikias-me-fotoboltaika-sto-argos-orestiko",
+"time": "",
+"via": "page"
+},
+{
+"src": "ANT1",
+"grp": "Τηλεοπτικά",
+"title": "Alpha Bank: Η ελληνική οικονομία αντέχει στις διεθνείς αναταράξεις – Οι έξι μεγάλες προκλήσεις",
+"url": "https://www.antenna.gr/Economy/article/4/ddzb8xene07heab9uqn1gr3x/alpha-bank-i-elliniki-oikonomia-antexei-stis-diethneis-anataraxeis-oi-exi-megales-prokliseis",
+"time": "",
+"via": "page"
+},
+{
+"src": "ANT1",
+"grp": "Τηλεοπτικά",
 "title": "Δίκη για τις υποκλοπές: Εισαγγελική έρευνα για την κατάθεση Δημητριάδη - Σε αναμονή για την απάντηση του ΔΣΑ",
 "url": "https://www.antenna.gr/Society/article/4/gtcxnzao9sbyek5ig5frf6br/diki-gia-tis-ypoklopes-eisaggeliki-ereyna-gia-tin-katathesi-dimitriadi-se-anamoni-gia-tin-apantisi-toy-dsa",
 "time": "",
@@ -15220,22 +15222,6 @@
 "grp": "Τηλεοπτικά",
 "title": "Αγώνας δρόμου στο διάστημα: Διαστημικός περίπατος για την επισκευή του ISS",
 "url": "https://www.antenna.gr/World/article/4/xb2o2vg0pnbt4jhvbmtadr6d/agonas-dromoy-sto-diastima-diastimikos-peripatos-gia-tin-episkeyi-toy-iss",
-"time": "",
-"via": "page"
-},
-{
-"src": "ANT1",
-"grp": "Τηλεοπτικά",
-"title": "Τουρκία: Απομακρύνει τους S-400 έως την παραμονή Πρωτοχρονιάς, μεταδίδει το CNN Türk",
-"url": "https://www.antenna.gr/World/article/4/v2jfe6yidktsvuralca4unbz/toyrkia-apomakrynei-toys-s400-eos-tin-paramoni-protoxronias-metadidei-to-cnn-tc3bcrk",
-"time": "",
-"via": "page"
-},
-{
-"src": "ANT1",
-"grp": "Τηλεοπτικά",
-"title": "Νέα απάτη εις βάρος του ΕΟΠΥΥ: Δικογραφία για παράνομες συνταγογραφήσεις από 60χρονο καρδιολόγο στα Γιαννιτσά",
-"url": "https://www.antenna.gr/Society/article/4/u9wjyyugy76cxsoqmoj1noy1/new-apati-eis-baros-toy-eopyy-dikografia-gia-paranomes-syntagografiseis-apo-60xrono-kardiologo-sta-giannitsa",
 "time": "",
 "via": "page"
 },
@@ -15282,6 +15268,14 @@
 {
 "src": "ANT1",
 "grp": "Τηλεοπτικά",
+"title": "Νέα απάτη εις βάρος του ΕΟΠΥΥ: Δικογραφία για παράνομες συνταγογραφήσεις από 60χρονο καρδιολόγο στα Γιαννιτσά Σήμερα 18:29",
+"url": "https://www.antenna.gr/Society/article/4/u9wjyyugy76cxsoqmoj1noy1/new-apati-eis-baros-toy-eopyy-dikografia-gia-paranomes-syntagografiseis-apo-60xrono-kardiologo-sta-giannitsa",
+"time": "",
+"via": "page"
+},
+{
+"src": "ANT1",
+"grp": "Τηλεοπτικά",
 "title": "Παράνομα τυχερά παίγνια στην Αθήνα: 15 συλλήψεις σε κατάστημα με «φρουτάκια» και ρουλέτες Σήμερα 16:52",
 "url": "https://www.antenna.gr/Society/article/4/yyd8p5z6464vkpyvne9uaqt2/paranoma-tyxera-paignia-stin-athina-15-syllipseis-se-katastima-me-froytakia-kai-royletes",
 "time": "",
@@ -15298,24 +15292,8 @@
 {
 "src": "ANT1",
 "grp": "Τηλεοπτικά",
-"title": "Δίκη για το Predator: Προκαταρκτική εξέταση διενεργεί η Εισαγγελία για την άρνηση του Γρηγόρη Δημητριάδη να απαντήσει Σήμερα 15:01",
-"url": "https://www.antenna.gr/Society/article/4/tca1qx17k2g7wtj9i0k6v9sp/diki-gia-to-predator-prokatarktiki-exetasi-dienergei-i-eisaggelia-gia-tin-arnisi-toy-grigori-dimitriadi-na-apantisei",
-"time": "",
-"via": "page"
-},
-{
-"src": "ANT1",
-"grp": "Τηλεοπτικά",
 "title": "Οι μεγάλες απώλειες που σημάδεψαν την ελληνική μουσική το 2026 Σήμερα 12:52",
 "url": "https://www.antenna.gr/culture/article/4/pty3msqvmqx71xncovrx52pj/oi-megales-apoleies-poy-simadepsan-tin-elliniki-moysiki-to-2026",
-"time": "",
-"via": "page"
-},
-{
-"src": "ANT1",
-"grp": "Τηλεοπτικά",
-"title": "Θεμιστοκλέους: Κορύφωση της γρίπης τον Ιανουάριο - Πίεση στις ΜΕΘ, ενίσχυση από τον ιδιωτικό τομέα Σήμερα 15:44",
-"url": "https://www.antenna.gr/Society/article/4/qmhezleipp558cksmqp8m7ux/themistokleoys-gia-gripi-ton-ianoyario-i-koryfosi-piesi-stis-meth-enisxysi-apo-ton-idiotiko-tomea",
 "time": "",
 "via": "page"
 },
@@ -15348,6 +15326,14 @@
 "grp": "Τηλεοπτικά",
 "title": "Με υπογραφή... Α' Παγκόσμιος Πόλεμος - «Σήμερα δεν πολεμάμε…»",
 "url": "https://www.antenna.gr/me-ypografi--/article/4/j74v7lwbum5xzvru9wqhseir/a-pagkosmios-polemos--simera-den-polemame-",
+"time": "",
+"via": "page"
+},
+{
+"src": "ANT1",
+"grp": "Τηλεοπτικά",
+"title": "Τουρκία: Απομακρύνει τους S-400 έως την παραμονή Πρωτοχρονιάς, μεταδίδει το CNN Türk Σήμερα 18:34",
+"url": "https://www.antenna.gr/World/article/4/v2jfe6yidktsvuralca4unbz/toyrkia-apomakrynei-toys-s400-eos-tin-paramoni-protoxronias-metadidei-to-cnn-tc3bcrk",
 "time": "",
 "via": "page"
 },
@@ -15506,6 +15492,22 @@
 {
 "src": "Euro2day",
 "grp": "Οικονομία",
+"title": "Μπέρναμ: Η Βρετανία δεν μπορεί να στηρίξει την επίθεση των ΗΠΑ στην Κούβα",
+"url": "https://www.euro2day.gr/news/world/article/2386911/mpernam-h-vretania-den-mporei-na-sthrixei-thn-epit.html",
+"time": "",
+"via": "page"
+},
+{
+"src": "Euro2day",
+"grp": "Οικονομία",
+"title": "Ρωσία: Ένας νεκρός και τρεις τραυματίες από ουκρανικό βομβαρδισμό στο Μπέλγκοροντ",
+"url": "https://www.euro2day.gr/news/world/article/2386870/rosia-enas-nekros-kai-treis-traymaties-apo-oykrani.html",
+"time": "",
+"via": "page"
+},
+{
+"src": "Euro2day",
+"grp": "Οικονομία",
 "title": "Foodlink: Απέκτησε επιπλέον ποσοστό 50% της κυπριακής GE Smart Merchandising",
 "url": "https://www.euro2day.gr/news/enterprises/article/2386907/foodlink-apekthse-epipleon-pososto-50-ths-kypriakh.html",
 "time": "",
@@ -15578,14 +15580,6 @@
 {
 "src": "Euro2day",
 "grp": "Οικονομία",
-"title": "Παρατείνουν οι ΗΠΑ την απαγόρευση του εναέριου χώρου της Κούβας",
-"url": "https://www.euro2day.gr/news/world/article/2386885/parateinoyn-oi-hpa-thn-apagoreysh-toy-enaerioy-hor.html",
-"time": "",
-"via": "page"
-},
-{
-"src": "Euro2day",
-"grp": "Οικονομία",
 "title": "Νέο βήμα για την επένδυση 80 εκατ. ευρώ του Σαββίδη στο Παλιούρι-Το σχέδιο για το Ξενία",
 "url": "https://www.euro2day.gr/news/enterprises/article/2386767/neo-vhma-gia-thn-ependysh-80-ekat-eyro-toy-savvidh.html",
 "time": "",
@@ -15620,14 +15614,6 @@
 "grp": "Οικονομία",
 "title": "Δημοπρασία εντόκων 13 εβδομάδων από τον ΟΔΔΗΧ-Δυνατότητα αγοράς έως €15.000 από ιδιώτες",
 "url": "https://www.euro2day.gr/news/market/article/2386856/dhmoprasia-entokon-13-evdomadon-apo-ton-oddhh.html",
-"time": "",
-"via": "page"
-},
-{
-"src": "Euro2day",
-"grp": "Οικονομία",
-"title": "Εθνική Τράπεζα: Αγορά 959.000 ιδίων μετοχών από 17/12 έως 22/12/2026- Μέση τιμή €15,50",
-"url": "https://www.euro2day.gr/news/market/article/2386727/ethnikh-trapeza-agora-959000-idion-metohon-apo-171.html",
 "time": "",
 "via": "page"
 },
