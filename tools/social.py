@@ -277,6 +277,9 @@ def pick(items, state):
     return max(ok, key=lambda i: (i.get("h") or 0, len(i.get("s", []))), default=None)
 
 
+SLOTS = [(8, 20), (11, 20), (14, 20), (18, 20), (21, 20)]
+
+
 def main():
     news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))["items"]
     byid = {i["id"]: i for i in news}
@@ -287,6 +290,21 @@ def main():
             print(render(byid[i], ed))
         return
     state = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"posted": []}
+    # ώρες αναρτήσεων (ώρα Ελλάδας). Το πρόγραμμα ξεκινά συχνά (κάθε ενημέρωση του site)
+    # και ανεβάζει μόνο αν έχει έρθει η ώρα της επόμενης ανάρτησης που δεν έχει γίνει ακόμα.
+    now = datetime.now(ATH)
+    due = [f"{h:02d}:{m:02d}" for h, m in SLOTS if (now.hour, now.minute) >= (h, m)]
+    if not os.environ.get("SOCIAL_FORCE"):
+        if not due:
+            print("social: δεν ήρθε ακόμα η ώρα της πρώτης ανάρτησης")
+            return
+        key = now.strftime("%Y-%m-%d ") + due[-1]
+        if state.get("slot") == key:
+            print("social: η ανάρτηση των", due[-1], "έχει ήδη γίνει")
+            return
+        state["slot"] = key
+    elif due:
+        state["slot"] = now.strftime("%Y-%m-%d ") + due[-1]
     it = pick(news, state)
     if not it:
         print("social: τίποτα νέο")

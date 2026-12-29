@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "20 6,9,12,16,19 * * *"   # 08:20, 11:20, 14:20, 18:20, 21:20 ώρα Ελλάδας (χειμώνας)
   workflow_dispatch: {}
+  workflow_run:   # το GitHub καθυστερεί/παραλείπει τα προγραμματισμένα· ξεκινά και μετά από κάθε ενημέρωση του site
+    workflows: ["GNC – σελίδες θεμάτων", "GNC – συλλογή τίτλων"]
+    types: [completed]
 permissions:
   contents: write
 concurrency:
@@ -33,6 +36,7 @@ jobs:
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         run: |
           pip install -q pillow
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then export SOCIAL_FORCE=1; fi
           python tools/social.py
           git add -A social tools/social.json
           if git diff --cached --quiet; then echo "none=1" >> "$GITHUB_ENV"; exit 0; fi
