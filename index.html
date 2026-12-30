@@ -762,12 +762,12 @@ async function storyImage(n){
   c.textAlign="center";c.fillStyle="#c9d6ee";c.font='500 36px Inter, sans-serif';c.fillText(igT(6),W/2,H-250);
   c.fillStyle="#fff";c.font='400 84px "Archivo Black", Inter, sans-serif';c.fillText("gnc.gr",W/2,H-150);
   c.fillStyle="#ff6b80";c.font='italic 700 38px "Noto Serif", Georgia, serif';c.fillText(T("slogan"),W/2,H-80);c.textAlign="left";
-  return await new Promise(r=>cv.toBlob(r,"image/png"));
+  return await new Promise(r=>cv.toBlob(r,"image/jpeg",.92));
 }
 async function shareStory(n){
   const link=storyUrl(n);const copied=await copyText(link);
   const blob=await storyImage(n);if(!blob){toast("Error");return}
-  const file=new File([blob],"gnc-"+n.id+".png",{type:"image/png"});
+  const file=new File([blob],"gnc-"+n.id+".jpg",{type:"image/jpeg"});
   if(navigator.canShare&&navigator.canShare({files:[file]})){
     try{await navigator.share({files:[file]});if(copied)toast(igT(2));return}catch(err){if(err&&err.name==="AbortError")return}
   }
@@ -1261,7 +1261,7 @@ async function plStory(p){
   c.fillStyle="#fff";c.font='400 84px "Archivo Black", Inter, sans-serif';c.fillText("gnc.gr",W/2,H-200);
   c.fillStyle="#ff6b80";c.font='italic 700 38px "Noto Serif", Georgia, serif';c.fillText(T("slogan"),W/2,H-130);c.textAlign="left";
   try{const ka=await new Promise((r,j)=>{const im=new Image();im.onload=()=>r(im);im.onerror=j;im.src="/ka-group.png"});const kh=56,kw=ka.width*kh/ka.height;c.globalAlpha=.9;c.drawImage(ka,W-90-kw,H-90,kw,kh);c.globalAlpha=1}catch(e){}
-  return await new Promise(r=>cv.toBlob(r,"image/png"));
+  return await new Promise(r=>cv.toBlob(r,"image/jpeg",.92));
 }
 function plBody(p,r){const open=plIsOpen(p),show=r&&(r.voted||r.closed||!open);
   return (show?plBars(p,r):`<div class="plos">${p.opts.map(o=>`<button type="button" class="plo" data-pv="${esc(o.k)}" style="--pc:${esc(o.c||"#9aa0a6")}"${plBusy?" disabled":""}><i class="pd" aria-hidden="true"></i>${esc(plL(o))}</button>`).join("")}</div>`)+
@@ -1276,7 +1276,7 @@ document.addEventListener("click",async e=>{
   if(e.target.closest("[data-plgo]")){e.preventDefault();plOpen=true;history.pushState(null,"",location.pathname+location.search);render();scrollTo({top:0,behavior:"smooth"});return}
   if(e.target.closest("[data-plig]")){const p=plCur();if(!p)return;const url="https://gnc.gr/#vote";
     let copied=false;try{await navigator.clipboard.writeText(url);copied=true}catch(err){}
-    const blob=await plStory(p);if(!blob)return;const file=new File([blob],"gnc-psifoforia.png",{type:"image/png"});
+    const blob=await plStory(p);if(!blob)return;const file=new File([blob],"gnc-psifoforia.jpg",{type:"image/jpeg"});
     const tt=m=>{const t=document.getElementById("toast");if(t){t.textContent=m;t.hidden=false;clearTimeout(t._pl);t._pl=setTimeout(()=>t.hidden=true,6000)}};
     if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file]});tt(PT("igC"));return}catch(err){if(err&&err.name==="AbortError")return}}
     const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=file.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),5000);tt(PT("igD"));return}
