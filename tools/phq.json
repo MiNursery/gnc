@@ -106,8 +106,8 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens Bar Association building",
-  "q3": "law books library"
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courtroom"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
@@ -115,8 +115,8 @@
   "q3": "traffic street Athens"
  },
  "ymeni-moka-vomvardismos": {
-  "q": "Mokha Yemen",
-  "q2": "Mocha Yemen town",
+  "q": "Mocha Yemen port",
+  "q2": "Mokha Yemen town",
   "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
@@ -154,16 +154,6 @@
   "q2": "Havana street",
   "q3": "Havana Plaza de la Revolución"
  },
- "ste-ktimatografisi": {
-  "q": "Συμβούλιο της Επικρατείας Αθήνα",
-  "q2": "Council of State Greece Arsakeio",
-  "q3": "land surveying equipment"
- },
- "polonia-drone-rosiko-tousk": {
-  "q": "Chancellery of the Prime Minister of Poland",
-  "q2": "Warsaw Ujazdowskie Avenue",
-  "q3": "Polish Armed Forces radar"
- },
  "axios-kouva-paraskinio": {
   "q": "White House West Wing",
   "q2": "White House south lawn",
@@ -171,8 +161,8 @@
  },
  "peiraias-ekrixi-ygraeriou": {
   "q": "Πυροσβεστική Υπηρεσία Πειραιά",
-  "q2": "Hellenic Fire Service fire truck Athens",
-  "q3": "fire engine street"
+  "q2": "Hellenic Fire Service fire engine",
+  "q3": "fire engine"
  },
  "ispania-feicho-entoli": {
   "q": "Palacio de la Zarzuela",
@@ -190,13 +180,13 @@
   "q3": "source code on computer screen"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "πλημμύρα Θεσσαλία ζημιές δρόμος",
-  "q2": "Greece flood damage road repair",
-  "q3": "flooded road damage"
+  "q": "πλημμύρα Θεσσαλία δρόμος ζημιές",
+  "q2": "Greece flood damage road",
+  "q3": "road repair works"
  },
  "panathinaikos-kataggelies-bartzokas": {
-  "q": "ΣΕΦ Ολυμπιακός μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball",
+  "q": "ΣΕΦ γήπεδο μπάσκετ",
+  "q2": "Peace and Friendship Stadium basketball game",
   "q3": "basketball arena game"
  },
  "kke-esy": {
@@ -214,80 +204,60 @@
   "q2": "Metsovo ski resort",
   "q3": "ski resort chairlift snow"
  },
- "netaniachou-katoikia": {
-  "q": "Beit Aghion Jerusalem",
-  "q2": "Prime Minister's Residence Jerusalem Balfour Street",
-  "q3": "Jerusalem street"
- },
  "lex-oaka-2027": {
   "q": "ΟΑΚΑ Σπύρος Λούης",
   "q2": "Athens Olympic Stadium Calatrava roof",
   "q3": "stadium concert crowd stage"
  },
- "euroleague-ntoumpai-real": {
-  "q": "Movistar Arena Madrid interior",
-  "q2": "Palacio de Deportes Madrid basketball",
-  "q3": "basketball arena game"
- },
  "epistrofi-enoikiou-e1-30-12": {
-  "q": "ΑΑΔΕ κτίριο",
-  "q2": "Independent Authority for Public Revenue Athens",
-  "q3": "tax forms calculator"
+  "q": "πολυκατοικίες Αθήνα",
+  "q2": "Athens apartment buildings",
+  "q3": "apartment building balconies"
  },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
   "q2": "Havana skyline",
   "q3": "Mar-a-Lago Palm Beach"
  },
- "ispania-metanastes-5700": {
-  "q": "Salvamento Marítimo Canarias",
-  "q2": "Salvamento Marítimo rescue boat",
-  "q3": "Canary Islands harbour boat"
- },
  "chouthi-saoudiki-energeia": {
   "q": "Jazan refinery",
-  "q2": "Jizan Economic City Saudi Arabia",
-  "q3": "oil refinery desert"
+  "q2": "Jizan Saudi Arabia port",
+  "q3": "oil tanker at sea"
  },
  "elas-kartel-akriveia": {
   "q": "λαϊκή αγορά Αθήνα",
-  "q2": "Athens street market vegetables",
-  "q3": "market stall vegetables prices"
+  "q2": "Athens street market produce",
+  "q3": "supermarket shelves"
  },
  "pasok-momfi-ianouarios": {
-  "q": "Αίθουσα Ολομέλειας Βουλής",
-  "q2": "Hellenic Parliament plenary hall",
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament Athens",
   "q3": "parliament chamber"
  },
  "vebaioseis-apodochon-2027": {
-  "q": "ΑΑΔΕ εφορία",
+  "q": "ΑΑΔΕ κτίριο Αθήνα",
   "q2": "Greek tax office",
-  "q3": "tax documents desk"
+  "q3": "tax forms paperwork desk"
  },
  "deya-200-ekat": {
-  "q": "ΔΕΥΑ αντλιοστάσιο",
+  "q": "δεξαμενή ύδρευσης Ελλάδα",
   "q2": "water treatment plant Greece",
-  "q3": "water pumping station"
+  "q3": "water treatment plant"
  },
  "asep-1111-amea": {
-  "q": "ΑΣΕΠ",
-  "q2": "Supreme Council for Civil Personnel Selection Athens",
-  "q3": "office desk computer"
+  "q": "ΑΣΕΠ κτίριο",
+  "q2": "public service office Greece",
+  "q3": "office computer desk"
  },
  "agrotes-17-ianouariou": {
-  "q": "Καρδίτσα κάμπος τρακτέρ",
-  "q2": "Thessaly plain tractors farmers protest",
-  "q3": "tractors protest road"
+  "q": "μπλόκο αγροτών Καρδίτσα",
+  "q2": "Greek farmers tractors protest",
+  "q3": "tractors on road protest"
  },
  "vilermpan-olympiakos": {
-  "q": "LDLC Arena Décines",
-  "q2": "LDLC Arena basketball",
+  "q": "Astroballe Villeurbanne",
+  "q2": "LDLC Arena Décines basketball",
   "q3": "basketball arena game"
- },
- "axios-vans-israil-iran": {
-  "q": "Eisenhower Executive Office Building",
-  "q2": "Washington DC government building",
-  "q3": "White House West Wing"
  },
  "venzini-afm-2027": {
   "q": "πρατήριο καυσίμων Αθήνα",
@@ -295,18 +265,33 @@
   "q3": "fuel pump nozzle"
  },
  "opekepe-papakosta-efesi": {
-  "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q": "Εφετείο Αθηνών",
+  "q2": "Athens Court of Appeal building",
+  "q3": "courtroom interior empty"
  },
  "spanakis-meiomenes-times-theofania": {
-  "q": "σούπερ μάρκετ Ελλάδα ράφια",
-  "q2": "Greek supermarket aisle",
-  "q3": "supermarket shelves"
+  "q": "σούπερ μάρκετ Αθήνα",
+  "q2": "supermarket Greece aisle",
+  "q3": "supermarket shelves products"
  },
  "peiramatika-scholeia-okto-nea": {
   "q": "Πειραματικό Σχολείο",
-  "q2": "Greek school building",
-  "q3": "school classroom desks"
+  "q2": "school building Greece",
+  "q3": "empty classroom desks"
+ },
+ "ypoklopes-mitsotakis-ypourgiko": {
+  "q": "Μέγαρο Μαξίμου",
+  "q2": "Maximos Mansion Athens facade",
+  "q3": "cabinet meeting room table"
+ },
+ "tourkiki-mafia-epicheirisi-elas": {
+  "q": "Ελληνική Αστυνομία περιπολικό",
+  "q2": "Hellenic Police car Athens",
+  "q3": "police car patrol"
+ },
+ "astakos-kallikmanis-georgiadis": {
+  "q": "Αστακός Αιτωλοακαρνανίας λιμάνι",
+  "q2": "Astakos town Greece",
+  "q3": "health center building Greece"
  }
 }
