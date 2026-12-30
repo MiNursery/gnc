@@ -1,5 +1,5 @@
 {
-"collected": "2026-12-30T05:37+02:00",
+"collected": "2026-12-30T05:44+02:00",
 "sources_ok": 78,
 "sources": 80,
 "count": 2134,
@@ -30,7 +30,7 @@
 },
 "Healthreport": {
 "ok": true,
-"n": 9,
+"n": 10,
 "feed": "https://www.healthreport.gr/feed/",
 "err": null
 },
@@ -294,7 +294,7 @@
 },
 "Πανιώνια Νέα": {
 "ok": true,
-"n": 8,
+"n": 7,
 "feed": "https://panionianea.gr/sitemap.xml",
 "err": null
 },
@@ -515,6 +515,27 @@
 "time": "30/12 06:00"
 },
 {
+"src": "Enikos",
+"grp": "Ειδησεογραφικά",
+"title": "Οι πολιτικές εφημερίδες 30/12/2026",
+"url": "https://www.enikos.gr/media/oi-politikes-efimerides-30-12-2026/2700135/",
+"time": "30/12 05:40"
+},
+{
+"src": "Gossip-tv",
+"grp": "Lifestyle",
+"title": "Μελίνα Πολυζώνη: «Έχουμε ανάγκη από μια διαφορετική έκφραση θηλυκότητας, από χιούμορ & λίγο τσαγανό»",
+"url": "https://www.gossip-tv.gr/showbiz/story/885731/melina-polyzoni-exoume-anagki-apo-mia-diaforetiki-ekfrasi-thilykotitas-apo-xioymor-ligo-tsagano",
+"time": "30/12 05:37"
+},
+{
+"src": "Healthreport",
+"grp": "Υγεία",
+"title": "Γρίπη στα παιδιά: Ποια συμπτώματα απαιτούν άμεση επίσκεψη στα Eπείγοντα – Τι πρέπει να προσέχουν οι γονείς",
+"url": "https://www.healthreport.gr/gripi-sta-paidia-poia-sybtomata-apaitoun-amesi-episkepsi-sta-epeigonta-ti-prepei-na-prosechoun-oi-goneis/",
+"time": "30/12 05:35"
+},
+{
 "src": "The Athletic",
 "grp": "Αθλητικά – διεθνή",
 "title": "NBA season live updates: Anthony Davis traded to Warriors, Draymond Green to Wizards in season’s first blockbuster",
@@ -536,17 +557,17 @@
 "time": "30/12 05:31"
 },
 {
-"src": "in.gr",
-"grp": "Ειδησεογραφικά",
-"title": "Η επίθεση των ΗΠΑ στην Κούβα, χαρίζει επιχειρήματα στην Κίνα για την Ταϊβάν",
-"url": "https://www.in.gr/2026/12/30/world/i-epithesi-ton-ipa-stin-kouva-xarizei-epixeirimata-stin-kina-gia-tin-taivan/",
-"time": "30/12 05:30"
+"src": "Bloomberg",
+"grp": "Διεθνή μέσα",
+"title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
+"url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
+"time": "30/12 05:31"
 },
 {
 "src": "in.gr",
 "grp": "Ειδησεογραφικά",
-"title": "Κούβα: Οι ΗΠΑ δεν θέλουν τον έλεγχό της, δηλώνει ο Ρούμπιο",
-"url": "https://www.in.gr/2026/12/30/world/kouva-oi-ipa-den-theloun-ton-elegxo-tis-dilonei-o-roumpio/",
+"title": "Η επίθεση των ΗΠΑ στην Κούβα, χαρίζει επιχειρήματα στην Κίνα για την Ταϊβάν",
+"url": "https://www.in.gr/2026/12/30/world/i-epithesi-ton-ipa-stin-kouva-xarizei-epixeirimata-stin-kina-gia-tin-taivan/",
 "time": "30/12 05:30"
 },
 {
@@ -638,6 +659,13 @@
 "grp": "Ειδησεογραφικά",
 "title": "Εφημερεύοντα φαρμακεία σε Αθήνα και Θεσσαλονίκη (30/12)",
 "url": "https://www.enikos.gr/lifestyle/efimerevonta-farmakeia-se-athina-kai-thessaloniki-30-12-5/2700133/",
+"time": "30/12 05:15"
+},
+{
+"src": "in.gr",
+"grp": "Ειδησεογραφικά",
+"title": "Κούβα: Οι ΗΠΑ δεν θέλουν τον έλεγχό της, δηλώνει ο Ρούμπιο",
+"url": "https://www.in.gr/2026/12/30/world/kouva-oi-ipa-den-theloun-ton-elegxo-tis-dilonei-o-roumpio/",
 "time": "30/12 05:15"
 },
 {
@@ -8117,13 +8145,6 @@
 "time": "29/12 21:36"
 },
 {
-"src": "Enikos",
-"grp": "Ειδησεογραφικά",
-"title": "Έκρηξη σε σπίτι στον Πειραιά: «Ακούστηκε ένας μεγάλος θόρυβος, Άγιο είχαμε όλοι μαζί» λέει γειτόνισσα των ηλικιωμένων",
-"url": "https://www.enikos.gr/society/ekrixi-se-spiti-ston-peiraia-akoustike-enas-megalos-thoryvos-agio-eichame-oloi-mazi-leei-geitonissa-ton-ilikiomenon/2700055/",
-"time": "29/12 21:35"
-},
-{
 "src": "Vradini",
 "grp": "Ειδησεογραφικά",
 "title": "ΛΕΞ: Επιστρέφει στο ΟΑΚΑ το καλοκαίρι του 2027 – Πότε θα γίνει η μεγάλη συναυλία",
@@ -11141,13 +11162,6 @@
 "time": "29/12 19:10"
 },
 {
-"src": "Bloomberg",
-"grp": "Διεθνή μέσα",
-"title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
-"url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
-"time": "29/12 19:10"
-},
-{
 "src": "France 24",
 "grp": "Διεθνή μέσα",
 "title": "US strikes on Havana: What prompted the attack and why now?",
@@ -13486,13 +13500,6 @@
 "time": "29/12 14:50"
 },
 {
-"src": "Gossip-tv",
-"grp": "Lifestyle",
-"title": "Σόφη Πασχάλη: Κόβει την ανάσα με το μαγιό της μες τα χιόνια",
-"url": "https://www.gossip-tv.gr/showbiz/story/886281/sofi-pasxali-kovei-tin-anasa-me-to-magio-tis-mes-ta-xionia",
-"time": "29/12 14:50"
-},
-{
 "src": "France 24",
 "grp": "Διεθνή μέσα",
 "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
@@ -14954,13 +14961,6 @@
 "title": "La Habana tras el ataque de Estados Unidos: “Se sintió fuerte y olor a quemado”",
 "url": "https://elpais.com/us/2026-12-28/se-sintio-fuerte-y-olor-a-quemado-la-habana-se-despierta-tras-el-ataque-de-estados-unidos.html",
 "time": "28/12 23:51"
-},
-{
-"src": "Πανιώνια Νέα",
-"grp": "Αθλητικά",
-"title": "Χωρίς τον κόσμο του ο Ιστορικός με Φοίνικα Σύρου",
-"url": "https://panionianea.gr/volei",
-"time": "28/12 23:37"
 },
 {
 "src": "ANT1",
