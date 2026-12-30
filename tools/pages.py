@@ -48,6 +48,8 @@ def og_image(n, path):
     d.rectangle([0, 0, W, 96], fill="#0b2a5b")
     d.text((48, 20), "GNC", font=f("NotoSans-Bold.ttf", 46), fill="#ffffff")
     d.text((180, 34), "Greek News Center", font=f("NotoSans-Regular.ttf", 26), fill="#c9d3e6")
+    lg_t = "Ελληνικά · English · Français · Español"; lf = f("NotoSans-Bold.ttf", 24)
+    d.text((W - 48 - d.textlength(lg_t, font=lf), 37), lg_t, font=lf, fill="#ffffff")
     d.rectangle([0, 96, W, 104], fill="#c8102e")
     d.text((48, 140), strip_acc(n["c"]).upper(), font=f("NotoSans-Bold.ttf", 28), fill="#c8102e")
     title = L["title"]
