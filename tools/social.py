@@ -411,6 +411,15 @@ def check():
     for path in (f"{pid}?fields=name", os.environ.get("IG_USER_ID", "17841414855786246") + "?fields=username"):
         with urllib.request.urlopen("https://graph.facebook.com/v21.0/" + path + "&access_token=" + urllib.parse.quote(tok), timeout=30) as r:
             print("ok:", {k: v for k, v in json.load(r).items() if k != "id"})
+    th = os.environ.get("THREADS_TOKEN", "").strip()
+    if th:
+        try:
+            with urllib.request.urlopen("https://graph.threads.net/v1.0/me?fields=username&access_token=" + urllib.parse.quote(th), timeout=30) as r:
+                print("ok threads:", json.load(r).get("username"))
+        except urllib.error.HTTPError as e:
+            print("threads σφάλμα:", e.read().decode()[:200])
+    else:
+        print("threads: χωρίς THREADS_TOKEN")
 
 
 def live():

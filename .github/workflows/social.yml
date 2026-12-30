@@ -1,8 +1,12 @@
-name: GNC – Instagram και Facebook (αναρτήσεις και stories)
+name: GNC – Instagram, Facebook και Threads (αναρτήσεις και stories)
 on:
   schedule:
     - cron: "20 6,9,12,16,19 * * *"   # 08:20, 11:20, 14:20, 18:20, 21:20 ώρα Ελλάδας (χειμώνας)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "post = ανάρτηση τώρα, check = μόνο έλεγχος σύνδεσης"
+        default: post
   workflow_run:   # το GitHub καθυστερεί/παραλείπει τα προγραμματισμένα· ξεκινά και μετά από κάθε ενημέρωση του site
     workflows: ["GNC – σελίδες θεμάτων", "GNC – συλλογή τίτλων"]
     types: [completed]
@@ -34,6 +38,7 @@ jobs:
           pip install -q pillow
           python tools/social.py check
           python -c "import json,sys;sys.exit(0 if json.load(open('tools/social.json')).get('live') else 1)" 2>/dev/null || { echo "Αναμονή έγκρισης — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; }
+          if [ "${{ github.event.inputs.mode }}" = "check" ]; then echo "Μόνο έλεγχος — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; fi
       - name: Εικόνες για το επόμενο θέμα
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         run: |
