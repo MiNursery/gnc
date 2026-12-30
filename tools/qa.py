@@ -88,7 +88,7 @@ def main():
                 for x in yu:
                     m = BADTXT.search(x) if lg != 'fr' else BADFR.search(x)
                     if m: add("text", f"{lg}.you: «{x[:60]}»", i['id'])
-        if i.get('lead'): add("lead", "Χειροκίνητο θέμα της ημέρας (lead) — ισχύει μόνο τη μέρα του fs", i['id'], "info")
+        if i.get('lead'): add("lead", "Χειροκίνητο θέμα της ημέρας (lead) — ισχύει μόνο τη μέρα του fs ή την ημερομηνία που γράφει (π.χ. lead:\"30/12\")", i['id'], "info")
         t = tmin(i.get('t'))
         if t and t - last > 1: add("time", "Ώρα στο μέλλον", i['id'])
         ptags = set(i.get('tags') or []) & set(PARTIES)
@@ -111,8 +111,12 @@ def main():
 
     # what the home page will show (same rules as index.html)
     ok = lambda i: not i.get('sens') and i['c'] not in ('Καιρός', 'Lifestyle')
-    day = None
-    for win in (6 * 60, 12 * 60, 24 * 60):
+    day = None; pool = []
+    td = now.strftime("%d/%m")
+    forced = [i for i in vis if not i.get('sens') and i['c'] != 'Καιρός' and (tmin(i.get('t')) or 0) >= last - 12 * 60
+              and (i.get('lead') == td or (i.get('lead') in (1, True) and i.get('fs') == td))]
+    if forced: day = forced[0]; pool = [day]
+    for win in (() if day else (6 * 60, 12 * 60, 24 * 60)):
         c = [i for i in vis if ok(i) and (tmin(i.get('t')) or 0) >= last - win]
         if c:
             c.sort(key=lambda i: (-rc(i, R12), -i.get('h', 0))); t = c[0]; pool = []
@@ -135,7 +139,7 @@ def main():
             "day_rotation": [[i['id'], rc(i, R12)] for i in (pool if day else [])],
             "thermo": [[i['id'], rc(i, R24)] for i in th],
             "blind": bl and [bl[0]['id'], bl[0]['L']['el']['title'], srcn(bl[0])]}
-    for i in (pool if day else []):
+    for i in (pool if day and not forced else []):
         if rc(i, R12) == 0: add("home", "Θέμα της ημέρας (εναλλαγή) χωρίς κανένα μέσο τις τελευταίες 12 ώρες", i['id'])
     if len(th) < 3: add("home", "Το θερμόμετρο έχει λιγότερα από 3 θέματα")
 
