@@ -106,22 +106,17 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q2": "Athens Bar Association building",
+  "q3": "law books library"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
   "q2": "old cars parked street Greece",
   "q3": "traffic street Athens"
  },
- "pasok-tsoukalas-chourdakis-ekloges": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament chamber",
-  "q3": "parliament chamber"
- },
  "ymeni-moka-vomvardismos": {
-  "q": "Mocha Yemen",
-  "q2": "Mokha town Yemen",
+  "q": "Mokha Yemen",
+  "q2": "Mocha Yemen town",
   "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
@@ -176,8 +171,8 @@
  },
  "peiraias-ekrixi-ygraeriou": {
   "q": "Πυροσβεστική Υπηρεσία Πειραιά",
-  "q2": "Greek fire brigade truck Athens",
-  "q3": "fire engine Greece"
+  "q2": "Hellenic Fire Service fire truck Athens",
+  "q3": "fire engine street"
  },
  "ispania-feicho-entoli": {
   "q": "Palacio de la Zarzuela",
@@ -189,23 +184,18 @@
   "q2": "wedding reception hall tables",
   "q3": "banquet hall interior"
  },
- "ypourgiko-symvoulio-30-12": {
-  "q": "Μέγαρο Μαξίμου",
-  "q2": "Maximos Mansion Athens",
-  "q3": "Herodou Attikou street Athens"
- },
  "google-gemini-kodikas": {
   "q": "Google data center",
   "q2": "data center servers",
   "q3": "source code on computer screen"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "Θεσσαλία πλημμύρες αποκατάσταση",
+  "q": "πλημμύρα Θεσσαλία ζημιές δρόμος",
   "q2": "Greece flood damage road repair",
-  "q3": "road repair works"
+  "q3": "flooded road damage"
  },
  "panathinaikos-kataggelies-bartzokas": {
-  "q": "Στάδιο Ειρήνης και Φιλίας",
+  "q": "ΣΕΦ Ολυμπιακός μπάσκετ",
   "q2": "Peace and Friendship Stadium basketball",
   "q3": "basketball arena game"
  },
@@ -226,23 +216,13 @@
  },
  "netaniachou-katoikia": {
   "q": "Beit Aghion Jerusalem",
-  "q2": "Balfour Street Jerusalem",
-  "q3": "Jerusalem Rehavia street"
+  "q2": "Prime Minister's Residence Jerusalem Balfour Street",
+  "q3": "Jerusalem street"
  },
  "lex-oaka-2027": {
   "q": "ΟΑΚΑ Σπύρος Λούης",
   "q2": "Athens Olympic Stadium Calatrava roof",
   "q3": "stadium concert crowd stage"
- },
- "ekptoseis-2027": {
-  "q": "Οδός Ερμού Αθήνα καταστήματα",
-  "q2": "Ermou Street Athens shopping",
-  "q3": "shop window sale sign"
- },
- "kouva-100-eidikoi-dikaio": {
-  "q": "Havana Malecon",
-  "q2": "Havana street",
-  "q3": "Havana Plaza de la Revolución"
  },
  "euroleague-ntoumpai-real": {
   "q": "Movistar Arena Madrid interior",
@@ -250,9 +230,9 @@
   "q3": "basketball arena game"
  },
  "epistrofi-enoikiou-e1-30-12": {
-  "q": "ΑΑΔΕ Αθήνα",
-  "q2": "Athens apartment buildings",
-  "q3": "apartment block balconies Athens"
+  "q": "ΑΑΔΕ κτίριο",
+  "q2": "Independent Authority for Public Revenue Athens",
+  "q3": "tax forms calculator"
  },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
@@ -260,78 +240,73 @@
   "q3": "Mar-a-Lago Palm Beach"
  },
  "ispania-metanastes-5700": {
-  "q": "Canary Islands Salvamento Marítimo",
-  "q2": "Spanish maritime rescue boat",
-  "q3": "sea rescue boat"
- },
- "servia-baritis-ekrixi": {
-  "q": "Barič Serbia",
-  "q2": "Baric factory Serbia",
-  "q3": "industrial plant Serbia"
- },
- "ee-rosiko-lng-2027": {
-  "q": "LNG tanker",
-  "q2": "LNG terminal",
-  "q3": "LNG carrier ship"
+  "q": "Salvamento Marítimo Canarias",
+  "q2": "Salvamento Marítimo rescue boat",
+  "q3": "Canary Islands harbour boat"
  },
  "chouthi-saoudiki-energeia": {
-  "q": "Jizan port",
-  "q2": "Jazan Saudi Arabia",
-  "q3": "oil tanker ship Red Sea"
+  "q": "Jazan refinery",
+  "q2": "Jizan Economic City Saudi Arabia",
+  "q3": "oil refinery desert"
  },
  "elas-kartel-akriveia": {
-  "q": "Λαϊκή αγορά Αθήνα",
-  "q2": "Athens farmers market",
-  "q3": "supermarket shelves"
+  "q": "λαϊκή αγορά Αθήνα",
+  "q2": "Athens street market vegetables",
+  "q3": "market stall vegetables prices"
  },
  "pasok-momfi-ianouarios": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "parliament chamber"
  },
  "vebaioseis-apodochon-2027": {
-  "q": "ΑΑΔΕ Αθήνα",
-  "q2": "tax office Greece",
-  "q3": "tax forms paperwork desk"
+  "q": "ΑΑΔΕ εφορία",
+  "q2": "Greek tax office",
+  "q3": "tax documents desk"
  },
  "deya-200-ekat": {
-  "q": "Δεξαμενή ύδρευσης Ελλάδα",
+  "q": "ΔΕΥΑ αντλιοστάσιο",
   "q2": "water treatment plant Greece",
-  "q3": "water treatment plant"
+  "q3": "water pumping station"
  },
  "asep-1111-amea": {
-  "q": "ΑΣΕΠ Αθήνα",
-  "q2": "Greek public sector office",
-  "q3": "office workers desk"
+  "q": "ΑΣΕΠ",
+  "q2": "Supreme Council for Civil Personnel Selection Athens",
+  "q3": "office desk computer"
  },
  "agrotes-17-ianouariou": {
-  "q": "Καρδίτσα",
-  "q2": "Karditsa Greece",
-  "q3": "tractors protest road Greece"
- },
- "trampas-aspida-amerikis": {
-  "q": "Havana Malecon",
-  "q2": "Havana street",
-  "q3": "Caribbean sea coast Cuba"
- },
- "feta-made-in-usa": {
-  "q": "φέτα τυρί",
-  "q2": "feta cheese block",
-  "q3": "cheese shop counter"
+  "q": "Καρδίτσα κάμπος τρακτέρ",
+  "q2": "Thessaly plain tractors farmers protest",
+  "q3": "tractors protest road"
  },
  "vilermpan-olympiakos": {
-  "q": "LDLC Arena",
-  "q2": "LDLC Arena Décines",
+  "q": "LDLC Arena Décines",
+  "q2": "LDLC Arena basketball",
   "q3": "basketball arena game"
  },
  "axios-vans-israil-iran": {
   "q": "Eisenhower Executive Office Building",
-  "q2": "White House West Wing exterior",
-  "q3": "Washington DC government building"
+  "q2": "Washington DC government building",
+  "q3": "White House West Wing"
  },
  "venzini-afm-2027": {
-  "q": "πρατήριο καυσίμων Ελλάδα",
+  "q": "πρατήριο καυσίμων Αθήνα",
   "q2": "Greek petrol station pump",
   "q3": "fuel pump nozzle"
+ },
+ "opekepe-papakosta-efesi": {
+  "q": "Δικαστήρια Ευελπίδων Αθήνα",
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courtroom"
+ },
+ "spanakis-meiomenes-times-theofania": {
+  "q": "σούπερ μάρκετ Ελλάδα ράφια",
+  "q2": "Greek supermarket aisle",
+  "q3": "supermarket shelves"
+ },
+ "peiramatika-scholeia-okto-nea": {
+  "q": "Πειραματικό Σχολείο",
+  "q2": "Greek school building",
+  "q3": "school classroom desks"
  }
 }
