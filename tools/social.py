@@ -140,6 +140,12 @@ def card(it, ed, W, H, story=False):
     cw = d.textlength(cat, font=cf)
     d.rounded_rectangle((pad, y, pad + cw + 40, y + 54), 27, fill=RED)
     d.text((pad + 20, y + 7), cat, font=cf, fill=WHITE)
+    # το ατού μας: κάθε θέμα σε 4 γλώσσες
+    lg_t = "EL · EN · FR · ES"
+    lx = pad + cw + 40 + 16
+    lw = d.textlength(lg_t, font=cf)
+    d.rounded_rectangle((lx, y, lx + lw + 40, y + 54), 27, outline=WHITE, width=3)
+    d.text((lx + 20, y + 7), lg_t, font=cf, fill=WHITE)
     y += 84
     for ln in tl:
         d.text((pad, y), ln, font=tf, fill=WHITE)
@@ -153,7 +159,7 @@ def card(it, ed, W, H, story=False):
     d.line((pad, by, W - pad, by), fill=(60, 86, 130), width=2)
     nf = font("NotoSans-Bold.ttf", 30 if story else 30)
     n = len({x["n"] for x in it.get("s", [])})
-    msg = f"GNC 360° · {n} μέσα · Όλες οι οπτικές στο gnc.gr" if n > 1 else "Όλες οι οπτικές στο gnc.gr"
+    msg = f"GNC 360° · {n} μέσα · 4 γλώσσες · gnc.gr" if n > 1 else "GNC 360° · 4 γλώσσες · gnc.gr"
     d.text((pad, by + 26), msg, font=nf, fill=WHITE if not story else MUTED)
     if story:  # μεγάλο κουμπί-πρόσκληση
         cta = "Διαβάστε όλο το άρθρο στο gnc.gr"
@@ -181,7 +187,11 @@ def caption(it):
         if 2 < len(t) < 25:
             tags.append("#" + t)
     facts = "\n".join("• " + f for f in (el.get("facts") or [])[:3])
-    return (f"{el['title']}\n\n{el.get('sum','')}\n\n{facts}\n\n"
+    L = it["L"]
+    langs = "🌍 Το θέμα στο gnc.gr σε 4 γλώσσες:\n🇬🇷 Ελληνικά\n" + "\n".join(
+        f"{fl} {L[k]['title']}" for k, fl in (("en", "🇬🇧"), ("fr", "🇫🇷"), ("es", "🇪🇸")) if L.get(k, {}).get("title"))
+    tags += ["#GreekNews"]
+    return (f"{el['title']}\n\n{el.get('sum','')}\n\n{facts}\n\n{langs}\n\n"
             "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.\n\n"
             + " ".join(dict.fromkeys(tags)))[:2150]
 
