@@ -74,11 +74,6 @@
   "q2": "Ministry of Foreign Affairs Greece building",
   "q3": "Hellenic Parliament Syntagma Square"
  },
- "proypologismos-11mino-2026": {
-  "q": "Γενικό Λογιστήριο του Κράτους",
-  "q2": "Greek Ministry of Finance Syntagma",
-  "q3": "euro banknotes coins"
- },
  "kouva-diethneis-antidraseis": {
   "q": "United Nations Security Council chamber",
   "q2": "United Nations headquarters New York",
@@ -97,7 +92,7 @@
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
   "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q3": "law library books"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
@@ -119,11 +114,6 @@
   "q2": "teenager using smartphone",
   "q3": "smartphone screen hand"
  },
- "viskadourakis-nd-a-athinon": {
-  "q": "Αθήνα κέντρο Σύνταγμα",
-  "q2": "Athens city centre view",
-  "q3": "ballot box election Greece"
- },
  "aris-mnimonio-ependytes": {
   "q": "Γήπεδο Κλεάνθης Βικελίδης",
   "q2": "Kleanthis Vikelidis Stadium",
@@ -144,25 +134,10 @@
   "q2": "Congreso de los Diputados facade Madrid",
   "q3": "Congreso de los Diputados lions"
  },
- "aade-pelatologio-ekdiloseon": {
-  "q": "κέντρο δεξιώσεων Ελλάδα",
-  "q2": "wedding reception hall tables",
-  "q3": "banquet hall interior"
- },
  "google-gemini-kodikas": {
   "q": "Google data center",
   "q2": "data center servers",
   "q3": "source code on computer screen"
- },
- "fysikes-katastrofes-98-ekat": {
-  "q": "ζημιές πλημμύρα Θεσσαλία",
-  "q2": "Thessaly flood damage road",
-  "q3": "road repair works"
- },
- "kke-esy": {
-  "q": "νοσοκομείο Αθήνα",
-  "q2": "Greek public hospital",
-  "q3": "hospital corridor"
  },
  "elliniki-lysi-anilio": {
   "q": "Χιονοδρομικό κέντρο Ανιλίου Μέτσοβο",
@@ -175,9 +150,9 @@
   "q3": "stadium concert crowd stage"
  },
  "epistrofi-enoikiou-e1-30-12": {
-  "q": "πολυκατοικίες Αθήνα",
-  "q2": "apartment buildings Athens",
-  "q3": "apartment balconies"
+  "q": "πολυκατοικίες Αθήνα μπαλκόνια",
+  "q2": "Athens apartment buildings street",
+  "q3": "apartment block balconies"
  },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
@@ -195,14 +170,14 @@
   "q3": "parliament chamber"
  },
  "deya-200-ekat": {
-  "q": "ΔΕΥΑ ύδρευση Ελλάδα",
-  "q2": "water treatment plant Greece",
-  "q3": "water pipes pumping station"
+  "q": "ΔΕΥΑ δεξαμενή ύδρευσης",
+  "q2": "water supply Greece reservoir",
+  "q3": "water treatment plant"
  },
  "asep-1111-amea": {
   "q": "ΑΣΕΠ Αθήνα",
   "q2": "public service office Greece",
-  "q3": "office desk computer"
+  "q3": "laptop online application form"
  },
  "vilermpan-olympiakos": {
   "q": "Astroballe Villeurbanne",
@@ -221,8 +196,8 @@
  },
  "spanakis-meiomenes-times-theofania": {
   "q": "σούπερ μάρκετ Ελλάδα",
-  "q2": "supermarket Greece",
-  "q3": "supermarket shelves"
+  "q2": "supermarket Greece aisle",
+  "q3": "supermarket shelves products"
  },
  "peiramatika-scholeia-okto-nea": {
   "q": "σχολείο Ελλάδα",
@@ -232,7 +207,7 @@
  "ypoklopes-mitsotakis-ypourgiko": {
   "q": "Μέγαρο Μαξίμου",
   "q2": "Maximos Mansion Athens",
-  "q3": "government building Athens"
+  "q3": "courtroom"
  },
  "tourkiki-mafia-epicheirisi-elas": {
   "q": "Ελληνική Αστυνομία περιπολικό",
@@ -241,23 +216,23 @@
  },
  "astakos-kallikmanis-georgiadis": {
   "q": "Κέντρο Υγείας Αστακού",
-  "q2": "Astakos town Aetolia-Acarnania",
+  "q2": "health center Greece",
   "q3": "hospital corridor"
  },
  "syriza-minytiria-anafora-mitsotaki": {
-  "q": "Άρειος Πάγος",
-  "q2": "Areios Pagos Supreme Court Athens",
-  "q3": "courthouse building"
+  "q": "Δικαστικό Μέγαρο Αρείου Πάγου",
+  "q2": "Supreme Civil and Criminal Court of Greece building",
+  "q3": "courthouse"
  },
  "samaras-ypoklopes-den-apofasizei": {
   "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building Syntagma",
-  "q3": "parliament chamber"
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "courtroom"
  },
  "elas-mitsotakis-ypoklopes-katharsi": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building Syntagma",
-  "q3": "parliament chamber"
+  "q": "Αίθουσα Ολομέλειας Βουλής",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "courtroom"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
@@ -280,13 +255,23 @@
   "q3": "Havana Malecon"
  },
  "kievo-ekrixi-ktirio-grafeion": {
-  "q": "Kyiv city centre winter",
-  "q2": "Kyiv street buildings",
-  "q3": "firefighters fire engine"
+  "q": "Kyiv office building",
+  "q2": "Kyiv city center winter",
+  "q3": "Ukraine emergency service fire truck"
  },
  "filomena-li-thanatos": {
   "q": "Sean Ross Abbey Roscrea",
-  "q2": "Roscrea Tipperary Ireland",
-  "q3": "Irish village street"
+  "q2": "Roscrea Tipperary",
+  "q3": "Irish convent building"
+ },
+ "telekom-payments-kyvernoepithesi": {
+  "q": "κέντρο δεδομένων Ελλάδα",
+  "q2": "data center Greece",
+  "q3": "network cables data center"
+ },
+ "ypourgiko-138-paremvaseis-2027": {
+  "q": "Μέγαρο Μαξίμου αίθουσα υπουργικού",
+  "q2": "Maximos Mansion interior",
+  "q3": "government meeting room table"
  }
 }
