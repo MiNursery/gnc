@@ -4,6 +4,7 @@
 Διαβάζει το news.json και γράφει:
   n/<id>/index.html   στατική σελίδα με τίτλο, περίληψη, κοινά σημεία, οπτικές, πηγές
   n/<id>/og.png       εικόνα 1200x630 για προεπισκόπηση σε Facebook, Viber, X κ.λπ.
+  n/<id>/og.jpg, photo.jpg   με εγκεκριμένη φωτογραφία: εικόνα social με φωτογραφία και καθαρή φωτογραφία 1200x675 (Google Discover)
   sitemap.xml         όλες οι σελίδες
   news-sitemap.xml    σελίδες των τελευταίων 48 ωρών (Google News)
   tools/archive.json  αρχείο θεμάτων (οι σελίδες δεν σβήνονται όταν το θέμα φύγει από την αρχική)
@@ -73,6 +74,121 @@ def og_image(n, path):
     gw = d.textlength("gnc.gr", font=f("NotoSans-Bold.ttf", 28))
     d.text((W - 48 - gw, 566), "gnc.gr", font=f("NotoSans-Bold.ttf", 28), fill="#c8102e")
     im.convert("P", palette=Image.ADAPTIVE, colors=48).save(path, "PNG")
+    return True
+
+
+
+def get_edits():
+    """Εγκεκριμένες φωτογραφίες (ίδιες με του site)."""
+    import urllib.request
+    try:
+        h = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+        url = re.search(r"https://[a-z0-9]+\.supabase\.co", h).group(0)
+        key = re.search(r"sb_publishable_[A-Za-z0-9_-]+", h).group(0)
+        req = urllib.request.Request(url + "/rest/v1/edits?select=id,data", headers={"apikey": key, "Authorization": "Bearer " + key})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return {x["id"]: x["data"] or {} for x in json.load(r)}
+    except Exception as e:
+        print("edits:", e)
+        return {}
+
+
+def _photo(src):
+    import io, urllib.request
+    from PIL import Image
+    try:
+        if src.startswith("/") or not src.startswith("http"):
+            p = os.path.join(ROOT, src.lstrip("/"))
+            return Image.open(p).convert("RGB") if os.path.exists(p) else None
+        req = urllib.request.Request(src, headers={"User-Agent": "GNC-pages/1.0 (https://gnc.gr; info@gnc.gr)"})
+        with urllib.request.urlopen(req, timeout=25) as r:
+            im = Image.open(io.BytesIO(r.read())).convert("RGB")
+        return im if im.width >= 600 else None
+    except Exception as e:
+        print("photo:", src[:80], e)
+        return None
+
+
+def _cover(im, w, h):
+    from PIL import Image
+    s = max(w / im.width, h / im.height)
+    im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+    l, t = (im.width - w) // 2, (im.height - h) // 2
+    return im.crop((l, t, l + w, t + h))
+
+
+def _credit(e):
+    cr = e.get("cr") or {}
+    if isinstance(cr, str):
+        try:
+            cr = json.loads(cr)
+        except Exception:
+            cr = {}
+    return cr
+
+
+def photo_images(n, e, d):
+    """Με εγκεκριμένη φωτογραφία: photo.jpg 1200x675 (καθαρή, για Google Discover) και og.jpg 1200x630 (φωτογραφία με τίτλο, για social)."""
+    try:
+        from PIL import Image, ImageDraw, ImageFont
+    except ImportError:
+        return False
+    src = (e or {}).get("img")
+    if not src:
+        return False
+    ph = _photo(src)
+    if ph is None:
+        return False
+    f = lambda name, size: ImageFont.truetype(FONTS + name, size)
+    cr = _credit(e)
+    credit = "Φωτ.: " + ", ".join(x for x in (cr.get("by"), cr.get("lic"), "Wikimedia Commons" if "wikimedia" in src else None) if x) if (cr.get("by") or cr.get("lic")) else ""
+    def stamp(im):
+        if not credit:
+            return
+        dd = ImageDraw.Draw(im); cf = f("NotoSans-Regular.ttf", 18); t = credit[:95]
+        tw = dd.textlength(t, font=cf)
+        dd.rectangle([im.width - tw - 20, im.height - 30, im.width, im.height], fill=(0, 0, 0))
+        dd.text((im.width - tw - 10, im.height - 27), t, font=cf, fill=(225, 225, 225))
+    p = _cover(ph, 1200, 675); stamp(p)
+    p.save(os.path.join(d, "photo.jpg"), "JPEG", quality=84, optimize=True, progressive=True)
+    W, H = 1200, 630
+    im = _cover(ph, W, H)
+    g = Image.new("L", (1, H))
+    for y in range(H):
+        g.putpixel((0, y), int(max(0, min(1, (y - H * 0.22) / (H * 0.5))) * 245))
+    im.paste(Image.new("RGB", (W, H), (8, 28, 64)), (0, 0), g.resize((W, H)))
+    dr = ImageDraw.Draw(im)
+    dr.rectangle([0, 0, W, 8], fill="#c8102e")
+    title = n["L"]["el"]["title"]
+    for size in (60, 54, 48, 44, 40):
+        font = f("NotoSerif-Bold.ttf", size)
+        words, lines, cur = title.split(), [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if dr.textlength(t, font=font) <= W - 96:
+                cur = t
+            else:
+                lines.append(cur); cur = w
+        lines.append(cur)
+        if len(lines) <= 3:
+            break
+    lines = lines[:4]
+    k = len({s["n"] for s in n.get("s", [])})
+    foot = (f"Από {k} μέσα · " if k > 1 else "") + "GNC 360° · 4 γλώσσες"
+    fb = f("NotoSans-Bold.ttf", 26)
+    y = H - 70 - len(lines) * int(size * 1.2)
+    cat_t = strip_acc(n["c"]).upper(); cf = f("NotoSans-Bold.ttf", 24); cw = dr.textlength(cat_t, font=cf)
+    dr.rounded_rectangle([48, y - 56, 48 + cw + 32, y - 14], 21, fill="#c8102e")
+    dr.text((64, y - 52), cat_t, font=cf, fill="#ffffff")
+    for ln in lines:
+        dr.text((48, y), ln, font=font, fill="#ffffff"); y += int(size * 1.2)
+    dr.text((48, H - 52), foot, font=fb, fill="#dfe6f3")
+    gw = dr.textlength("gnc.gr", font=fb)
+    dr.text((W - 48 - gw, H - 52), "gnc.gr", font=fb, fill="#ffffff")
+    if credit:
+        cf2 = f("NotoSans-Regular.ttf", 16); t = credit[:95]; tw = dr.textlength(t, font=cf2)
+        dr.rectangle([W - tw - 18, 8, W, 32], fill=(0, 0, 0)); dr.text((W - tw - 9, 10), t, font=cf2, fill=(225, 225, 225))
+    im.save(os.path.join(d, "og.jpg"), "JPEG", quality=84, optimize=True, progressive=True)
     return True
 
 
@@ -161,7 +277,10 @@ def page(n, upd, more, lang="el"):
     U = UI[lang]
     L = n["L"][lang]
     url = f"{SITE}{pre(lang)}n/{n['id']}/"
-    img = f"{SITE}n/{n['id']}/og.png"
+    dd = os.path.join(ROOT, "n", n["id"])
+    has_ph = os.path.exists(os.path.join(dd, "og.jpg")) and os.path.exists(os.path.join(dd, "photo.jpg"))
+    img = f"{SITE}n/{n['id']}/og.jpg" if has_ph else f"{SITE}n/{n['id']}/og.png"
+    ld_img = [f"{SITE}n/{n['id']}/photo.jpg", img] if has_ph else [img]
     pub = when(n["t"], upd)
     mod = when(n["t"], upd)
     srcs, seen = [], set()
@@ -173,7 +292,7 @@ def page(n, upd, more, lang="el"):
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": L["title"][:110],
           "description": L.get("sum", ""), "datePublished": pub.isoformat(), "dateModified": mod.isoformat(),
           "inLanguage": lang, "articleSection": cat(n["c"], lang), "keywords": ", ".join(tags or []),
-          "image": [img], "mainEntityOfPage": url,
+          "image": ld_img, "mainEntityOfPage": url,
           "author": {"@type": "Organization", "name": "GNC – Greek News Center", "url": SITE},
           "publisher": {"@type": "Organization", "name": "GNC – Greek News Center",
                         "logo": {"@type": "ImageObject", "url": SITE + "icon-512.png"}},
@@ -246,9 +365,20 @@ def main():
     top = sorted(items, key=lambda n: -n.get("h", 0))
     made = 0
     changed = []
+    EDITS = get_edits()
     for n in items:
         more = [m for m in top if m["id"] != n["id"] and m["c"] != "Καιρός"][:10]
         d = os.path.join(ROOT, "n", n["id"]); os.makedirs(d, exist_ok=True)
+        a = arch.get(n["id"], {})
+        e = EDITS.get(n["id"]) or {}
+        key = n["L"]["el"]["title"] + "|" + str(len(n.get("s", []))) + "|" + str(e.get("img") or "")
+        if a.get("k") != key or not os.path.exists(os.path.join(d, "og.png")):
+            og_image(n, os.path.join(d, "og.png"))
+            for fn in ("og.jpg", "photo.jpg"):
+                if os.path.exists(os.path.join(d, fn)):
+                    os.remove(os.path.join(d, fn))
+            if e.get("img"):
+                photo_images(n, e, d)
         html_s = page(n, upd, more)
         p = os.path.join(d, "index.html")
         old = open(p, encoding="utf-8").read() if os.path.exists(p) else None
@@ -266,10 +396,6 @@ def main():
             if (open(pl, encoding="utf-8").read() if os.path.exists(pl) else None) != hs:
                 open(pl, "w", encoding="utf-8").write(hs)
                 changed.append(f"{SITE}{lg}/n/{n['id']}/")
-        a = arch.get(n["id"], {})
-        key = n["L"]["el"]["title"] + "|" + str(len(n.get("s", [])))
-        if a.get("k") != key or not os.path.exists(os.path.join(d, "og.png")):
-            og_image(n, os.path.join(d, "og.png"))
         mod = when(n["t"], upd)
         arch[n["id"]] = {"k": key, "title": n["L"]["el"]["title"], "c": n["c"], "langs": langs, "tags": n.get("tags", []),
                          "titles": {lg: n["L"][lg]["title"] for lg in langs},
@@ -278,12 +404,17 @@ def main():
     old = upd - dt.timedelta(days=14)
     for i, a in arch.items():
         og = os.path.join(ROOT, "n", i, "og.png")
+        if dt.datetime.fromisoformat(a["mod"]) < old:
+            for fn in ("og.jpg", "photo.jpg"):
+                fp = os.path.join(ROOT, "n", i, fn)
+                if os.path.exists(fp):
+                    os.remove(fp)
         if dt.datetime.fromisoformat(a["mod"]) < old and os.path.exists(og):
             os.remove(og)
             for lg in LANGS:
                 hp = os.path.join(ROOT, pre(lg), "n", i, "index.html")
                 if os.path.exists(hp):
-                    t = open(hp, encoding="utf-8").read().replace(f"{SITE}n/{i}/og.png", SITE + "share.png")
+                    t = open(hp, encoding="utf-8").read().replace(f"{SITE}n/{i}/og.png", SITE + "share.png").replace(f"{SITE}n/{i}/og.jpg", SITE + "share.png").replace(f'"{SITE}n/{i}/photo.jpg", ', "")
                     open(hp, "w", encoding="utf-8").write(t)
     for lg in ("en", "fr", "es"):
         hl = [n for n in sorted(items, key=lambda n: (n["c"] == "Καιρός", -n.get("h", 0))) if has(n, lg)]
