@@ -276,6 +276,50 @@ def fb_post(image_url, cap, story_id):
         raise RuntimeError(e.read().decode()[:300])
 
 
+def it_by_id(i):
+    for x in json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))["items"]:
+        if x["id"] == i:
+            return x
+    raise RuntimeError("δεν βρέθηκε το θέμα " + i)
+
+
+def threads_text(it):
+    """Κείμενο για Threads (όριο 500 χαρακτήρες), με σύνδεσμο στο άρθρο."""
+    el = it["L"]["el"]
+    link = f"https://gnc.gr/n/{it['id']}/"
+    tail = f"\n\n🌍 Ελληνικά · English · Français · Español\n📲 {link}"
+    s = el.get("sum") or ""
+    room = 500 - len(el["title"]) - len(tail) - 2
+    if len(s) > room:
+        s = s[:max(0, room - 1)].rsplit(" ", 1)[0] + "…" if room > 40 else ""
+    return (el["title"] + ("\n\n" + s if s else "") + tail)[:500]
+
+
+def threads_post(image_url, it):
+    """Ανάρτηση στο Threads (εικόνα + κείμενο). Χρειάζεται THREADS_TOKEN."""
+    tok = os.environ.get("THREADS_TOKEN", "").strip()
+    if not tok:
+        return "παράλειψη (χωρίς THREADS_TOKEN)"
+    base = "https://graph.threads.net/v1.0/me"
+    def call(url, data=None):
+        req = urllib.request.Request(url, data=urllib.parse.urlencode(data).encode() if data else None)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(e.read().decode()[:300])
+    c = call(base + "/threads", {"media_type": "IMAGE", "image_url": image_url, "text": threads_text(it), "access_token": tok})
+    cid = c["id"]
+    for _ in range(12):  # περιμένουμε να ετοιμαστεί η εικόνα
+        time.sleep(5)
+        st = call(f"https://graph.threads.net/v1.0/{cid}?fields=status,error_message&access_token=" + urllib.parse.quote(tok))
+        if st.get("status") == "FINISHED":
+            break
+        if st.get("status") == "ERROR":
+            raise RuntimeError(st.get("error_message") or "ERROR")
+    return call(base + "/threads_publish", {"creation_id": cid, "access_token": tok})
+
+
 def pick(items, state):
     today = datetime.now(ATH).strftime("%d/%m")
     done = set(state.get("posted", []))
@@ -346,6 +390,10 @@ def post_pending():
             print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
         except Exception as e:
             print("facebook σφάλμα:", e)
+        try:
+            print("threads:", threads_post(base + p["feed"], it_by_id(p["id"])))
+        except Exception as e:
+            print("threads σφάλμα:", e)
         state["posted"] = (state.get("posted", []) + [p["id"]])[-300:]
         state["last"] = datetime.now(ATH).isoformat(timespec="minutes")
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

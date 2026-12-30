@@ -20,6 +20,7 @@ jobs:
         id: tok
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: |
           if [ -z "$IG_TOKEN" ]; then echo "Δεν υπάρχει ακόμα IG_TOKEN — καμία ανάρτηση."; echo "ok=0" >> "$GITHUB_OUTPUT"; else echo "ok=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
@@ -28,6 +29,7 @@ jobs:
         if: steps.tok.outputs.ok == '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: |
           pip install -q pillow
           python tools/social.py check
@@ -55,6 +57,7 @@ jobs:
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           IG_USER_ID: "17841414855786246"   # gnc_greece (συνδεδεμένο με τη Σελίδα GNC)
         run: |
           python tools/social.py publish
