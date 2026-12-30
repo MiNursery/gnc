@@ -50,14 +50,14 @@
   "q3": "ballot box Greece"
  },
  "chari-poter-hbo-premiera": {
-  "q": "Leavesden Studios",
-  "q2": "film studio sound stage",
-  "q3": "watching television living room"
+  "q": "Warner Bros. Studios Leavesden",
+  "q2": "Leavesden film studios",
+  "q3": "television screen living room"
  },
  "soudan-aithiopia-epitithemeno-kratos": {
   "q": "Gallabat Sudan",
   "q2": "Sudan Ethiopia border",
-  "q3": "Sudan refugees tents"
+  "q3": "refugee camp tents"
  },
  "kairos-xristougenna": {
   "q": "Αθήνα ηλιοφάνεια χειμώνας",
@@ -75,9 +75,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "leverkouzen-katarrefsi": {
-  "q": "Leverkusen Wiesdorf street",
-  "q2": "Leverkusen city buildings",
-  "q3": "building collapse rescue workers"
+  "q": "Leverkusen Wiesdorf residential street",
+  "q2": "Leverkusen apartment buildings",
+  "q3": "collapsed building rescue workers"
  },
  "syriza-kouva": {
   "q": "Υπουργείο Εξωτερικών Αθήνα κτίριο",
@@ -116,7 +116,7 @@
  },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Evelpidon",
+  "q2": "Athens courts Evelpidon",
   "q3": "courtroom"
  },
  "latinopoulou-girasmena-aftokinita": {
@@ -130,9 +130,9 @@
   "q3": "parliament chamber"
  },
  "ymeni-moka-vomvardismos": {
-  "q": "Mocha Yemen",
-  "q2": "Mokha town Yemen",
-  "q3": "Yemen city street"
+  "q": "Mokha Yemen port",
+  "q2": "Mocha Yemen town",
+  "q3": "damaged building rubble"
  },
  "oukrania-rosia-antallagi-1400": {
   "q": "Ukraine prisoner exchange",
@@ -145,8 +145,8 @@
   "q3": "snow covered road avalanche"
  },
  "pasok-venizelos-eidikos-skopos": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building Athens",
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament plenary hall",
   "q3": "parliament chamber"
  },
  "social-media-kato-15": {
@@ -190,9 +190,9 @@
   "q3": "Havana Malecon"
  },
  "peiraias-ekrixi-ygraeriou": {
-  "q": "Πειραιάς πυροσβεστική",
-  "q2": "Piraeus fire brigade",
-  "q3": "fire engine street"
+  "q": "Πυροσβεστική Υπηρεσία Πειραιά",
+  "q2": "Hellenic Fire Service fire truck Greece",
+  "q3": "fire truck street"
  },
  "ispania-feicho-entoli": {
   "q": "Palacio de la Zarzuela",
@@ -215,12 +215,12 @@
   "q3": "source code on computer screen"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "αποκατάσταση ζημιών κακοκαιρία Ελλάδα",
-  "q2": "Greece flood damage road repair",
+  "q": "αποκατάσταση δρόμου Θεσσαλία",
+  "q2": "road reconstruction Greece",
   "q3": "road repair works"
  },
  "panathinaikos-kataggelies-bartzokas": {
-  "q": "ΣΕΦ Στάδιο Ειρήνης και Φιλίας",
+  "q": "ΣΕΦ Ολυμπιακός μπάσκετ",
   "q2": "Peace and Friendship Stadium basketball",
   "q3": "basketball arena game"
  },
@@ -231,8 +231,8 @@
  },
  "kouva-politico-ektheseis": {
   "q": "CIA headquarters Langley",
-  "q2": "George Bush Center for Intelligence",
-  "q3": "intelligence agency building"
+  "q2": "Office of the Director of National Intelligence",
+  "q3": "Havana Cuba street"
  },
  "elliniki-lysi-anilio": {
   "q": "Χιονοδρομικό κέντρο Ανιλίου Μέτσοβο",
@@ -241,8 +241,8 @@
  },
  "netaniachou-katoikia": {
   "q": "Beit Aghion Jerusalem",
-  "q2": "Prime Minister Residence Balfour Street Jerusalem",
-  "q3": "Jerusalem Rehavia street"
+  "q2": "Prime Minister residence Jerusalem Balfour",
+  "q3": "Jerusalem street"
  },
  "lex-oaka-2027": {
   "q": "ΟΑΚΑ Σπύρος Λούης",
@@ -255,13 +255,38 @@
   "q3": "shop window sale sign"
  },
  "kouva-100-eidikoi-dikaio": {
-  "q": "law library",
-  "q2": "international law books",
-  "q3": "law books shelf"
+  "q": "Havana Cuba",
+  "q2": "Peace Palace The Hague",
+  "q3": "international court building"
  },
  "euroleague-ntoumpai-real": {
-  "q": "WiZink Center Madrid",
-  "q2": "Movistar Arena Madrid basketball",
+  "q": "Movistar Arena Madrid interior",
+  "q2": "Palacio de Deportes Madrid basketball",
   "q3": "basketball arena game"
+ },
+ "epistrofi-enoikiou-e1-30-12": {
+  "q": "ΑΑΔΕ Αθήνα",
+  "q2": "Independent Authority for Public Revenue Athens",
+  "q3": "tax form paperwork desk"
+ },
+ "reuters-israil-kouva-drones": {
+  "q": "Havana Malecon",
+  "q2": "Havana Cuba city",
+  "q3": "military drone"
+ },
+ "ispania-metanastes-5700": {
+  "q": "Salvamento Marítimo Canary Islands",
+  "q2": "Spanish coast guard rescue boat",
+  "q3": "migrant boat rescue"
+ },
+ "servia-baritis-ekrixi": {
+  "q": "Barič Serbia",
+  "q2": "Baric Obrenovac Serbia factory",
+  "q3": "industrial plant fence"
+ },
+ "ee-rosiko-lng-2027": {
+  "q": "Berlaymont building Brussels",
+  "q2": "LNG terminal Europe",
+  "q3": "LNG tanker ship"
  }
 }
