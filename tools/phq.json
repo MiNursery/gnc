@@ -49,11 +49,6 @@
   "q2": "Hellenic Parliament chamber",
   "q3": "ballot box Greece"
  },
- "chari-poter-hbo-premiera": {
-  "q": "Warner Bros. Studios Leavesden",
-  "q2": "Leavesden film studios",
-  "q3": "television screen living room"
- },
  "kairos-xristougenna": {
   "q": "Αθήνα ηλιοφάνεια χειμώνας",
   "q2": "Athens sunny winter day",
@@ -99,25 +94,15 @@
   "q2": "Athens Olympic Indoor Hall basketball",
   "q3": "basketball arena game"
  },
- "elgo-kyvernoepithesi": {
-  "q": "ΕΛΓΟ ΔΗΜΗΤΡΑ",
-  "q2": "computer code screen",
-  "q3": "data center racks"
- },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courthouse Greece",
+  "q2": "Athens courthouse Evelpidon",
   "q3": "courtroom"
  },
  "latinopoulou-girasmena-aftokinita": {
   "q": "παλιά αυτοκίνητα Ελλάδα",
   "q2": "old cars parked street Greece",
   "q3": "traffic street Athens"
- },
- "ymeni-moka-vomvardismos": {
-  "q": "Mocha Yemen",
-  "q2": "Mokha port Yemen",
-  "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
   "q": "Ukraine prisoner exchange",
@@ -149,20 +134,10 @@
   "q2": "Ministry of Finance Athens building",
   "q3": "euro banknotes cash"
  },
- "kouva-moroua": {
-  "q": "Havana Capitolio",
-  "q2": "Havana street",
-  "q3": "Havana Plaza de la Revolución"
- },
  "axios-kouva-paraskinio": {
   "q": "White House West Wing",
   "q2": "White House south lawn",
   "q3": "Havana Malecon"
- },
- "peiraias-ekrixi-ygraeriou": {
-  "q": "Πυροσβεστική Υπηρεσία Πειραιά",
-  "q2": "Hellenic Fire Service truck",
-  "q3": "fire engine street"
  },
  "ispania-feicho-entoli": {
   "q": "Palacio de la Zarzuela",
@@ -180,24 +155,14 @@
   "q3": "source code on computer screen"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "πλημμύρα Θεσσαλία δρόμος",
-  "q2": "flood damage road Greece",
+  "q": "ζημιές πλημμύρα Θεσσαλία",
+  "q2": "Thessaly flood damage road",
   "q3": "road repair works"
- },
- "panathinaikos-kataggelies-bartzokas": {
-  "q": "Στάδιο Ειρήνης και Φιλίας μπάσκετ",
-  "q2": "Peace and Friendship Stadium basketball",
-  "q3": "basketball arena game"
  },
  "kke-esy": {
   "q": "νοσοκομείο Αθήνα",
   "q2": "Greek public hospital",
   "q3": "hospital corridor"
- },
- "kouva-politico-ektheseis": {
-  "q": "CIA headquarters Langley",
-  "q2": "Office of the Director of National Intelligence",
-  "q3": "Havana Cuba street"
  },
  "elliniki-lysi-anilio": {
   "q": "Χιονοδρομικό κέντρο Ανιλίου Μέτσοβο",
@@ -210,49 +175,34 @@
   "q3": "stadium concert crowd stage"
  },
  "epistrofi-enoikiou-e1-30-12": {
-  "q": "πολυκατοικία Αθήνα",
-  "q2": "apartment building Athens",
-  "q3": "apartment building balconies"
+  "q": "πολυκατοικίες Αθήνα",
+  "q2": "apartment buildings Athens",
+  "q3": "apartment balconies"
  },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
   "q2": "Havana skyline",
   "q3": "Mar-a-Lago Palm Beach"
  },
- "chouthi-saoudiki-energeia": {
-  "q": "Jazan port",
-  "q2": "Jizan Saudi Arabia port",
-  "q3": "oil refinery"
- },
  "elas-kartel-akriveia": {
   "q": "λαϊκή αγορά Αθήνα",
-  "q2": "farmers market Athens",
+  "q2": "Athens street market",
   "q3": "supermarket shelves"
  },
  "pasok-momfi-ianouarios": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
+  "q": "Αίθουσα Ολομέλειας Βουλής",
+  "q2": "Hellenic Parliament plenary hall",
   "q3": "parliament chamber"
  },
- "vebaioseis-apodochon-2027": {
-  "q": "ΑΑΔΕ κτίριο",
-  "q2": "tax office Greece",
-  "q3": "tax forms calculator"
- },
  "deya-200-ekat": {
-  "q": "διυλιστήριο νερού ΕΥΔΑΠ",
+  "q": "ΔΕΥΑ ύδρευση Ελλάδα",
   "q2": "water treatment plant Greece",
-  "q3": "water treatment plant"
+  "q3": "water pipes pumping station"
  },
  "asep-1111-amea": {
-  "q": "ΑΣΕΠ κτίριο",
+  "q": "ΑΣΕΠ Αθήνα",
   "q2": "public service office Greece",
-  "q3": "office computer desk"
- },
- "agrotes-17-ianouariou": {
-  "q": "μπλόκο αγροτών Καρδίτσα",
-  "q2": "Greek farmers tractors protest",
-  "q3": "tractors on road protest"
+  "q3": "office desk computer"
  },
  "vilermpan-olympiakos": {
   "q": "Astroballe Villeurbanne",
@@ -265,7 +215,7 @@
   "q3": "fuel pump nozzle"
  },
  "opekepe-papakosta-efesi": {
-  "q": "Δικαστήρια Ευελπίδων",
+  "q": "Εφετείο Αθηνών",
   "q2": "Athens courthouse Greece",
   "q3": "courtroom"
  },
@@ -281,8 +231,8 @@
  },
  "ypoklopes-mitsotakis-ypourgiko": {
   "q": "Μέγαρο Μαξίμου",
-  "q2": "Greek cabinet meeting room Athens",
-  "q3": "cabinet meeting room"
+  "q2": "Maximos Mansion Athens",
+  "q3": "government building Athens"
  },
  "tourkiki-mafia-epicheirisi-elas": {
   "q": "Ελληνική Αστυνομία περιπολικό",
@@ -290,8 +240,53 @@
   "q3": "police car Greece"
  },
  "astakos-kallikmanis-georgiadis": {
-  "q": "Αστακός Αιτωλοακαρνανίας",
-  "q2": "Astakos Aetolia-Acarnania town",
-  "q3": "health center building"
+  "q": "Κέντρο Υγείας Αστακού",
+  "q2": "Astakos town Aetolia-Acarnania",
+  "q3": "hospital corridor"
+ },
+ "syriza-minytiria-anafora-mitsotaki": {
+  "q": "Άρειος Πάγος",
+  "q2": "Areios Pagos Supreme Court Athens",
+  "q3": "courthouse building"
+ },
+ "samaras-ypoklopes-den-apofasizei": {
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament building Syntagma",
+  "q3": "parliament chamber"
+ },
+ "elas-mitsotakis-ypoklopes-katharsi": {
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament building Syntagma",
+  "q3": "parliament chamber"
+ },
+ "aade-email-epidoma-thermansis": {
+  "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
+  "q2": "email inbox computer screen",
+  "q3": "laptop keyboard"
+ },
+ "tramp-poutin-tilefonima-oukrania": {
+  "q": "Moscow Kremlin",
+  "q2": "Kremlin wall Moscow",
+  "q3": "telephone desk office"
+ },
+ "eastern-mediterranean-gateway-act-ypografi": {
+  "q": "White House north facade",
+  "q2": "White House Washington",
+  "q3": "Mediterranean Sea ship"
+ },
+ "ntias-kanel-aftokratoria-ipa": {
+  "q": "Plaza de la Revolución Havana",
+  "q2": "Havana Cuba street",
+  "q3": "Havana Malecon"
+ },
+ "kievo-ekrixi-ktirio-grafeion": {
+  "q": "Kyiv city centre winter",
+  "q2": "Kyiv street buildings",
+  "q3": "firefighters fire engine"
+ },
+ "filomena-li-thanatos": {
+  "q": "Sean Ross Abbey Roscrea",
+  "q2": "Roscrea Tipperary Ireland",
+  "q3": "Irish village street"
  }
 }
