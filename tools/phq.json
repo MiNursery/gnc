@@ -124,11 +124,6 @@
   "q2": "Athens Olympic Stadium Calatrava roof",
   "q3": "stadium concert crowd stage"
  },
- "epistrofi-enoikiou-e1-30-12": {
-  "q": "πολυκατοικίες Αθήνα μπαλκόνια",
-  "q2": "Athens apartment buildings street",
-  "q3": "apartment block balconies"
- },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
   "q2": "Havana skyline",
@@ -145,9 +140,9 @@
   "q3": "parliament chamber"
  },
  "deya-200-ekat": {
-  "q": "ΔΕΥΑ εγκαταστάσεις ύδρευσης",
+  "q": "μονάδα επεξεργασίας νερού Ελλάδα",
   "q2": "water treatment plant Greece",
-  "q3": "water pumping station"
+  "q3": "water treatment plant"
  },
  "asep-1111-amea": {
   "q": "ΑΣΕΠ",
@@ -166,8 +161,8 @@
  },
  "opekepe-papakosta-efesi": {
   "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens court building Greece",
-  "q3": "courtroom"
+  "q2": "Athens courthouse Evelpidon building",
+  "q3": "Athens courthouse"
  },
  "spanakis-meiomenes-times-theofania": {
   "q": "σούπερ μάρκετ Ελλάδα",
@@ -180,9 +175,9 @@
   "q3": "classroom desks"
  },
  "ypoklopes-mitsotakis-ypourgiko": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q": "Δικαστήρια Ευελπίδων Αθήνα",
+  "q2": "Athens courthouse Evelpidon building",
+  "q3": "Athens courthouse"
  },
  "tourkiki-mafia-epicheirisi-elas": {
   "q": "Ελληνική Αστυνομία περιπολικό",
@@ -190,24 +185,24 @@
   "q3": "police car Greece"
  },
  "astakos-kallikmanis-georgiadis": {
-  "q": "Αστακός Αιτωλοακαρνανίας",
-  "q2": "Astakos Greece town",
-  "q3": "hospital corridor"
+  "q": "Αστακός Αιτωλοακαρνανίας πόλη",
+  "q2": "Astakos town harbour Greece",
+  "q3": "Greek health center building"
  },
  "syriza-minytiria-anafora-mitsotaki": {
-  "q": "Άρειος Πάγος κτίριο Λεωφόρος Αλεξάνδρας",
-  "q2": "Supreme Civil and Criminal Court of Greece building",
-  "q3": "courthouse"
+  "q": "Άρειος Πάγος κτίριο",
+  "q2": "Supreme Civil and Criminal Court of Greece Athens",
+  "q3": "Athens courthouse"
  },
  "samaras-ypoklopes-den-apofasizei": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "parliament chamber"
+  "q": "Βουλή των Ελλήνων Μέγαρο",
+  "q2": "Hellenic Parliament building Syntagma",
+  "q3": "Syntagma Square Athens"
  },
  "elas-mitsotakis-ypoklopes-katharsi": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens courthouse Greece",
-  "q3": "courtroom"
+  "q": "Δικαστήρια Ευελπίδων Αθήνα",
+  "q2": "Athens courthouse Evelpidon building",
+  "q3": "Athens courthouse"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
@@ -236,32 +231,42 @@
  },
  "filomena-li-thanatos": {
   "q": "Sean Ross Abbey Roscrea",
-  "q2": "Roscrea County Tipperary",
-  "q3": "Irish countryside"
+  "q2": "Roscrea town Tipperary",
+  "q3": "Irish abbey ruins"
  },
  "telekom-payments-kyvernoepithesi": {
   "q": "data center Greece",
-  "q2": "data center server racks",
+  "q2": "data center corridor racks",
   "q3": "server room"
  },
  "ypourgiko-138-paremvaseis-2027": {
   "q": "Μέγαρο Μαξίμου",
   "q2": "Maximos Mansion Athens",
-  "q3": "meeting room conference table"
+  "q3": "Athens government building"
  },
  "ispania-kyvernoepithesi-ai": {
   "q": "Dirección General de Tráfico Madrid",
-  "q2": "Madrid traffic highway",
-  "q3": "data center"
+  "q2": "DGT headquarters Madrid",
+  "q3": "server room"
  },
  "koursk-drones-dekas": {
-  "q": "Lgov Kursk Oblast",
-  "q2": "Lgov Russia town",
-  "q3": "Kursk Oblast town street winter"
+  "q": "Lgov Kursk Oblast town",
+  "q2": "Kursk Oblast town street",
+  "q3": "Russia town street winter"
  },
  "trochaia-protochronia-athina-2027": {
   "q": "Πεδίον του Άρεως",
   "q2": "Pedion tou Areos park Athens",
   "q3": "traffic police officer street"
+ },
+ "kriti-125-metanastes-kaloi-limenes": {
+  "q": "Λιμενικό Σώμα σκάφος",
+  "q2": "Hellenic Coast Guard patrol boat",
+  "q3": "coast guard patrol boat sea"
+ },
+ "washington-post-polemos-iran": {
+  "q": "aircraft carrier Persian Gulf",
+  "q2": "US Navy aircraft carrier",
+  "q3": "warship at sea"
  }
 }
