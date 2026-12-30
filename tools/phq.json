@@ -54,11 +54,6 @@
   "q2": "Leavesden film studios",
   "q3": "television screen living room"
  },
- "soudan-aithiopia-epitithemeno-kratos": {
-  "q": "Gallabat Sudan",
-  "q2": "Sudan Ethiopia border",
-  "q3": "refugee camp tents"
- },
  "kairos-xristougenna": {
   "q": "Αθήνα ηλιοφάνεια χειμώνας",
   "q2": "Athens sunny winter day",
@@ -75,9 +70,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "leverkouzen-katarrefsi": {
-  "q": "Leverkusen Wiesdorf residential street",
-  "q2": "Leverkusen apartment buildings",
-  "q3": "collapsed building rescue workers"
+  "q": "Leverkusen Wiesdorf",
+  "q2": "Leverkusen city street",
+  "q3": "building collapse rescue workers"
  },
  "syriza-kouva": {
   "q": "Υπουργείο Εξωτερικών Αθήνα κτίριο",
@@ -109,14 +104,9 @@
   "q2": "computer code screen",
   "q3": "data center racks"
  },
- "trapeza-chanion-kyvernoepithesi": {
-  "q": "Τράπεζα Χανίων",
-  "q2": "Chania bank building",
-  "q3": "data center servers"
- },
  "ypoklopes-dsa-georgiadis": {
   "q": "Δικηγορικός Σύλλογος Αθηνών",
-  "q2": "Athens courts Evelpidon",
+  "q2": "Athens courthouse Evelpidon",
   "q3": "courtroom"
  },
  "latinopoulou-girasmena-aftokinita": {
@@ -130,9 +120,9 @@
   "q3": "parliament chamber"
  },
  "ymeni-moka-vomvardismos": {
-  "q": "Mokha Yemen port",
-  "q2": "Mocha Yemen town",
-  "q3": "damaged building rubble"
+  "q": "Mocha Yemen",
+  "q2": "Mokha town Yemen",
+  "q3": "Yemen town street"
  },
  "oukrania-rosia-antallagi-1400": {
   "q": "Ukraine prisoner exchange",
@@ -143,11 +133,6 @@
   "q": "Srinagar snow winter",
   "q2": "Kashmir snowfall winter road",
   "q3": "snow covered road avalanche"
- },
- "pasok-venizelos-eidikos-skopos": {
-  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "parliament chamber"
  },
  "social-media-kato-15": {
   "q": "smartphone hands social media",
@@ -191,8 +176,8 @@
  },
  "peiraias-ekrixi-ygraeriou": {
   "q": "Πυροσβεστική Υπηρεσία Πειραιά",
-  "q2": "Hellenic Fire Service fire truck Greece",
-  "q3": "fire truck street"
+  "q2": "Greek fire brigade truck Athens",
+  "q3": "fire engine Greece"
  },
  "ispania-feicho-entoli": {
   "q": "Palacio de la Zarzuela",
@@ -207,7 +192,7 @@
  "ypourgiko-symvoulio-30-12": {
   "q": "Μέγαρο Μαξίμου",
   "q2": "Maximos Mansion Athens",
-  "q3": "cabinet meeting room table"
+  "q3": "Herodou Attikou street Athens"
  },
  "google-gemini-kodikas": {
   "q": "Google data center",
@@ -215,12 +200,12 @@
   "q3": "source code on computer screen"
  },
  "fysikes-katastrofes-98-ekat": {
-  "q": "αποκατάσταση δρόμου Θεσσαλία",
-  "q2": "road reconstruction Greece",
+  "q": "Θεσσαλία πλημμύρες αποκατάσταση",
+  "q2": "Greece flood damage road repair",
   "q3": "road repair works"
  },
  "panathinaikos-kataggelies-bartzokas": {
-  "q": "ΣΕΦ Ολυμπιακός μπάσκετ",
+  "q": "Στάδιο Ειρήνης και Φιλίας",
   "q2": "Peace and Friendship Stadium basketball",
   "q3": "basketball arena game"
  },
@@ -241,8 +226,8 @@
  },
  "netaniachou-katoikia": {
   "q": "Beit Aghion Jerusalem",
-  "q2": "Prime Minister residence Jerusalem Balfour",
-  "q3": "Jerusalem street"
+  "q2": "Balfour Street Jerusalem",
+  "q3": "Jerusalem Rehavia street"
  },
  "lex-oaka-2027": {
   "q": "ΟΑΚΑ Σπύρος Λούης",
@@ -255,9 +240,9 @@
   "q3": "shop window sale sign"
  },
  "kouva-100-eidikoi-dikaio": {
-  "q": "Havana Cuba",
-  "q2": "Peace Palace The Hague",
-  "q3": "international court building"
+  "q": "Havana Malecon",
+  "q2": "Havana street",
+  "q3": "Havana Plaza de la Revolución"
  },
  "euroleague-ntoumpai-real": {
   "q": "Movistar Arena Madrid interior",
@@ -266,27 +251,87 @@
  },
  "epistrofi-enoikiou-e1-30-12": {
   "q": "ΑΑΔΕ Αθήνα",
-  "q2": "Independent Authority for Public Revenue Athens",
-  "q3": "tax form paperwork desk"
+  "q2": "Athens apartment buildings",
+  "q3": "apartment block balconies Athens"
  },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
-  "q2": "Havana Cuba city",
-  "q3": "military drone"
+  "q2": "Havana skyline",
+  "q3": "Mar-a-Lago Palm Beach"
  },
  "ispania-metanastes-5700": {
-  "q": "Salvamento Marítimo Canary Islands",
-  "q2": "Spanish coast guard rescue boat",
-  "q3": "migrant boat rescue"
+  "q": "Canary Islands Salvamento Marítimo",
+  "q2": "Spanish maritime rescue boat",
+  "q3": "sea rescue boat"
  },
  "servia-baritis-ekrixi": {
   "q": "Barič Serbia",
-  "q2": "Baric Obrenovac Serbia factory",
-  "q3": "industrial plant fence"
+  "q2": "Baric factory Serbia",
+  "q3": "industrial plant Serbia"
  },
  "ee-rosiko-lng-2027": {
-  "q": "Berlaymont building Brussels",
-  "q2": "LNG terminal Europe",
-  "q3": "LNG tanker ship"
+  "q": "LNG tanker",
+  "q2": "LNG terminal",
+  "q3": "LNG carrier ship"
+ },
+ "chouthi-saoudiki-energeia": {
+  "q": "Jizan port",
+  "q2": "Jazan Saudi Arabia",
+  "q3": "oil tanker ship Red Sea"
+ },
+ "elas-kartel-akriveia": {
+  "q": "Λαϊκή αγορά Αθήνα",
+  "q2": "Athens farmers market",
+  "q3": "supermarket shelves"
+ },
+ "pasok-momfi-ianouarios": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament Athens",
+  "q3": "Syntagma Square Athens"
+ },
+ "vebaioseis-apodochon-2027": {
+  "q": "ΑΑΔΕ Αθήνα",
+  "q2": "tax office Greece",
+  "q3": "tax forms paperwork desk"
+ },
+ "deya-200-ekat": {
+  "q": "Δεξαμενή ύδρευσης Ελλάδα",
+  "q2": "water treatment plant Greece",
+  "q3": "water treatment plant"
+ },
+ "asep-1111-amea": {
+  "q": "ΑΣΕΠ Αθήνα",
+  "q2": "Greek public sector office",
+  "q3": "office workers desk"
+ },
+ "agrotes-17-ianouariou": {
+  "q": "Καρδίτσα",
+  "q2": "Karditsa Greece",
+  "q3": "tractors protest road Greece"
+ },
+ "trampas-aspida-amerikis": {
+  "q": "Havana Malecon",
+  "q2": "Havana street",
+  "q3": "Caribbean sea coast Cuba"
+ },
+ "feta-made-in-usa": {
+  "q": "φέτα τυρί",
+  "q2": "feta cheese block",
+  "q3": "cheese shop counter"
+ },
+ "vilermpan-olympiakos": {
+  "q": "LDLC Arena",
+  "q2": "LDLC Arena Décines",
+  "q3": "basketball arena game"
+ },
+ "axios-vans-israil-iran": {
+  "q": "Eisenhower Executive Office Building",
+  "q2": "White House West Wing exterior",
+  "q3": "Washington DC government building"
+ },
+ "venzini-afm-2027": {
+  "q": "πρατήριο καυσίμων Ελλάδα",
+  "q2": "Greek petrol station pump",
+  "q3": "fuel pump nozzle"
  }
 }
