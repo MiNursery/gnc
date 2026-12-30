@@ -102,6 +102,9 @@ def main():
     pt = [i for i in vis if set(i.get('tags') or []) & set(PARTIES)]
     nd = sum(set(i['tags']) & set(PARTIES) == {'ΝΔ'} for i in pt)
     if pt and nd / len(pt) > 0.4: add("party", f"«Μόνο ΝΔ» {nd}/{len(pt)} > 40%")
+    for who, pat in (("Τσίπρας", "Τσίπρ"), ("Βελόπουλος", "Βελόπουλ"), ("Λατινοπούλου", "Λατινοπούλ"), ("Σαμαράς", "Σαμαρ")):
+        if not any(re.search(pat, i['L']['el']['title'] + " " + i['L']['el'].get('sum', '')) and (tmin(i.get('t')) or 0) >= last - 24 * 60 for i in vis):
+            add("party", f"Κανένα θέμα για {who} τις τελευταίες 24 ώρες — ψάξτε αν υπάρχει νέα δήλωση/κίνηση (ενισχυμένη κάλυψη)", sev="check")
     main_ = [i for i in vis if not i.get('brief')]
     cc = collections.Counter(i['c'] for i in main_)
     if cc['Lifestyle'] < 3: add("mix", f"Lifestyle: μόνο {cc['Lifestyle']} κύρια θέματα (στόχος 3–6)")
