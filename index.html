@@ -222,12 +222,12 @@ nav.cats button[aria-pressed=true]{border-bottom-color:var(--red);color:var(--re
 
 <style>
 .x{margin-top:12px;border:1px solid var(--line);border-radius:4px}
-.x summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;padding:0 12px;font-weight:700;font-size:14px}
+.x summary{list-style:none;cursor:default;pointer-events:none;min-height:44px;display:flex;align-items:center;gap:10px;padding:0 12px;font-weight:700;font-size:14px}
 .x summary::-webkit-details-marker{display:none}
 .x summary .o{color:var(--red);font-weight:800}
 .x summary .n{color:var(--mute);font-weight:500}
-.x summary::after{content:"+";margin-inline-start:auto;font-size:20px;color:var(--mute)}
-.x[open] summary::after{content:"−"}
+
+
 .xb{padding:4px 14px 14px;font-size:15px}
 .xb h4{font:700 13px Inter,sans-serif;color:var(--mute);margin:12px 0 6px}
 .xb ul{margin:0;padding-inline-start:18px}
@@ -714,7 +714,7 @@ function x360(n,open){
   const v=n.V.views||[],f=n.V.facts||[];
   if(!v.length&&!f.length)return "";
   const k=indep(n.s),orig=[...new Set(n.s.filter(x=>x.o).map(x=>x.o))];
-  return `<details class="x" ${open?"open":""}><summary><span class="o">GNC 360°</span><span class="n">${v.length>1?v.length+" "+esc(T("x")):esc(T("x1"))} · ${k} ${esc(T(k===1?"indep1":"indep"))}</span></summary><div class="xb">
+  return `<details class="x" open><summary tabindex="-1"><span class="o">GNC 360°</span><span class="n">${v.length>1?v.length+" "+esc(T("x")):esc(T("x1"))} · ${k} ${esc(T(k===1?"indep1":"indep"))}</span></summary><div class="xb">
   ${orig.length?`<p class="meta">${esc(T("orig"))}: <b>${esc(orig.join(", "))}</b></p>`:""}
   ${f.length?`<h4>${esc(T("facts"))}</h4><ul>${f.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
   <h4>${esc(T("views"))}</h4>${v.length?`<div class="vw">${v.map(w=>`<div class="v"><b>${esc(w.who)}</b><p>${esc(w.sum)}</p><small>${esc([...(w.src||[])].sort(coll.compare).join(" · "))}</small></div>`).join("")}</div>`:`<p>${esc(T("noViews"))}</p>`}
