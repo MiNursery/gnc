@@ -24,6 +24,7 @@ jobs:
       - name: Εικόνες και βίντεο
         if: env.done != '1'
         run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; } || echo "ffmpeg: δεν εγκαταστάθηκε"
           python tools/newyear.py render
           git add social/newyear-2027-feed.jpg social/newyear-2027-story.jpg
           git diff --cached --quiet || { git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Ευχές 2027: εικόνες"; for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done; }

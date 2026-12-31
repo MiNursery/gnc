@@ -66,6 +66,7 @@ jobs:
           IG_USER_ID: "17841414855786246"   # gnc_greece (συνδεδεμένο με τη Σελίδα GNC)
           SOCIAL_VIDEO: "1"   # 1 = κινούμενο βίντεο (Reel/Story/Facebook), με εικόνα ως εφεδρεία
         run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; } || echo "ffmpeg: δεν εγκαταστάθηκε — εικόνες"
           python tools/social.py publish
           git add -A social tools/social.json
           git diff --cached --quiet || git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Instagram: αναρτήθηκε"
