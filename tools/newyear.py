@@ -161,10 +161,11 @@ def render():
         draw_scene(0, W, H, bg, sparks, ka, final=True).convert("RGB").save(os.path.join(OUT, name), "JPEG", quality=90)
     W, H, FPS, total = 1080, 1920, 30, 13.0
     bg, sparks, ka = setup(W, H)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-shortest",
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1",
-           "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", VIDEO]
+    ainp, aflt, amap = sv.audio_args(total, sting_at=0.6)
+    cmd = (["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
+           + ainp + aflt + amap +
+           ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1",
+            "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", VIDEO])
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for fi in range(int(total * FPS)):
         pr.stdin.write(draw_scene(fi / FPS, W, H, bg, sparks, ka).convert("RGB").tobytes())

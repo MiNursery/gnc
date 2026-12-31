@@ -7,7 +7,7 @@
 
 render(it, photo, out_path, W=1080, H=1920) -> διάρκεια σε δευτερόλεπτα
 """
-import math, os, subprocess, unicodedata
+import math, os, subprocess, sys, unicodedata
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -138,6 +138,32 @@ def cover(im, w, h, zoom=1.0, pan=0.0):
     return r.crop((l, tp, l + w, tp + h))
 
 
+SOUND = os.path.join(HERE, "sound")
+
+
+def audio_args(total, sting_at=None):
+    """Ο ήχος μας: μουσική χαλί (με σβήσιμο στο τέλος) και το ηχητικό λογότυπο στη σελίδα τέλους.
+    Επιστρέφει (inputs, filter, map) για το ffmpeg· χωρίς αρχεία, σιωπή."""
+    th, st = os.path.join(SOUND, "gnc-theme.wav"), os.path.join(SOUND, "gnc-sting.wav")
+    if not os.path.exists(th) or not os.path.exists(st):
+        try:  # ο ήχος φτιάχνεται από κώδικα (σε μισό δευτερόλεπτο), δεν αποθηκεύεται στο αποθετήριο
+            subprocess.run([sys.executable, os.path.join(HERE, "gnc_sound.py")], check=True, capture_output=True, timeout=120)
+        except Exception as e:
+            print("ήχος σφάλμα:", e)
+    if not os.path.exists(th):
+        return ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"], [], ["-map", "0:v", "-map", "1:a", "-shortest"]
+    fo = max(0.0, total - 1.6)
+    inp = ["-stream_loop", "-1", "-i", th]
+    flt = f"[1:a]atrim=0:{total:.2f},asetpts=N/SR/TB,volume=0.9,afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=1.6[m]"
+    if sting_at is not None and os.path.exists(st):
+        inp += ["-i", st]
+        ms = int(sting_at * 1000)
+        flt += f";[2:a]adelay={ms}|{ms},volume=0.9[s];[m][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"
+    else:
+        flt += ";[m]alimiter=limit=0.95[a]"
+    return inp, ["-filter_complex", flt], ["-map", "0:v", "-map", "[a]", "-t", f"{total:.2f}"]
+
+
 def render(it, photo, out_path, W=1080, H=1920):
     el = it["L"]["el"]
     title = el["title"]
@@ -201,10 +227,11 @@ def render(it, photo, out_path, W=1080, H=1920):
         ka = ka.resize((int(ka.width * kh / ka.height), kh), Image.LANCZOS)
     except Exception:
         ka = None
-    ffmpeg = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-              "-i", "-", "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
-              "-shortest", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
-              "-profile:v", "high", "-level", "4.1", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", out_path]
+    ainp, aflt, amap = audio_args(total, sting_at=T_HOLD_END + 0.2)
+    ffmpeg = (["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
+               "-i", "-"] + ainp + aflt + amap +
+              ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
+               "-profile:v", "high", "-level", "4.1", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out_path])
     proc = subprocess.Popen(ffmpeg, stdin=subprocess.PIPE)
     try:
         for fi in range(nframes):

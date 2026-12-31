@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -q pillow
+      - run: pip install -q pillow numpy
       - name: Έλεγχος αν ανέβηκαν ήδη
         run: |
           python -c "import json,sys;sys.exit(1 if json.load(open('tools/social.json')).get('ny2027') else 0)" || { echo "Ήδη ανέβηκαν"; echo "done=1" >> "$GITHUB_ENV"; }

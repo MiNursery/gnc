@@ -35,14 +35,14 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: |
-          pip install -q pillow
+          pip install -q pillow numpy
           python tools/social.py check
           python -c "import json,sys;sys.exit(0 if json.load(open('tools/social.json')).get('live') else 1)" 2>/dev/null || { echo "Αναμονή έγκρισης — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; }
           if [ "${{ github.event.inputs.mode }}" = "check" ]; then echo "Μόνο έλεγχος — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; fi
       - name: Εικόνες για το επόμενο θέμα
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         run: |
-          pip install -q pillow
+          pip install -q pillow numpy
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then export SOCIAL_FORCE=1; fi
           python tools/social.py
           git add -A social tools/social.json
