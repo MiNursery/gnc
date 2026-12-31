@@ -38,9 +38,23 @@ def ease(x):
     return 1 - (1 - x) ** 3
 
 
+def _split_long(d, w, font, maxw):
+    """Λέξη φαρδύτερη από τη γραμμή: σπάει σε κομμάτια."""
+    out, cur = [], ""
+    for ch in w:
+        if d.textlength(cur + ch, font=font) <= maxw:
+            cur += ch
+        else:
+            out.append(cur); cur = ch
+    return out + ([cur] if cur else [])
+
+
 def wrap(d, text, font, maxw):
     lines, cur = [], ""
+    words = []
     for w in text.split():
+        words += _split_long(d, w, font, maxw) if d.textlength(w, font=font) > maxw else [w]
+    for w in words:
         t = (cur + " " + w).strip()
         if d.textlength(t, font=font) <= maxw:
             cur = t
@@ -51,6 +65,19 @@ def wrap(d, text, font, maxw):
     if cur:
         lines.append(cur)
     return lines
+
+
+def fit_lines(d, text, font, maxw, n):
+    """Έως n γραμμές· αν κόβεται, η τελευταία τελειώνει με «…» μέσα στο πλάτος."""
+    ls = wrap(d, text, font, maxw)
+    if len(ls) <= n:
+        return ls
+    ls = ls[:n]
+    last = ls[-1]
+    while last and d.textlength(last + "…", font=font) > maxw:
+        last = last.rsplit(" ", 1)[0] if " " in last else last[:-1]
+    ls[-1] = last.rstrip(" ,.;·:") + "…"
+    return ls
 
 
 def short_sum(s, n=230):
@@ -128,10 +155,10 @@ def render(it, photo, out_path, W=1080, H=1920):
         tl = wrap(meas, title, tf, W - 2 * pad)
         if len(tl) <= 5:
             break
-    tl = tl[:5]
+    tl = fit_lines(meas, title, tf, W - 2 * pad, 5)
     t_lh = int(tf.size * 1.22)
     sf = F("NotoSans-Regular.ttf", int(42 * sc))
-    sl = wrap(meas, summ, sf, W - 2 * pad)[:7]
+    sl = fit_lines(meas, summ, sf, W - 2 * pad, 7)
     s_lh = int(42 * sc * 1.42)
     ph_h = int(H * 0.36) if photo is not None else 0
     logo_y = int(170 * sc) if photo is None else ph_h + int(10 * sc)
@@ -145,7 +172,7 @@ def render(it, photo, out_path, W=1080, H=1920):
         if room >= 3 or tf.size <= int(50 * sc):
             break
         tf = F("NotoSerif-Bold.ttf", tf.size - int(6 * sc)); t_lh = int(tf.size * 1.22)
-        tl = wrap(meas, title, tf, W - 2 * pad)[:5]
+        tl = fit_lines(meas, title, tf, W - 2 * pad, 5)
     room = max(0, room)
     if len(sl) > room:
         sl = sl[:room]
@@ -211,6 +238,8 @@ def render(it, photo, out_path, W=1080, H=1920):
                 y = gy + int(150 * sc)
                 # κατηγορία
                 cf = F("NotoSans-Bold.ttf", int(34 * sc))
+                while d.textlength(cat, font=cf) > W - 2 * pad - int(56 * sc) and cf.size > 18:
+                    cf = F("NotoSans-Bold.ttf", cf.size - 2)
                 cw = d.textlength(cat, font=cf) + int(56 * sc)
                 ci = ease((t - 0.9) / 0.5)
                 cx0 = pad - int((1 - ci) * (cw + pad))
@@ -250,6 +279,8 @@ def render(it, photo, out_path, W=1080, H=1920):
                 # κάτω μέρος
                 fa = ease((t - T_SUM_END) / 0.6)
                 ffo = F("NotoSans-Bold.ttf", int(32 * sc))
+                while d.textlength(foot + "     gnc.gr", font=ffo) > W - 2 * pad and ffo.size > 18:
+                    ffo = F("NotoSans-Bold.ttf", ffo.size - 2)
                 if fa > 0:
                     col = tuple(int(NAVY2[i] + ((255, 107, 128)[i] - NAVY2[i]) * fa) for i in range(3))
                     d.text((pad, H - int(190 * sc)), foot, font=ffo, fill=col)
