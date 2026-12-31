@@ -260,6 +260,74 @@ def publish(image_url, cap=None, story=False):
     raise RuntimeError("media not ready")
 
 
+def make_video(it):
+    """Κινούμενο βίντεο 1080x1920 (tools/social_video.py). Επιστρέφει διαδρομή ή None."""
+    try:
+        import social_video
+        ed = edits()
+        e = ed.get(it["id"]) or {}
+        src = e.get("img") or ""
+        ph = (Image.open(os.path.join(ROOT, src.lstrip("/"))).convert("RGB") if src.startswith("/") and os.path.exists(os.path.join(ROOT, src.lstrip("/")))
+              else get_img(src) if src.startswith("http") else None)
+        out = "/tmp/gnc-social.mp4"
+        social_video.render(it, ph, out)
+        return out if os.path.getsize(out) > 50000 else None
+    except Exception as e:
+        print("βίντεο σφάλμα:", e)
+        return None
+
+
+def ig_video(path, cap=None, story=False):
+    """Reel (και στο feed) ή story-βίντεο στο Instagram, με απευθείας ανέβασμα του αρχείου."""
+    tok = page_token()
+    p = {"media_type": "STORIES" if story else "REELS", "upload_type": "resumable"}
+    if not story:
+        p.update({"caption": cap, "share_to_feed": "true"})
+    c = ig("me/media", p)
+    cid, uri = c["id"], c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v21.0/{c['id']}"
+    data = open(path, "rb").read()
+    req = urllib.request.Request(uri, data=data, method="POST", headers={
+        "Authorization": "OAuth " + tok, "offset": "0", "file_size": str(len(data)), "Content-Type": "application/octet-stream"})
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError("upload: " + e.read().decode()[:300])
+    for _ in range(36):  # έως 3 λεπτά επεξεργασίας
+        time.sleep(5)
+        with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/{cid}?fields=status_code,status&access_token=" + urllib.parse.quote(tok), timeout=30) as r:
+            st = json.load(r)
+        if st.get("status_code") == "FINISHED":
+            return ig("me/media_publish", {"creation_id": cid})
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError("επεξεργασία: " + str(st.get("status"))[:200])
+    raise RuntimeError("το βίντεο δεν ετοιμάστηκε")
+
+
+def fb_video(path, cap, story_id):
+    """Βίντεο στη Σελίδα Facebook (απευθείας ανέβασμα)."""
+    import uuid
+    tok = page_token()
+    pid = os.environ.get("FB_PAGE_ID", "1564674086724045")
+    link = f"https://gnc.gr/n/{story_id}/"
+    msg = cap.replace("📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.",
+                      "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°): " + link)
+    bnd = "----gnc" + uuid.uuid4().hex
+    parts = []
+    for k, v in (("access_token", tok), ("description", msg)):
+        parts.append(f"--{bnd}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
+    parts.append(f"--{bnd}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"gnc.mp4\"\r\nContent-Type: video/mp4\r\n\r\n".encode())
+    parts.append(open(path, "rb").read())
+    parts.append(f"\r\n--{bnd}--\r\n".encode())
+    req = urllib.request.Request(f"https://graph-video.facebook.com/v21.0/{pid}/videos", data=b"".join(parts),
+                                 headers={"Content-Type": "multipart/form-data; boundary=" + bnd})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(e.read().decode()[:300])
+
+
 def fb_post(image_url, cap, story_id):
     """Ανάρτηση στη Σελίδα Facebook (φωτογραφία με λεζάντα και σύνδεσμο στο άρθρο)."""
     tok = page_token()
@@ -378,18 +446,21 @@ def post_pending():
         print("social: δεν υπάρχει IG_TOKEN — μόνο εικόνες")
     else:
         base = os.environ.get("SOCIAL_BASE") or "https://gnc.gr/social/"
-        try:
-            print("instagram feed:", publish(base + p["feed"], p["caption"]))
-        except Exception as e:
-            print("instagram feed σφάλμα:", e)
-        try:
-            print("story:", publish(base + p["story"], story=True))
-        except Exception as e:
-            print("story σφάλμα:", e)
-        try:
-            print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
-        except Exception as e:
-            print("facebook σφάλμα:", e)
+        vid = make_video(it_by_id(p["id"])) if os.environ.get("SOCIAL_VIDEO", "1") == "1" else None
+        print("βίντεο:", "έτοιμο" if vid else "όχι — εικόνες")
+        def both(name, video_fn, image_fn):
+            if vid:
+                try:
+                    print(name + " (βίντεο):", video_fn()); return
+                except Exception as e:
+                    print(name + " βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
+            try:
+                print(name + ":", image_fn())
+            except Exception as e:
+                print(name + " σφάλμα:", e)
+        both("instagram reel", lambda: ig_video(vid, p["caption"]), lambda: publish(base + p["feed"], p["caption"]))
+        both("story", lambda: ig_video(vid, story=True), lambda: publish(base + p["story"], story=True))
+        both("facebook", lambda: fb_video(vid, p["caption"], p["id"]), lambda: fb_post(base + p["feed"], p["caption"], p["id"]))
         try:
             print("threads:", threads_post(base + p["feed"], it_by_id(p["id"])))
         except Exception as e:
