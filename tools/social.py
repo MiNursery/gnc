@@ -581,7 +581,41 @@ def threads_post(image_url, it):
     return call(base + "/threads_publish", {"creation_id": cid, "access_token": tok})
 
 
-def pick(items, state):
+# Πολιτική ισορροπία στα social: ποτέ δύο συνεχόμενες αναρτήσεις για το ίδιο κόμμα/πρόσωπο
+# και το πολύ μία ανάρτηση ανά κόμμα την ημέρα — για να μη φαίνεται ότι το GNC παίρνει θέση.
+POL = {
+    "ΝΔ": ["ΝΔ", "Νέα Δημοκρατία", "Μητσοτάκ", "Κυβέρνηση", "κυβέρνηση", "κυβερνητικ", "πρωθυπουργ", "Πρωθυπουργ",
+           "Γεωργιάδ", "Δένδια", "Σκέρτσ", "Μαρινάκ", "Χατζηδάκ", "Πιερρακάκ", "Κεραμέ", "Φλωρίδ", "Παπακώστα", "Κικίλια"],
+    "ΠΑΣΟΚ": ["ΠΑΣΟΚ", "Ανδρουλάκ", "Κατρίνη", "Δούκα", "Γερουλάν"],
+    "ΣΥΡΙΖΑ": ["ΣΥΡΙΖΑ", "Φάμελλ"],
+    "Τσίπρας": ["Τσίπρ"],
+    "Ελληνική Λύση": ["Ελληνική Λύση", "Βελόπουλ"],
+    "ΚΚΕ": ["ΚΚΕ", "Κουτσούμπ"],
+    "Πλεύση Ελευθερίας": ["Πλεύση", "Κωνσταντοπούλου"],
+    "Φωνή της Λογικής": ["Φωνή της Λογικής", "Λατινοπούλου"],
+    "Νέα Αριστερά": ["Νέα Αριστερά", "Χαρίτση", "Σακοράφα"],
+    "ΜέΡΑ25": ["ΜέΡΑ25", "Βαρουφάκ"],
+    "Κόμμα Σαμαρά": ["Κόμμα Σαμαρά", "Σαμαρ"],
+    "Νίκη": ["Νίκη", "Νατσιό"],
+    "Ελπίδα για τη Δημοκρατία": ["Ελπίδα για τη Δημοκρατία", "Καρυστιανού"],
+    "Συμμαχία Ελλήνων": ["Συμμαχία Ελλήνων"],
+}
+
+
+def sides(it):
+    """Ποια κόμματα/πρόσωπα αφορά ένα θέμα (από ετικέτες και ελληνικό τίτλο/περίληψη)."""
+    el = it["L"].get("_el") or it["L"]["el"]
+    tags = it.get("tags") or []
+    text = " ".join(tags) + " " + el.get("title", "") + " " + el.get("sum", "")
+    out = set()
+    for k, keys in POL.items():
+        for w in keys:
+            if (w in tags) if w in ("ΝΔ", "Νίκη") else (w in text):
+                out.add(k); break
+    return out
+
+
+def pick(items, state, slot=""):
     today = datetime.now(ATH).strftime("%d/%m")
     done = set(state.get("posted", []))
     ok = [i for i in items if not i.get("brief") and not i.get("sens") and i["c"] != "Καιρός"
@@ -589,10 +623,30 @@ def pick(items, state):
     if not ok:  # αλλιώς ό,τι ανανεώθηκε σήμερα
         ok = [i for i in items if not i.get("brief") and not i.get("sens") and i["id"] not in done
               and (i.get("t") or "").startswith(today)]
-    return max(ok, key=lambda i: (i.get("h") or 0, len(i.get("s", []))), default=None)
+    # πολιτική ισορροπία
+    byid = {i["id"]: i for i in items}
+    last = byid.get((state.get("posted") or [None])[-1]) if state.get("posted") else None
+    last_s = sides(last) if last else set()
+    day = datetime.now(ATH).strftime("%Y-%m-%d")
+    used = set((state.get("pol") or {}).get(day, []))
+    fair = [i for i in ok if not (sides(i) & last_s) and not (sides(i) & used)]
+    if fair or ok:
+        ok = fair  # αν όλα τα διαθέσιμα σπάνε την ισορροπία, καλύτερα να μην ανέβει τίποτα αυτή την ώρα
+    # εναλλαγή κομμάτων: προτεραιότητα στο κόμμα που έχει περισσότερο καιρό να εμφανιστεί στα social
+    seen = state.get("pol_seen") or {}
+    def stale(i):
+        sd = sides(i)
+        return min((seen.get(k, "0000") for k in sd), default=None)
+    if slot == POL_SLOT:
+        pol = [i for i in ok if sides(i)]
+        if pol:
+            return min(pol, key=lambda i: (stale(i), -(i.get("h") or 0)))
+    old = (datetime.now(ATH) - timedelta(days=4)).strftime("%Y-%m-%d")
+    return max(ok, key=lambda i: ((i.get("h") or 0) + (15 if sides(i) and stale(i) < old else 0), len(i.get("s", []))), default=None)
 
 
 SLOTS = [(8, 20), (11, 20), (14, 20), (18, 20), (21, 20)]
+POL_SLOT = "18:20"  # μία ανάρτηση την ημέρα για πολιτική, κάθε φορά από άλλο κόμμα (όποιο έχει περισσότερο καιρό)
 
 
 def main():
@@ -620,7 +674,7 @@ def main():
         state["slot"] = key
     elif due:
         state["slot"] = now.strftime("%Y-%m-%d ") + due[-1]
-    it = pick(news, state)
+    it = pick(news, state, due[-1] if due else "")
     if not it:
         print("social: τίποτα νέο")
         return
@@ -703,6 +757,11 @@ def post_pending():
             except Exception as e:
                 print("threads σφάλμα:", e)
         state["posted"] = (state.get("posted", []) + [p["id"]])[-300:]
+        day = datetime.now(ATH).strftime("%Y-%m-%d")
+        pol = {k: v for k, v in (state.get("pol") or {}).items() if k >= (datetime.now(ATH) - timedelta(days=3)).strftime("%Y-%m-%d")}
+        pol[day] = sorted(set(pol.get(day, [])) | sides(it_by_id(p["id"])))
+        state["pol"] = pol
+        state["pol_seen"] = {**(state.get("pol_seen") or {}), **{k: day for k in sides(it_by_id(p["id"]))}}
         state["last"] = datetime.now(ATH).isoformat(timespec="minutes")
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     # κρατά μόνο τις εικόνες των τελευταίων 3 ημερών
