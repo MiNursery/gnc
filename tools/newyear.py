@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""GNC – ευχές για το 2027 σε όλα τα μέσα (Instagram, Facebook, Threads, Viber) στις 23:59.
+
+  python tools/newyear.py render   -> social/newyear-2027-feed.jpg, -story.jpg και /tmp/gnc-newyear.mp4
+  python tools/newyear.py post     -> περιμένει ως τις 23:59 (ώρα Ελλάδας) και ανεβάζει παντού, μία φορά
+"""
+import datetime as dt, json, math, os, random, subprocess, sys, time
+from zoneinfo import ZoneInfo
+from PIL import Image, ImageDraw
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import social_video as sv  # noqa: E402
+
+ATH = ZoneInfo("Europe/Athens")
+OUT = os.path.join(ROOT, "social")
+FEED = "newyear-2027-feed.jpg"
+STORY = "newyear-2027-story.jpg"
+VIDEO = "/tmp/gnc-newyear.mp4"
+GOLD = (244, 196, 48)
+FLAG = "ny2027"
+AT = dt.datetime(2026, 12, 31, 23, 59, tzinfo=ATH)
+
+CAPTION = """🎆 Καλή Χρονιά!
+Το GNC σας εύχεται ένα 2027 με υγεία, χαρά και καλά νέα. Σας ευχαριστούμε που μας διαβάζετε.
+
+🇬🇧 Happy New Year 2027!
+🇫🇷 Bonne année 2027 !
+🇪🇸 ¡Feliz Año Nuevo 2027!
+
+📲 gnc.gr · Μία είδηση. Όλες οι οπτικές.
+
+#ΚαλήΧρονιά #2027 #HappyNewYear #GNC #GreekNews"""
+
+VIBER = """🎆 Καλή Χρονιά!
+Το GNC σας εύχεται ένα 2027 με υγεία, χαρά και καλά νέα. Σας ευχαριστούμε που μας διαβάζετε.
+
+🇬🇧 Happy New Year · 🇫🇷 Bonne année · 🇪🇸 ¡Feliz Año Nuevo!
+
+👉 https://gnc.gr/?utm_source=viber"""
+
+LINES = [("Happy New Year!", "🇬🇧"), ("Bonne année !", "🇫🇷"), ("¡Feliz Año Nuevo!", "🇪🇸")]
+WISH = "Σας ευχόμαστε υγεία, χαρά και καλά νέα."
+
+
+class Spark:
+    def __init__(s, rnd, W, H, t0):
+        s.x, s.y = rnd.uniform(0.12, 0.88) * W, rnd.uniform(0.08, 0.5) * H
+        s.t0 = t0
+        s.col = rnd.choice([GOLD, (255, 255, 255), sv.RED, (255, 140, 160)])
+        s.n = rnd.randint(26, 40)
+        s.v = rnd.uniform(260, 420)
+        s.ang = [rnd.uniform(0, 2 * math.pi) for _ in range(s.n)]
+        s.sp = [rnd.uniform(0.55, 1.0) for _ in range(s.n)]
+
+
+def fireworks(im, t, sparks, sc):
+    ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    for s in sparks:
+        a = t - s.t0
+        if a < 0 or a > 1.8:
+            continue
+        fade = max(0.0, 1 - a / 1.8)
+        for ang, sp in zip(s.ang, s.sp):
+            d = s.v * sp * (1 - math.exp(-a * 2.6)) * sc
+            x = s.x + math.cos(ang) * d
+            y = s.y + math.sin(ang) * d + 60 * a * a * sc
+            r = max(1.5, 5 * sc * fade)
+            od.ellipse([x - r, y - r, x + r, y + r], fill=s.col + (int(255 * fade),))
+    im.alpha_composite(ov)
+
+
+def draw_scene(t, W, H, bg, sparks, ka, final=False):
+    sc = W / 1080
+    im = bg.copy()
+    fireworks(im, t if not final else 99, sparks, sc)
+    if final:  # στατική εικόνα: λίγα αστεράκια
+        rnd = random.Random(7)
+        d0 = ImageDraw.Draw(im)
+        for _ in range(70):
+            x, y, r = rnd.uniform(0, W), rnd.uniform(0, H * 0.55), rnd.uniform(1.5, 4.5) * sc
+            d0.ellipse([x - r, y - r, x + r, y + r], fill=rnd.choice([GOLD, (255, 255, 255), (255, 140, 160)]))
+    d = ImageDraw.Draw(im)
+    d.rectangle([0, 0, W, int(14 * sc)], fill=sv.RED)
+    T = 99 if final else t
+    story = H > 1500
+    L = (dict(cy=int(H * 0.14), y27=int(H * 0.42), ky=int(H * 0.56), l0=170, ls=74, w0=40, url=H - int(230 * sc), ka=H - int(110 * sc))
+         if story else dict(cy=150, y27=460, ky=640, l0=150, ls=66, w0=30, url=1120, ka=H - int(95 * sc)))
+    cy = L["cy"]
+    lsz = int(120 * sc)
+    sv.rings(im, W // 2 + int(lsz * 0.95), cy, T, int(260 * sc), alpha=110)
+    d = ImageDraw.Draw(im)
+    sv.logo(d, W // 2, cy, lsz, T)
+    gf = sv.F("NotoSans-Bold.ttf", int(26 * sc))
+    gt = "G R E E K   N E W S   C E N T E R"
+    d.text((W / 2 - d.textlength(gt, font=gf) / 2, cy + int(lsz * 0.62)), gt, font=gf, fill=sv.MUTED)
+    lf = sv.F("NotoSans-Bold.ttf", int(30 * sc))
+    lt = "Ελληνικά · English · Français · Español"
+    d.text((W / 2 - d.textlength(lt, font=lf) / 2, cy + int(lsz * 0.62) + int(46 * sc)), lt, font=lf, fill=sv.WHITE)
+    # 2027
+    big = 300 if story else 250
+    p = sv.ease((T - 0.6) / 0.9)
+    if p > 0:
+        sz = int(big * sc * (0.6 + 0.4 * p))
+        yf = sv.F("ArchivoBlack-Latin.ttf", sz)
+        txt = "2027"
+        bb = d.textbbox((0, 0), txt, font=yf)
+        y0 = L["y27"] - (bb[3] + bb[1]) // 2
+        col = tuple(int(sv.NAVY[i] + (GOLD[i] - sv.NAVY[i]) * p) for i in range(3))
+        d.text((W / 2 - (bb[2] - bb[0]) / 2 - bb[0], y0), txt, font=yf, fill=col)
+    # Καλή Χρονιά! (γράφεται)
+    kf = sv.F("NotoSerif-Bold.ttf", int(104 * sc))
+    k = "Καλή Χρονιά!"
+    n = len(k) if final else int(max(0, T - 1.6) * 14)
+    ky = L["ky"]
+    if n > 0:
+        part = k[:n]
+        d.text((W / 2 - d.textlength(k, font=kf) / 2, ky), part, font=kf, fill=sv.WHITE)
+    # άλλες γλώσσες
+    of = sv.F("NotoSans-Bold.ttf", int(50 * sc))
+    for i, (ln, _) in enumerate(LINES):
+        a = 1.0 if final else sv.ease((T - 2.8 - i * 0.45) / 0.5)
+        if a > 0:
+            col = tuple(int(sv.NAVY2[j] + (sv.WHITE[j] - sv.NAVY2[j]) * a) for j in range(3))
+            y = ky + int((L["l0"] + i * L["ls"]) * sc) + int((1 - a) * 24 * sc)
+            d.text((W / 2 - d.textlength(ln, font=of) / 2, y), ln, font=of, fill=col)
+    # ευχή (γράφεται)
+    wf = sv.F("NotoSans-Regular.ttf", int(40 * sc))
+    n2 = len(WISH) if final else int(max(0, T - 4.6) * 30)
+    if n2 > 0:
+        wy = ky + int((L["l0"] + 3 * L["ls"] + L["w0"]) * sc)
+        d.text((W / 2 - d.textlength(WISH, font=wf) / 2, wy), WISH[:n2], font=wf, fill=(255, 107, 128))
+    uf = sv.F("ArchivoBlack-Latin.ttf", int(70 * sc))
+    d.text((W / 2 - d.textlength("gnc.gr", font=uf) / 2, L["url"]), "gnc.gr", font=uf, fill=sv.WHITE)
+    if ka is not None:
+        im.alpha_composite(ka, (W - int(80 * sc) - ka.width, L["ka"]))
+    return im
+
+
+def setup(W, H, seed=2027):
+    sc = W / 1080
+    bg = sv.gradient(W, H).convert("RGBA")
+    rnd = random.Random(seed)
+    sparks = [Spark(rnd, W, H, t0) for t0 in [0.2, 0.7, 1.3, 1.9, 2.6, 3.2, 3.9, 4.5, 5.2, 5.9, 6.5, 7.2, 7.9, 8.6, 9.3, 10.0, 10.7, 11.4]]
+    ka = None
+    try:
+        ka = Image.open(os.path.join(ROOT, "ka-group.png")).convert("RGBA")
+        kh = int(58 * sc)
+        ka = ka.resize((int(ka.width * kh / ka.height), kh), Image.LANCZOS)
+    except Exception:
+        pass
+    return bg, sparks, ka
+
+
+def render():
+    os.makedirs(OUT, exist_ok=True)
+    for name, (W, H) in ((FEED, (1080, 1350)), (STORY, (1080, 1920))):
+        bg, sparks, ka = setup(W, H)
+        draw_scene(0, W, H, bg, sparks, ka, final=True).convert("RGB").save(os.path.join(OUT, name), "JPEG", quality=90)
+    W, H, FPS, total = 1080, 1920, 30, 13.0
+    bg, sparks, ka = setup(W, H)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+           "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100", "-shortest",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1",
+           "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", VIDEO]
+    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for fi in range(int(total * FPS)):
+        pr.stdin.write(draw_scene(fi / FPS, W, H, bg, sparks, ka).convert("RGB").tobytes())
+    pr.stdin.close(); pr.wait()
+    if pr.returncode:
+        raise RuntimeError("ffmpeg")
+    print("έτοιμα:", FEED, STORY, VIDEO)
+
+
+def post():
+    import social
+    state = json.load(open(social.STATE, encoding="utf-8")) if os.path.exists(social.STATE) else {}
+    if state.get(FLAG):
+        print("Οι ευχές έχουν ήδη ανέβει."); return
+    now = dt.datetime.now(ATH)
+    if now < AT:
+        wait = (AT - now).total_seconds()
+        print(f"Αναμονή {int(wait // 60)} λεπτά, ως τις 23:59…"); sys.stdout.flush()
+        time.sleep(wait)
+    # ξαναδιαβάζουμε (μήπως ανέβηκαν από άλλη εκτέλεση)
+    os.system("git pull -q --rebase origin main >/dev/null 2>&1")
+    state = json.load(open(social.STATE, encoding="utf-8")) if os.path.exists(social.STATE) else {}
+    if state.get(FLAG):
+        print("Οι ευχές έχουν ήδη ανέβει."); return
+    state[FLAG] = dt.datetime.now(ATH).isoformat(timespec="minutes")
+    json.dump(state, open(social.STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    os.system('git add tools/social.json && git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Ευχές 2027: σε εξέλιξη" '
+              '&& (git push -q origin HEAD:main || (git pull -q --rebase origin main && git push -q origin HEAD:main))')
+    base = os.environ.get("SOCIAL_BASE") or "https://gnc.gr/social/"
+    vid = VIDEO if os.path.exists(VIDEO) else None
+
+    def both(name, vfn, ifn):
+        if vid:
+            try:
+                print(name + " (βίντεο):", vfn()); return
+            except Exception as e:
+                print(name + " βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
+        try:
+            print(name + ":", ifn())
+        except Exception as e:
+            print(name + " σφάλμα:", e)
+
+    if os.environ.get("IG_TOKEN"):
+        both("instagram", lambda: social.ig_video(vid, CAPTION), lambda: social.publish(base + FEED, CAPTION))
+        both("story", lambda: social.ig_video(vid, story=True), lambda: social.publish(base + STORY, story=True))
+        both("facebook", lambda: fb_video(vid), lambda: fb_photo(base + FEED))
+    if os.environ.get("THREADS_TOKEN"):
+        try:
+            print("threads:", threads(base + FEED))
+        except Exception as e:
+            print("threads σφάλμα:", e)
+    if os.environ.get("VIBER_TOKEN"):
+        try:
+            print("viber:", viber())
+        except Exception as e:
+            print("viber σφάλμα:", e)
+
+
+def fb_video(path):
+    import social
+    return social.fb_video(path, CAPTION.replace("📲 gnc.gr", "📲 https://gnc.gr"), "")
+
+
+def fb_photo(url):
+    import social, urllib.parse, urllib.request
+    tok = social.page_token()
+    pid = os.environ.get("FB_PAGE_ID", "1564674086724045")
+    data = urllib.parse.urlencode({"url": url, "caption": CAPTION.replace("📲 gnc.gr", "📲 https://gnc.gr"), "access_token": tok}).encode()
+    with urllib.request.urlopen(urllib.request.Request(f"https://graph.facebook.com/v21.0/{pid}/photos", data=data), timeout=60) as r:
+        return json.load(r)
+
+
+def threads(url):
+    import urllib.parse, urllib.request
+    tok = os.environ["THREADS_TOKEN"].strip()
+    text = CAPTION.replace("📲 gnc.gr", "📲 https://gnc.gr")[:500]
+
+    def call(u, data=None):
+        req = urllib.request.Request(u, data=urllib.parse.urlencode(data).encode() if data else None)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    c = call("https://graph.threads.net/v1.0/me/threads", {"media_type": "IMAGE", "image_url": url, "text": text, "access_token": tok})
+    for _ in range(12):
+        time.sleep(5)
+        st = call(f"https://graph.threads.net/v1.0/{c['id']}?fields=status&access_token=" + urllib.parse.quote(tok))
+        if st.get("status") == "FINISHED":
+            break
+    return call("https://graph.threads.net/v1.0/me/threads_publish", {"creation_id": c["id"], "access_token": tok})
+
+
+def viber():
+    import viber as vb
+    vb.TOKEN = os.environ["VIBER_TOKEN"].strip()
+    info = vb.call("get_account_info", {})
+    admins = [m for m in info.get("members", []) if m.get("role") == "superadmin"] or info.get("members", [])
+    if not admins:
+        raise RuntimeError("δεν βρέθηκε διαχειριστής καναλιού")
+    return vb.call("post", {"from": admins[0]["id"], "type": "text", "text": VIBER})
+
+
+if __name__ == "__main__":
+    {"render": render, "post": post}[sys.argv[1]]()

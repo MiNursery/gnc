@@ -1613,7 +1613,7 @@ html.xmas .xgreet{display:block;margin:6px 0 0;font:700 15px/1.3 'Noto Serif',Ge
  for(let i=0;i<22;i++){const f=document.createElement("i"),z=3+Math.random()*4;f.style.cssText=`left:${(i*4.6+Math.random()*4).toFixed(1)}%;width:${z.toFixed(1)}px;height:${z.toFixed(1)}px;animation-duration:${(7+Math.random()*7).toFixed(1)}s;animation-delay:-${(Math.random()*14).toFixed(1)}s;--dx:${(Math.random()*30-15).toFixed(0)}px;opacity:${(.45+Math.random()*.45).toFixed(2)}`;sn.appendChild(f)}
  mast.prepend(sn);
  const g=document.createElement("p");g.className="xgreet";const sub=mast.querySelector(".sub");(sub||b).after(g);
- const T={el:xm?"Χρόνια πολλά! 🎄":"Καλή Χρονιά! ✨",en:xm?"Merry Christmas! 🎄":"Happy New Year! ✨",fr:xm?"Joyeux Noël ! 🎄":"Bonne année ! ✨",es:xm?"¡Feliz Navidad! 🎄":"¡Feliz Año Nuevo! ✨"};
+ const T={el:xm?"Χρόνια πολλά! 🎄":"Καλή Χρονιά 2027! ✨",en:xm?"Merry Christmas! 🎄":"Happy New Year 2027! ✨",fr:xm?"Joyeux Noël ! 🎄":"Bonne année 2027 ! ✨",es:xm?"¡Feliz Navidad! 🎄":"¡¡Feliz Año Nuevo 2027! ✨"};
  const set=()=>{g.textContent=T[(document.documentElement.lang||"el").slice(0,2)]||T.el};set();
  new MutationObserver(set).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})();
 </script>

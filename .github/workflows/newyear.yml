@@ -1,0 +1,43 @@
+name: GNC – Ευχές για το 2027 (23:59)
+on:
+  workflow_dispatch: {}
+  schedule:
+    - cron: "35 21 31 12 *"   # 23:35 ώρα Ελλάδας — εφεδρεία (περιμένει ως τις 23:59)
+permissions:
+  contents: write
+concurrency:
+  group: newyear
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow
+      - name: Έλεγχος αν ανέβηκαν ήδη
+        run: |
+          python -c "import json,sys;sys.exit(1 if json.load(open('tools/social.json')).get('ny2027') else 0)" || { echo "Ήδη ανέβηκαν"; echo "done=1" >> "$GITHUB_ENV"; }
+      - name: Εικόνες και βίντεο
+        if: env.done != '1'
+        run: |
+          python tools/newyear.py render
+          git add social/newyear-2027-feed.jpg social/newyear-2027-story.jpg
+          git diff --cached --quiet || { git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Ευχές 2027: εικόνες"; for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done; }
+          for i in $(seq 1 60); do c=$(curl -s -o /dev/null -w '%{http_code}' "https://gnc.gr/social/newyear-2027-feed.jpg"); [ "$c" = 200 ] && exit 0; sleep 10; done
+          echo "SOCIAL_BASE=https://raw.githubusercontent.com/MiNursery/gnc/main/social/" >> "$GITHUB_ENV"
+      - name: Ανάρτηση στις 23:59 (Instagram, Facebook, Threads, Viber)
+        if: env.done != '1'
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          VIBER_TOKEN: ${{ secrets.VIBER_TOKEN }}
+          IG_USER_ID: "17841414855786246"
+        run: |
+          python tools/newyear.py post
+          git add tools/social.json
+          git diff --cached --quiet || git -c user.name="GNC" -c user.email="alamanosalex1@gmail.com" commit -q -m "Ευχές 2027: ανέβηκαν"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
