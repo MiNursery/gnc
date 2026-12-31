@@ -609,7 +609,15 @@ def live():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["vtest"]:
+    if sys.argv[1:2] == ["vtest"] and os.environ.get("VURL"):
+        u = os.environ["VURL"]; it = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))["items"][0]
+        for name, fn in (("ig reel (url)", lambda: ig_video_url(u, "δοκιμή", publish_it=False)),
+                         ("threads (url)", lambda: threads_video(u, it, publish_it=False))):
+            try:
+                print(name + ":", fn())
+            except Exception as e:
+                print(name + " σφάλμα:", e)
+    elif sys.argv[1:2] == ["vtest"]:
         vtest()
     elif sys.argv[1:2] == ["check"]:
         check()

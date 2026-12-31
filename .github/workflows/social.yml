@@ -7,6 +7,9 @@ on:
       mode:
         description: "post = ανάρτηση τώρα, check = μόνο έλεγχος σύνδεσης"
         default: post
+      vurl:
+        description: "για δοκιμή βίντεο από διεύθυνση"
+        default: ""
   workflow_run:   # το GitHub καθυστερεί/παραλείπει τα προγραμματισμένα· ξεκινά και μετά από κάθε ενημέρωση του site
     workflows: ["GNC – σελίδες θεμάτων", "GNC – συλλογή τίτλων"]
     types: [completed]
@@ -48,7 +51,7 @@ jobs:
             echo "Δοκιμή βίντεο χωρίς δημοσίευση."; echo "none=1" >> "$GITHUB_ENV"
             pip install -q pillow numpy
             command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
-            IG_USER_ID=17841414855786246 python tools/social.py vtest || true
+            IG_USER_ID=17841414855786246 VURL="${{ github.event.inputs.vurl }}" python tools/social.py vtest || true
           fi
       - name: Εικόνες για το επόμενο θέμα
         if: steps.tok.outputs.ok == '1' && env.none != '1'
