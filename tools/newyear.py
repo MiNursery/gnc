@@ -213,13 +213,38 @@ def post():
         except Exception as e:
             print(name + " σφάλμα:", e)
 
+    src = None
+    if vid:
+        try:
+            src = social.upload_media(vid); print("βίντεο διεύθυνση:", src)
+        except Exception as e:
+            print("media σφάλμα:", e)
+    vsrc = vid if src else None
     if os.environ.get("IG_TOKEN"):
-        both("instagram", lambda: social.ig_video(vid, CAPTION), lambda: social.publish(base + FEED, CAPTION))
-        both("story", lambda: social.ig_video(vid, story=True), lambda: social.publish(base + STORY, story=True))
+        def both2(name, vfn, ifn):
+            if vsrc:
+                try:
+                    print(name + " (βίντεο):", vfn()); return
+                except Exception as e:
+                    print(name + " βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
+            try:
+                print(name + ":", ifn())
+            except Exception as e:
+                print(name + " σφάλμα:", e)
+        both2("instagram", lambda: social.ig_video_url(src, CAPTION), lambda: social.publish(base + FEED, CAPTION))
+        both2("story", lambda: social.ig_video_url(src, story=True), lambda: social.publish(base + STORY, story=True))
         both("facebook", lambda: fb_video(vid), lambda: fb_photo(base + FEED))
     if os.environ.get("THREADS_TOKEN"):
         try:
-            print("threads:", threads(base + FEED))
+            if src:
+                try:
+                    print("threads (βίντεο):", threads_v(src)); src_ok = True
+                except Exception as e:
+                    print("threads βίντεο σφάλμα:", e); src_ok = False
+            else:
+                src_ok = False
+            if not src_ok:
+                print("threads:", threads(base + FEED))
         except Exception as e:
             print("threads σφάλμα:", e)
     if os.environ.get("VIBER_TOKEN"):
@@ -259,6 +284,26 @@ def threads(url):
         if st.get("status") == "FINISHED":
             break
     return call("https://graph.threads.net/v1.0/me/threads_publish", {"creation_id": c["id"], "access_token": tok})
+
+
+def threads_v(url):
+    import urllib.parse, urllib.request
+    tok = os.environ["THREADS_TOKEN"].strip()
+    text = CAPTION.replace("📲 gnc.gr", "📲 https://gnc.gr")[:500]
+
+    def call(u, data=None):
+        req = urllib.request.Request(u, data=urllib.parse.urlencode(data).encode() if data else None)
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.load(r)
+    c = call("https://graph.threads.net/v1.0/me/threads", {"media_type": "VIDEO", "video_url": url, "text": text, "access_token": tok})
+    for _ in range(40):
+        time.sleep(6)
+        st = call(f"https://graph.threads.net/v1.0/{c['id']}?fields=status,error_message&access_token=" + urllib.parse.quote(tok))
+        if st.get("status") == "FINISHED":
+            return call("https://graph.threads.net/v1.0/me/threads_publish", {"creation_id": c["id"], "access_token": tok})
+        if st.get("status") == "ERROR":
+            raise RuntimeError(st.get("error_message") or "ERROR")
+    raise RuntimeError("δεν ετοιμάστηκε")
 
 
 def viber():

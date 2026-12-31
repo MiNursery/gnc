@@ -328,6 +328,34 @@ def fb_video(path, cap, story_id, published=True):
         raise RuntimeError(e.read().decode()[:300])
 
 
+def upload_media(path):
+    """Ανεβάζει το βίντεο στον κλάδο «media» (μόνο το τρέχον αρχείο, χωρίς ιστορικό: δεν βαραίνει το site)
+    και επιστρέφει δημόσια διεύθυνση για Instagram/Threads."""
+    import shutil, subprocess, tempfile
+    name = "gnc-" + datetime.now(ATH).strftime("%Y%m%d-%H%M%S") + ".mp4"
+    d = tempfile.mkdtemp(prefix="gnc-media-")
+    shutil.copy(path, os.path.join(d, name))
+    hdr = subprocess.run(["git", "-C", ROOT, "config", "--get", "http.https://github.com/.extraheader"], capture_output=True, text=True).stdout.strip()
+    url = subprocess.run(["git", "-C", ROOT, "remote", "get-url", "origin"], capture_output=True, text=True).stdout.strip()
+    g = lambda *a: subprocess.run(["git", "-C", d] + list(a), check=True, capture_output=True, text=True)
+    g("init", "-q"); g("checkout", "-q", "--orphan", "media")
+    if hdr:
+        g("config", "http.https://github.com/.extraheader", hdr)
+    g("add", name)
+    g("-c", "user.name=GNC", "-c", "user.email=alamanosalex1@gmail.com", "commit", "-q", "-m", "media")
+    g("push", "-q", "-f", url, "media")
+    raw = f"https://raw.githubusercontent.com/MiNursery/gnc/media/{name}"
+    for _ in range(20):  # περιμένουμε να είναι διαθέσιμο
+        try:
+            with urllib.request.urlopen(urllib.request.Request(raw, method="HEAD"), timeout=20) as r:
+                if r.status == 200:
+                    return raw
+        except Exception:
+            pass
+        time.sleep(3)
+    return raw
+
+
 def fb_video_source(vid, tries=40):
     """Η δημόσια διεύθυνση του βίντεο που ανέβηκε στο Facebook (για Instagram και Threads)."""
     tok = page_token()
@@ -542,9 +570,13 @@ def post_pending():
         src = None
         if vid:
             try:
+                src = upload_media(vid)
+                print("βίντεο διεύθυνση:", src)
+            except Exception as e:
+                print("media σφάλμα:", e)
+            try:
                 fbv = fb_video(vid, p["caption"], p["id"])
                 print("facebook (βίντεο):", fbv)
-                src = fb_video_source(fbv["id"])
             except Exception as e:
                 print("facebook βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
                 try:
