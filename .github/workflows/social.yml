@@ -15,6 +15,11 @@ permissions:
 concurrency:
   group: social
   cancel-in-progress: false
+env:
+  GIT_AUTHOR_NAME: GNC
+  GIT_AUTHOR_EMAIL: alamanosalex1@gmail.com
+  GIT_COMMITTER_NAME: GNC
+  GIT_COMMITTER_EMAIL: alamanosalex1@gmail.com
 jobs:
   post:
     runs-on: ubuntu-latest
