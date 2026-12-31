@@ -168,9 +168,11 @@ def render(it, photo, out_path, W=1080, H=1920):
     el = it["L"]["el"]
     title = el["title"]
     summ = short_sum(el.get("sum", ""))
-    cat = strip_acc(it.get("c", "")).upper()
+    import social as _s
+    U = _s.ui(it)
+    cat = (strip_acc(_s.cat_of(it)) if _s.lg_of(it) == "el" else _s.cat_of(it)).upper()
     k = len({s["n"] for s in it.get("s", [])})
-    foot = (f"GNC 360° · {k} μέσα · 4 γλώσσες" if k > 1 else "GNC 360° · 4 γλώσσες")
+    foot = (f"GNC 360° · {k} {U['outlets']} · {U['langs']}" if k > 1 else f"GNC 360° · {U['langs']}")
     bg = gradient(W, H).convert("RGBA")
     sc = W / 1080
     pad = int(80 * sc)
@@ -339,7 +341,7 @@ def render(it, photo, out_path, W=1080, H=1920):
                 uf = F("ArchivoBlack-Latin.ttf", int(84 * sc))
                 e.text((W / 2 - e.textlength("gnc.gr", font=uf) / 2, H - int(420 * sc)), "gnc.gr", font=uf, fill=WHITE)
                 sf2 = F("NotoSerif-Bold.ttf", int(40 * sc))
-                sl2 = "Μία είδηση. Όλες οι οπτικές."
+                sl2 = U["slogan"]
                 e.text((W / 2 - e.textlength(sl2, font=sf2) / 2, H - int(300 * sc)), sl2, font=sf2, fill=(255, 107, 128))
                 if ka is not None:
                     end.alpha_composite(ka, (W - pad - ka.width, H - int(120 * sc)))

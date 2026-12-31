@@ -22,6 +22,73 @@ CAT_TAG = {"Ελλάδα": "ελλάδα", "Πολιτική": "πολιτική
            "Τεχνολογία & Επιστήμη": "τεχνολογία", "Καιρός": "καιρός", "Lifestyle": "lifestyle"}
 
 
+# Που και που η ανάρτηση βγαίνει σε άλλη γλώσσα (μία την ημέρα, εναλλάξ EN → FR → ES)
+FOREIGN_SLOT = "14:20"
+LANGS = ("en", "fr", "es")
+CATS = {
+    "en": {"Ελλάδα": "Greece", "Πολιτική": "Politics", "Οικονομία": "Economy", "Κόσμος": "World", "Αθλητικά": "Sports", "Πολιτισμός": "Culture", "Υγεία": "Health", "Τεχνολογία & Επιστήμη": "Tech & Science", "Καιρός": "Weather", "Lifestyle": "Lifestyle"},
+    "fr": {"Ελλάδα": "Grèce", "Πολιτική": "Politique", "Οικονομία": "Économie", "Κόσμος": "Monde", "Αθλητικά": "Sport", "Πολιτισμός": "Culture", "Υγεία": "Santé", "Τεχνολογία & Επιστήμη": "Tech & Sciences", "Καιρός": "Météo", "Lifestyle": "Lifestyle"},
+    "es": {"Ελλάδα": "Grecia", "Πολιτική": "Política", "Οικονομία": "Economía", "Κόσμος": "Mundo", "Αθλητικά": "Deportes", "Πολιτισμός": "Cultura", "Υγεία": "Salud", "Τεχνολογία & Επιστήμη": "Tecnología y Ciencia", "Καιρός": "Tiempo", "Lifestyle": "Lifestyle"},
+}
+SUI = {
+    "el": dict(ph="Φωτ.", outlets="μέσα", langs="4 γλώσσες", cta="Διαβάστε όλο το άρθρο στο gnc.gr", slogan="Μία είδηση. Όλες οι οπτικές.",
+               intro="🌍 Το θέμα στο gnc.gr σε 4 γλώσσες:", more="📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.",
+               tags=["#ειδήσεις"]),
+    "en": dict(ph="Photo", outlets="outlets", langs="4 languages", cta="Read the full story on gnc.gr", slogan="One story. Every angle.",
+               intro="🌍 This story on gnc.gr in 4 languages:", more="📲 The full story and every angle (GNC 360°) on gnc.gr — link in our profile.",
+               tags=["#news", "#Greece", "#GreeceNews"]),
+    "fr": dict(ph="Photo", outlets="médias", langs="4 langues", cta="Lisez l'article complet sur gnc.gr", slogan="Une info. Tous les angles.",
+               intro="🌍 Cette info sur gnc.gr en 4 langues :", more="📲 L'article complet et tous les angles (GNC 360°) sur gnc.gr — lien dans notre profil.",
+               tags=["#actualité", "#Grèce", "#infos"]),
+    "es": dict(ph="Foto", outlets="medios", langs="4 idiomas", cta="Lea la noticia completa en gnc.gr", slogan="Una noticia. Todos los ángulos.",
+               intro="🌍 Esta noticia en gnc.gr en 4 idiomas:", more="📲 La noticia completa y todos los ángulos (GNC 360°) en gnc.gr — enlace en nuestro perfil.",
+               tags=["#noticias", "#Grecia", "#actualidad"]),
+}
+GR_CH = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]")
+
+
+def lg_of(it):
+    return it.get("_lg", "el")
+
+
+def ui(it):
+    return SUI[lg_of(it)]
+
+
+def link_of(it):
+    lg = lg_of(it)
+    return f"https://gnc.gr/{'' if lg == 'el' else lg + '/'}n/{it['id']}/"
+
+
+def cat_of(it):
+    return CATS.get(lg_of(it), {}).get(it["c"], it["c"])
+
+
+def as_lang(it, lg):
+    """Αντίγραφο του θέματος όπου τα «ελληνικά» πεδία είναι στη γλώσσα lg (μόνο ό,τι έχει μεταφραστεί πλήρως).
+    Επιστρέφει None αν η μετάφραση δεν είναι πλήρης/καθαρή — τότε η ανάρτηση μένει ελληνική."""
+    if lg == "el":
+        return it
+    el, T = it["L"].get("el") or {}, it["L"].get(lg) or {}
+    if not T.get("title") or not T.get("sum"):
+        return None
+    if GR_CH.search(T["title"] + " " + T["sum"]):
+        return None
+    V = {"title": T["title"], "sum": T["sum"]}
+    f = T.get("facts") or []
+    if len(f) == len(el.get("facts") or []) and not any(GR_CH.search(x) for x in f):
+        V["facts"] = f
+    x = json.loads(json.dumps(it))
+    x["L"] = {**it["L"], "el": V, "_el": el}
+    x["_lg"] = lg
+    return x
+
+
+def foreign_lang(now):
+    """Ποια ξένη γλώσσα σήμερα: εναλλάξ ανά ημέρα."""
+    return LANGS[now.toordinal() % 3]
+
+
 def upper(t):
     """Κεφαλαία χωρίς τόνους (σωστή ελληνική γραφή)."""
     import unicodedata
@@ -115,7 +182,7 @@ def card(it, ed, W, H, story=False):
             g.putpixel((0, y), int(255 * y / 159))
         im.paste(Image.new("RGB", (W, 160), NAVY), (0, ph_h - 160), g.resize((W, 160)))
         cr = e.get("cr") or {}
-        credit = "Φωτ.: " + ", ".join(x for x in (cr.get("by"), cr.get("lic"), "Wikimedia Commons") if x)
+        credit = ui(it)["ph"] + ": " + ", ".join(x for x in (cr.get("by"), cr.get("lic"), "Wikimedia Commons") if x)
         cf = font("NotoSans-Regular.ttf", 20)
         tw = d.textlength(credit[:90], font=cf)
         d.rectangle((W - tw - 24, ph_h - 200, W, ph_h - 168), fill=(0, 0, 0))
@@ -136,7 +203,7 @@ def card(it, ed, W, H, story=False):
         free0 = top + lg.height + 60
         y = free0 + max(0, (bottom - 60 - free0 - block) // 2)
     cf = font("NotoSans-Bold.ttf", 30)
-    cat = upper(it["c"])
+    cat = upper(cat_of(it)) if lg_of(it) == "el" else cat_of(it).upper()
     cw = d.textlength(cat, font=cf)
     d.rounded_rectangle((pad, y, pad + cw + 40, y + 54), 27, fill=RED)
     d.text((pad + 20, y + 7), cat, font=cf, fill=WHITE)
@@ -159,10 +226,11 @@ def card(it, ed, W, H, story=False):
     d.line((pad, by, W - pad, by), fill=(60, 86, 130), width=2)
     nf = font("NotoSans-Bold.ttf", 30 if story else 30)
     n = len({x["n"] for x in it.get("s", [])})
-    msg = f"GNC 360° · {n} μέσα · 4 γλώσσες · gnc.gr" if n > 1 else "GNC 360° · 4 γλώσσες · gnc.gr"
+    U = ui(it)
+    msg = f"GNC 360° · {n} {U['outlets']} · {U['langs']} · gnc.gr" if n > 1 else f"GNC 360° · {U['langs']} · gnc.gr"
     d.text((pad, by + 26), msg, font=nf, fill=WHITE if not story else MUTED)
     if story:  # μεγάλο κουμπί-πρόσκληση
-        cta = "Διαβάστε όλο το άρθρο στο gnc.gr"
+        cta = U["cta"]
         for sz in (50, 46, 42, 38):
             bf = font("NotoSans-Bold.ttf", sz)
             if d.textlength(cta, font=bf) <= W - 2 * pad - 70: break
@@ -180,6 +248,8 @@ def card(it, ed, W, H, story=False):
 
 
 def caption(it):
+    if lg_of(it) != "el":
+        return caption_foreign(it)
     el = it["L"]["el"]
     tags = ["#GNC", "#ειδήσεις", "#" + CAT_TAG.get(it["c"], "ειδήσεις")]
     for t in [x for x in (it.get("tags") or []) if " " not in x.strip()][:2]:  # όχι ονόματα προσώπων
@@ -196,12 +266,26 @@ def caption(it):
             + " ".join(dict.fromkeys(tags)))[:2150]
 
 
+def caption_foreign(it):
+    lg, U, V, L = lg_of(it), ui(it), it["L"]["el"], it["L"]
+    facts = "\n".join("• " + f for f in (V.get("facts") or [])[:3])
+    names = {"el": "🇬🇷 Ελληνικά", "en": "🇬🇧 English", "fr": "🇫🇷 Français", "es": "🇪🇸 Español"}
+    gr = (L.get("_el") or {}).get("title", "")
+    others = [f"🇬🇷 {gr}"] if gr else []
+    others += [f"{names[k].split()[0]} {L[k]['title']}" for k in LANGS if k != lg and L.get(k, {}).get("title")]
+    langs = U["intro"] + "\n" + names[lg] + "\n" + "\n".join(others)
+    cat = re.sub(r"[^\w]", "", cat_of(it))
+    tags = ["#GNC", "#GreekNews"] + U["tags"] + (["#" + cat] if cat else [])
+    return (f"{V['title']}\n\n{V.get('sum','')}\n\n" + (facts + "\n\n" if facts else "") + f"{langs}\n\n{U['more']}\n\n"
+            + " ".join(dict.fromkeys(tags)))[:2150]
+
+
 def render(it, ed):
     os.makedirs(OUT, exist_ok=True)
     ts = datetime.now(ATH).strftime("%m%d%H%M")
     paths = {}
     for kind, (w, h, st) in {"feed": (1080, 1350, False), "story": (1080, 1920, True)}.items():
-        p = f"{it['id']}-{kind}-{ts}.jpg"
+        p = f"{it['id']}-{lg_of(it)}-{kind}-{ts}.jpg" if lg_of(it) != "el" else f"{it['id']}-{kind}-{ts}.jpg"
         card(it, ed, w, h, st).save(os.path.join(OUT, p), quality=90)
         paths[kind] = p
     return paths
@@ -304,12 +388,12 @@ def ig_video(path, cap=None, story=False):
     raise RuntimeError("το βίντεο δεν ετοιμάστηκε")
 
 
-def fb_video(path, cap, story_id, published=True):
+def fb_video(path, cap, story_id, published=True, lg="el"):
     """Βίντεο στη Σελίδα Facebook (απευθείας ανέβασμα)."""
     import uuid
     tok = page_token()
     pid = os.environ.get("FB_PAGE_ID", "1564674086724045")
-    link = f"https://gnc.gr/n/{story_id}/"
+    link = f"https://gnc.gr/{'' if lg == 'el' else lg + '/'}n/{story_id}/"
     msg = cap.replace("📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.",
                       "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°): " + link)
     bnd = "----gnc" + uuid.uuid4().hex
@@ -437,11 +521,11 @@ def vtest():
         print("fb διαγραφή σφάλμα:", e)
 
 
-def fb_post(image_url, cap, story_id):
+def fb_post(image_url, cap, story_id, lg="el"):
     """Ανάρτηση στη Σελίδα Facebook (φωτογραφία με λεζάντα και σύνδεσμο στο άρθρο)."""
     tok = page_token()
     pid = os.environ.get("FB_PAGE_ID", "1564674086724045")
-    link = f"https://gnc.gr/n/{story_id}/"
+    link = f"https://gnc.gr/{'' if lg == 'el' else lg + '/'}n/{story_id}/"
     msg = cap.replace("📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°) στο gnc.gr — ο σύνδεσμος είναι στο προφίλ μας.",
                       "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°): " + link)
     data = urllib.parse.urlencode({"url": image_url, "caption": msg, "access_token": tok}).encode()
@@ -463,7 +547,7 @@ def it_by_id(i):
 def threads_text(it):
     """Κείμενο για Threads (όριο 500 χαρακτήρες), με σύνδεσμο στο άρθρο."""
     el = it["L"]["el"]
-    link = f"https://gnc.gr/n/{it['id']}/"
+    link = link_of(it)
     tail = f"\n\n🌍 Ελληνικά · English · Français · Español\n📲 {link}"
     s = el.get("sum") or ""
     room = 500 - len(el["title"]) - len(tail) - 2
@@ -540,8 +624,19 @@ def main():
     if not it:
         print("social: τίποτα νέο")
         return
+    lg = os.environ.get("SOCIAL_LANG", "").strip()
+    if not lg and due and due[-1] == FOREIGN_SLOT and state.get("lang_day") != now.strftime("%Y-%m-%d"):
+        lg = foreign_lang(now)
+    if lg in LANGS:
+        x = as_lang(it, lg)
+        if x:
+            it = x
+            state["lang_day"] = now.strftime("%Y-%m-%d")
+            print("social: σήμερα η ανάρτηση είναι στα", lg)
+        else:
+            print("social: η μετάφραση", lg, "δεν είναι πλήρης — μένει στα ελληνικά")
     paths = render(it, ed)
-    json.dump({**state, "pending": {"id": it["id"], **paths, "caption": caption(it)}}, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({**state, "pending": {"id": it["id"], "lg": lg_of(it), **paths, "caption": caption(it)}}, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("social: έτοιμο", it["id"], paths)
 
 
@@ -555,7 +650,9 @@ def post_pending():
         print("social: δεν υπάρχει IG_TOKEN — μόνο εικόνες")
     else:
         base = os.environ.get("SOCIAL_BASE") or "https://gnc.gr/social/"
-        vid = make_video(it_by_id(p["id"])) if os.environ.get("SOCIAL_VIDEO", "1") == "1" else None
+        IT = it_by_id(p["id"])
+        IT = as_lang(IT, p.get("lg", "el")) or IT
+        vid = make_video(IT) if os.environ.get("SOCIAL_VIDEO", "1") == "1" else None
         print("βίντεο:", "έτοιμο" if vid else "όχι — εικόνες")
         def both(name, video_fn, image_fn):
             if vid:
@@ -575,17 +672,17 @@ def post_pending():
             except Exception as e:
                 print("media σφάλμα:", e)
             try:
-                fbv = fb_video(vid, p["caption"], p["id"])
+                fbv = fb_video(vid, p["caption"], p["id"], lg=p.get("lg", "el"))
                 print("facebook (βίντεο):", fbv)
             except Exception as e:
                 print("facebook βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
                 try:
-                    print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
+                    print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"], lg=p.get("lg", "el")))
                 except Exception as e2:
                     print("facebook σφάλμα:", e2)
         else:
             try:
-                print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
+                print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"], lg=p.get("lg", "el")))
             except Exception as e:
                 print("facebook σφάλμα:", e)
         def ig_v(story=False):
@@ -597,12 +694,12 @@ def post_pending():
         thr_done = False
         if src:
             try:
-                print("threads (βίντεο):", threads_video(src, it_by_id(p["id"]))); thr_done = True
+                print("threads (βίντεο):", threads_video(src, IT)); thr_done = True
             except Exception as e:
                 print("threads βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
         if not thr_done:
             try:
-                print("threads:", threads_post(base + p["feed"], it_by_id(p["id"])))
+                print("threads:", threads_post(base + p["feed"], IT))
             except Exception as e:
                 print("threads σφάλμα:", e)
         state["posted"] = (state.get("posted", []) + [p["id"]])[-300:]
