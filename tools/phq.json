@@ -35,9 +35,9 @@
   "q3": "ballot box Greece"
  },
  "kairos-xristougenna": {
-  "q": "Αθήνα συννεφιά βροχή",
-  "q2": "Athens cloudy winter day",
-  "q3": "rain street umbrella"
+  "q": "Αθήνα ήλιος χειμώνας",
+  "q2": "Athens sunny winter street",
+  "q3": "sunny city street people walking"
  },
  "oman-chasamp-dexamenoploio": {
   "q": "Khasab Oman",
@@ -130,9 +130,9 @@
   "q3": "parliament chamber"
  },
  "deya-200-ekat": {
-  "q": "ΔΕΥΑ δεξαμενή ύδρευσης",
-  "q2": "water supply Greece reservoir",
-  "q3": "water pumping station"
+  "q": "ΔΕΥΑ μονάδα επεξεργασίας νερού",
+  "q2": "water treatment plant Greece",
+  "q3": "water pipes pumping station"
  },
  "asep-1111-amea": {
   "q": "ΑΣΕΠ",
@@ -150,9 +150,9 @@
   "q3": "fuel pump nozzle"
  },
  "opekepe-papakosta-efesi": {
-  "q": "Εφετείο Αθηνών",
-  "q2": "Athens Court of Appeal building",
-  "q3": "courtroom"
+  "q": "ΟΠΕΚΕΠΕ Αθήνα κτίριο",
+  "q2": "European Public Prosecutor's Office Luxembourg building",
+  "q3": "agricultural field tractor Greece"
  },
  "spanakis-meiomenes-times-theofania": {
   "q": "σούπερ μάρκετ Ελλάδα",
@@ -165,9 +165,9 @@
   "q3": "classroom desks"
  },
  "ypoklopes-mitsotakis-ypourgiko": {
-  "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens courthouse Evelpidon",
-  "q3": "courtroom"
+  "q": "Άρειος Πάγος Αθήνα",
+  "q2": "Areios Pagos Supreme Court Athens",
+  "q3": "Hellenic Parliament building Athens"
  },
  "tourkiki-mafia-epicheirisi-elas": {
   "q": "Ελληνική Αστυνομία περιπολικό",
@@ -176,23 +176,23 @@
  },
  "astakos-kallikmanis-georgiadis": {
   "q": "Κέντρο Υγείας Αστακού",
-  "q2": "Greek health centre building",
-  "q3": "hospital corridor"
+  "q2": "health centre Greece building",
+  "q3": "ambulance Greece EKAB"
  },
  "syriza-minytiria-anafora-mitsotaki": {
   "q": "Άρειος Πάγος",
-  "q2": "Supreme Civil and Criminal Court of Greece building",
-  "q3": "courthouse columns"
+  "q2": "Areios Pagos Athens courthouse",
+  "q3": "Athens law courts building"
  },
  "samaras-ypoklopes-den-apofasizei": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary chamber",
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament building exterior",
   "q3": "parliament chamber"
  },
  "elas-mitsotakis-ypoklopes-katharsi": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Athens law courts Greece",
-  "q3": "courtroom"
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary chamber",
+  "q3": "Hellenic Parliament facade Syntagma"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
@@ -214,25 +214,20 @@
   "q2": "Kyiv city center winter",
   "q3": "Ukraine emergency service fire truck"
  },
- "filomena-li-thanatos": {
-  "q": "Sean Ross Abbey Roscrea",
-  "q2": "Roscrea Tipperary abbey",
-  "q3": "old convent building Ireland"
- },
  "telekom-payments-kyvernoepithesi": {
-  "q": "Μαρούσι κτίριο γραφείων",
-  "q2": "payment card terminal",
-  "q3": "computer security laptop"
+  "q": "Αθήνα κέντρο δεδομένων",
+  "q2": "data center servers",
+  "q3": "server room"
  },
  "ypourgiko-138-paremvaseis-2027": {
   "q": "Μέγαρο Μαξίμου",
   "q2": "Maximos Mansion Athens",
-  "q3": "cabinet meeting room"
+  "q3": "government building Athens"
  },
  "koursk-drones-dekas": {
   "q": "Lgov Kursk Oblast",
-  "q2": "Kursk city winter",
-  "q3": "emergency vehicles Russia"
+  "q2": "Kursk city street winter",
+  "q3": "Russian town street winter"
  },
  "trochaia-protochronia-athina-2027": {
   "q": "Πεδίον του Άρεως",
@@ -240,83 +235,58 @@
   "q3": "traffic police officer street"
  },
  "kriti-125-metanastes-kaloi-limenes": {
-  "q": "Λιμενικό Σώμα σκάφος Κρήτη",
+  "q": "Λιμενικό σκάφος Κρήτη",
   "q2": "Hellenic Coast Guard patrol boat",
   "q3": "Hellenic Coast Guard vessel"
  },
- "washington-post-polemos-iran": {
-  "q": "aircraft carrier Persian Gulf",
-  "q2": "US Navy aircraft carrier",
-  "q3": "warship at sea"
- },
  "servia-ergostasio-pyromachikon-21": {
-  "q": "Serbia ammunition factory",
-  "q2": "Belgrade outskirts industrial area",
-  "q3": "fire brigade emergency vehicles"
+  "q": "Belgrade outskirts industrial zone",
+  "q2": "Serbia factory building exterior",
+  "q3": "fire brigade trucks Serbia"
  },
  "soudan-gkantaref-xenodocheio-drones": {
   "q": "Gedaref Sudan city",
-  "q2": "Gedaref town",
-  "q3": "press camera journalist equipment"
+  "q2": "Al Qadarif Sudan street",
+  "q3": "Sudan town street"
  },
  "saoudiki-aravia-riant-ekrixi": {
-  "q": "Riyadh city daytime",
-  "q2": "Riyadh street",
+  "q": "Riyadh street",
+  "q2": "Riyadh city daytime",
   "q3": "air defense missile battery"
  },
  "laikes-agores-2-ianouariou": {
-  "q": "Λαϊκή αγορά Αθήνα",
-  "q2": "Greek street market fruit vegetables",
-  "q3": "street market fruit stall"
+  "q": "λαϊκή αγορά Αθήνα",
+  "q2": "Greek street market vegetables stall",
+  "q3": "farmers market vegetables stall"
  },
  "velopoulos-ypoklopes-mitsotakis": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building Athens",
-  "q3": "parliament chamber"
- },
- "snapchat-symvivasmos-ipa": {
-  "q": "teenager smartphone use",
-  "q2": "smartphone screen hands",
-  "q3": "smartphone in hand"
- },
- "mesa-metaforas-paramoni-protochronias": {
-  "q": "ΟΑΣΘ λεωφορείο Θεσσαλονίκη",
-  "q2": "Thessaloniki city bus",
-  "q3": "bus stop night city"
- },
- "latinopoulou-ypoklopes-mitsotakis": {
   "q": "Βουλή των Ελλήνων αίθουσα",
   "q2": "Hellenic Parliament interior",
   "q3": "parliament chamber"
  },
- "netaniachou-prothypourgiki-katoikia": {
-  "q": "Beit Aghion Jerusalem",
-  "q2": "Balfour Street Jerusalem",
-  "q3": "Rehavia Jerusalem street"
+ "mesa-metaforas-paramoni-protochronias": {
+  "q": "λεωφορείο ΟΑΣΘ Θεσσαλονίκη",
+  "q2": "OASTH bus Thessaloniki",
+  "q3": "Thessaloniki city bus"
  },
- "livanos-israilino-pligma-leoforeio": {
-  "q": "South Lebanon road",
-  "q2": "Lebanon highway",
-  "q3": "Lebanese army checkpoint"
+ "latinopoulou-ypoklopes-mitsotakis": {
+  "q": "Βουλή των Ελλήνων Σύνταγμα",
+  "q2": "Hellenic Parliament Athens",
+  "q3": "Syntagma Square Athens"
  },
  "psifiako-deltio-apostolis-paratasi": {
-  "q": "φορτηγό μεταφορές Ελλάδα",
-  "q2": "Greece delivery truck",
-  "q3": "truck loading warehouse"
+  "q": "φορτηγό εμπορευμάτων Ελλάδα",
+  "q2": "Greece logistics warehouse trucks",
+  "q3": "warehouse loading dock trucks"
  },
  "karystianou-vinteo-x": {
-  "q": "Σύνταγμα Αθήνα πλατεία",
+  "q": "Πλατεία Συντάγματος",
   "q2": "Syntagma Square Athens",
-  "q3": "video camera tripod"
+  "q3": "smartphone screen"
  },
  "aris-tsentevita-85-78": {
-  "q": "Arena Stožice exterior",
-  "q2": "Arena Stozice Ljubljana",
+  "q": "Παλαί ντε Σπορ Θεσσαλονίκης",
+  "q2": "Arena Stozice Ljubljana interior",
   "q3": "basketball arena game"
- },
- "truth-social-syndromi-dikastirio": {
-  "q": "United States district court building",
-  "q2": "US federal courthouse",
-  "q3": "courtroom"
  }
 }
