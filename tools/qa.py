@@ -13,6 +13,28 @@ BADTXT = re.compile(r'undefined|NaN|\bnull\b|\{[nk]\}|\b1 (μέσα|πηγές|�
 TONE = re.compile(r'(?<![^\W\d_])(σκάνδαλο-μαμούθ|ιστορική μεταρρύθμιση|επιτυχία της κυβέρνησης|σοκ|απίστευτ\w*|ντροπή|ξεφτίλ\w*|θρίλερ|χαμός|πανικός)(?![^\W\d_])', re.I)
 BADFR = re.compile(r'undefined|NaN|\bnull\b|\{[nk]\}|  |\s[,.]|<[a-z/]')
 
+GR_CH = re.compile(r"[\u0370-\u03ff\u1f00-\u1fff]")
+_MON = {"Ιανουαρ":1,"Φεβρουαρ":2,"Μαρτ":3,"Απριλ":4,"Μαΐ":5,"Μαι":5,"Ιουν":6,"Ιουλ":7,"Αυγουστ":8,"Σεπτεμβρ":9,"Οκτωβρ":10,"Νοεμβρ":11,"Δεκεμβρ":12}
+
+
+def NUMS(t):
+    """Οι αριθμοί ενός κειμένου, χωρίς διαχωριστικά (1.400 = 1,400 = 1 400 = 1400)· 4,5 και 4.5 ίδια."""
+    t = re.sub(r"(?<=\d)[ \u00a0\u202f'](?=\d{3}\b)", "", t or "")
+    # ημερομηνίες 29/12(/2026): κρατάμε ημέρα και έτος, όχι τον μήνα (οι μεταφράσεις γράφουν «December»)
+    t = re.sub(r"\b(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\b", lambda m: m.group(1) + (" " + m.group(3) if m.group(3) else ""), t)
+    out = set()
+    for m in re.finditer(r"\d+(?:[.,]\d+)*", t):
+        x = m.group(0)
+        if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", x):
+            x = re.sub(r"[.,]", "", x)
+        else:
+            x = x.replace(",", ".")
+        x = x.lstrip("0") or "0"
+        if len(x) >= 1:
+            out.add(x)
+    return out
+
+
 def main():
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=2)))
     d = J('news.json'); I = d['items']; issues = []
@@ -75,6 +97,26 @@ def main():
         if not i.get('sens'):
             for lg in ('en', 'fr', 'es'):
                 if not (L.get(lg) or {}).get('title'): add("lang", f"Λείπει μετάφραση {lg}", i['id'])
+        # ---- έλεγχος μεταφράσεων (αυτόματος· ο ελεγκτής Δ κάνει τον ουσιαστικό έλεγχο) ----
+        for lg in ('en', 'fr', 'es'):
+            T = L.get(lg) or {}
+            if not T.get('title'):
+                continue
+            for f in ('title', 'sum'):
+                if GR_CH.search(T.get(f, '')): add("lang", f"{lg}.{f}: ελληνικά γράμματα μέσα στη μετάφραση", i['id'])
+                if T.get(f, '').strip() and T.get(f, '').strip() == el.get(f, '').strip(): add("lang", f"{lg}.{f}: ίδιο με τα ελληνικά (αμετάφραστο)", i['id'])
+            for f in ('facts', 'views', 'tg'):
+                if len(T.get(f) or []) != len(el.get(f) or []):
+                    add("lang", f"{lg}.{f}: {len(T.get(f) or [])} αντί για {len(el.get(f) or [])} (αμετάφραστα)", i['id'], "check" if i.get('brief') else "fix")
+            for f in ('title', 'sum'):
+                ne, nt = NUMS(el.get(f, '')), NUMS(T.get(f, ''))
+                miss = ne - nt
+                if miss: add("lang", f"{lg}.{f}: λείπουν/άλλαξαν αριθμοί {sorted(miss)[:4]}", i['id'], "check")
+            for k, (fe, ft) in enumerate(zip(el.get('facts') or [], T.get('facts') or [])):
+                miss = NUMS(fe) - NUMS(ft)
+                if miss: add("lang", f"{lg}.facts[{k}]: λείπουν/άλλαξαν αριθμοί {sorted(miss)[:4]}", i['id'], "check")
+            te, tt = len(el.get('sum', '')), len(T.get('sum', ''))
+            if te > 60 and tt and not (0.55 <= tt / te <= 1.8): add("lang", f"{lg}.sum: ύποπτο μήκος ({tt} έναντι {te}) — κομμένη ή υπερβολική μετάφραση;", i['id'], "check")
             if len(el.get('facts') or []) < 2 or len(el.get('views') or []) < 1: add("360", "Ελλιπές GNC 360°", i['id'])
             if not all((i.get(k) or '').strip() for k in ('q', 'q2', 'q3')): add("q", "Λείπουν λέξεις φωτογραφίας", i['id'])
         if i.get('brk') and (i.get('sens') or i.get('brief')): add("brk", "brk μαζί με sens/brief", i['id'])

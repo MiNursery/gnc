@@ -679,7 +679,9 @@ const pic=(n,big)=>{const e=phEff(n);return e.img?`<div class="pic"><img src="${
 const rightOf=name=>cfg.rights?.[name]||"full";
 function view(n){
   const e=edits[n.id]||{};
-  const L=Object.assign({},n.L?.el||{},n.L?.[S.lang]||{});
+  /* σε ξένη γλώσσα δεν δείχνουμε ποτέ ελληνικά: ό,τι δεν έχει μεταφραστεί (π.χ. facts/views) κρύβεται */
+  const ELB=S.lang==="el"?(n.L?.el||{}):Object.fromEntries(Object.entries(n.L?.el||{}).filter(([k])=>!["facts","views","tg","you"].includes(k)));
+  const L=Object.assign({},ELB,n.L?.[S.lang]||{});
   const eo=e.L?.[S.lang]||{};
   if(eo.title)L.title=eo.title; if(eo.sum)L.sum=eo.sum;
   const s=(n.s||[]).filter(x=>okUrl(x.u)&&rightOf(x.n)!=="off");
@@ -705,7 +707,7 @@ function srcHtml(s){
   return `<div class="src"><span>${esc(T("src"))}</span>`+l.map(([n,u],q)=>`<a href="${esc(u)}" target="_blank" rel="noopener"${few||on.has(q)?"":` data-x${o?"":" hidden"}`}>${esc(n)}</a>`).join("")+(few?"":`<button type="button" data-src="${esc(k)}" data-n="${l.length-3}" aria-expanded="${o}">${o?esc(T("srcL")):"+"+(l.length-3)+" "+esc(T(l.length-3===1?"srcM1":"srcM"))}</button>`)+"</div>";
 }
 function tagHtml(n){
-  const tg=n.V.tg&&n.V.tg.length===(n.tags||[]).length?n.V.tg:n.tags||[];
+  const tg=n.V.tg&&n.V.tg.length===(n.tags||[]).length?n.V.tg:(S.lang==="el"?n.tags||[]:[]);
   const pairs=(n.tags||[]).map((t,i)=>[tg[i]||t,t]).sort(byName);
   return '<div class="tags">'+pairs.map(([d,t])=>`<button type="button" data-tag="${esc(t)}">${esc(hash(d))}</button>`).join("")+"</div>";
 }
