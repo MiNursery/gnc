@@ -44,6 +44,12 @@ jobs:
           python tools/social.py check
           python -c "import json,sys;sys.exit(0 if json.load(open('tools/social.json')).get('live') else 1)" 2>/dev/null || { echo "Αναμονή έγκρισης — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; }
           if [ "${{ github.event.inputs.mode }}" = "check" ]; then echo "Μόνο έλεγχος — καμία ανάρτηση."; echo "none=1" >> "$GITHUB_ENV"; fi
+          if [ "${{ github.event.inputs.mode }}" = "vtest" ]; then
+            echo "Δοκιμή βίντεο χωρίς δημοσίευση."; echo "none=1" >> "$GITHUB_ENV"
+            pip install -q pillow numpy
+            command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null; }
+            IG_USER_ID=17841414855786246 python tools/social.py vtest || true
+          fi
       - name: Εικόνες για το επόμενο θέμα
         if: steps.tok.outputs.ok == '1' && env.none != '1'
         run: |

@@ -304,7 +304,7 @@ def ig_video(path, cap=None, story=False):
     raise RuntimeError("το βίντεο δεν ετοιμάστηκε")
 
 
-def fb_video(path, cap, story_id):
+def fb_video(path, cap, story_id, published=True):
     """Βίντεο στη Σελίδα Facebook (απευθείας ανέβασμα)."""
     import uuid
     tok = page_token()
@@ -314,7 +314,7 @@ def fb_video(path, cap, story_id):
                       "📲 Όλο το άρθρο και όλες οι οπτικές (GNC 360°): " + link)
     bnd = "----gnc" + uuid.uuid4().hex
     parts = []
-    for k, v in (("access_token", tok), ("description", msg)):
+    for k, v in (("access_token", tok), ("description", msg)) + ((("published", "false"),) if not published else ()):
         parts.append(f"--{bnd}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n".encode())
     parts.append(f"--{bnd}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"gnc.mp4\"\r\nContent-Type: video/mp4\r\n\r\n".encode())
     parts.append(open(path, "rb").read())
@@ -326,6 +326,87 @@ def fb_video(path, cap, story_id):
             return json.load(r)
     except urllib.error.HTTPError as e:
         raise RuntimeError(e.read().decode()[:300])
+
+
+def fb_video_source(vid, tries=40):
+    """Η δημόσια διεύθυνση του βίντεο που ανέβηκε στο Facebook (για Instagram και Threads)."""
+    tok = page_token()
+    for _ in range(tries):
+        try:
+            with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/{vid}?fields=source,status&access_token=" + urllib.parse.quote(tok), timeout=30) as r:
+                d = json.load(r)
+            if d.get("source"):
+                return d["source"]
+        except urllib.error.HTTPError as e:
+            print("fb source:", e.read().decode()[:150])
+        time.sleep(6)
+    return None
+
+
+def ig_video_url(url, cap=None, story=False, publish_it=True):
+    """Reel/story στο Instagram από δημόσια διεύθυνση βίντεο."""
+    tok = page_token()
+    p = {"media_type": "STORIES" if story else "REELS", "video_url": url}
+    if not story:
+        p.update({"caption": cap, "share_to_feed": "true"})
+    cid = ig("me/media", p)["id"]
+    for _ in range(40):
+        time.sleep(6)
+        with urllib.request.urlopen(f"https://graph.facebook.com/v21.0/{cid}?fields=status_code,status&access_token=" + urllib.parse.quote(tok), timeout=30) as r:
+            st = json.load(r)
+        if st.get("status_code") == "FINISHED":
+            return ig("me/media_publish", {"creation_id": cid}) if publish_it else {"έτοιμο": cid}
+        if st.get("status_code") in ("ERROR", "EXPIRED"):
+            raise RuntimeError("επεξεργασία: " + str(st.get("status"))[:200])
+    raise RuntimeError("το βίντεο δεν ετοιμάστηκε")
+
+
+def threads_video(url, it, publish_it=True):
+    tok = os.environ.get("THREADS_TOKEN", "").strip()
+    if not tok:
+        return "παράλειψη (χωρίς THREADS_TOKEN)"
+    def call(u, data=None):
+        req = urllib.request.Request(u, data=urllib.parse.urlencode(data).encode() if data else None)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(e.read().decode()[:300])
+    cid = call("https://graph.threads.net/v1.0/me/threads", {"media_type": "VIDEO", "video_url": url, "text": threads_text(it), "access_token": tok})["id"]
+    for _ in range(40):
+        time.sleep(6)
+        st = call(f"https://graph.threads.net/v1.0/{cid}?fields=status,error_message&access_token=" + urllib.parse.quote(tok))
+        if st.get("status") == "FINISHED":
+            return call("https://graph.threads.net/v1.0/me/threads_publish", {"creation_id": cid, "access_token": tok}) if publish_it else {"έτοιμο": cid}
+        if st.get("status") == "ERROR":
+            raise RuntimeError(st.get("error_message") or "ERROR")
+    raise RuntimeError("το βίντεο δεν ετοιμάστηκε")
+
+
+def vtest():
+    """Δοκιμή βίντεο ΧΩΡΙΣ δημοσίευση: αδημοσίευτο βίντεο στο Facebook, έλεγχος Instagram/Threads, διαγραφή."""
+    news = json.load(open(os.path.join(ROOT, "news.json"), encoding="utf-8"))["items"]
+    it = next(x for x in news if not x.get("sens") and not x.get("brief"))
+    vid = make_video(it)
+    print("βίντεο:", vid)
+    fb = fb_video(vid, caption(it), it["id"], published=False)
+    print("fb αδημοσίευτο:", fb)
+    src = fb_video_source(fb["id"])
+    print("fb source:", "ναι" if src else "όχι")
+    if src:
+        for name, fn in (("ig reel", lambda: ig_video_url(src, caption(it), publish_it=False)),
+                         ("ig story", lambda: ig_video_url(src, story=True, publish_it=False)),
+                         ("threads", lambda: threads_video(src, it, publish_it=False))):
+            try:
+                print(name + ":", fn())
+            except Exception as e:
+                print(name + " σφάλμα:", e)
+    try:
+        req = urllib.request.Request(f"https://graph.facebook.com/v21.0/{fb['id']}?access_token=" + urllib.parse.quote(page_token()), method="DELETE")
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print("fb διαγραφή:", json.load(r))
+    except Exception as e:
+        print("fb διαγραφή σφάλμα:", e)
 
 
 def fb_post(image_url, cap, story_id):
@@ -458,13 +539,40 @@ def post_pending():
                 print(name + ":", image_fn())
             except Exception as e:
                 print(name + " σφάλμα:", e)
-        both("instagram reel", lambda: ig_video(vid, p["caption"]), lambda: publish(base + p["feed"], p["caption"]))
-        both("story", lambda: ig_video(vid, story=True), lambda: publish(base + p["story"], story=True))
-        both("facebook", lambda: fb_video(vid, p["caption"], p["id"]), lambda: fb_post(base + p["feed"], p["caption"], p["id"]))
-        try:
-            print("threads:", threads_post(base + p["feed"], it_by_id(p["id"])))
-        except Exception as e:
-            print("threads σφάλμα:", e)
+        src = None
+        if vid:
+            try:
+                fbv = fb_video(vid, p["caption"], p["id"])
+                print("facebook (βίντεο):", fbv)
+                src = fb_video_source(fbv["id"])
+            except Exception as e:
+                print("facebook βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
+                try:
+                    print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
+                except Exception as e2:
+                    print("facebook σφάλμα:", e2)
+        else:
+            try:
+                print("facebook:", fb_post(base + p["feed"], p["caption"], p["id"]))
+            except Exception as e:
+                print("facebook σφάλμα:", e)
+        def ig_v(story=False):
+            if src:
+                return ig_video_url(src, None if story else p["caption"], story=story)
+            return ig_video(vid, None if story else p["caption"], story=story)
+        both("instagram reel", lambda: ig_v(), lambda: publish(base + p["feed"], p["caption"]))
+        both("story", lambda: ig_v(True), lambda: publish(base + p["story"], story=True))
+        thr_done = False
+        if src:
+            try:
+                print("threads (βίντεο):", threads_video(src, it_by_id(p["id"]))); thr_done = True
+            except Exception as e:
+                print("threads βίντεο σφάλμα:", e, "— ανεβαίνει η εικόνα")
+        if not thr_done:
+            try:
+                print("threads:", threads_post(base + p["feed"], it_by_id(p["id"])))
+            except Exception as e:
+                print("threads σφάλμα:", e)
         state["posted"] = (state.get("posted", []) + [p["id"]])[-300:]
         state["last"] = datetime.now(ATH).isoformat(timespec="minutes")
     json.dump(state, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -501,7 +609,9 @@ def live():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["check"]:
+    if sys.argv[1:2] == ["vtest"]:
+        vtest()
+    elif sys.argv[1:2] == ["check"]:
         check()
         print("live=1" if live() else "live=0 — οι αυτόματες αναρτήσεις περιμένουν έγκριση")
     elif sys.argv[1:2] == ["publish"]:
