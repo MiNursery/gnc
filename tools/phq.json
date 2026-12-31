@@ -100,9 +100,9 @@
   "q3": "basketball arena game"
  },
  "opekepe-papakosta-efesi": {
-  "q": "Δικαστικό Μέγαρο Αθηνών",
-  "q2": "Athens courthouse Greece",
-  "q3": "courtroom bench empty"
+  "q": "Εφετείο Αθηνών δικαστικό μέγαρο",
+  "q2": "Athens Court of Appeal building",
+  "q3": "courtroom empty"
  },
  "spanakis-meiomenes-times-theofania": {
   "q": "σούπερ μάρκετ Ελλάδα",
@@ -115,9 +115,9 @@
   "q3": "classroom desks"
  },
  "ypoklopes-mitsotakis-ypourgiko": {
-  "q": "Δικαστήρια Ευελπίδων",
-  "q2": "Evelpidon courthouse Athens",
-  "q3": "Greek courtroom"
+  "q": "Δικαστικό Μέγαρο Αθηνών Ευελπίδων",
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courtroom empty"
  },
  "tourkiki-mafia-epicheirisi-elas": {
   "q": "Ελληνική Αστυνομία περιπολικό",
@@ -125,34 +125,29 @@
   "q3": "police car Greece"
  },
  "astakos-kallikmanis-georgiadis": {
-  "q": "Αστακός Αιτωλοακαρνανία πόλη",
-  "q2": "health centre Greece",
+  "q": "Κέντρο Υγείας Αστακού",
+  "q2": "Astakos Aitoloakarnania",
   "q3": "hospital corridor"
  },
  "syriza-minytiria-anafora-mitsotaki": {
-  "q": "Μέγαρο Αρείου Πάγου",
+  "q": "Μέγαρο Αρείου Πάγου Λεωφόρος Αλεξάνδρας",
   "q2": "Supreme Civil and Criminal Court of Greece building",
-  "q3": "Alexandras Avenue Athens courthouse"
+  "q3": "courtroom empty"
  },
  "samaras-ypoklopes-den-apofasizei": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Δικαστικό Μέγαρο Αθηνών Ευελπίδων",
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courtroom empty"
  },
  "elas-mitsotakis-ypoklopes-katharsi": {
-  "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens courts complex Evelpidon",
-  "q3": "courthouse Greece"
+  "q": "Δικαστικό Μέγαρο Αθηνών Ευελπίδων",
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courtroom empty"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
   "q2": "email inbox computer screen",
   "q3": "laptop keyboard"
- },
- "tramp-poutin-tilefonima-oukrania": {
-  "q": "Moscow Kremlin",
-  "q2": "Kremlin wall Moscow",
-  "q3": "telephone desk office"
  },
  "eastern-mediterranean-gateway-act-ypografi": {
   "q": "White House north facade",
@@ -164,20 +159,10 @@
   "q2": "data center racks",
   "q3": "network cables switch"
  },
- "koursk-drones-dekas": {
-  "q": "Lgov Kursk Oblast city",
-  "q2": "Kursk city street",
-  "q3": "Russia emergency service vehicle"
- },
  "trochaia-protochronia-athina-2027": {
   "q": "Πεδίον του Άρεως",
   "q2": "Pedion tou Areos park Athens",
   "q3": "traffic police officer street"
- },
- "kriti-125-metanastes-kaloi-limenes": {
-  "q": "Λιμενικό σκάφος Κρήτη",
-  "q2": "Hellenic Coast Guard patrol boat",
-  "q3": "Hellenic Coast Guard vessel"
  },
  "servia-ergostasio-pyromachikon-21": {
   "q": "Belgrade outskirts winter",
@@ -190,14 +175,14 @@
   "q3": "farmers market stall vegetables"
  },
  "mesa-metaforas-paramoni-protochronias": {
-  "q": "ΟΑΣΘ λεωφορείο",
+  "q": "ΟΑΣΘ λεωφορείο Θεσσαλονίκη",
   "q2": "Thessaloniki city bus",
-  "q3": "Athens bus stop"
+  "q3": "city bus night"
  },
  "latinopoulou-ypoklopes-mitsotakis": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "karystianou-vinteo-x": {
   "q": "Πλατεία Συντάγματος",
@@ -205,9 +190,9 @@
   "q3": "smartphone video recording"
  },
  "tourkia-erzurum-leoforeio": {
-  "q": "Erzurum highway winter",
-  "q2": "Erzurum Province road snow",
-  "q3": "snowy mountain road"
+  "q": "Erzurum winter road",
+  "q2": "Erzurum snow highway",
+  "q3": "snowy mountain road ice"
  },
  "aade-deka-imeres-ypiresies": {
   "q": "ΑΑΔΕ κτίριο Αθήνα",
@@ -215,9 +200,9 @@
   "q3": "laptop keyboard typing"
  },
  "ipa-kinezika-aftokinita-nomos": {
-  "q": "car dealership United States",
-  "q2": "new car dealer lot USA",
-  "q3": "car carrier ship port"
+  "q": "Port of Baltimore car carrier",
+  "q2": "car carrier ship United States port",
+  "q3": "new cars parking lot port"
  },
  "ipa-unesco-apochorisi-757-ekat": {
   "q": "UNESCO Headquarters Paris",
@@ -226,8 +211,8 @@
  },
  "mitsotakis-apologismos-2026-stochoi-2030": {
   "q": "Μέγαρο Μαξίμου",
-  "q2": "Maximos Mansion Herodou Attikou",
-  "q3": "radio studio microphone empty"
+  "q2": "Maximos Mansion Athens",
+  "q3": "radio studio microphone"
  },
  "sotiria-mageireia-troktika": {
   "q": "Νοσοκομείο Σωτηρία",
@@ -242,37 +227,37 @@
  "minyma-tasoula-2027": {
   "q": "Προεδρικό Μέγαρο Αθήνα",
   "q2": "Presidential Mansion Athens facade",
-  "q3": "Presidential Guard Athens Herodou Attikou"
+  "q3": "Presidential Mansion Athens guard house"
  },
  "minyma-androulaki-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "efka-dypa-pliromes-4-8-ianouariou": {
-  "q": "ΕΦΚΑ κτίριο",
+  "q": "ΕΦΚΑ κτίριο Αθήνα",
   "q2": "ATM Greece bank",
-  "q3": "ATM machine"
+  "q3": "euro banknotes"
  },
  "tsipras-polychoros-lela-karagianni": {
-  "q": "Πολυχώρος Λέλα Καραγιάννη",
-  "q2": "children playroom community centre",
-  "q3": "children toys playroom"
+  "q": "Κυψέλη Αθήνα πλατεία",
+  "q2": "Kypseli Athens street",
+  "q3": "community centre building"
  },
  "minyma-tsipra-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "minyma-koutsoumpa-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "minyma-velopoulou-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "taxisnet-diakopi-4-ianouariou": {
   "q": "Υπουργείο Ψηφιακής Διακυβέρνησης",
@@ -280,8 +265,58 @@
   "q3": "laptop keyboard"
  },
  "minyma-konstantopoulou-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "Syntagma Square Athens"
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
+ },
+ "minyma-natsiou-2027": {
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
+ },
+ "minyma-dourou-2027": {
+  "q": "Αίθουσα Ολομέλειας Βουλής των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
+ },
+ "poutin-minyma-2027": {
+  "q": "Moscow Kremlin winter night",
+  "q2": "Kremlin Spasskaya Tower snow",
+  "q3": "Red Square Moscow winter"
+ },
+ "iran-schedio-110-nyt": {
+  "q": "Tehran skyline Milad Tower",
+  "q2": "Tehran city view",
+  "q3": "Tehran street"
+ },
+ "syllogikes-symvaseis-2027": {
+  "q": "Υπουργείο Εργασίας Αθήνα",
+  "q2": "Greece factory workers",
+  "q3": "office workplace desks"
+ },
+ "espa-proimi-paremvasi": {
+  "q": "Υπουργείο Κοινωνικής Συνοχής Αθήνα",
+  "q2": "speech therapy room toys",
+  "q3": "therapy room"
+ },
+ "chouthi-narkes-erythra": {
+  "q": "Bab-el-Mandeb strait",
+  "q2": "southern Red Sea shipping",
+  "q3": "naval mine countermeasures ship"
+ },
+ "bataries-1-gw-papastavrou": {
+  "q": "μπαταρίες αποθήκευσης ενέργειας Ελλάδα",
+  "q2": "battery energy storage system containers",
+  "q3": "battery storage power station"
+ },
+ "israil-chamas-15-apriliou": {
+  "q": "HaKirya Tel Aviv",
+  "q2": "Israeli Ministry of Defense Tel Aviv",
+  "q3": "Gaza Strip border fence"
+ },
+ "makron-minyma-2027": {
+  "q": "Élysée Palace courtyard",
+  "q2": "Élysée Palace Paris facade",
+  "q3": "Paris Élysée gate"
  }
 }
