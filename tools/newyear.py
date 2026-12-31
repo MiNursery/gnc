@@ -39,8 +39,9 @@ CAPTION = """🎆 Καλή Χρονιά 2027!
 🇪🇸 ¡Feliz Año Nuevo 2027! Esta noche pensamos en todos, y sobre todo en quienes atraviesan momentos difíciles. No están solos. Entremos juntos en 2027, con humanidad y esperanza.
 
 📲 gnc.gr · Μία είδηση. Όλες οι οπτικές.
+#ΚαλήΧρονιά #2027 #HappyNewYear #Ανθρωπιά #GNC #GreekNews
 
-#ΚαλήΧρονιά #2027 #HappyNewYear #Ανθρωπιά #GNC #GreekNews"""
+🎆 Καλή Χρονιά! ❤️"""
 
 VIBER = """🎆 Καλή Χρονιά 2027!
 
@@ -52,7 +53,9 @@ VIBER = """🎆 Καλή Χρονιά 2027!
 
 🇬🇧 Happy New Year · 🇫🇷 Bonne année · 🇪🇸 ¡Feliz Año Nuevo!
 
-👉 https://gnc.gr/?utm_source=viber"""
+👉 https://gnc.gr/?utm_source=viber
+
+🎆 Καλή Χρονιά! ❤️"""
 
 LINES = [("Happy New Year!", "🇬🇧"), ("Bonne année !", "🇫🇷"), ("¡Feliz Año Nuevo!", "🇪🇸")]
 WISH = "Ενωμένοι, με ανθρωπιά και ελπίδα. Και πρώτα για όσους περνούν δύσκολα: δεν είστε μόνοι. ❤"
@@ -192,7 +195,8 @@ def scene2(im, t, W, H, bg):
     fb = sv.F("NotoSerif-Bold.ttf", int(84 * sc))
     lh = int(58 * sc * 1.42)
     hs = [int(84 * sc * 1.3) if ln == "δεν είστε μόνοι." else (lh // 2 if not ln else lh) for ln in MSG]
-    total = sum(hs) + int(60 * sc) + 3 * int(44 * sc)
+    kf = sv.F("NotoSerif-Bold.ttf", int(110 * sc))
+    total = sum(hs) + int(60 * sc) + 3 * int(44 * sc) + int(50 * sc) + int(110 * sc * 1.2)
     y = y0 + (y1 - y0 - total) // 2
     n = int(max(0, t - S2 - 0.8) * 22)
     for ln, h in zip(MSG, hs):
@@ -215,6 +219,13 @@ def scene2(im, t, W, H, bg):
             col = tuple(int(sv.NAVY2[j] + (sv.MUTED[j] - sv.NAVY2[j]) * b) for j in range(3))
             d.text((W / 2 - d.textlength(ln, font=of) / 2, y), ln, font=of, fill=col)
         y += int(44 * sc)
+    # τέλος: «Καλή Χρονιά!» σε χρυσό
+    k = "Καλή Χρονιά!"
+    t_k = S2 + 0.8 + done / 22 + 1.6
+    nk = int(max(0, t - t_k) * 12)
+    if nk > 0:
+        y += int(50 * sc)
+        d.text((W / 2 - d.textlength(k, font=kf) / 2, y), k[:nk], font=kf, fill=GOLD)
     return im
 
 
@@ -238,7 +249,7 @@ def render():
     for name, (W, H) in ((FEED, (1080, 1350)), (STORY, (1080, 1920))):
         bg, sparks, ka = setup(W, H)
         draw_scene(0, W, H, bg, sparks, ka, final=True).convert("RGB").save(os.path.join(OUT, name), "JPEG", quality=90)
-    W, H, FPS, total = 1080, 1920, 30, 22.0
+    W, H, FPS, total = 1080, 1920, 30, 24.0
     bg, sparks, ka = setup(W, H)
     ainp, aflt, amap = sv.audio_args(total, sting_at=0.6)
     cmd = (["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
