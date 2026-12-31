@@ -22,26 +22,45 @@ GOLD = (244, 196, 48)
 FLAG = "ny2027"
 AT = dt.datetime(2026, 12, 31, 23, 59, tzinfo=ATH)
 
-CAPTION = """🎆 Καλή Χρονιά!
-Το GNC σας εύχεται ένα 2027 με υγεία, χαρά και καλά νέα. Σας ευχαριστούμε που μας διαβάζετε.
+CAPTION = """🎆 Καλή Χρονιά 2027!
 
-🇬🇧 Happy New Year 2027!
-🇫🇷 Bonne année 2027 !
-🇪🇸 ¡Feliz Año Nuevo 2027!
+Απόψε η σκέψη μας είναι με όλους. Και πρώτα με όσους περνούν δύσκολα: με όσους είναι μόνοι, με όσους παλεύουν με την υγεία τους, με όσους έχασαν ανθρώπους ή τη δουλειά τους, με όσους δουλεύουν απόψε για να είμαστε όλοι ασφαλείς.
+
+Δεν είστε μόνοι.
+
+Ας μπούμε στο 2027 ενωμένοι, με ανθρωπιά, αλληλεγγύη και ελπίδα. Ένα τηλεφώνημα, μια καλή κουβέντα, ένα χέρι βοήθειας μπορούν να αλλάξουν τη χρονιά κάποιου.
+
+Από καρδιάς, σας ευχαριστούμε που είστε μαζί μας.
+
+🇬🇧 Happy New Year 2027! Tonight our thoughts are with everyone, and above all with those going through hard times. You are not alone. Let us enter 2027 together, with humanity and hope.
+
+🇫🇷 Bonne année 2027 ! Ce soir, nos pensées vont à chacun, et d'abord à celles et ceux qui traversent des moments difficiles. Vous n'êtes pas seuls. Entrons ensemble en 2027, avec humanité et espoir.
+
+🇪🇸 ¡Feliz Año Nuevo 2027! Esta noche pensamos en todos, y sobre todo en quienes atraviesan momentos difíciles. No están solos. Entremos juntos en 2027, con humanidad y esperanza.
 
 📲 gnc.gr · Μία είδηση. Όλες οι οπτικές.
 
-#ΚαλήΧρονιά #2027 #HappyNewYear #GNC #GreekNews"""
+#ΚαλήΧρονιά #2027 #HappyNewYear #Ανθρωπιά #GNC #GreekNews"""
 
-VIBER = """🎆 Καλή Χρονιά!
-Το GNC σας εύχεται ένα 2027 με υγεία, χαρά και καλά νέα. Σας ευχαριστούμε που μας διαβάζετε.
+VIBER = """🎆 Καλή Χρονιά 2027!
+
+Απόψε η σκέψη μας είναι με όλους, και πρώτα με όσους περνούν δύσκολα. Δεν είστε μόνοι.
+
+Ας μπούμε στο 2027 ενωμένοι, με ανθρωπιά και ελπίδα. Μια καλή κουβέντα ή ένα χέρι βοήθειας μπορούν να αλλάξουν τη χρονιά κάποιου.
+
+Από καρδιάς, σας ευχαριστούμε που είστε μαζί μας. ❤️
 
 🇬🇧 Happy New Year · 🇫🇷 Bonne année · 🇪🇸 ¡Feliz Año Nuevo!
 
 👉 https://gnc.gr/?utm_source=viber"""
 
 LINES = [("Happy New Year!", "🇬🇧"), ("Bonne année !", "🇫🇷"), ("¡Feliz Año Nuevo!", "🇪🇸")]
-WISH = "Σας ευχόμαστε υγεία, χαρά και καλά νέα."
+WISH = "Ενωμένοι, με ανθρωπιά και ελπίδα. Και πρώτα για όσους περνούν δύσκολα: δεν είστε μόνοι. ❤"
+# δεύτερη σκηνή του βίντεο: το μήνυμα ενότητας (γράφεται σιγά σιγά)
+MSG = ["Σε όσους περνούν δύσκολα,", "σε όσους είναι μόνοι απόψε,", "σε όσους δίνουν χωρίς να ζητούν:", "",
+       "δεν είστε μόνοι.", "", "Ας μπούμε στο 2027 ενωμένοι,", "με ανθρωπιά και ελπίδα."]
+MSG_INTL = ["Together, with humanity", "Ensemble, avec humanité", "Juntos, con humanidad"]
+S2 = 8.0  # πότε ξεκινά η δεύτερη σκηνή
 
 
 class Spark:
@@ -127,15 +146,75 @@ def draw_scene(t, W, H, bg, sparks, ka, final=False):
             y = ky + int((L["l0"] + i * L["ls"]) * sc) + int((1 - a) * 24 * sc)
             d.text((W / 2 - d.textlength(ln, font=of) / 2, y), ln, font=of, fill=col)
     # ευχή (γράφεται)
-    wf = sv.F("NotoSans-Regular.ttf", int(40 * sc))
-    n2 = len(WISH) if final else int(max(0, T - 4.6) * 30)
-    if n2 > 0:
-        wy = ky + int((L["l0"] + 3 * L["ls"] + L["w0"]) * sc)
-        d.text((W / 2 - d.textlength(WISH, font=wf) / 2, wy), WISH[:n2], font=wf, fill=(255, 107, 128))
+    wy = ky + int((L["l0"] + 3 * L["ls"] + L["w0"]) * sc)
+    room = L["url"] - int(24 * sc) - wy
+    for wsz in (40, 36, 33, 30, 27):
+        wf = sv.F("NotoSans-Bold.ttf", int(wsz * sc))
+        wl = sv.wrap(d, WISH.replace(" ❤", "\u00a0❤"), wf, W - int(140 * sc))
+        if len(wl) * int(wf.size * 1.35) <= room:
+            break
+    n2 = 10 ** 6 if final else int(max(0, T - 4.6) * 34)
+    for ln in wl:
+        if n2 <= 0:
+            break
+        part = ln[:n2]; n2 -= len(ln) + 1
+        d.text((W / 2 - d.textlength(ln.replace("❤", ""), font=wf) / 2, wy), part.replace("❤", ""), font=wf, fill=(255, 107, 128))
+        if "❤" in part:
+            hx = W / 2 + d.textlength(ln.replace("❤", ""), font=wf) / 2 + int(8 * sc)
+            heart(d, hx, wy + wf.size * 0.62, wf.size * 0.42)
+        wy += int(wf.size * 1.35)
     uf = sv.F("ArchivoBlack-Latin.ttf", int(70 * sc))
     d.text((W / 2 - d.textlength("gnc.gr", font=uf) / 2, L["url"]), "gnc.gr", font=uf, fill=sv.WHITE)
     if ka is not None:
         im.alpha_composite(ka, (W - int(80 * sc) - ka.width, L["ka"]))
+    return im
+
+
+def heart(d, x, y, r, col=(232, 66, 90)):
+    """Καρδιά ζωγραφισμένη (οι γραμματοσειρές δεν έχουν emoji)."""
+    d.ellipse([x, y - r, x + r, y], fill=col)
+    d.ellipse([x + r, y - r, x + 2 * r, y], fill=col)
+    d.polygon([(x + r * 0.02, y - r * 0.45), (x + 2 * r - r * 0.02, y - r * 0.45), (x + r, y + r * 1.05)], fill=col)
+
+
+def scene2(im, t, W, H, bg):
+    """Το μήνυμα ενότητας και ανθρωπιάς: σβήνει το «2027» και γράφεται το κείμενο."""
+    a = sv.ease((t - S2) / 0.9)
+    if a <= 0:
+        return im
+    sc = W / 1080
+    y0, y1 = int(H * 0.24), H - int(260 * sc)
+    band = bg.crop((0, y0, W, y1)).copy()
+    band.putalpha(int(255 * a))
+    im.alpha_composite(band, (0, y0))
+    d = ImageDraw.Draw(im)
+    f = sv.F("NotoSerif-Bold.ttf", int(58 * sc))
+    fb = sv.F("NotoSerif-Bold.ttf", int(84 * sc))
+    lh = int(58 * sc * 1.42)
+    hs = [int(84 * sc * 1.3) if ln == "δεν είστε μόνοι." else (lh // 2 if not ln else lh) for ln in MSG]
+    total = sum(hs) + int(60 * sc) + 3 * int(44 * sc)
+    y = y0 + (y1 - y0 - total) // 2
+    n = int(max(0, t - S2 - 0.8) * 22)
+    for ln, h in zip(MSG, hs):
+        big = ln == "δεν είστε μόνοι."
+        ff = fb if big else f
+        if ln and n > 0:
+            part = ln[:n]
+            col = (255, 107, 128) if big else sv.WHITE
+            d.text((W / 2 - d.textlength(ln, font=ff) / 2, y), part, font=ff, fill=col)
+            if big and len(part) == len(ln):
+                heart(d, W / 2 + d.textlength(ln, font=ff) / 2 + int(18 * sc), y + ff.size * 0.7, ff.size * 0.36)
+        n -= len(ln) + 1
+        y += h
+    y += int(60 * sc)
+    of = sv.F("NotoSans-Bold.ttf", int(34 * sc))
+    done = sum(len(x) + 1 for x in MSG)
+    for i, ln in enumerate(MSG_INTL):
+        b = sv.ease((t - S2 - 0.8 - done / 22 - i * 0.4) / 0.6)
+        if b > 0:
+            col = tuple(int(sv.NAVY2[j] + (sv.MUTED[j] - sv.NAVY2[j]) * b) for j in range(3))
+            d.text((W / 2 - d.textlength(ln, font=of) / 2, y), ln, font=of, fill=col)
+        y += int(44 * sc)
     return im
 
 
@@ -159,7 +238,7 @@ def render():
     for name, (W, H) in ((FEED, (1080, 1350)), (STORY, (1080, 1920))):
         bg, sparks, ka = setup(W, H)
         draw_scene(0, W, H, bg, sparks, ka, final=True).convert("RGB").save(os.path.join(OUT, name), "JPEG", quality=90)
-    W, H, FPS, total = 1080, 1920, 30, 13.0
+    W, H, FPS, total = 1080, 1920, 30, 22.0
     bg, sparks, ka = setup(W, H)
     ainp, aflt, amap = sv.audio_args(total, sting_at=0.6)
     cmd = (["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
@@ -169,7 +248,7 @@ def render():
     try:
         pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
         for fi in range(int(total * FPS)):
-            pr.stdin.write(draw_scene(fi / FPS, W, H, bg, sparks, ka).convert("RGB").tobytes())
+            pr.stdin.write(scene2(draw_scene(fi / FPS, W, H, bg, sparks, ka), fi / FPS, W, H, bg).convert("RGB").tobytes())
         pr.stdin.close(); pr.wait()
         if pr.returncode:
             raise RuntimeError("ffmpeg")
