@@ -40,8 +40,8 @@
   "q3": "ballot box Greece"
  },
  "kairos-xristougenna": {
-  "q": "Αθήνα ηλιοφάνεια χειμώνας",
-  "q2": "Athens sunny winter day",
+  "q": "Αθήνα ηλιόλουστη χειμωνιάτικη μέρα",
+  "q2": "Athens sunny winter day street",
   "q3": "sunny city street winter"
  },
  "oman-chasamp-dexamenoploio": {
@@ -104,11 +104,6 @@
   "q2": "Ministry of Finance Athens building",
   "q3": "euro banknotes cash"
  },
- "ispania-feicho-entoli": {
-  "q": "Palacio de la Zarzuela",
-  "q2": "Congreso de los Diputados facade Madrid",
-  "q3": "Congreso de los Diputados lions"
- },
  "google-gemini-kodikas": {
   "q": "Google data center",
   "q2": "data center servers",
@@ -140,9 +135,9 @@
   "q3": "parliament chamber"
  },
  "deya-200-ekat": {
-  "q": "μονάδα επεξεργασίας νερού Ελλάδα",
-  "q2": "water treatment plant Greece",
-  "q3": "water treatment plant"
+  "q": "Δεξαμενή ύδρευσης",
+  "q2": "Greece water supply reservoir",
+  "q3": "water pumping station"
  },
  "asep-1111-amea": {
   "q": "ΑΣΕΠ",
@@ -160,9 +155,9 @@
   "q3": "fuel pump nozzle"
  },
  "opekepe-papakosta-efesi": {
-  "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens courthouse Evelpidon building",
-  "q3": "Athens courthouse"
+  "q": "Εφετείο Αθηνών",
+  "q2": "Athens Court of Appeal building",
+  "q3": "courtroom"
  },
  "spanakis-meiomenes-times-theofania": {
   "q": "σούπερ μάρκετ Ελλάδα",
@@ -176,8 +171,8 @@
  },
  "ypoklopes-mitsotakis-ypourgiko": {
   "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens courthouse Evelpidon building",
-  "q3": "Athens courthouse"
+  "q2": "Athens courthouse Evelpidon",
+  "q3": "courtroom"
  },
  "tourkiki-mafia-epicheirisi-elas": {
   "q": "Ελληνική Αστυνομία περιπολικό",
@@ -185,24 +180,24 @@
   "q3": "police car Greece"
  },
  "astakos-kallikmanis-georgiadis": {
-  "q": "Αστακός Αιτωλοακαρνανίας πόλη",
-  "q2": "Astakos town harbour Greece",
-  "q3": "Greek health center building"
+  "q": "Κέντρο Υγείας Αστακού",
+  "q2": "Greek health centre building",
+  "q3": "hospital corridor"
  },
  "syriza-minytiria-anafora-mitsotaki": {
-  "q": "Άρειος Πάγος κτίριο",
-  "q2": "Supreme Civil and Criminal Court of Greece Athens",
-  "q3": "Athens courthouse"
+  "q": "Άρειος Πάγος",
+  "q2": "Areios Pagos Supreme Court Athens",
+  "q3": "courtroom"
  },
  "samaras-ypoklopes-den-apofasizei": {
-  "q": "Βουλή των Ελλήνων Μέγαρο",
-  "q2": "Hellenic Parliament building Syntagma",
-  "q3": "Syntagma Square Athens"
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament facade",
+  "q3": "parliament chamber"
  },
  "elas-mitsotakis-ypoklopes-katharsi": {
-  "q": "Δικαστήρια Ευελπίδων Αθήνα",
-  "q2": "Athens courthouse Evelpidon building",
-  "q3": "Athens courthouse"
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
@@ -219,11 +214,6 @@
   "q2": "White House Washington",
   "q3": "Mediterranean Sea ship"
  },
- "ntias-kanel-aftokratoria-ipa": {
-  "q": "Plaza de la Revolución Havana",
-  "q2": "Havana Cuba street",
-  "q3": "Havana Malecon"
- },
  "kievo-ekrixi-ktirio-grafeion": {
   "q": "Kyiv office building",
   "q2": "Kyiv city center winter",
@@ -231,28 +221,23 @@
  },
  "filomena-li-thanatos": {
   "q": "Sean Ross Abbey Roscrea",
-  "q2": "Roscrea town Tipperary",
-  "q3": "Irish abbey ruins"
+  "q2": "Roscrea abbey Ireland",
+  "q3": "Irish countryside church"
  },
  "telekom-payments-kyvernoepithesi": {
-  "q": "data center Greece",
-  "q2": "data center corridor racks",
+  "q": "Κυβερνοασφάλεια",
+  "q2": "data center racks",
   "q3": "server room"
  },
  "ypourgiko-138-paremvaseis-2027": {
   "q": "Μέγαρο Μαξίμου",
   "q2": "Maximos Mansion Athens",
-  "q3": "Athens government building"
- },
- "ispania-kyvernoepithesi-ai": {
-  "q": "Dirección General de Tráfico Madrid",
-  "q2": "DGT headquarters Madrid",
-  "q3": "server room"
+  "q3": "government building meeting room"
  },
  "koursk-drones-dekas": {
-  "q": "Lgov Kursk Oblast town",
-  "q2": "Kursk Oblast town street",
-  "q3": "Russia town street winter"
+  "q": "Lgov Kursk Oblast",
+  "q2": "Kursk city winter street",
+  "q3": "Russia town winter street"
  },
  "trochaia-protochronia-athina-2027": {
   "q": "Πεδίον του Άρεως",
@@ -261,12 +246,92 @@
  },
  "kriti-125-metanastes-kaloi-limenes": {
   "q": "Λιμενικό Σώμα σκάφος",
-  "q2": "Hellenic Coast Guard patrol boat",
+  "q2": "Hellenic Coast Guard vessel",
   "q3": "coast guard patrol boat sea"
  },
  "washington-post-polemos-iran": {
   "q": "aircraft carrier Persian Gulf",
   "q2": "US Navy aircraft carrier",
   "q3": "warship at sea"
+ },
+ "servia-ergostasio-pyromachikon-21": {
+  "q": "Belgrade outskirts industrial zone",
+  "q2": "Serbia factory exterior",
+  "q3": "emergency vehicles fire brigade"
+ },
+ "soudan-gkantaref-xenodocheio-drones": {
+  "q": "Gedaref Sudan",
+  "q2": "Gedaref city street",
+  "q3": "Sudan town street"
+ },
+ "saoudiki-aravia-riant-ekrixi": {
+  "q": "Riyadh city daytime",
+  "q2": "Riyadh street view",
+  "q3": "air defense missile launcher"
+ },
+ "kokkina-daneia-2027": {
+  "q": "Τράπεζα Αθήνα υποκατάστημα",
+  "q2": "Greek bank branch Athens",
+  "q3": "bank building facade"
+ },
+ "laikes-agores-2-ianouariou": {
+  "q": "Λαϊκή αγορά",
+  "q2": "Greek street market vegetables",
+  "q3": "farmers market vegetables stall"
+ },
+ "velopoulos-ypoklopes-mitsotakis": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary",
+  "q3": "parliament chamber"
+ },
+ "snapchat-symvivasmos-ipa": {
+  "q": "Snap Inc. Santa Monica headquarters",
+  "q2": "teenager smartphone use",
+  "q3": "smartphone screen hand"
+ },
+ "mesa-metaforas-paramoni-protochronias": {
+  "q": "ΟΑΣΘ λεωφορείο Θεσσαλονίκη",
+  "q2": "Thessaloniki city bus",
+  "q3": "city bus night"
+ },
+ "latinopoulou-ypoklopes-mitsotakis": {
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament Athens",
+  "q3": "parliament chamber"
+ },
+ "netaniachou-prothypourgiki-katoikia": {
+  "q": "Beit Aghion Jerusalem",
+  "q2": "Israeli Prime Minister's residence Jerusalem",
+  "q3": "Jerusalem Rehavia street"
+ },
+ "ymeni-ochima-dodeka-nekroi": {
+  "q": "Yemen road",
+  "q2": "Yemen desert highway",
+  "q3": "desert road vehicle"
+ },
+ "livanos-israilino-pligma-leoforeio": {
+  "q": "South Lebanon road",
+  "q2": "Lebanon village road",
+  "q3": "Lebanon highway"
+ },
+ "psifiako-deltio-apostolis-paratasi": {
+  "q": "Φορτηγό διανομής Ελλάδα",
+  "q2": "delivery truck loading goods",
+  "q3": "warehouse loading dock"
+ },
+ "karystianou-vinteo-x": {
+  "q": "Σύνταγμα Αθήνα",
+  "q2": "Syntagma Square Athens",
+  "q3": "smartphone video recording"
+ },
+ "aris-tsentevita-85-78": {
+  "q": "Arena Stožice Ljubljana",
+  "q2": "Stozice Arena basketball",
+  "q3": "basketball arena game"
+ },
+ "truth-social-syndromi-dikastirio": {
+  "q": "United States District Court",
+  "q2": "US federal courthouse",
+  "q3": "courtroom"
  }
 }
