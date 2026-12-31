@@ -64,7 +64,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           IG_USER_ID: "17841414855786246"   # gnc_greece (συνδεδεμένο με τη Σελίδα GNC)
-          SOCIAL_VIDEO: "0"   # 1 = κινούμενο βίντεο (Reel/Story/Facebook), με εικόνα ως εφεδρεία
+          SOCIAL_VIDEO: "1"   # 1 = κινούμενο βίντεο (Reel/Story/Facebook), με εικόνα ως εφεδρεία
         run: |
           python tools/social.py publish
           git add -A social tools/social.json
