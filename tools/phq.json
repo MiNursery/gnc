@@ -9,11 +9,6 @@
   "q2": "Ermou Street Athens shops",
   "q3": "shopping street Athens Greece"
  },
- "ypoklopes-kommata": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary session",
-  "q3": "Syntagma Square Athens"
- },
  "dimitrokallis-symmachia-vouli": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
   "q2": "Hellenic Parliament plenary hall",
@@ -135,8 +130,8 @@
   "q3": "parliament chamber"
  },
  "deya-200-ekat": {
-  "q": "Δεξαμενή ύδρευσης",
-  "q2": "Greece water supply reservoir",
+  "q": "ΔΕΥΑ δεξαμενή ύδρευσης",
+  "q2": "water supply Greece reservoir",
   "q3": "water pumping station"
  },
  "asep-1111-amea": {
@@ -186,18 +181,18 @@
  },
  "syriza-minytiria-anafora-mitsotaki": {
   "q": "Άρειος Πάγος",
-  "q2": "Areios Pagos Supreme Court Athens",
-  "q3": "courtroom"
+  "q2": "Supreme Civil and Criminal Court of Greece building",
+  "q3": "courthouse columns"
  },
  "samaras-ypoklopes-den-apofasizei": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament facade",
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary chamber",
   "q3": "parliament chamber"
  },
  "elas-mitsotakis-ypoklopes-katharsi": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building Athens",
-  "q3": "parliament chamber"
+  "q": "Δικαστήρια Ευελπίδων",
+  "q2": "Athens law courts Greece",
+  "q3": "courtroom"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
@@ -221,23 +216,23 @@
  },
  "filomena-li-thanatos": {
   "q": "Sean Ross Abbey Roscrea",
-  "q2": "Roscrea abbey Ireland",
-  "q3": "Irish countryside church"
+  "q2": "Roscrea Tipperary abbey",
+  "q3": "old convent building Ireland"
  },
  "telekom-payments-kyvernoepithesi": {
-  "q": "Κυβερνοασφάλεια",
-  "q2": "data center racks",
-  "q3": "server room"
+  "q": "Μαρούσι κτίριο γραφείων",
+  "q2": "payment card terminal",
+  "q3": "computer security laptop"
  },
  "ypourgiko-138-paremvaseis-2027": {
   "q": "Μέγαρο Μαξίμου",
   "q2": "Maximos Mansion Athens",
-  "q3": "government building meeting room"
+  "q3": "cabinet meeting room"
  },
  "koursk-drones-dekas": {
   "q": "Lgov Kursk Oblast",
-  "q2": "Kursk city winter street",
-  "q3": "Russia town winter street"
+  "q2": "Kursk city winter",
+  "q3": "emergency vehicles Russia"
  },
  "trochaia-protochronia-athina-2027": {
   "q": "Πεδίον του Άρεως",
@@ -245,9 +240,9 @@
   "q3": "traffic police officer street"
  },
  "kriti-125-metanastes-kaloi-limenes": {
-  "q": "Λιμενικό Σώμα σκάφος",
-  "q2": "Hellenic Coast Guard vessel",
-  "q3": "coast guard patrol boat sea"
+  "q": "Λιμενικό Σώμα σκάφος Κρήτη",
+  "q2": "Hellenic Coast Guard patrol boat",
+  "q3": "Hellenic Coast Guard vessel"
  },
  "washington-post-polemos-iran": {
   "q": "aircraft carrier Persian Gulf",
@@ -255,82 +250,72 @@
   "q3": "warship at sea"
  },
  "servia-ergostasio-pyromachikon-21": {
-  "q": "Belgrade outskirts industrial zone",
-  "q2": "Serbia factory exterior",
-  "q3": "emergency vehicles fire brigade"
+  "q": "Serbia ammunition factory",
+  "q2": "Belgrade outskirts industrial area",
+  "q3": "fire brigade emergency vehicles"
  },
  "soudan-gkantaref-xenodocheio-drones": {
-  "q": "Gedaref Sudan",
-  "q2": "Gedaref city street",
-  "q3": "Sudan town street"
+  "q": "Gedaref Sudan city",
+  "q2": "Gedaref town",
+  "q3": "press camera journalist equipment"
  },
  "saoudiki-aravia-riant-ekrixi": {
   "q": "Riyadh city daytime",
-  "q2": "Riyadh street view",
-  "q3": "air defense missile launcher"
- },
- "kokkina-daneia-2027": {
-  "q": "Τράπεζα Αθήνα υποκατάστημα",
-  "q2": "Greek bank branch Athens",
-  "q3": "bank building facade"
+  "q2": "Riyadh street",
+  "q3": "air defense missile battery"
  },
  "laikes-agores-2-ianouariou": {
-  "q": "Λαϊκή αγορά",
-  "q2": "Greek street market vegetables",
-  "q3": "farmers market vegetables stall"
+  "q": "Λαϊκή αγορά Αθήνα",
+  "q2": "Greek street market fruit vegetables",
+  "q3": "street market fruit stall"
  },
  "velopoulos-ypoklopes-mitsotakis": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary",
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament building Athens",
   "q3": "parliament chamber"
  },
  "snapchat-symvivasmos-ipa": {
-  "q": "Snap Inc. Santa Monica headquarters",
-  "q2": "teenager smartphone use",
-  "q3": "smartphone screen hand"
+  "q": "teenager smartphone use",
+  "q2": "smartphone screen hands",
+  "q3": "smartphone in hand"
  },
  "mesa-metaforas-paramoni-protochronias": {
   "q": "ΟΑΣΘ λεωφορείο Θεσσαλονίκη",
   "q2": "Thessaloniki city bus",
-  "q3": "city bus night"
+  "q3": "bus stop night city"
  },
  "latinopoulou-ypoklopes-mitsotakis": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
+  "q": "Βουλή των Ελλήνων αίθουσα",
+  "q2": "Hellenic Parliament interior",
   "q3": "parliament chamber"
  },
  "netaniachou-prothypourgiki-katoikia": {
   "q": "Beit Aghion Jerusalem",
-  "q2": "Israeli Prime Minister's residence Jerusalem",
-  "q3": "Jerusalem Rehavia street"
- },
- "ymeni-ochima-dodeka-nekroi": {
-  "q": "Yemen road",
-  "q2": "Yemen desert highway",
-  "q3": "desert road vehicle"
+  "q2": "Balfour Street Jerusalem",
+  "q3": "Rehavia Jerusalem street"
  },
  "livanos-israilino-pligma-leoforeio": {
   "q": "South Lebanon road",
-  "q2": "Lebanon village road",
-  "q3": "Lebanon highway"
+  "q2": "Lebanon highway",
+  "q3": "Lebanese army checkpoint"
  },
  "psifiako-deltio-apostolis-paratasi": {
-  "q": "Φορτηγό διανομής Ελλάδα",
-  "q2": "delivery truck loading goods",
-  "q3": "warehouse loading dock"
+  "q": "φορτηγό μεταφορές Ελλάδα",
+  "q2": "Greece delivery truck",
+  "q3": "truck loading warehouse"
  },
  "karystianou-vinteo-x": {
-  "q": "Σύνταγμα Αθήνα",
+  "q": "Σύνταγμα Αθήνα πλατεία",
   "q2": "Syntagma Square Athens",
-  "q3": "smartphone video recording"
+  "q3": "video camera tripod"
  },
  "aris-tsentevita-85-78": {
-  "q": "Arena Stožice Ljubljana",
-  "q2": "Stozice Arena basketball",
+  "q": "Arena Stožice exterior",
+  "q2": "Arena Stozice Ljubljana",
   "q3": "basketball arena game"
  },
  "truth-social-syndromi-dikastirio": {
-  "q": "United States District Court",
+  "q": "United States district court building",
   "q2": "US federal courthouse",
   "q3": "courtroom"
  }
