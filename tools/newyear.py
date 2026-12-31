@@ -166,13 +166,18 @@ def render():
            + ainp + aflt + amap +
            ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.1",
             "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", VIDEO])
-    pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for fi in range(int(total * FPS)):
-        pr.stdin.write(draw_scene(fi / FPS, W, H, bg, sparks, ka).convert("RGB").tobytes())
-    pr.stdin.close(); pr.wait()
-    if pr.returncode:
-        raise RuntimeError("ffmpeg")
-    print("έτοιμα:", FEED, STORY, VIDEO)
+    try:
+        pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+        for fi in range(int(total * FPS)):
+            pr.stdin.write(draw_scene(fi / FPS, W, H, bg, sparks, ka).convert("RGB").tobytes())
+        pr.stdin.close(); pr.wait()
+        if pr.returncode:
+            raise RuntimeError("ffmpeg")
+    except Exception as e:  # χωρίς βίντεο ανεβαίνουν οι εικόνες
+        print("βίντεο σφάλμα:", e)
+        if os.path.exists(VIDEO):
+            os.remove(VIDEO)
+    print("έτοιμα:", FEED, STORY, VIDEO if os.path.exists(VIDEO) else "(χωρίς βίντεο)")
 
 
 def post():
