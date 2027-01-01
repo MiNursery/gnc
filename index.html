@@ -1423,6 +1423,10 @@ addEventListener("appinstalled",()=>{inst.hidden=true;LS.set("gnc-inst","done")}
 window.gncInstall=()=>{LS.set("gnc-inst","");maybeInstall(true)};
 /* σύνδεσμος για Viber/Instagram: gnc.gr/#app ή gnc.gr/?app ανοίγει κατευθείαν την εγκατάσταση */
 if(location.hash==="#app"||/[?&]app\b/.test(location.search)){if(location.hash==="#app")history.replaceState(null,"",location.pathname+location.search);setTimeout(()=>{if(!standalone()&&ck.hidden)maybeInstall(true)},1200)}
+let installed=false,bipWait=0;
+try{navigator.getInstalledRelatedApps&&navigator.getInstalledRelatedApps().then(a=>{installed=!!(a&&a.length)}).catch(()=>{})}catch(e){}
+/* στο Android το κουμπί «Εγκατάσταση» (ένα πάτημα) το δίνει ο Chrome λίγα δευτερόλεπτα αργότερα: περιμένουμε έως 20″ */
+function waitBip(){if(bip||installed||++bipWait>20)return;setTimeout(()=>{if(bip)maybeInstall();else waitBip()},1000)}
 function maybeInstall(force){
  if(force!==true&&(!mobile()||standalone()||!window.gncConsent||!ck.hidden||!inst.hidden||location.hash.startsWith("#admin")))return;
  if(force===true){if(standalone())return;inst.hidden=true}
@@ -1460,6 +1464,8 @@ function maybeInstall(force){
   if(inApp&&!ios())inst.innerHTML=head+`<p style="margin:12px 0 0">${t("iap")}</p><div class="row2" style="margin-top:12px"><a class="b p" href="intent://gnc.gr${path}#Intent;scheme=https;package=com.android.chrome;end">${t("chr")}</a>${no}</div>`;
   else if(inApp&&ios())inst.innerHTML=head+`<p style="margin:12px 0 0">${t("iai")}</p><div class="row2" style="margin-top:12px">${no}</div>`;
   else if(ios())inst.innerHTML=head+`<p style="margin:12px 0 0">${t("ios")}</p><div class="row2" style="margin-top:12px">${no}</div>`;
+  else if(!bip&&force!==true){waitBip();return}
+  else if(!bip&&installed)inst.innerHTML=head.replace(t("p"),t("ok"))+`<div class="row2" style="margin-top:12px">${no}</div>`;
   else if(!bip)inst.innerHTML=head+`<p style="margin:12px 0 0">${t("and")}</p><div class="row2" style="margin-top:12px">${no}</div>`;
   else inst.innerHTML=head+`<div class="row2" style="margin-top:12px"><button class="b p" data-in="go">${t("go")}</button>${no}</div>`;
  inst.hidden=false}
