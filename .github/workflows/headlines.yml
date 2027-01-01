@@ -34,4 +34,4 @@ jobs:
           git add headlines.json tools/feeds-found.json
           git diff --cached --quiet && exit 0
           git commit -m "Τίτλοι $(TZ=Europe/Athens date +'%d/%m %H:%M')"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
+          for i in 1 2 3; do { git pull --rebase -X theirs -q origin main || { git rebase --abort 2>/dev/null; false; }; } && git push -q origin main && break; sleep 5; done
