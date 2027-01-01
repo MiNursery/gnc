@@ -25,8 +25,8 @@
   "q3": "rain street umbrella"
  },
  "oman-chasamp-dexamenoploio": {
-  "q": "Strait of Hormuz",
-  "q2": "Persian Gulf oil tanker ship",
+  "q": "Strait of Hormuz tanker",
+  "q2": "oil tanker Persian Gulf",
   "q3": "oil tanker at sea"
  },
  "rosia-oukrania-ekecheiria-protochronias": {
@@ -39,25 +39,15 @@
   "q2": "United Nations headquarters New York",
   "q3": "Havana Malecon street"
  },
- "oukrania-rosia-antallagi-1400": {
-  "q": "Ukraine prisoner exchange",
-  "q2": "prisoners of war exchange Ukraine bus",
-  "q3": "Ukrainian flag crowd welcome"
- },
  "kasmir-chionoptosi": {
-  "q": "Gurez valley snow",
-  "q2": "Kashmir winter village snow",
-  "q3": "avalanche snow mountain road"
+  "q": "Kashmir avalanche",
+  "q2": "avalanche rescue snow village",
+  "q3": "avalanche debris snow"
  },
  "social-media-kato-15": {
   "q": "smartphone hands social media",
   "q2": "teenager using smartphone",
   "q3": "smartphone screen hand"
- },
- "aris-mnimonio-ependytes": {
-  "q": "Γήπεδο Κλεάνθης Βικελίδης",
-  "q2": "Kleanthis Vikelidis Stadium",
-  "q3": "football stadium stands"
  },
  "reuters-israil-kouva-drones": {
   "q": "Havana Malecon",
@@ -75,7 +65,7 @@
   "q3": "basketball arena game"
  },
  "opekepe-papakosta-efesi": {
-  "q": "Εφετείο Θεσσαλονίκης",
+  "q": "Δικαστικό Μέγαρο Θεσσαλονίκης",
   "q2": "Thessaloniki courthouse Greece",
   "q3": "courtroom"
  },
@@ -84,29 +74,19 @@
   "q2": "supermarket Greece aisle",
   "q3": "supermarket shelves products"
  },
- "peiramatika-scholeia-okto-nea": {
-  "q": "σχολείο Ελλάδα",
-  "q2": "school building Greece",
-  "q3": "classroom desks"
- },
  "ypoklopes-mitsotakis-ypourgiko": {
-  "q": "Δικαστήρια Λουκάρεως Αθήνα",
+  "q": "Εφετείο Αθηνών Λουκάρεως",
   "q2": "Athens courthouse Greece",
   "q3": "courtroom"
  },
- "tourkiki-mafia-epicheirisi-elas": {
-  "q": "Ελληνική Αστυνομία περιπολικό",
-  "q2": "Hellenic Police car Athens",
-  "q3": "police car Greece"
- },
  "astakos-kallikmanis-georgiadis": {
-  "q": "Αστακός Αιτωλοακαρνανίας",
-  "q2": "Astakos Greece",
-  "q3": "health center Greece"
+  "q": "Κέντρο Υγείας Αστακού",
+  "q2": "Greek health centre building",
+  "q3": "health centre building"
  },
  "samaras-ypoklopes-den-apofasizei": {
-  "q": "Δικαστήρια Λουκάρεως",
-  "q2": "Athens Court of Appeals building",
+  "q": "Δικαστήρια Ευελπίδων Αθήνα",
+  "q2": "Athens Evelpidon courts building",
   "q3": "courtroom"
  },
  "aade-email-epidoma-thermansis": {
@@ -136,8 +116,8 @@
  },
  "latinopoulou-ypoklopes-mitsotakis": {
   "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building",
-  "q3": "Syntagma Square Athens"
+  "q2": "Hellenic Parliament Athens",
+  "q3": "parliament chamber"
  },
  "karystianou-vinteo-x": {
   "q": "Πλατεία Συντάγματος",
@@ -146,8 +126,8 @@
  },
  "tourkia-erzurum-leoforeio": {
   "q": "Erzurum winter road",
-  "q2": "Erzurum snow highway",
-  "q3": "snowy mountain road"
+  "q2": "Erzurum Turkey snow",
+  "q3": "snowy mountain road winter"
  },
  "aade-deka-imeres-ypiresies": {
   "q": "ΑΑΔΕ κτίριο Αθήνα",
@@ -155,14 +135,14 @@
   "q3": "laptop keyboard typing"
  },
  "ipa-kinezika-aftokinita-nomos": {
-  "q": "Chinese electric cars port",
-  "q2": "car carrier ship cars port",
-  "q3": "new cars parking lot"
+  "q": "car carrier ship port China",
+  "q2": "new cars port terminal export",
+  "q3": "car dealership lot"
  },
  "mitsotakis-apologismos-2026-stochoi-2030": {
-  "q": "Μέγαρο Μαξίμου",
-  "q2": "Maximos Mansion Athens",
-  "q3": "office workers modern"
+  "q": "Υπουργείο Οικονομικών Σύνταγμα",
+  "q2": "Ministry of Finance Athens building",
+  "q3": "office workers desk"
  },
  "sotiria-mageireia-troktika": {
   "q": "Νοσοκομείο Σωτηρία",
@@ -176,13 +156,13 @@
  },
  "minyma-tasoula-2027": {
   "q": "Προεδρικό Μέγαρο Αθήνα",
-  "q2": "Presidential Mansion Athens",
-  "q3": "Presidential Guard Athens"
+  "q2": "Presidential Mansion Athens facade",
+  "q3": "Hellenic Parliament building"
  },
  "minyma-androulaki-2027": {
-  "q": "Βουλή των Ελλήνων πρόσοψη",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "Syntagma Square Athens"
+  "q": "Βουλή των Ελλήνων Σύνταγμα",
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament chamber"
  },
  "efka-dypa-pliromes-4-8-ianouariou": {
   "q": "ΕΦΚΑ Αθήνα κτίριο",
@@ -190,9 +170,9 @@
   "q3": "euro banknotes wallet"
  },
  "tsipras-polychoros-lela-karagianni": {
-  "q": "Αθήνα γειτονιά",
-  "q2": "Athens neighborhood street",
-  "q3": "children playground"
+  "q": "Παιδική χαρά Αθήνα",
+  "q2": "Athens playground",
+  "q3": "children's playground"
  },
  "minyma-tsipra-2027": {
   "q": "Βουλή των Ελλήνων",
@@ -205,9 +185,9 @@
   "q3": "Athens Syntagma Square night"
  },
  "minyma-velopoulou-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament chamber",
-  "q3": "Syntagma Square Athens"
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament Athens",
+  "q3": "parliament chamber"
  },
  "taxisnet-diakopi-4-ianouariou": {
   "q": "Υπουργείο Ψηφιακής Διακυβέρνησης",
@@ -215,9 +195,9 @@
   "q3": "laptop keyboard"
  },
  "minyma-konstantopoulou-2027": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building",
-  "q3": "Syntagma Square Athens"
+  "q": "Βουλή των Ελλήνων πρόσοψη",
+  "q2": "Hellenic Parliament facade",
+  "q3": "parliament chamber"
  },
  "minyma-natsiou-2027": {
   "q": "Πλατεία Συντάγματος Αθήνα",
@@ -225,9 +205,9 @@
   "q3": "Athens city center street"
  },
  "minyma-dourou-2027": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "Syntagma Square Athens"
+  "q": "Βουλή των Ελλήνων αίθουσα",
+  "q2": "Hellenic Parliament plenary",
+  "q3": "parliament chamber"
  },
  "poutin-minyma-2027": {
   "q": "Moscow Kremlin winter night",
@@ -238,16 +218,6 @@
   "q": "εργαζόμενοι γραφείο Αθήνα",
   "q2": "office workers",
   "q3": "factory workers production line"
- },
- "espa-proimi-paremvasi": {
-  "q": "therapy room children toys",
-  "q2": "occupational therapy room",
-  "q3": "children toys playroom"
- },
- "bataries-1-gw-papastavrou": {
-  "q": "Ελλάδα φωτοβολταϊκό πάρκο μπαταρίες",
-  "q2": "battery energy storage system",
-  "q3": "battery energy storage containers"
  },
  "makron-minyma-2027": {
   "q": "Palais de l'Élysée",
@@ -260,8 +230,8 @@
   "q3": "flooded street"
  },
  "sochar-dexamenoploio-ekrixi": {
-  "q": "Sohar port Oman",
-  "q2": "Gulf of Oman oil tanker",
+  "q": "Sohar port Oman ships",
+  "q2": "Sohar harbour",
   "q3": "oil tanker at sea"
  },
  "trieties-2027": {
@@ -280,9 +250,9 @@
   "q3": "Kyiv snow street"
  },
  "mitsotakis-fanari-protochronia": {
-  "q": "Πατριαρχικός Ναός Αγίου Γεωργίου Φανάρι",
-  "q2": "Church of St. George Istanbul Fener interior",
-  "q3": "Orthodox church liturgy interior"
+  "q": "Ecumenical Patriarchate Phanar",
+  "q2": "Church of St. George Phanar Istanbul",
+  "q3": "Fener Istanbul Golden Horn"
  },
  "gaza-pligmata-protochronia": {
   "q": "Gaza City",
@@ -290,9 +260,9 @@
   "q3": "destroyed buildings rubble"
  },
  "gripi-diakomides-idiotikes": {
-  "q": "Νοσοκομείο Αθηνών",
-  "q2": "Greek hospital building",
-  "q3": "hospital corridor"
+  "q": "Νοσοκομείο Ευαγγελισμός",
+  "q2": "Athens hospital Greece",
+  "q3": "hospital ward beds"
  },
  "mmm-protochronia-theofania-2027": {
   "q": "Μετρό Αθήνας συρμός",
