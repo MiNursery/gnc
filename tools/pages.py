@@ -194,7 +194,8 @@ def photo_images(n, e, d):
     return True
 
 
-CSS = """:root{--navy:#0b2a5b;--red:#c8102e;--ink:#14171c;--mute:#5c6470;--line:#e2e5ea;--card:#f3f5f8}
+CSS = """.vid img{max-width:100%;height:auto;border-radius:8px}.vid a{font-weight:700}
+:root{--navy:#0b2a5b;--red:#c8102e;--ink:#14171c;--mute:#5c6470;--line:#e2e5ea;--card:#f3f5f8}
 *{box-sizing:border-box}body{margin:0;font:17px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#fff}
 header{background:var(--navy);padding:12px 18px;border-bottom:4px solid var(--red)}header a{color:#fff;text-decoration:none;font:800 26px/1 'Archivo Black',Inter,sans-serif;letter-spacing:.5px}header span{color:#c9d3e6;font-size:14px;margin-left:10px}
 main{max-width:760px;margin:0 auto;padding:22px 18px 40px}.c{color:var(--red);font-weight:700;text-transform:uppercase;font-size:13px;letter-spacing:.06em}
@@ -307,6 +308,11 @@ def page(n, upd, more, lang="el"):
             f'<p class="c">{E(cat(n["c"], lang))}</p><h1>{E(L["title"])}</h1>',
             f'<p class="m">{U["upd"]} {E(n["t"])}' + (f' · {U["srcs"].format(k=len(srcs))}' if len(srcs) > 1 else '') + '</p>',
             f'<p>{E(desc)}</p>']
+    v = n.get("vid") or {}
+    if not n.get("sens") and re.fullmatch(r"[\w-]{11}", v.get("yt") or ""):
+        vl = {"el": "Βίντεο", "en": "Video", "fr": "Vidéo", "es": "Vídeo"}[lang]
+        body.append(f'<p class="vid"><a href="https://www.youtube.com/watch?v={v["yt"]}" target="_blank" rel="noopener">'
+                    f'<img src="https://i.ytimg.com/vi/{v["yt"]}/hqdefault.jpg" alt="" loading="lazy" width="480" height="360"><br>▶ {vl}: {E(v.get("by") or "YouTube")}</a></p>')
     if facts:
         body.append(f'<h2>{U["facts"]}</h2><ul>' + "".join(f"<li>{E(x)}</li>" for x in facts) + '</ul>')
     if views:

@@ -155,7 +155,7 @@ def main():
     if not any('Πανιώνιος' in (i.get('tags') or []) for i in vis): add("mix", "Δεν υπάρχει θέμα Πανιωνίου")
 
     # what the home page will show (same rules as index.html)
-    ok = lambda i: not i.get('sens') and i['c'] not in ('Καιρός', 'Lifestyle')
+    ok = lambda i: not i.get('sens') and i['c'] not in ('Καιρός', 'Lifestyle') and (i['c'] != 'Κόσμος' or i.get('brk') or (i.get('h') or 0) >= 90)
     day = None; pool = []
     td = now.strftime("%d/%m")
     forced = [i for i in vis if not i.get('sens') and i['c'] != 'Καιρός' and (tmin(i.get('t')) or 0) >= last - 12 * 60

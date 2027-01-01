@@ -642,6 +642,10 @@ def pick(items, state, slot=""):
         if pol:
             return min(pol, key=lambda i: (stale(i), -(i.get("h") or 0)))
     old = (datetime.now(ATH) - timedelta(days=4)).strftime("%Y-%m-%d")
+    # ελληνικά θέματα πρώτα: «Κόσμος» μόνο αν είναι πολύ σοβαρό (ΕΚΤΑΚΤΟ ή h ≥ 90)
+    gr = [i for i in ok if i.get("c") != "Κόσμος" or i.get("brk") or (i.get("h") or 0) >= 90]
+    if gr:
+        ok = gr
     return max(ok, key=lambda i: ((i.get("h") or 0) + (15 if sides(i) and stale(i) < old else 0), len(i.get("s", []))), default=None)
 
 
