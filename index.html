@@ -1421,15 +1421,47 @@ const ios=()=>/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform
 addEventListener("beforeinstallprompt",e=>{e.preventDefault();bip=e;if(!inst.hidden){inst.hidden=true;maybeInstall(true)}else maybeInstall()});
 addEventListener("appinstalled",()=>{inst.hidden=true;LS.set("gnc-inst","done")});
 window.gncInstall=()=>{LS.set("gnc-inst","");maybeInstall(true)};
+/* σύνδεσμος για Viber/Instagram: gnc.gr/#app ή gnc.gr/?app ανοίγει κατευθείαν την εγκατάσταση */
+if(location.hash==="#app"||/[?&]app\b/.test(location.search)){if(location.hash==="#app")history.replaceState(null,"",location.pathname+location.search);setTimeout(()=>{if(!standalone()&&ck.hidden)maybeInstall(true)},1200)}
 function maybeInstall(force){
  if(force!==true&&(!mobile()||standalone()||!window.gncConsent||!ck.hidden||!inst.hidden||location.hash.startsWith("#admin")))return;
- if(force===true){if(standalone()){alert("Το GNC είναι ήδη εγκατεστημένο σε αυτή τη συσκευή.");return}inst.hidden=true}
+ if(force===true){if(standalone())return;inst.hidden=true}
  const st=LS.get("gnc-inst");if(force!==true&&(st==="done"||(st&&Date.now()-(+st)<2*864e5)))return;
-  const inApp=/Viber|Instagram|FBAN|FBAV|FB_IAB|Line\/|; wv\)|MicroMessenger|TikTok|Snapchat/i.test(navigator.userAgent);
-  if(inApp&&!ios()){inst.innerHTML=`<button class="x" data-in="close" aria-label="Κλείσιμο">×</button><div class="ins"><img src="/icon-192.png" alt=""><div><h3>Το GNC ως εφαρμογή</h3><p style="margin:0">Για να το εγκαταστήσετε στην αρχική σας οθόνη, ανοίξτε το gnc.gr στο <b>Chrome</b>: πατήστε το μενού <b>⋮</b> επάνω δεξιά και μετά <b>«Άνοιγμα στο Chrome»</b> (ή «Άνοιγμα σε πρόγραμμα περιήγησης»).</p></div></div><div class="row2" style="margin-top:12px"><a class="b p" href="intent://gnc.gr/#Intent;scheme=https;package=com.android.chrome;end">Άνοιγμα στο Chrome</a><button class="b" data-in="close">Όχι τώρα</button></div>`;inst.hidden=false;return}
-  inst.innerHTML=`<button class="x" data-in="close" aria-label="Κλείσιμο">×</button><div class="ins"><img src="/icon-192.png" alt=""><div><h3>Το GNC στην αρχική σας οθόνη</h3><p style="margin:0">Ανοίξτε τις ειδήσεις με ένα πάτημα, σαν εφαρμογή. Δωρεάν, χωρίς λήψη από το App Store ή το Google Play.</p></div></div>`
-  +(!ios()&&!bip?`<p style="margin:12px 0 0">Πατήστε το μενού <b>⋮</b> του browser επάνω δεξιά και μετά <b>«Εγκατάσταση εφαρμογής»</b> ή <b>«Προσθήκη στην αρχική οθόνη»</b>.</p><div class="row2" style="margin-top:12px"><button class="b" data-in="close">Όχι τώρα</button></div>`:ios()?`<p style="margin:12px 0 0">Πατήστε <b>Κοινοποίηση</b> <svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:-3px" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5M5 12v8h14v-8"/></svg> στο κάτω μέρος του Safari και μετά <b>«Προσθήκη στην οθόνη Αφετηρίας»</b>.</p><div class="row2" style="margin-top:12px"><button class="b" data-in="close">Όχι τώρα</button></div>`
-   :`<div class="row2" style="margin-top:12px"><button class="b p" data-in="go">Εγκατάσταση</button><button class="b" data-in="close">Όχι τώρα</button></div>`);
+  const IN={el:{h:"Το GNC στην αρχική σας οθόνη",p:"Ανοίξτε τις ειδήσεις με ένα πάτημα, σαν εφαρμογή. Δωρεάν, χωρίς λήψη από το App Store ή το Google Play.",go:"Εγκατάσταση",no:"Όχι τώρα",x:"Κλείσιμο",
+    and:"Πατήστε το μενού <b>⋮</b> του browser επάνω δεξιά και μετά <b>«Εγκατάσταση εφαρμογής»</b> ή <b>«Προσθήκη στην αρχική οθόνη»</b>.",
+    ios:"Πατήστε <b>Κοινοποίηση</b> SHARE στο κάτω μέρος του Safari και μετά <b>«Προσθήκη στην οθόνη Αφετηρίας»</b>.",
+    iap:"Για να το εγκαταστήσετε, ανοίξτε το gnc.gr στο <b>Chrome</b> με το κουμπί παρακάτω.",chr:"Άνοιγμα στο Chrome",
+    iai:"Για να το εγκαταστήσετε, πατήστε <b>⋯</b> επάνω δεξιά και <b>«Άνοιγμα στο Safari»</b> (ή «Άνοιγμα σε πρόγραμμα περιήγησης»). Μετά πατήστε <b>Κοινοποίηση</b> SHARE και <b>«Προσθήκη στην οθόνη Αφετηρίας»</b>.",
+    ok:"Το GNC είναι ήδη εγκατεστημένο σε αυτή τη συσκευή."},
+   en:{h:"GNC on your home screen",p:"Open the news with one tap, like an app. Free, no App Store or Google Play download needed.",go:"Install",no:"Not now",x:"Close",
+    and:"Tap the browser menu <b>⋮</b> at the top right, then <b>“Install app”</b> or <b>“Add to Home screen”</b>.",
+    ios:"Tap <b>Share</b> SHARE at the bottom of Safari, then <b>“Add to Home Screen”</b>.",
+    iap:"To install it, open gnc.gr in <b>Chrome</b> with the button below.",chr:"Open in Chrome",
+    iai:"To install it, tap <b>⋯</b> at the top right and <b>“Open in Safari”</b> (or “Open in browser”). Then tap <b>Share</b> SHARE and <b>“Add to Home Screen”</b>.",
+    ok:"GNC is already installed on this device."},
+   fr:{h:"GNC sur votre écran d'accueil",p:"Ouvrez l'actualité d'un seul geste, comme une application. Gratuit, sans passer par l'App Store ni Google Play.",go:"Installer",no:"Plus tard",x:"Fermer",
+    and:"Touchez le menu <b>⋮</b> du navigateur en haut à droite, puis <b>« Installer l'application »</b> ou <b>« Ajouter à l'écran d'accueil »</b>.",
+    ios:"Touchez <b>Partager</b> SHARE en bas de Safari, puis <b>« Sur l'écran d'accueil »</b>.",
+    iap:"Pour l'installer, ouvrez gnc.gr dans <b>Chrome</b> avec le bouton ci-dessous.",chr:"Ouvrir dans Chrome",
+    iai:"Pour l'installer, touchez <b>⋯</b> en haut à droite puis <b>« Ouvrir dans Safari »</b> (ou « Ouvrir dans le navigateur »). Touchez ensuite <b>Partager</b> SHARE et <b>« Sur l'écran d'accueil »</b>.",
+    ok:"GNC est déjà installé sur cet appareil."},
+   es:{h:"GNC en su pantalla de inicio",p:"Abra las noticias con un solo toque, como una aplicación. Gratis, sin descargar nada de App Store ni Google Play.",go:"Instalar",no:"Ahora no",x:"Cerrar",
+    and:"Toque el menú <b>⋮</b> del navegador arriba a la derecha y luego <b>«Instalar aplicación»</b> o <b>«Añadir a pantalla de inicio»</b>.",
+    ios:"Toque <b>Compartir</b> SHARE en la parte inferior de Safari y luego <b>«Añadir a pantalla de inicio»</b>.",
+    iap:"Para instalarla, abra gnc.gr en <b>Chrome</b> con el botón de abajo.",chr:"Abrir en Chrome",
+    iai:"Para instalarla, toque <b>⋯</b> arriba a la derecha y <b>«Abrir en Safari»</b> (o «Abrir en el navegador»). Después toque <b>Compartir</b> SHARE y <b>«Añadir a pantalla de inicio»</b>.",
+    ok:"GNC ya está instalado en este dispositivo."}};const IL=(document.documentElement.lang||"el").slice(0,2);const K0=IN[IL]||IN.el;
+  const K=K0;const SH=`<svg width="16" height="16" viewBox="0 0 24 24" style="vertical-align:-3px" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 8l5-5 5 5M5 12v8h14v-8"/></svg>`;
+  const t=k=>(K[k]||"").replace(/SHARE/g,SH);
+  const head=`<button class="x" data-in="close" aria-label="${t("x")}">×</button><div class="ins"><img src="/icon-192.png" alt=""><div><h3>${t("h")}</h3><p style="margin:0">${t("p")}</p></div></div>`;
+  const no=`<button class="b" data-in="close">${t("no")}</button>`;
+  const inApp=/Viber|Instagram|FBAN|FBAV|FB_IAB|Line\/|; wv\)|MicroMessenger|TikTok|Snapchat|Threads|Barcelona/i.test(navigator.userAgent);
+  const path=location.pathname+location.search;
+  if(inApp&&!ios())inst.innerHTML=head+`<p style="margin:12px 0 0">${t("iap")}</p><div class="row2" style="margin-top:12px"><a class="b p" href="intent://gnc.gr${path}#Intent;scheme=https;package=com.android.chrome;end">${t("chr")}</a>${no}</div>`;
+  else if(inApp&&ios())inst.innerHTML=head+`<p style="margin:12px 0 0">${t("iai")}</p><div class="row2" style="margin-top:12px">${no}</div>`;
+  else if(ios())inst.innerHTML=head+`<p style="margin:12px 0 0">${t("ios")}</p><div class="row2" style="margin-top:12px">${no}</div>`;
+  else if(!bip)inst.innerHTML=head+`<p style="margin:12px 0 0">${t("and")}</p><div class="row2" style="margin-top:12px">${no}</div>`;
+  else inst.innerHTML=head+`<div class="row2" style="margin-top:12px"><button class="b p" data-in="go">${t("go")}</button>${no}</div>`;
  inst.hidden=false}
 inst.addEventListener("click",async e=>{const a=e.target.closest("[data-in]")?.dataset.in;if(!a)return;
  if(a==="go"&&bip){bip.prompt();const r=await bip.userChoice.catch(()=>null);bip=null;inst.hidden=true;LS.set("gnc-inst",r&&r.outcome==="accepted"?"done":String(Date.now()))}
