@@ -31,6 +31,9 @@ def nsrc(n):
     return len({s["n"] for s in n.get("s", [])})
 
 
+IG = "📸 Ακολουθήστε μας στο Instagram: https://www.instagram.com/gnc_greece/"
+
+
 def main():
     """Λιγότερες ειδοποιήσεις: 3 συνόψεις την ημέρα (08:00, 14:00, 20:00) με τα 3 σημαντικότερα νέα θέματα
     σε ΕΝΑ μήνυμα, και ξεχωριστό μήνυμα μόνο για ΕΚΤΑΚΤΗ είδηση (έως 2 την ημέρα)."""
@@ -50,7 +53,7 @@ def main():
     if brk and brk_today < MAX_BRK_PER_DAY and 7 <= now.hour < 23:
         n = brk[0]
         L = n["L"]["el"]
-        posts.append(("brk:" + n["id"], f"🔴 ΕΚΤΑΚΤΟ\n{L['title']}\n\n{L.get('sum', '')}\n\n👉 https://gnc.gr/n/{n['id']}/?utm_source=viber", [n["id"]]))
+        posts.append(("brk:" + n["id"], f"🔴 ΕΚΤΑΚΤΟ\n{L['title']}\n\n{L.get('sum', '')}\n\n👉 https://gnc.gr/n/{n['id']}/?utm_source=viber\n\n{IG}", [n["id"]]))
     if slot and slot_key not in sent:
         cand = [n for n in news["items"] if ok(n) and n["c"] not in ("Καιρός", "Lifestyle") and n["id"] not in sent]
         cand.sort(key=lambda n: (-(1 if n.get("lead") else 0), -nsrc(n), -n.get("h", 0)))
@@ -60,6 +63,7 @@ def main():
             for i, n in enumerate(top, 1):
                 lines += [f"{i}. {n['L']['el']['title']}", f"👉 https://gnc.gr/n/{n['id']}/?utm_source=viber", ""]
             lines.append("Όλες οι ειδήσεις και οι οπτικές: https://gnc.gr/?utm_source=viber")
+            lines += ["", IG]
             posts.append((slot_key, "\n".join(lines), [n["id"] for n in top]))
     if not posts:
         print("Viber: τίποτα για αποστολή τώρα (επόμενη σύνοψη 08:00/14:00/20:00)"); return

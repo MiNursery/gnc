@@ -54,6 +54,7 @@ VIBER = """🎆 Καλή Χρονιά 2027!
 🇬🇧 Happy New Year · 🇫🇷 Bonne année · 🇪🇸 ¡Feliz Año Nuevo!
 
 👉 https://gnc.gr/?utm_source=viber
+📸 https://www.instagram.com/gnc_greece/
 
 🎆 Καλή Χρονιά! ❤️"""
 
