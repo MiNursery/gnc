@@ -193,6 +193,19 @@ def theme(seconds=26.0):
     return mix
 
 
+def ding():
+    """Ο ήχος ειδοποίησης του GNC: δύο καθαρές νότες-καμπανάκι (Ρε–Λα), σύντομες και απαλές."""
+    n = int(0.75 * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n)
+    for f0, st, amp in ((1174.66, 0.0, 0.55), (1760.0, 0.12, 0.45)):
+        i = int(st * SR)
+        tt = t[: n - i]
+        e = np.exp(-tt / 0.22) * np.minimum(1, tt / 0.004)
+        out[i:] += amp * e * (np.sin(2 * np.pi * f0 * tt) + 0.25 * np.sin(2 * np.pi * f0 * 2.01 * tt) + 0.08 * np.sin(2 * np.pi * f0 * 3.02 * tt))
+    return out / np.abs(out).max() * 0.7
+
+
 def save(path, x):
     x = np.clip(x, -1, 1)
     if x.ndim == 1:
@@ -209,4 +222,5 @@ if __name__ == "__main__":
     st = sting()
     st = st / np.abs(st).max() * 0.85
     save(os.path.join(OUT, "gnc-sting.wav"), st)
+    save(os.path.join(OUT, "gnc-ding.wav"), ding())
     print("έτοιμα:", os.listdir(OUT))

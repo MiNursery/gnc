@@ -8,7 +8,7 @@
 render(it, photo, out_path, W=1080, H=1920) -> διάρκεια σε δευτερόλεπτα
 """
 import math, os, subprocess, sys, unicodedata
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.path.join(HERE, "fonts") + "/"
@@ -141,11 +141,12 @@ def cover(im, w, h, zoom=1.0, pan=0.0):
 SOUND = os.path.join(HERE, "sound")
 
 
-def audio_args(total, sting_at=None):
+def audio_args(total, sting_at=None, ding_at=None):
     """Ο ήχος μας: μουσική χαλί (με σβήσιμο στο τέλος) και το ηχητικό λογότυπο στη σελίδα τέλους.
     Επιστρέφει (inputs, filter, map) για το ffmpeg· χωρίς αρχεία, σιωπή."""
     th, st = os.path.join(SOUND, "gnc-theme.wav"), os.path.join(SOUND, "gnc-sting.wav")
-    if not os.path.exists(th) or not os.path.exists(st):
+    dg = os.path.join(SOUND, "gnc-ding.wav")
+    if not os.path.exists(th) or not os.path.exists(st) or not os.path.exists(dg):
         try:  # ο ήχος φτιάχνεται από κώδικα (σε μισό δευτερόλεπτο), δεν αποθηκεύεται στο αποθετήριο
             subprocess.run([sys.executable, os.path.join(HERE, "gnc_sound.py")], check=True, capture_output=True, timeout=120)
         except Exception as e:
@@ -155,13 +156,81 @@ def audio_args(total, sting_at=None):
     fo = max(0.0, total - 1.6)
     inp = ["-stream_loop", "-1", "-i", th]
     flt = f"[1:a]atrim=0:{total:.2f},asetpts=N/SR/TB,volume=0.9,afade=t=in:d=0.3,afade=t=out:st={fo:.2f}:d=1.6[m]"
+    mix, k = ["[m]"], 2
     if sting_at is not None and os.path.exists(st):
         inp += ["-i", st]
         ms = int(sting_at * 1000)
-        flt += f";[2:a]adelay={ms}|{ms},volume=0.9[s];[m][s]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]"
+        flt += f";[{k}:a]adelay={ms}|{ms},volume=0.9[s]"; mix.append("[s]"); k += 1
+    if ding_at is not None and os.path.exists(dg):
+        inp += ["-i", dg]
+        ms = int(ding_at * 1000)
+        flt += f";[{k}:a]adelay={ms}|{ms},volume=1.0[d]"; mix.append("[d]"); k += 1
+    if len(mix) > 1:
+        flt += f";{''.join(mix)}amix=inputs={len(mix)}:duration=first:normalize=0,alimiter=limit=0.95[a]"
     else:
         flt += ";[m]alimiter=limit=0.95[a]"
     return inp, ["-filter_complex", flt], ["-map", "0:v", "-map", "[a]", "-t", f"{total:.2f}"]
+
+
+NOTIF = {
+    "el": ("τώρα", "Ακολουθήστε το GNC", "Μαθαίνετε πρώτοι κάθε είδηση, σε 4 γλώσσες · @gnc_greece"),
+    "en": ("now", "Follow GNC", "Be the first to know, in 4 languages · @gnc_greece"),
+    "fr": ("maintenant", "Suivez GNC", "Soyez les premiers informés, en 4 langues · @gnc_greece"),
+    "es": ("ahora", "Siga a GNC", "Entérese primero de cada noticia, en 4 idiomas · @gnc_greece"),
+}
+NOTIF_AT, NOTIF_HOLD = 1.8, 3.4
+
+
+def notif_card(lg, W, sc):
+    """Ειδοποίηση σαν του κινητού (μόνο κάρτα RGBA, σχεδιάζεται μία φορά)."""
+    now_t, title, body = NOTIF.get(lg, NOTIF["el"])
+    mw = W - int(56 * sc)
+    pad, ic = int(26 * sc), int(92 * sc)
+    tf, bf, sf = F("NotoSans-Bold.ttf", int(34 * sc)), F("NotoSans-Regular.ttf", int(31 * sc)), F("NotoSans-Bold.ttf", int(25 * sc))
+    tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    tx = pad + ic + int(22 * sc)
+    lines = fit_lines(tmp, body, bf, mw - tx - pad, 2)
+    h = max(pad * 2 + ic, pad + int(30 * sc) + int(44 * sc) + len(lines) * int(40 * sc) + pad)
+    sh = int(30 * sc)
+    card = Image.new("RGBA", (mw + 2 * sh, h + 2 * sh), (0, 0, 0, 0))
+    shadow = Image.new("RGBA", card.size, (0, 0, 0, 0))
+    ImageDraw.Draw(shadow).rounded_rectangle([sh, sh + int(8 * sc), sh + mw, sh + h + int(8 * sc)], radius=int(40 * sc), fill=(0, 0, 0, 110))
+    card.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(int(16 * sc))))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle([sh, sh, sh + mw, sh + h], radius=int(40 * sc), fill=(246, 246, 248, 246))
+    # εικονίδιο εφαρμογής
+    ix, iy = sh + pad, sh + (h - ic) // 2
+    d.rounded_rectangle([ix, iy, ix + ic, iy + ic], radius=int(22 * sc), fill=NAVY)
+    lf = F("ArchivoBlack-Latin.ttf", int(30 * sc))
+    gw = d.textlength("GNC", font=lf)
+    d.text((ix + (ic - gw) / 2 - int(8 * sc), iy + ic / 2 - lf.size * 0.62), "GNC", font=lf, fill=WHITE)
+    r = int(6 * sc)
+    cx, cy = ix + (ic + gw) / 2 + int(3 * sc), iy + ic / 2
+    d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
+    # κείμενα
+    x, y = sh + tx, sh + pad
+    d.text((x, y), "GNC · GREEK NEWS CENTER", font=sf, fill=(110, 116, 128))
+    d.text((sh + mw - pad - d.textlength(now_t, font=sf), y), now_t, font=sf, fill=(110, 116, 128))
+    y += int(38 * sc)
+    d.text((x, y), title, font=tf, fill=(20, 23, 28))
+    y += int(46 * sc)
+    for ln in lines:
+        d.text((x, y), ln, font=bf, fill=(40, 44, 52)); y += int(40 * sc)
+    return card, sh
+
+
+def notif_pos(t, h):
+    """Κατεβαίνει με ελαφριά αναπήδηση, μένει, ανεβαίνει."""
+    a = t - NOTIF_AT
+    if a < 0 or a > NOTIF_HOLD + 0.9:
+        return None
+    if a < 0.5:
+        k = ease(a / 0.5); k = k + 0.06 * math.sin(k * math.pi)
+    elif a < 0.5 + NOTIF_HOLD:
+        k = 1.0
+    else:
+        k = 1 - ease((a - 0.5 - NOTIF_HOLD) / 0.4)
+    return int(-h + (h + 0) * k)
 
 
 def render(it, photo, out_path, W=1080, H=1920):
@@ -229,7 +298,13 @@ def render(it, photo, out_path, W=1080, H=1920):
         ka = ka.resize((int(ka.width * kh / ka.height), kh), Image.LANCZOS)
     except Exception:
         ka = None
-    ainp, aflt, amap = audio_args(total, sting_at=T_HOLD_END + 0.2)
+    ainp, aflt, amap = audio_args(total, sting_at=T_HOLD_END + 0.2, ding_at=NOTIF_AT + 0.25)
+    try:
+        import social as _s2
+        _lg = _s2.lg_of(it)
+    except Exception:
+        _lg = "el"
+    ncard, nsh = notif_card(_lg, W, sc)
     ffmpeg = (["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
                "-i", "-"] + ainp + aflt + amap +
               ["-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p",
@@ -350,6 +425,14 @@ def render(it, photo, out_path, W=1080, H=1920):
                 else:
                     off = int(H * (1 - p))
                     im.alpha_composite(end.crop((0, 0, W, H - off)), (0, off))
+            ny = notif_pos(t, ncard.height + int(190 * sc))
+            if ny is not None:
+                y = ny + int(190 * sc)  # κάτω από τη μπάρα/όνομα του Instagram Story, για να φαίνεται ολόκληρη
+                if y + ncard.height > 0:
+                    if im.mode != "RGBA":
+                        im = im.convert("RGBA")
+                    top = max(0, -y)
+                    im.alpha_composite(ncard.crop((0, top, ncard.width, ncard.height)), (int(28 * sc) - nsh, y + top))
             proc.stdin.write(im.convert("RGB").tobytes())
     finally:
         proc.stdin.close()
