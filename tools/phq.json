@@ -30,8 +30,8 @@
   "q3": "winter frontline trench Ukraine"
  },
  "kasmir-chionoptosi": {
-  "q": "Gurez Valley",
-  "q2": "Gurez Kashmir",
+  "q": "Kashmir snow winter",
+  "q2": "Kashmir winter snowfall road",
   "q3": "avalanche debris road snow"
  },
  "social-media-kato-15": {
@@ -140,9 +140,9 @@
   "q3": "metro train platform"
  },
  "fpa-proionta-periodou-13": {
-  "q": "σούπερ μάρκετ Ελλάδα διάδρομος",
-  "q2": "pharmacy shelves hygiene products",
-  "q3": "supermarket aisle"
+  "q": "φαρμακείο Ελλάδα ράφια",
+  "q2": "pharmacy shelves Greece",
+  "q3": "pharmacy shelves hygiene products"
  },
  "kounadis-panagiotis-rempetiko": {
   "q": "μπουζούκι όργανο",
@@ -156,23 +156,23 @@
  },
  "venzinadika-timologia-afm-ischys": {
   "q": "πρατήριο καυσίμων Ελλάδα",
-  "q2": "Greek petrol station",
-  "q3": "fuel nozzle pump"
+  "q2": "petrol station Greece",
+  "q3": "fuel pump nozzle"
  },
  "mazonakis-drones-syntagma": {
   "q": "Πλατεία Συντάγματος Πρωτοχρονιά",
-  "q2": "drone light show night sky",
-  "q3": "drone show"
+  "q2": "drone light show",
+  "q3": "drone show night sky"
  },
  "kallithea-fotia-diamerisma": {
-  "q": "Πυροσβεστική Υπηρεσία Αθηνών όχημα",
+  "q": "Καλλιθέα Αττικής",
   "q2": "Hellenic Fire Service fire engine",
-  "q3": "fire engine Athens street"
+  "q3": "fire engine street"
  },
  "velopoulos-mitsotakis-geografia": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament building Syntagma",
-  "q3": "Hellenic Parliament plenary hall"
+  "q2": "Hellenic Parliament chamber",
+  "q3": "parliament chamber"
  },
  "panathinaikos-empempa-sarleroua": {
   "q": "Γήπεδο Απόστολος Νικολαΐδης εσωτερικό",
@@ -180,9 +180,9 @@
   "q3": "football stadium night"
  },
  "presveia-elladas-israil-odigies": {
-  "q": "Πρεσβεία της Ελλάδας στο Τελ Αβίβ",
-  "q2": "Tel Aviv skyline",
-  "q3": "Ben Gurion Airport terminal"
+  "q": "Υπουργείο Εξωτερικών Αθήνα",
+  "q2": "Ministry of Foreign Affairs Greece building",
+  "q3": "airport departures board"
  },
  "iran-mitera-ton-vomvon-moab": {
   "q": "GBU-43/B MOAB",
@@ -190,9 +190,9 @@
   "q3": "United States Air Force cargo aircraft"
  },
  "kypros-lemesos-synagermos-aeroporiki-apeili": {
-  "q": "Λεμεσός κέντρο πόλης",
-  "q2": "Limassol city centre street",
-  "q3": "Limassol old town street"
+  "q": "Λεμεσός πόλη",
+  "q2": "Limassol city street",
+  "q3": "smartphone emergency alert"
  },
  "dimokratikoi-nomosxedio-polemos-iran": {
   "q": "United States House of Representatives chamber",
@@ -200,14 +200,14 @@
   "q3": "US Capitol building"
  },
  "irak-pligmata-pmf-prothypourgos": {
-  "q": "Baghdad Tigris river",
-  "q2": "Baghdad skyline",
-  "q3": "Baghdad street"
+  "q": "Baghdad street",
+  "q2": "Baghdad city view",
+  "q3": "Baghdad Tigris bridge"
  },
  "iran-petrelaiofora-kolpos-stochos": {
-  "q": "Strait of Hormuz oil tanker",
-  "q2": "oil tanker Persian Gulf",
-  "q3": "crude oil tanker at sea"
+  "q": "Strait of Hormuz",
+  "q2": "Strait of Hormuz tanker",
+  "q3": "oil tanker at sea"
  },
  "axios-tramp-aizenkot-22-dekemvriou": {
   "q": "White House Washington",
@@ -215,8 +215,33 @@
   "q3": "Knesset building Jerusalem"
  },
  "ipa-ypiresies-iran-chimika": {
-  "q": "CIA headquarters entrance Langley",
-  "q2": "Office of the Director of National Intelligence",
-  "q3": "CIA Original Headquarters Building"
+  "q": "CIA headquarters Langley",
+  "q2": "George Bush Center for Intelligence",
+  "q3": "laboratory protective suit"
+ },
+ "fregata-nearchos-kypros-kysea": {
+  "q": "Φρεγάτα Πολεμικού Ναυτικού",
+  "q2": "Hellenic Navy frigate",
+  "q3": "navy frigate at sea"
+ },
+ "iran-kommata-katadiki-plegmaton": {
+  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
+  "q2": "Hellenic Parliament plenary hall",
+  "q3": "parliament chamber"
+ },
+ "ekthesi-ipa-iran-19-chores-ellada-kypros": {
+  "q": "Αθήνα Λυκαβηττός θέα",
+  "q2": "Nicosia city view",
+  "q3": "intelligence agency headquarters"
+ },
+ "radiofona-oristikes-adeies": {
+  "q": "ραδιοφωνικός σταθμός στούντιο",
+  "q2": "radio studio microphone",
+  "q3": "radio studio"
+ },
+ "presveies-ipa-riant-vagdati-drones": {
+  "q": "Embassy of the United States Riyadh",
+  "q2": "Embassy of the United States Baghdad",
+  "q3": "embassy building security fence"
  }
 }
