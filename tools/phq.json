@@ -45,14 +45,14 @@
   "q3": "supermarket shelves products"
  },
  "ypoklopes-mitsotakis-ypourgiko": {
-  "q": "Άρειος Πάγος Αθήνα",
-  "q2": "Supreme Civil and Criminal Court of Greece building",
-  "q3": "courthouse Athens Greece"
+  "q": "Συμβούλιο της Επικρατείας",
+  "q2": "Council of State Greece building",
+  "q3": "courtroom"
  },
  "astakos-kallikmanis-georgiadis": {
-  "q": "Κέντρο Υγείας Αστακού",
-  "q2": "Astakos Aitoloakarnania town",
-  "q3": "health center Greece"
+  "q": "Αστακός Αιτωλοακαρνανία",
+  "q2": "Astakos Greece",
+  "q3": "hospital corridor"
  },
  "aade-email-epidoma-thermansis": {
   "q": "Ανεξάρτητη Αρχή Δημοσίων Εσόδων",
@@ -69,30 +69,15 @@
   "q2": "tax office Greece",
   "q3": "laptop keyboard typing"
  },
- "ipa-kinezika-aftokinita-nomos": {
-  "q": "Chinese cars port export ship",
-  "q2": "car carrier ship loading China",
-  "q3": "new cars parked port terminal"
- },
  "sotiria-mageireia-troktika": {
   "q": "Νοσοκομείο Σωτηρία",
   "q2": "Sotiria hospital Athens",
   "q3": "hospital kitchen"
  },
- "minyma-mitsotaki-2027": {
-  "q": "Μέγαρο Μαξίμου",
-  "q2": "Maximos Mansion Athens",
-  "q3": "Hellenic Parliament Syntagma"
- },
  "minyma-tasoula-2027": {
   "q": "Προεδρικό Μέγαρο Ηρώδου Αττικού",
   "q2": "Presidential Palace Athens Herodou Attikou street",
   "q3": "Athens National Garden winter"
- },
- "minyma-androulaki-2027": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary",
-  "q3": "Syntagma Square Athens"
  },
  "efka-dypa-pliromes-4-8-ianouariou": {
   "q": "ΕΦΚΑ Αθήνα κτίριο",
@@ -109,11 +94,6 @@
   "q2": "Hellenic Parliament Athens",
   "q3": "Athens Syntagma Square night"
  },
- "minyma-velopoulou-2027": {
-  "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament building Athens",
-  "q3": "Syntagma Square Athens"
- },
  "minyma-konstantopoulou-2027": {
   "q": "Βουλή των Ελλήνων πρόσοψη",
   "q2": "Hellenic Parliament facade",
@@ -123,11 +103,6 @@
   "q": "Πλατεία Συντάγματος Αθήνα",
   "q2": "Syntagma Square Athens",
   "q3": "Athens city center street"
- },
- "minyma-dourou-2027": {
-  "q": "Πλατεία Συντάγματος Αθήνα",
-  "q2": "Syntagma Square Athens night",
-  "q3": "Athens Christmas lights street"
  },
  "makron-minyma-2027": {
   "q": "Palais de l'Élysée",
@@ -170,9 +145,9 @@
   "q3": "basketball arena game"
  },
  "fpa-proionta-periodou-13": {
-  "q": "φαρμακείο Ελλάδα",
-  "q2": "pharmacy shelves Greece",
-  "q3": "toiletries aisle supermarket shelves"
+  "q": "σούπερ μάρκετ Ελλάδα",
+  "q2": "supermarket aisle Greece",
+  "q3": "supermarket shelves"
  },
  "kounadis-panagiotis-rempetiko": {
   "q": "μπουζούκι όργανο",
@@ -185,28 +160,38 @@
   "q3": "military drone exhibition"
  },
  "venzinadika-timologia-afm-ischys": {
-  "q": "πρατήριο καυσίμων Ελλάδα",
-  "q2": "petrol station Greece",
-  "q3": "fuel pump nozzle"
+  "q": "βενζινάδικο Αθήνα",
+  "q2": "petrol station Greece pumps",
+  "q3": "fuel pumps gas station"
  },
  "mazonakis-drones-syntagma": {
-  "q": "Πλατεία Συντάγματος Πρωτοχρονιά",
-  "q2": "Syntagma Square New Year celebration",
-  "q3": "drone light show night sky"
+  "q": "Πλατεία Συντάγματος νύχτα",
+  "q2": "Syntagma Square night",
+  "q3": "drone light show"
  },
  "kallithea-fotia-diamerisma": {
-  "q": "Πυροσβεστική Υπηρεσία Αθήνα όχημα",
-  "q2": "Hellenic Fire Service fire engine",
-  "q3": "fire engine Greece"
+  "q": "Πυροσβεστικό όχημα Ελλάδα",
+  "q2": "Hellenic Fire Service",
+  "q3": "firefighters apartment building"
  },
  "velopoulos-mitsotakis-geografia": {
-  "q": "Βουλή των Ελλήνων Σύνταγμα",
-  "q2": "Hellenic Parliament Syntagma",
-  "q3": "Hellenic Parliament building Athens"
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament chamber",
+  "q3": "parliament chamber"
  },
  "panathinaikos-empempa-sarleroua": {
   "q": "Γήπεδο Απόστολος Νικολαΐδης εσωτερικό",
   "q2": "Apostolos Nikolaidis Stadium interior",
   "q3": "football stadium night"
+ },
+ "presveia-elladas-israil-odigies": {
+  "q": "Tel Aviv street",
+  "q2": "bomb shelter Israel",
+  "q3": "air raid shelter sign"
+ },
+ "iran-mitera-ton-vomvon-moab": {
+  "q": "Persian Gulf island Iran",
+  "q2": "US Air Force bomber aircraft",
+  "q3": "B-52 bomber"
  }
 }
