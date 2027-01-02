@@ -30,9 +30,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "kasmir-chionoptosi": {
-  "q": "Gurez Valley snow",
-  "q2": "Kashmir avalanche",
-  "q3": "avalanche snow debris mountain road"
+  "q": "Kashmir avalanche",
+  "q2": "Kashmir snow mountain road",
+  "q3": "avalanche snow rescue"
  },
  "social-media-kato-15": {
   "q": "smartphone hands social media",
@@ -130,9 +130,9 @@
   "q3": "metro train platform"
  },
  "fpa-proionta-periodou-13": {
-  "q": "σούπερ μάρκετ Ελλάδα ράφια",
-  "q2": "Greek supermarket aisle",
-  "q3": "supermarket shelves"
+  "q": "Φαρμακείο Αθήνα",
+  "q2": "pharmacy shelves Greece",
+  "q3": "supermarket toiletries aisle"
  },
  "kounadis-panagiotis-rempetiko": {
   "q": "μπουζούκι όργανο",
@@ -146,18 +146,18 @@
  },
  "mazonakis-drones-syntagma": {
   "q": "Πλατεία Συντάγματος Πρωτοχρονιά",
-  "q2": "Syntagma Square night",
-  "q3": "drone light show"
+  "q2": "Syntagma Square New Year",
+  "q3": "drone light show night sky"
  },
  "kallithea-fotia-diamerisma": {
-  "q": "Καλλιθέα Αττικής",
-  "q2": "Kallithea Athens street",
-  "q3": "Hellenic Fire Service fire engine"
+  "q": "Πυροσβεστική Υπηρεσία Αθήνα",
+  "q2": "Hellenic Fire Service fire truck Athens",
+  "q3": "firefighters apartment building fire"
  },
  "velopoulos-mitsotakis-geografia": {
   "q": "Βουλή των Ελλήνων",
-  "q2": "Hellenic Parliament Athens",
-  "q3": "parliament chamber"
+  "q2": "Hellenic Parliament building Athens",
+  "q3": "parliament building Athens"
  },
  "panathinaikos-empempa-sarleroua": {
   "q": "Γήπεδο Απόστολος Νικολαΐδης εσωτερικό",
@@ -165,9 +165,9 @@
   "q3": "football stadium night"
  },
  "presveia-elladas-israil-odigies": {
-  "q": "Υπουργείο Εξωτερικών Αθήνα κτίριο",
+  "q": "Υπουργείο Εξωτερικών Ελλάδας",
   "q2": "Ministry of Foreign Affairs Greece building",
-  "q3": "airport departures board"
+  "q3": "airport terminal passengers waiting"
  },
  "iran-mitera-ton-vomvon-moab": {
   "q": "GBU-43/B MOAB",
@@ -175,9 +175,9 @@
   "q3": "United States Air Force cargo aircraft"
  },
  "kypros-lemesos-synagermos-aeroporiki-apeili": {
-  "q": "Λεμεσός",
-  "q2": "Limassol seafront city",
-  "q3": "Limassol city street"
+  "q": "Akrotiri Cyprus",
+  "q2": "RAF Akrotiri Cyprus",
+  "q3": "police cordon road"
  },
  "dimokratikoi-nomosxedio-polemos-iran": {
   "q": "United States House of Representatives chamber",
@@ -190,9 +190,9 @@
   "q3": "Baghdad street"
  },
  "iran-petrelaiofora-kolpos-stochos": {
-  "q": "Strait of Hormuz tanker",
-  "q2": "oil tanker Persian Gulf",
-  "q3": "oil tanker at sea"
+  "q": "Strait of Hormuz",
+  "q2": "Persian Gulf oil tanker",
+  "q3": "crude oil tanker at sea"
  },
  "axios-tramp-aizenkot-22-dekemvriou": {
   "q": "White House Washington",
@@ -205,9 +205,9 @@
   "q3": "laboratory protective suit"
  },
  "fregata-nearchos-kypros-kysea": {
-  "q": "Φρεγάτα Πολεμικού Ναυτικού",
-  "q2": "Hellenic Navy frigate at sea",
-  "q3": "warship at sea"
+  "q": "Φρεγάτα Νέαρχος F465",
+  "q2": "Greek frigate Nearchos F465",
+  "q3": "Hellenic Navy frigate at sea"
  },
  "iran-kommata-katadiki-plegmaton": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
@@ -215,9 +215,9 @@
   "q3": "Hellenic Parliament building Athens"
  },
  "ekthesi-ipa-iran-19-chores-ellada-kypros": {
-  "q": "Λευκωσία",
-  "q2": "Nicosia Cyprus city view",
-  "q3": "Office of the Director of National Intelligence building"
+  "q": "Ελληνική Αστυνομία περιπολικό",
+  "q2": "Hellenic Police car Athens",
+  "q3": "police car night"
  },
  "radiofona-oristikes-adeies": {
   "q": "ραδιοφωνικός σταθμός στούντιο",
@@ -236,7 +236,32 @@
  },
  "fyssas-tafos-vandalismos": {
   "q": "Νεκροταφείο Σχιστού",
-  "q2": "Schisto cemetery Greece",
-  "q3": "Greek cemetery marble graves"
+  "q2": "Schisto cemetery Piraeus",
+  "q3": "cemetery graves Greece"
+ },
+ "kikilias-ellinika-ploia-ormouz": {
+  "q": "Strait of Hormuz",
+  "q2": "Strait of Hormuz tanker",
+  "q3": "oil tanker at sea"
+ },
+ "atalanti-fotia-agrotika": {
+  "q": "Πυροσβεστική Υπηρεσία όχημα",
+  "q2": "Hellenic Fire Service fire engine",
+  "q3": "firefighters smoke fire"
+ },
+ "epidoma-paidiou-a21-ianouarios": {
+  "q": "ΟΠΕΚΑ",
+  "q2": "OPEKA Greece office",
+  "q3": "application form paperwork desk"
+ },
+ "united-cup-team-hellas": {
+  "q": "RAC Arena Perth tennis",
+  "q2": "United Cup tennis Sydney",
+  "q3": "tennis court match"
+ },
+ "korkidis-iran-oikonomikes-epiptoseis": {
+  "q": "Λιμάνι Πειραιά",
+  "q2": "Piraeus port cargo",
+  "q3": "oil refinery"
  }
 }
