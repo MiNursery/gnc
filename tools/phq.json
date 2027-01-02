@@ -30,9 +30,9 @@
   "q3": "winter frontline trench Ukraine"
  },
  "kasmir-chionoptosi": {
-  "q": "Kashmir snow winter",
-  "q2": "Kashmir winter snowfall road",
-  "q3": "avalanche debris road snow"
+  "q": "Gurez Valley snow",
+  "q2": "Kashmir avalanche",
+  "q3": "avalanche snow debris mountain road"
  },
  "social-media-kato-15": {
   "q": "smartphone hands social media",
@@ -74,11 +74,6 @@
   "q2": "Sotiria hospital Athens",
   "q3": "hospital kitchen"
  },
- "minyma-tasoula-2027": {
-  "q": "Προεδρικό Μέγαρο Ηρώδου Αττικού",
-  "q2": "Presidential Palace Athens Herodou Attikou street",
-  "q3": "Athens National Garden winter"
- },
  "efka-dypa-pliromes-4-8-ianouariou": {
   "q": "ΕΦΚΑ Αθήνα κτίριο",
   "q2": "euro banknotes",
@@ -103,11 +98,6 @@
   "q": "Πλατεία Συντάγματος Αθήνα",
   "q2": "Syntagma Square Athens",
   "q3": "Athens city center street"
- },
- "makron-minyma-2027": {
-  "q": "Palais de l'Élysée",
-  "q2": "Élysée Palace Paris",
-  "q3": "Paris skyline"
  },
  "kalifornia-kakokairia-parelasi-rodon": {
   "q": "Los Angeles flood storm",
@@ -140,9 +130,9 @@
   "q3": "metro train platform"
  },
  "fpa-proionta-periodou-13": {
-  "q": "φαρμακείο Ελλάδα ράφια",
-  "q2": "pharmacy shelves Greece",
-  "q3": "pharmacy shelves hygiene products"
+  "q": "σούπερ μάρκετ Ελλάδα ράφια",
+  "q2": "Greek supermarket aisle",
+  "q3": "supermarket shelves"
  },
  "kounadis-panagiotis-rempetiko": {
   "q": "μπουζούκι όργανο",
@@ -154,24 +144,19 @@
   "q2": "Havana Malecon",
   "q3": "military drone exhibition"
  },
- "venzinadika-timologia-afm-ischys": {
-  "q": "πρατήριο καυσίμων Ελλάδα",
-  "q2": "petrol station Greece",
-  "q3": "fuel pump nozzle"
- },
  "mazonakis-drones-syntagma": {
   "q": "Πλατεία Συντάγματος Πρωτοχρονιά",
-  "q2": "drone light show",
-  "q3": "drone show night sky"
+  "q2": "Syntagma Square night",
+  "q3": "drone light show"
  },
  "kallithea-fotia-diamerisma": {
   "q": "Καλλιθέα Αττικής",
-  "q2": "Hellenic Fire Service fire engine",
-  "q3": "fire engine street"
+  "q2": "Kallithea Athens street",
+  "q3": "Hellenic Fire Service fire engine"
  },
  "velopoulos-mitsotakis-geografia": {
-  "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament chamber",
+  "q": "Βουλή των Ελλήνων",
+  "q2": "Hellenic Parliament Athens",
   "q3": "parliament chamber"
  },
  "panathinaikos-empempa-sarleroua": {
@@ -180,7 +165,7 @@
   "q3": "football stadium night"
  },
  "presveia-elladas-israil-odigies": {
-  "q": "Υπουργείο Εξωτερικών Αθήνα",
+  "q": "Υπουργείο Εξωτερικών Αθήνα κτίριο",
   "q2": "Ministry of Foreign Affairs Greece building",
   "q3": "airport departures board"
  },
@@ -190,9 +175,9 @@
   "q3": "United States Air Force cargo aircraft"
  },
  "kypros-lemesos-synagermos-aeroporiki-apeili": {
-  "q": "Λεμεσός πόλη",
-  "q2": "Limassol city street",
-  "q3": "smartphone emergency alert"
+  "q": "Λεμεσός",
+  "q2": "Limassol seafront city",
+  "q3": "Limassol city street"
  },
  "dimokratikoi-nomosxedio-polemos-iran": {
   "q": "United States House of Representatives chamber",
@@ -200,13 +185,13 @@
   "q3": "US Capitol building"
  },
  "irak-pligmata-pmf-prothypourgos": {
-  "q": "Baghdad street",
+  "q": "Baghdad",
   "q2": "Baghdad city view",
-  "q3": "Baghdad Tigris bridge"
+  "q3": "Baghdad street"
  },
  "iran-petrelaiofora-kolpos-stochos": {
-  "q": "Strait of Hormuz",
-  "q2": "Strait of Hormuz tanker",
+  "q": "Strait of Hormuz tanker",
+  "q2": "oil tanker Persian Gulf",
   "q3": "oil tanker at sea"
  },
  "axios-tramp-aizenkot-22-dekemvriou": {
@@ -221,27 +206,37 @@
  },
  "fregata-nearchos-kypros-kysea": {
   "q": "Φρεγάτα Πολεμικού Ναυτικού",
-  "q2": "Hellenic Navy frigate",
-  "q3": "navy frigate at sea"
+  "q2": "Hellenic Navy frigate at sea",
+  "q3": "warship at sea"
  },
  "iran-kommata-katadiki-plegmaton": {
   "q": "Βουλή των Ελλήνων αίθουσα Ολομέλειας",
-  "q2": "Hellenic Parliament plenary hall",
-  "q3": "parliament chamber"
+  "q2": "Hellenic Parliament plenary chamber",
+  "q3": "Hellenic Parliament building Athens"
  },
  "ekthesi-ipa-iran-19-chores-ellada-kypros": {
-  "q": "Αθήνα Λυκαβηττός θέα",
-  "q2": "Nicosia city view",
-  "q3": "intelligence agency headquarters"
+  "q": "Λευκωσία",
+  "q2": "Nicosia Cyprus city view",
+  "q3": "Office of the Director of National Intelligence building"
  },
  "radiofona-oristikes-adeies": {
   "q": "ραδιοφωνικός σταθμός στούντιο",
-  "q2": "radio studio microphone",
-  "q3": "radio studio"
+  "q2": "radio broadcasting studio microphone",
+  "q3": "radio studio mixing console"
  },
  "presveies-ipa-riant-vagdati-drones": {
   "q": "Embassy of the United States Riyadh",
   "q2": "Embassy of the United States Baghdad",
   "q3": "embassy building security fence"
+ },
+ "ee-aftosygkratisi-iran-antidraseis": {
+  "q": "Berlaymont building Brussels",
+  "q2": "European Commission headquarters Brussels",
+  "q3": "Europa building Brussels"
+ },
+ "fyssas-tafos-vandalismos": {
+  "q": "Νεκροταφείο Σχιστού",
+  "q2": "Schisto cemetery Greece",
+  "q3": "Greek cemetery marble graves"
  }
 }
